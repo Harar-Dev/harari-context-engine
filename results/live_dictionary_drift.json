@@ -1,0 +1,64 @@
+{
+ "generated_at": "2026-12-15T22:56:49+00:00",
+ "source": {
+  "live": {
+   "data_url": "https://dictionary.harar.dev/data/processed/dataset.slim.json",
+   "fetches": [
+    {
+     "url": "https://dictionary.harar.dev/",
+     "fetched_at": "2026-12-15T22:56:29+00:00",
+     "status": 200,
+     "content_type": "text/html",
+     "content_length": 4901,
+     "last_modified": "Mon, 14 Dec 2026 12:15:38 GMT",
+     "etag": null,
+     "sha256": "4c421571eaa70f76513218fdca316ad370a5d1c3dfc6782038b5ccc3d600f5d8",
+     "error": null
+    },
+    {
+     "url": "https://dictionary.harar.dev/data/processed/dataset.slim.json",
+     "fetched_at": "2026-12-15T22:56:29+00:00",
+     "status": 200,
+     "content_type": "application/json",
+     "content_length": 13775097,
+     "last_modified": "Sun, 13 Dec 2026 22:37:43 GMT",
+     "etag": "W/\"6b1f1e37-d230f9\"",
+     "sha256": "04e3ed219c61ffd8140f535e2bad349df330b7e52554b9af8f9f7e525a49c62f",
+     "error": null
+    }
+   ],
+   "entries": 31756,
+   "schema_version": "2.0"
+  },
+  "local": {
+   "path": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json",
+   "content_length": 13775097,
+   "sha256": "2fd61339be16daa4799f2aef0834d8405bf42cb66fa405dd5a946c7d404c7f8b",
+   "last_modified": "2026-12-13T22:25:01+00:00",
+   "entries": 31756
+  }
+ },
+ "method": "fetch the data endpoint named by the live page; index both sides by id; compare headword and first sense definition; classify entries only live, only local, and same id with changed fields",
+ "counts": {
+  "live_entries": 31756,
+  "local_entries": 31756,
+  "live_ids": 31756,
+  "local_ids": 31756,
+  "shared_ids": 31756,
+  "live_entries_without_id": 0,
+  "local_entries_without_id": 0,
+  "identical": 31756,
+  "same_id_any_difference": 0,
+  "only_live": 0,
+  "only_local": 0,
+  "headword_changed": 0,
+  "definition_changed": 0
+ },
+ "classes": {
+  "only_live": [],
+  "only_local": [],
+  "headword_changed": [],
+  "definition_changed": []
+ },
+ "examples_capped_at": 5
+}
