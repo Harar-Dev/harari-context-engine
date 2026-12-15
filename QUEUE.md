@@ -11,6 +11,7 @@ each task is self-contained, verified on completion, and merged by AX.
 | subagent E | SubQ API (hermes subagent) | cross-script repair: complete Arabic map + field canonicalization | `results/script_alignment_v2.json` | running |
 | opencode:eval | OpenCode free Savant, 4.2M ctx, #high | cross-source agreement evaluation | `results/cross_source_eval.json`, `harari_ctx/evaluate.py` | running (worktree `eval`) |
 | opencode:geysinan | OpenCode free Savant, 4.2M ctx, #high | Gey Sinan CSV diff + tri-script gold test | `results/gey_sinan_script_eval.json`, `harari_ctx/geysinan.py` | running (worktree `geysinan`) |
+| opencode:community | OpenCode free Savant, 4.2M ctx, #high | extract + cross-check the shared teaching session | `results/community_forms.json`, `harari_ctx/community.py` | running (worktree `community`) |
 | opencode:morph | OpenCode free Savant, 4.2M ctx, #high | resumable morphology annotation pass | `results/morph_annotations.jsonl`, `results/morph_report.json` | running (worktree `morph`) |
 
 ## Done
