@@ -1,0 +1,993 @@
+{
+  "schema_version": "exports.v1",
+  "lexemes": 19131,
+  "chunk_key": "first character of the lexeme id (the normalized headword)",
+  "normalization": "harari_ctx.normalize.normalize: diacritics stripped, modifier letters removed, parentheses spaced, whitespace collapsed, casefolded",
+  "endpoints": {
+    "lookup": "/lookup?word=<spelling>",
+    "lexeme": "/lexeme/<id>",
+    "chunks": "/<letter>.json or /u<codepoint>.json"
+  },
+  "chunks": [
+    {
+      "letter": "'",
+      "file": "u0027.json",
+      "count": 1
+    },
+    {
+      "letter": "*",
+      "file": "u002a.json",
+      "count": 3
+    },
+    {
+      "letter": "-",
+      "file": "u002d.json",
+      "count": 37
+    },
+    {
+      "letter": "a",
+      "file": "a.json",
+      "count": 1123
+    },
+    {
+      "letter": "b",
+      "file": "b.json",
+      "count": 403
+    },
+    {
+      "letter": "c",
+      "file": "c.json",
+      "count": 100
+    },
+    {
+      "letter": "d",
+      "file": "d.json",
+      "count": 402
+    },
+    {
+      "letter": "e",
+      "file": "e.json",
+      "count": 42
+    },
+    {
+      "letter": "f",
+      "file": "f.json",
+      "count": 256
+    },
+    {
+      "letter": "g",
+      "file": "g.json",
+      "count": 508
+    },
+    {
+      "letter": "h",
+      "file": "h.json",
+      "count": 554
+    },
+    {
+      "letter": "i",
+      "file": "i.json",
+      "count": 247
+    },
+    {
+      "letter": "k",
+      "file": "k.json",
+      "count": 277
+    },
+    {
+      "letter": "l",
+      "file": "l.json",
+      "count": 184
+    },
+    {
+      "letter": "m",
+      "file": "m.json",
+      "count": 683
+    },
+    {
+      "letter": "n",
+      "file": "n.json",
+      "count": 151
+    },
+    {
+      "letter": "o",
+      "file": "o.json",
+      "count": 21
+    },
+    {
+      "letter": "p",
+      "file": "p.json",
+      "count": 3
+    },
+    {
+      "letter": "q",
+      "file": "q.json",
+      "count": 416
+    },
+    {
+      "letter": "r",
+      "file": "r.json",
+      "count": 140
+    },
+    {
+      "letter": "s",
+      "file": "s.json",
+      "count": 515
+    },
+    {
+      "letter": "t",
+      "file": "t.json",
+      "count": 624
+    },
+    {
+      "letter": "u",
+      "file": "u.json",
+      "count": 88
+    },
+    {
+      "letter": "v",
+      "file": "v.json",
+      "count": 2
+    },
+    {
+      "letter": "w",
+      "file": "w.json",
+      "count": 199
+    },
+    {
+      "letter": "x",
+      "file": "x.json",
+      "count": 81
+    },
+    {
+      "letter": "y",
+      "file": "y.json",
+      "count": 86
+    },
+    {
+      "letter": "z",
+      "file": "z.json",
+      "count": 148
+    },
+    {
+      "letter": "ə",
+      "file": "u0259.json",
+      "count": 31
+    },
+    {
+      "letter": "ሀ",
+      "file": "u1200.json",
+      "count": 2
+    },
+    {
+      "letter": "ሁ",
+      "file": "u1201.json",
+      "count": 14
+    },
+    {
+      "letter": "ሂ",
+      "file": "u1202.json",
+      "count": 13
+    },
+    {
+      "letter": "ሄ",
+      "file": "u1204.json",
+      "count": 1
+    },
+    {
+      "letter": "ለ",
+      "file": "u1208.json",
+      "count": 62
+    },
+    {
+      "letter": "ሉ",
+      "file": "u1209.json",
+      "count": 45
+    },
+    {
+      "letter": "ሊ",
+      "file": "u120a.json",
+      "count": 52
+    },
+    {
+      "letter": "ላ",
+      "file": "u120b.json",
+      "count": 29
+    },
+    {
+      "letter": "ሌ",
+      "file": "u120c.json",
+      "count": 35
+    },
+    {
+      "letter": "ሎ",
+      "file": "u120e.json",
+      "count": 11
+    },
+    {
+      "letter": "ሐ",
+      "file": "u1210.json",
+      "count": 493
+    },
+    {
+      "letter": "ሑ",
+      "file": "u1211.json",
+      "count": 119
+    },
+    {
+      "letter": "ሒ",
+      "file": "u1212.json",
+      "count": 136
+    },
+    {
+      "letter": "ሓ",
+      "file": "u1213.json",
+      "count": 35
+    },
+    {
+      "letter": "ሔ",
+      "file": "u1214.json",
+      "count": 60
+    },
+    {
+      "letter": "ሖ",
+      "file": "u1216.json",
+      "count": 21
+    },
+    {
+      "letter": "መ",
+      "file": "u1218.json",
+      "count": 1518
+    },
+    {
+      "letter": "ሙ",
+      "file": "u1219.json",
+      "count": 104
+    },
+    {
+      "letter": "ሚ",
+      "file": "u121a.json",
+      "count": 134
+    },
+    {
+      "letter": "ማ",
+      "file": "u121b.json",
+      "count": 89
+    },
+    {
+      "letter": "ሜ",
+      "file": "u121c.json",
+      "count": 27
+    },
+    {
+      "letter": "ም",
+      "file": "u121d.json",
+      "count": 1
+    },
+    {
+      "letter": "ሞ",
+      "file": "u121e.json",
+      "count": 19
+    },
+    {
+      "letter": "ረ",
+      "file": "u1228.json",
+      "count": 93
+    },
+    {
+      "letter": "ሩ",
+      "file": "u1229.json",
+      "count": 84
+    },
+    {
+      "letter": "ሪ",
+      "file": "u122a.json",
+      "count": 41
+    },
+    {
+      "letter": "ራ",
+      "file": "u122b.json",
+      "count": 43
+    },
+    {
+      "letter": "ሬ",
+      "file": "u122c.json",
+      "count": 13
+    },
+    {
+      "letter": "ሮ",
+      "file": "u122e.json",
+      "count": 18
+    },
+    {
+      "letter": "ሰ",
+      "file": "u1230.json",
+      "count": 235
+    },
+    {
+      "letter": "ሱ",
+      "file": "u1231.json",
+      "count": 95
+    },
+    {
+      "letter": "ሲ",
+      "file": "u1232.json",
+      "count": 158
+    },
+    {
+      "letter": "ሳ",
+      "file": "u1233.json",
+      "count": 62
+    },
+    {
+      "letter": "ሴ",
+      "file": "u1234.json",
+      "count": 39
+    },
+    {
+      "letter": "ስ",
+      "file": "u1235.json",
+      "count": 1
+    },
+    {
+      "letter": "ሶ",
+      "file": "u1236.json",
+      "count": 29
+    },
+    {
+      "letter": "ሸ",
+      "file": "u1238.json",
+      "count": 99
+    },
+    {
+      "letter": "ሹ",
+      "file": "u1239.json",
+      "count": 48
+    },
+    {
+      "letter": "ሺ",
+      "file": "u123a.json",
+      "count": 45
+    },
+    {
+      "letter": "ሻ",
+      "file": "u123b.json",
+      "count": 16
+    },
+    {
+      "letter": "ሼ",
+      "file": "u123c.json",
+      "count": 13
+    },
+    {
+      "letter": "ሽ",
+      "file": "u123d.json",
+      "count": 3
+    },
+    {
+      "letter": "ሾ",
+      "file": "u123e.json",
+      "count": 11
+    },
+    {
+      "letter": "ቀ",
+      "file": "u1240.json",
+      "count": 184
+    },
+    {
+      "letter": "ቁ",
+      "file": "u1241.json",
+      "count": 142
+    },
+    {
+      "letter": "ቂ",
+      "file": "u1242.json",
+      "count": 117
+    },
+    {
+      "letter": "ቃ",
+      "file": "u1243.json",
+      "count": 57
+    },
+    {
+      "letter": "ቄ",
+      "file": "u1244.json",
+      "count": 18
+    },
+    {
+      "letter": "ቅ",
+      "file": "u1245.json",
+      "count": 1
+    },
+    {
+      "letter": "ቆ",
+      "file": "u1246.json",
+      "count": 31
+    },
+    {
+      "letter": "በ",
+      "file": "u1260.json",
+      "count": 180
+    },
+    {
+      "letter": "ቡ",
+      "file": "u1261.json",
+      "count": 77
+    },
+    {
+      "letter": "ቢ",
+      "file": "u1262.json",
+      "count": 106
+    },
+    {
+      "letter": "ባ",
+      "file": "u1263.json",
+      "count": 56
+    },
+    {
+      "letter": "ቤ",
+      "file": "u1264.json",
+      "count": 11
+    },
+    {
+      "letter": "ብ",
+      "file": "u1265.json",
+      "count": 1
+    },
+    {
+      "letter": "ቦ",
+      "file": "u1266.json",
+      "count": 23
+    },
+    {
+      "letter": "ቨ",
+      "file": "u1268.json",
+      "count": 1
+    },
+    {
+      "letter": "ቪ",
+      "file": "u126a.json",
+      "count": 5
+    },
+    {
+      "letter": "ቫ",
+      "file": "u126b.json",
+      "count": 7
+    },
+    {
+      "letter": "ቬ",
+      "file": "u126c.json",
+      "count": 2
+    },
+    {
+      "letter": "ቮ",
+      "file": "u126e.json",
+      "count": 3
+    },
+    {
+      "letter": "ተ",
+      "file": "u1270.json",
+      "count": 532
+    },
+    {
+      "letter": "ቱ",
+      "file": "u1271.json",
+      "count": 22
+    },
+    {
+      "letter": "ቲ",
+      "file": "u1272.json",
+      "count": 26
+    },
+    {
+      "letter": "ታ",
+      "file": "u1273.json",
+      "count": 22
+    },
+    {
+      "letter": "ቴ",
+      "file": "u1274.json",
+      "count": 4
+    },
+    {
+      "letter": "ቶ",
+      "file": "u1276.json",
+      "count": 6
+    },
+    {
+      "letter": "ቸ",
+      "file": "u1278.json",
+      "count": 13
+    },
+    {
+      "letter": "ቹ",
+      "file": "u1279.json",
+      "count": 3
+    },
+    {
+      "letter": "ቺ",
+      "file": "u127a.json",
+      "count": 3
+    },
+    {
+      "letter": "ቻ",
+      "file": "u127b.json",
+      "count": 5
+    },
+    {
+      "letter": "ቼ",
+      "file": "u127c.json",
+      "count": 7
+    },
+    {
+      "letter": "ነ",
+      "file": "u1290.json",
+      "count": 142
+    },
+    {
+      "letter": "ኑ",
+      "file": "u1291.json",
+      "count": 36
+    },
+    {
+      "letter": "ኒ",
+      "file": "u1292.json",
+      "count": 57
+    },
+    {
+      "letter": "ና",
+      "file": "u1293.json",
+      "count": 31
+    },
+    {
+      "letter": "ኔ",
+      "file": "u1294.json",
+      "count": 17
+    },
+    {
+      "letter": "ኖ",
+      "file": "u1296.json",
+      "count": 5
+    },
+    {
+      "letter": "ኘ",
+      "file": "u1298.json",
+      "count": 10
+    },
+    {
+      "letter": "ኙ",
+      "file": "u1299.json",
+      "count": 3
+    },
+    {
+      "letter": "ኚ",
+      "file": "u129a.json",
+      "count": 1
+    },
+    {
+      "letter": "ኛ",
+      "file": "u129b.json",
+      "count": 6
+    },
+    {
+      "letter": "ኜ",
+      "file": "u129c.json",
+      "count": 3
+    },
+    {
+      "letter": "አ",
+      "file": "u12a0.json",
+      "count": 1544
+    },
+    {
+      "letter": "ኡ",
+      "file": "u12a1.json",
+      "count": 212
+    },
+    {
+      "letter": "ኢ",
+      "file": "u12a2.json",
+      "count": 333
+    },
+    {
+      "letter": "ኣ",
+      "file": "u12a3.json",
+      "count": 58
+    },
+    {
+      "letter": "ኤ",
+      "file": "u12a4.json",
+      "count": 63
+    },
+    {
+      "letter": "እ",
+      "file": "u12a5.json",
+      "count": 1
+    },
+    {
+      "letter": "ኦ",
+      "file": "u12a6.json",
+      "count": 33
+    },
+    {
+      "letter": "ከ",
+      "file": "u12a8.json",
+      "count": 106
+    },
+    {
+      "letter": "ኩ",
+      "file": "u12a9.json",
+      "count": 64
+    },
+    {
+      "letter": "ኪ",
+      "file": "u12aa.json",
+      "count": 78
+    },
+    {
+      "letter": "ካ",
+      "file": "u12ab.json",
+      "count": 26
+    },
+    {
+      "letter": "ኬ",
+      "file": "u12ac.json",
+      "count": 12
+    },
+    {
+      "letter": "ኮ",
+      "file": "u12ae.json",
+      "count": 44
+    },
+    {
+      "letter": "ኸ",
+      "file": "u12b8.json",
+      "count": 82
+    },
+    {
+      "letter": "ኹ",
+      "file": "u12b9.json",
+      "count": 31
+    },
+    {
+      "letter": "ኺ",
+      "file": "u12ba.json",
+      "count": 23
+    },
+    {
+      "letter": "ኻ",
+      "file": "u12bb.json",
+      "count": 21
+    },
+    {
+      "letter": "ኼ",
+      "file": "u12bc.json",
+      "count": 6
+    },
+    {
+      "letter": "ኽ",
+      "file": "u12bd.json",
+      "count": 1
+    },
+    {
+      "letter": "ኾ",
+      "file": "u12be.json",
+      "count": 1
+    },
+    {
+      "letter": "ወ",
+      "file": "u12c8.json",
+      "count": 141
+    },
+    {
+      "letter": "ዉ",
+      "file": "u12c9.json",
+      "count": 2
+    },
+    {
+      "letter": "ዊ",
+      "file": "u12ca.json",
+      "count": 32
+    },
+    {
+      "letter": "ዋ",
+      "file": "u12cb.json",
+      "count": 27
+    },
+    {
+      "letter": "ዌ",
+      "file": "u12cc.json",
+      "count": 16
+    },
+    {
+      "letter": "ዓ",
+      "file": "u12d3.json",
+      "count": 1
+    },
+    {
+      "letter": "ዘ",
+      "file": "u12d8.json",
+      "count": 336
+    },
+    {
+      "letter": "ዙ",
+      "file": "u12d9.json",
+      "count": 29
+    },
+    {
+      "letter": "ዚ",
+      "file": "u12da.json",
+      "count": 194
+    },
+    {
+      "letter": "ዛ",
+      "file": "u12db.json",
+      "count": 54
+    },
+    {
+      "letter": "ዜ",
+      "file": "u12dc.json",
+      "count": 19
+    },
+    {
+      "letter": "ዞ",
+      "file": "u12de.json",
+      "count": 5
+    },
+    {
+      "letter": "የ",
+      "file": "u12e8.json",
+      "count": 219
+    },
+    {
+      "letter": "ዩ",
+      "file": "u12e9.json",
+      "count": 20
+    },
+    {
+      "letter": "ዪ",
+      "file": "u12ea.json",
+      "count": 205
+    },
+    {
+      "letter": "ያ",
+      "file": "u12eb.json",
+      "count": 13
+    },
+    {
+      "letter": "ዬ",
+      "file": "u12ec.json",
+      "count": 8
+    },
+    {
+      "letter": "ዮ",
+      "file": "u12ee.json",
+      "count": 5
+    },
+    {
+      "letter": "ደ",
+      "file": "u12f0.json",
+      "count": 214
+    },
+    {
+      "letter": "ዱ",
+      "file": "u12f1.json",
+      "count": 97
+    },
+    {
+      "letter": "ዲ",
+      "file": "u12f2.json",
+      "count": 111
+    },
+    {
+      "letter": "ዳ",
+      "file": "u12f3.json",
+      "count": 48
+    },
+    {
+      "letter": "ዴ",
+      "file": "u12f4.json",
+      "count": 14
+    },
+    {
+      "letter": "ድ",
+      "file": "u12f5.json",
+      "count": 3
+    },
+    {
+      "letter": "ዶ",
+      "file": "u12f6.json",
+      "count": 41
+    },
+    {
+      "letter": "ጀ",
+      "file": "u1300.json",
+      "count": 55
+    },
+    {
+      "letter": "ጁ",
+      "file": "u1301.json",
+      "count": 20
+    },
+    {
+      "letter": "ጂ",
+      "file": "u1302.json",
+      "count": 31
+    },
+    {
+      "letter": "ጃ",
+      "file": "u1303.json",
+      "count": 22
+    },
+    {
+      "letter": "ጄ",
+      "file": "u1304.json",
+      "count": 4
+    },
+    {
+      "letter": "ጆ",
+      "file": "u1306.json",
+      "count": 5
+    },
+    {
+      "letter": "ገ",
+      "file": "u1308.json",
+      "count": 94
+    },
+    {
+      "letter": "ጉ",
+      "file": "u1309.json",
+      "count": 65
+    },
+    {
+      "letter": "ጊ",
+      "file": "u130a.json",
+      "count": 59
+    },
+    {
+      "letter": "ጋ",
+      "file": "u130b.json",
+      "count": 40
+    },
+    {
+      "letter": "ጌ",
+      "file": "u130c.json",
+      "count": 46
+    },
+    {
+      "letter": "ግ",
+      "file": "u130d.json",
+      "count": 1
+    },
+    {
+      "letter": "ጎ",
+      "file": "u130e.json",
+      "count": 27
+    },
+    {
+      "letter": "ጐ",
+      "file": "u1310.json",
+      "count": 1
+    },
+    {
+      "letter": "ጠ",
+      "file": "u1320.json",
+      "count": 84
+    },
+    {
+      "letter": "ጡ",
+      "file": "u1321.json",
+      "count": 29
+    },
+    {
+      "letter": "ጢ",
+      "file": "u1322.json",
+      "count": 85
+    },
+    {
+      "letter": "ጣ",
+      "file": "u1323.json",
+      "count": 31
+    },
+    {
+      "letter": "ጤ",
+      "file": "u1324.json",
+      "count": 5
+    },
+    {
+      "letter": "ጦ",
+      "file": "u1326.json",
+      "count": 13
+    },
+    {
+      "letter": "ጨ",
+      "file": "u1328.json",
+      "count": 28
+    },
+    {
+      "letter": "ጩ",
+      "file": "u1329.json",
+      "count": 18
+    },
+    {
+      "letter": "ጪ",
+      "file": "u132a.json",
+      "count": 42
+    },
+    {
+      "letter": "ጫ",
+      "file": "u132b.json",
+      "count": 10
+    },
+    {
+      "letter": "ጬ",
+      "file": "u132c.json",
+      "count": 11
+    },
+    {
+      "letter": "ጮ",
+      "file": "u132e.json",
+      "count": 4
+    },
+    {
+      "letter": "ፈ",
+      "file": "u1348.json",
+      "count": 88
+    },
+    {
+      "letter": "ፉ",
+      "file": "u1349.json",
+      "count": 32
+    },
+    {
+      "letter": "ፊ",
+      "file": "u134a.json",
+      "count": 38
+    },
+    {
+      "letter": "ፋ",
+      "file": "u134b.json",
+      "count": 24
+    },
+    {
+      "letter": "ፌ",
+      "file": "u134c.json",
+      "count": 12
+    },
+    {
+      "letter": "ፎ",
+      "file": "u134e.json",
+      "count": 12
+    },
+    {
+      "letter": "ፑ",
+      "file": "u1351.json",
+      "count": 3
+    },
+    {
+      "letter": "ፒ",
+      "file": "u1352.json",
+      "count": 6
+    },
+    {
+      "letter": "ፓ",
+      "file": "u1353.json",
+      "count": 8
+    },
+    {
+      "letter": "ፕ",
+      "file": "u1355.json",
+      "count": 1
+    },
+    {
+      "letter": "ፖ",
+      "file": "u1356.json",
+      "count": 8
+    },
+    {
+      "letter": "—",
+      "file": "u2014.json",
+      "count": 9
+    }
+  ]
+}
