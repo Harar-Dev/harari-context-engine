@@ -1,0 +1,1188 @@
+{"id": "s0001", "form": "በለ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 2.00/2.00; counts 1/1]"}
+{"id": "s0002", "form": "ابلا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0003", "form": "اب", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0004", "form": "ابيا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0005", "form": "ቡልተይኒ", "evidence": "the TECkit map produces it for 3 headword(s) vs 0 [exact 1/1; map 3/0; phon 1.50/1.50; counts 1/1]"}
+{"id": "s0006", "form": "ابلطاين", "evidence": "phoneme sequence fits the headwords better (1.86 vs 1.71) [exact 1/1; map 0/0; phon 1.86/1.71; counts 1/1]"}
+{"id": "s0007", "form": "ብዘሕ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0008", "form": "ابزاح", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.40) [exact 1/1; map 0/0; phon 0.60/0.40; counts 1/1]"}
+{"id": "s0009", "form": "ደብ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 1.50/1.50; counts 2/1]"}
+{"id": "s0010", "form": "اداب", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.75/1.00; counts 2/1]"}
+{"id": "s0011", "form": "ደብ ዘለ", "evidence": "the TECkit map produces it for 3 headword(s) vs 0 [exact 1/1; map 3/0; phon 1.33/1.33; counts 2/1; grammar headword 4]"}
+{"id": "s0012", "form": "اداب زالا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/1.33; counts 2/1; grammar headword 4]"}
+{"id": "s0013", "form": "ደሪ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0014", "form": "ادر", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0015", "form": "ادم", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.67/0.50; counts 2/1]"}
+{"id": "s0016", "form": "ፈር ወነግ", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.50) [exact 0/0; map 0/0; phon 0.80/0.50; counts 1/1]"}
+{"id": "s0017", "form": "افار ونا", "evidence": "phoneme sequence fits the headwords better (1.14 vs 0.89) [exact 1/1; map 0/0; phon 1.14/0.89; counts 1/1]"}
+{"id": "s0018", "form": "افت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0019", "form": "افجن", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0020", "form": "ፎ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/2; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0021", "form": "افكا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0022", "form": "ፍዊ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0023", "form": "افو اا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0024", "form": "ገበሪ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 1/0; phon 1.33/1.33; counts 1/1]"}
+{"id": "s0025", "form": "اجبار", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0026", "form": "ገደ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0027", "form": "اجادا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0028", "form": "ገዱ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0029", "form": "اجاد", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0030", "form": "ል", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/2; phon 0.00/3.00; counts 1/1]"}
+{"id": "s0031", "form": "اال", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.75) [exact 1/1; map 0/0; phon 1.00/0.75; counts 1/1]"}
+{"id": "s0032", "form": "ኘቢ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0033", "form": "انياب", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.80/0.80; counts 1/1]"}
+{"id": "s0034", "form": "اجبار", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0035", "form": "اججا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0036", "form": "ሕ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0037", "form": "اح", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.00) [exact 1/1; map 0/0; phon 0.50/0.00; counts 1/1]"}
+{"id": "s0038", "form": "ሐድ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0039", "form": "احاد", "evidence": "phoneme sequence fits the headwords better (0.25 vs 0.00) [exact 1/1; map 0/0; phon 0.25/0.00; counts 1/1]"}
+{"id": "s0040", "form": "ሐድ ብበ", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0041", "form": "احاد اببا", "evidence": "phoneme sequence fits the headwords better (0.62 vs 0.50) [exact 1/1; map 0/0; phon 0.62/0.50; counts 1/1]"}
+{"id": "s0042", "form": "ሐድ ሐድ", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0043", "form": "احاد احاد", "evidence": "phoneme sequence fits the headwords better (0.25 vs 0.00) [exact 1/1; map 0/0; phon 0.25/0.00; counts 1/1]"}
+{"id": "s0044", "form": "ሀድ ትተይቤ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0045", "form": "احاد اتتايب", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0046", "form": "ሐድ ኩትቤ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.80/0.80; counts 1/1]"}
+{"id": "s0047", "form": "احاد كتب", "evidence": "phoneme sequence fits the headwords better (0.71 vs 0.57) [exact 1/1; map 0/0; phon 0.71/0.57; counts 1/1]"}
+{"id": "s0048", "form": "ሐድኩ ፎን ርደ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.29/0.29; counts 1/1]"}
+{"id": "s0049", "form": "احادك فون ردا", "evidence": "phoneme sequence fits the headwords better (0.91 vs 0.77) [exact 1/1; map 0/0; phon 0.91/0.77; counts 1/1]"}
+{"id": "s0050", "form": "ሐድዴ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0051", "form": "احاددي", "evidence": "phoneme sequence fits the headwords better (0.17 vs 0.00) [exact 1/1; map 0/0; phon 0.17/0.00; counts 1/1]"}
+{"id": "s0052", "form": "ሐዱም", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0053", "form": "احادم", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.40) [exact 1/1; map 0/0; phon 0.60/0.40; counts 1/1]"}
+{"id": "s0054", "form": "ህር ምት", "evidence": "all corpus signals tied; kept the first candidate [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0055", "form": "حر امت", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0056", "form": "ሀርቤ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0057", "form": "حرب", "evidence": "phoneme sequence fits the headwords better (1.67 vs 0.80) [exact 1/1; map 0/0; phon 1.67/0.80; counts 1/1]"}
+{"id": "s0058", "form": "ህሊ", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/2; phon 0.00/0.00; counts 2/1]"}
+{"id": "s0059", "form": "اهل", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.67/1.00; counts 2/1]"}
+{"id": "s0060", "form": "ህመረ ኪተብ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/1; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0061", "form": "احمارا كتاب", "evidence": "phoneme sequence fits the headwords better (0.90 vs 0.80) [exact 1/1; map 0/0; phon 0.90/0.80; counts 1/1]"}
+{"id": "s0062", "form": "ሕዌ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0063", "form": "احو", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0064", "form": "ልደብረ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0065", "form": "الدبرا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.86) [exact 1/1; map 0/0; phon 1.00/0.86; counts 1/1]"}
+{"id": "s0066", "form": "ልሐድ", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 2/0; phon 0.00/0.00; counts 2/1]"}
+{"id": "s0067", "form": "الحاد", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.60/0.40; counts 2/1]"}
+{"id": "s0068", "form": "ልሀድ የም", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/1; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0069", "form": "الحاد يام", "evidence": "phoneme sequence fits the headwords better (0.88 vs 0.75) [exact 1/1; map 0/0; phon 0.88/0.75; counts 1/1]"}
+{"id": "s0070", "form": "التا جرم", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.29/1.50; counts 2/1]"}
+{"id": "s0071", "form": "መንቤ ሂደር", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.33/0.33; counts 1/1]"}
+{"id": "s0072", "form": "امانب حدار", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0073", "form": "ምነ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/1; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0074", "form": "امنا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0075", "form": "امير", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/1.33; counts 2/1]"}
+{"id": "s0076", "form": "اممن", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0077", "form": "ሙተ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0078", "form": "اموتا اا", "evidence": "phoneme sequence fits the headwords better (0.29 vs 0.25) [exact 1/1; map 0/0; phon 0.29/0.25; counts 1/1]"}
+{"id": "s0079", "form": "ንገት", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 1/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0080", "form": "انجاط", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.40) [exact 1/1; map 0/0; phon 0.60/0.40; counts 1/1]"}
+{"id": "s0081", "form": "انن بايا", "evidence": "phoneme sequence fits the headwords better (1.14 vs 1.00) [exact 1/1; map 0/0; phon 1.14/1.00; counts 1/1]"}
+{"id": "s0082", "form": "ቁሕ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0083", "form": "اكح", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.00) [exact 1/1; map 0/0; phon 0.33/0.00; counts 1/1]"}
+{"id": "s0084", "form": "ረብ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0085", "form": "ارب", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0086", "form": "ረብ ሰመ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 1/0; phon 0.50/0.67; counts 1/1]"}
+{"id": "s0087", "form": "اراب اما", "evidence": "phoneme sequence fits the headwords better (0.86 vs 0.75) [exact 1/1; map 0/0; phon 0.86/0.75; counts 1/1]"}
+{"id": "s0088", "form": "ረደ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 2/1]"}
+{"id": "s0089", "form": "ارادا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.60/1.50; counts 2/1]"}
+{"id": "s0090", "form": "ረይ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0091", "form": "اري", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0092", "form": "اربن", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0093", "form": "ارماللت", "evidence": "phoneme sequence fits the headwords better (1.14 vs 1.00) [exact 1/1; map 0/0; phon 1.14/1.00; counts 1/1]"}
+{"id": "s0094", "form": "ርረተም", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0095", "form": "اررتم", "evidence": "phoneme sequence fits the headwords better (1.20 vs 0.86) [exact 1/1; map 0/0; phon 1.20/0.86; counts 1/1]"}
+{"id": "s0096", "form": "ር", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/2; phon 1.00/0.50; counts 1/1]"}
+{"id": "s0097", "form": "ار", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0098", "form": "ارز اجاباا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.60) [exact 0/0; map 0/0; phon 0.67/0.60; counts 1/1]"}
+{"id": "s0099", "form": "ሰለ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0100", "form": "اسلا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0101", "form": "ቀ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/1; phon 0.00/1.00; counts 1/1]"}
+{"id": "s0102", "form": "اساكا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0103", "form": "ሀብ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0104", "form": "اصحاب", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.50) [exact 1/1; map 0/0; phon 0.80/0.50; counts 1/1]"}
+{"id": "s0105", "form": "ሲድደይ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 1/0; phon 0.50/0.67; counts 1/1]"}
+{"id": "s0106", "form": "ادداي", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.33) [exact 1/1; map 0/0; phon 0.40/0.33; counts 1/1]"}
+{"id": "s0107", "form": "ን", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/2; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0108", "form": "ان", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0109", "form": "ር", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/2; phon 1.00/0.50; counts 1/1]"}
+{"id": "s0110", "form": "ار", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0111", "form": "ሲር ደይ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 1/0; phon 0.75/1.00; counts 1/1]"}
+{"id": "s0112", "form": "ار داي", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0113", "form": "ሲተ", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 2/0; phon 0.00/0.00; counts 2/1]"}
+{"id": "s0114", "form": "استا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.00/0.00; counts 2/1]"}
+{"id": "s0115", "form": "ስከከህቲ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.20/1.50; counts 2/1; grammar headword 3]"}
+{"id": "s0116", "form": "اسكاكاهت", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.75/0.86; counts 2/1; grammar headword 3]"}
+{"id": "s0117", "form": "ክር", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/3; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0118", "form": "اكر", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.50) [exact 1/1; map 0/0; phon 2.00/1.50; counts 1/1]"}
+{"id": "s0119", "form": "ስሲረረህቲ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.33/0.50; counts 1/1]"}
+{"id": "s0120", "form": "اراراحت", "evidence": "phoneme sequence fits the headwords better (0.71 vs 0.44) [exact 1/1; map 0/0; phon 0.71/0.44; counts 1/1]"}
+{"id": "s0121", "form": "ስሲረረህቲ ገር", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/1; phon 0.25/0.25; counts 1/1]"}
+{"id": "s0122", "form": "اسسراراحت جار", "evidence": "phoneme sequence fits the headwords better (0.58 vs 0.50) [exact 1/1; map 0/0; phon 0.58/0.50; counts 1/1]"}
+{"id": "s0123", "form": "ስተ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0124", "form": "اسطا", "evidence": "phoneme sequence fits the headwords better (0.25 vs 0.00) [exact 1/1; map 0/0; phon 0.25/0.00; counts 1/1]"}
+{"id": "s0125", "form": "ሱርተይኒ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.60/0.75; counts 1/1]"}
+{"id": "s0126", "form": "ارطاين", "evidence": "phoneme sequence fits the headwords better (1.17 vs 0.86) [exact 1/1; map 0/0; phon 1.17/0.86; counts 1/1]"}
+{"id": "s0127", "form": "ት", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0128", "form": "اط", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.00) [exact 1/1; map 0/0; phon 0.50/0.00; counts 1/1]"}
+{"id": "s0129", "form": "ጥቢንኘ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0130", "form": "اطبننيا", "evidence": "phoneme sequence fits the headwords better (1.14 vs 0.89) [exact 1/1; map 0/0; phon 1.14/0.89; counts 1/1]"}
+{"id": "s0131", "form": "ትህሪጥ", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0132", "form": "اتهرك", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.29) [exact 1/1; map 0/0; phon 0.40/0.29; counts 1/1]"}
+{"id": "s0133", "form": "ትለ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0134", "form": "اطالا", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.50) [exact 1/1; map 0/0; phon 0.60/0.50; counts 1/1]"}
+{"id": "s0135", "form": "ተን ሙደይ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 1/0; phon 0.40/0.40; counts 1/1]"}
+{"id": "s0136", "form": "اطان مداي", "evidence": "phoneme sequence fits the headwords better (0.88 vs 0.75) [exact 1/1; map 0/0; phon 0.88/0.75; counts 1/1]"}
+{"id": "s0137", "form": "ተንነኮስ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.40/0.50; counts 1/1]"}
+{"id": "s0138", "form": "اتننكو", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.75) [exact 1/1; map 0/0; phon 1.00/0.75; counts 1/1]"}
+{"id": "s0139", "form": "ቲር", "evidence": "the TECkit map produces it for 3 headword(s) vs 0 [exact 1/1; map 3/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0140", "form": "اطر", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0141", "form": "ትለስ", "evidence": "corpus attests it exactly 2 time(s) vs 0 [exact 2/0; map 1/0; phon 0.00/0.00; counts 2/1]"}
+{"id": "s0142", "form": "اتلاس", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.40/0.60; counts 2/1]"}
+{"id": "s0143", "form": "ትተለይ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 1/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0144", "form": "اتتلاي", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.57) [exact 1/1; map 0/0; phon 0.67/0.57; counts 1/1]"}
+{"id": "s0145", "form": "اتب", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0146", "form": "ወት ሀረ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0147", "form": "اواط هارا", "evidence": "phoneme sequence fits the headwords better (0.62 vs 0.50) [exact 1/1; map 0/0; phon 0.62/0.50; counts 1/1]"}
+{"id": "s0148", "form": "ውፊ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0149", "form": "اوف اا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0150", "form": "ውሐኮ", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0151", "form": "اوحاكو", "evidence": "phoneme sequence fits the headwords better (0.83 vs 0.67) [exact 1/1; map 0/0; phon 0.83/0.67; counts 1/1]"}
+{"id": "s0152", "form": "ይ ሀጊየ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.50/1.33; counts 1/1]"}
+{"id": "s0153", "form": "اي حايا", "evidence": "phoneme sequence fits the headwords better (0.83 vs 0.57) [exact 1/1; map 0/0; phon 0.83/0.57; counts 1/1]"}
+{"id": "s0154", "form": "ይ ቀስሲ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0155", "form": "ي كسس", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0156", "form": "የም ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.67/1.00; counts 1/1]"}
+{"id": "s0157", "form": "ايام اا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.57) [exact 1/1; map 0/0; phon 0.67/0.57; counts 1/1]"}
+{"id": "s0158", "form": "ይነ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0159", "form": "اين", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0160", "form": "ايرر", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0161", "form": "ዝሊ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0162", "form": "ازل اا", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.33) [exact 1/1; map 0/0; phon 0.40/0.33; counts 1/1]"}
+{"id": "s0163", "form": "اززكسس", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.29) [exact 1/1; map 0/0; phon 0.33/0.29; counts 1/1]"}
+{"id": "s0164", "form": "اززكتززم", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.36) [exact 1/1; map 0/0; phon 0.50/0.36; counts 1/1]"}
+{"id": "s0165", "form": "بددا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0166", "form": "باديا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.20/1.00; counts 2/1]"}
+{"id": "s0167", "form": "بد", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0168", "form": "بج بايا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.86) [exact 1/1; map 0/0; phon 1.00/0.86; counts 1/1]"}
+{"id": "s0169", "form": "بجبج بايا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0170", "form": "በሀር", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0171", "form": "بحار", "evidence": "phoneme sequence fits the headwords better (1.25 vs 0.80) [exact 1/1; map 0/0; phon 1.25/0.80; counts 1/1]"}
+{"id": "s0172", "form": "በህሲ ሰ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0173", "form": "باحس اسا", "evidence": "phoneme sequence fits the headwords better (0.43 vs 0.29) [exact 1/1; map 0/0; phon 0.43/0.29; counts 1/1]"}
+{"id": "s0174", "form": "بللا", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.00) [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0175", "form": "بننا", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.00) [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0176", "form": "باندرا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.86) [exact 1/1; map 0/0; phon 1.00/0.86; counts 1/1]"}
+{"id": "s0177", "form": "በኒ ደም", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0178", "form": "بن دم", "evidence": "phoneme sequence fits the headwords better (1.50 vs 0.86) [exact 1/1; map 0/0; phon 1.50/0.86; counts 1/1]"}
+{"id": "s0179", "form": "بننن", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.33) [exact 1/1; map 0/0; phon 2.00/1.33; counts 1/1]"}
+{"id": "s0180", "form": "بكل", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0181", "form": "بكل", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0182", "form": "برد", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.33/0.80; counts 2/1]"}
+{"id": "s0183", "form": "ብረህ ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.75/1.00; counts 1/1]"}
+{"id": "s0184", "form": "براه سا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.57) [exact 1/1; map 0/0; phon 0.67/0.57; counts 1/1]"}
+{"id": "s0185", "form": "بران", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0186", "form": "بررا", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.00) [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0187", "form": "ብርስ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.67/1.00; counts 1/1]"}
+{"id": "s0188", "form": "برس", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0189", "form": "بار جيتا", "evidence": "phoneme sequence fits the headwords better (0.86 vs 0.75) [exact 1/1; map 0/0; phon 0.86/0.75; counts 1/1]"}
+{"id": "s0190", "form": "بارر", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0191", "form": "برر", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.20) [exact 1/1; map 0/0; phon 2.00/1.20; counts 1/1]"}
+{"id": "s0192", "form": "برت", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0193", "form": "بس", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/0.67; counts 2/1]"}
+{"id": "s0194", "form": "باسس", "evidence": "corpus attests it exactly 3 time(s) vs 1 [exact 3/1; map 0/0; phon 0.75/1.00; counts 3/1]"}
+{"id": "s0195", "form": "በትነልሁድ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.40/0.40; counts 1/1]"}
+{"id": "s0196", "form": "بتنلحود", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.75) [exact 1/1; map 0/0; phon 1.00/0.75; counts 1/1]"}
+{"id": "s0197", "form": "بتن", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0198", "form": "بتتني", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0199", "form": "بكتا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0200", "form": "بكل", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.50) [exact 1/1; map 0/0; phon 2.00/1.50; counts 1/1]"}
+{"id": "s0201", "form": "ብዪ", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.33) [exact 1/1; map 0/0; phon 2.00/1.33; counts 1/1]"}
+{"id": "s0202", "form": "بي اا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0203", "form": "ብዪወ ረ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 2.00/2.00; counts 1/1]"}
+{"id": "s0204", "form": "بيو را", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.67) [exact 0/0; map 0/0; phon 2.00/1.67; counts 1/1]"}
+{"id": "s0205", "form": "በዘሀ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0206", "form": "بزها", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0207", "form": "برانا", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0208", "form": "بسا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0209", "form": "بللا", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0210", "form": "بمب", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.50) [exact 1/1; map 0/0; phon 2.00/1.50; counts 1/1]"}
+{"id": "s0211", "form": "بررن", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 2.00/1.60; counts 1/1]"}
+{"id": "s0212", "form": "بلس", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0213", "form": "بن", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.33) [exact 1/1; map 0/0; phon 2.00/1.33; counts 1/1]"}
+{"id": "s0214", "form": "ቦስጥጢ", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0215", "form": "بسطط", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.50) [exact 1/1; map 0/0; phon 1.00/0.50; counts 1/1]"}
+{"id": "s0216", "form": "بي راز", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0217", "form": "بييا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 1.50/1.50; counts 1/1]"}
+{"id": "s0218", "form": "بفا", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0219", "form": "بن ركرك", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.14) [exact 1/1; map 0/0; phon 1.33/1.14; counts 1/1]"}
+{"id": "s0220", "form": "بك", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0221", "form": "ጨህ ሰ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0222", "form": "ح ا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.00) [exact 1/1; map 0/0; phon 0.50/0.00; counts 1/1]"}
+{"id": "s0223", "form": "ጨህጨህ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0224", "form": "كاهكاه", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0225", "form": "ات مكا", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.33) [exact 1/1; map 0/0; phon 0.40/0.33; counts 1/1]"}
+{"id": "s0226", "form": "يكلا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0227", "form": "ሆት", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0228", "form": "هت", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0229", "form": "دبل", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0230", "form": "دبن", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0231", "form": "دبكا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0232", "form": "دبت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0233", "form": "دبي", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0234", "form": "دببل", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.50/1.00; counts 2/1]"}
+{"id": "s0235", "form": "داد", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0236", "form": "داد", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0237", "form": "دف", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/0.67; counts 2/1]"}
+{"id": "s0238", "form": "دفانا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0239", "form": "دفدف بايا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0240", "form": "داج", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0241", "form": "دجب", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0242", "form": "ደኢም መት", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.33) [exact 0/0; map 0/0; phon 0.40/0.33; counts 1/1]"}
+{"id": "s0243", "form": "داأم مايت", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.67) [exact 1/1; map 0/0; phon 0.75/0.67; counts 1/1]"}
+{"id": "s0244", "form": "ድል", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0245", "form": "دل ا", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0246", "form": "دلجا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0247", "form": "ደለሀ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0248", "form": "دلحا", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.33) [exact 1/1; map 0/0; phon 0.75/0.33; counts 1/1]"}
+{"id": "s0249", "form": "دلن", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0250", "form": "دلسا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0251", "form": "دلو", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0252", "form": "دالل", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/0.80; counts 2/1]"}
+{"id": "s0253", "form": "دللل", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.50/1.00; counts 2/1]"}
+{"id": "s0254", "form": "ድልልል ሰ", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0255", "form": "دللل اسا", "evidence": "phoneme sequence fits the headwords better (0.86 vs 0.67) [exact 1/1; map 0/0; phon 0.86/0.67; counts 1/1]"}
+{"id": "s0256", "form": "دم", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0257", "form": "دنتا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0258", "form": "ድንተም ለ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0259", "form": "دنتام يلا", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.67) [exact 1/1; map 0/0; phon 0.75/0.67; counts 1/1]"}
+{"id": "s0260", "form": "در بسس", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0261", "form": "درن", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0262", "form": "دركا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0263", "form": "دارب", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.50/2.00; counts 2/1]"}
+{"id": "s0264", "form": "ደርቢ ገር", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.80/0.80; counts 1/1]"}
+{"id": "s0265", "form": "درب جار", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.86) [exact 1/1; map 0/0; phon 1.00/0.86; counts 1/1]"}
+{"id": "s0266", "form": "درجا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0267", "form": "درم", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1; grammar headword 2]"}
+{"id": "s0268", "form": "دارما ول", "evidence": "phoneme sequence fits the headwords better (1.14 vs 1.00) [exact 1/1; map 0/0; phon 1.14/1.00; counts 1/1]"}
+{"id": "s0269", "form": "دارمانت", "evidence": "phoneme sequence fits the headwords better (0.86 vs 0.75) [exact 1/1; map 0/0; phon 0.86/0.75; counts 1/1]"}
+{"id": "s0270", "form": "دارس", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.75/1.00; counts 2/1]"}
+{"id": "s0271", "form": "دفر", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0272", "form": "داووا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.20/1.50; counts 2/1]"}
+{"id": "s0273", "form": "دوول", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.00) [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0274", "form": "ደይ ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.00/1.50; counts 2/1]"}
+{"id": "s0275", "form": "داي اسا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.50/0.60; counts 2/1]"}
+{"id": "s0276", "form": "دين", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.33/1.00; counts 2/1]"}
+{"id": "s0277", "form": "دبيت", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.50/0.67; counts 2/1]"}
+{"id": "s0278", "form": "دبت جار", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.57) [exact 1/1; map 0/0; phon 0.67/0.57; counts 1/1]"}
+{"id": "s0279", "form": "ዲድዲ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0280", "form": "ددد ا", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0281", "form": "ددجال", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.33) [exact 1/1; map 0/0; phon 0.40/0.33; counts 1/1]"}
+{"id": "s0282", "form": "دده", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0283", "form": "دجاداج", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0284", "form": "دجلا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0285", "form": "دجالا ولد", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.67) [exact 1/1; map 0/0; phon 0.75/0.67; counts 1/1]"}
+{"id": "s0286", "form": "دجل", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0287", "form": "ዲልሊቅ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.67; counts 1/1]"}
+{"id": "s0288", "form": "دللك اا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.57) [exact 1/1; map 0/0; phon 0.67/0.57; counts 1/1]"}
+{"id": "s0289", "form": "دين", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.67/1.00; counts 2/1]"}
+{"id": "s0290", "form": "دنا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0291", "form": "ዲነበተ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0292", "form": "دناباطا", "evidence": "phoneme sequence fits the headwords better (0.71 vs 0.57) [exact 1/1; map 0/0; phon 0.71/0.57; counts 1/1]"}
+{"id": "s0293", "form": "دندن", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0294", "form": "دنت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0295", "form": "درربا", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0296", "form": "دي كانا", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.33/0.33; counts 1/1]"}
+{"id": "s0297", "form": "دوان", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.50/1.20; counts 2/1]"}
+{"id": "s0298", "form": "ዶዶ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0299", "form": "دد اسا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0300", "form": "ددب", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0301", "form": "دون", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.67/1.00; counts 2/1]"}
+{"id": "s0302", "form": "دكا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0303", "form": "در", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0304", "form": "درا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0305", "form": "ددا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0306", "form": "دج كانا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.43) [exact 2/2; map 0/0; phon 0.50/0.43; counts 2/2]"}
+{"id": "s0307", "form": "ዱግዱግ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0308", "form": "دجدج ا", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0309", "form": "ዱክከን ወደልለ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0310", "form": "دككان ودللا", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0311", "form": "ዱሙቤ ምሐተ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.33/0.33; counts 1/1]"}
+{"id": "s0312", "form": "دمب محاتا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.89) [exact 1/1; map 0/0; phon 1.00/0.89; counts 1/1]"}
+{"id": "s0313", "form": "دربلل", "evidence": "phoneme sequence fits the headwords better (1.60 vs 1.33) [exact 1/1; map 0/0; phon 1.60/1.33; counts 1/1]"}
+{"id": "s0314", "form": "ዱተ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0315", "form": "دتا اسا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0316", "form": "دكوليا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.67/0.80; counts 2/1]"}
+{"id": "s0317", "form": "ልድ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/1; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0318", "form": "يلد", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0319", "form": "ምረ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/1; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0320", "form": "يمرا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0321", "form": "كد", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0322", "form": "ውል", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/2; phon 2.00/2.00; counts 1/1]"}
+{"id": "s0323", "form": "يول", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0324", "form": "فج", "evidence": "phoneme sequence fits the headwords better (1.50 vs 0.75) [exact 1/1; map 0/0; phon 1.50/0.75; counts 1/1]"}
+{"id": "s0325", "form": "فجر", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.67) [exact 1/1; map 0/0; phon 1.33/0.67; counts 1/1]"}
+{"id": "s0326", "form": "ፈህ ሰ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0327", "form": "فاح اا", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.33) [exact 1/1; map 0/0; phon 0.60/0.33; counts 1/1]"}
+{"id": "s0328", "form": "فلا", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0329", "form": "ፈለሀ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0330", "form": "فلحا", "evidence": "phoneme sequence fits the headwords better (1.25 vs 0.67) [exact 1/1; map 0/0; phon 1.25/0.67; counts 1/1]"}
+{"id": "s0331", "form": "فلما", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.00) [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0332", "form": "فلكا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0333", "form": "ፈንቀት", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0334", "form": "فنكات", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0335", "form": "فك", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0336", "form": "فرنج", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.00) [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0337", "form": "فركا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0338", "form": "فرات", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0339", "form": "فرز", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0340", "form": "فرد", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0341", "form": "فرك", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0342", "form": "فرز", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0343", "form": "ፈተህ በየ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.20/1.20; counts 2/1]"}
+{"id": "s0344", "form": "فاتاه بايا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/1.22; counts 2/1]"}
+{"id": "s0345", "form": "ፈተሀ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 2/1]"}
+{"id": "s0346", "form": "فاتاها", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.50/0.83; counts 2/1]"}
+{"id": "s0347", "form": "ፈጠን", "evidence": "lexicon attestation count 2 vs 1 [exact 0/0; map 0/0; phon 0.00/0.00; counts 2/1]"}
+{"id": "s0348", "form": "فاطان", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.60/1.20; counts 2/1]"}
+{"id": "s0349", "form": "ፈተን ፈተንቤ ሌተ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.25/0.25; counts 1/1]"}
+{"id": "s0350", "form": "فاطان فاطانب ليطا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0351", "form": "ፈጠንቤ", "evidence": "lexicon attestation count 3 vs 1 [exact 0/0; map 0/0; phon 0.75/0.75; counts 3/1]"}
+{"id": "s0352", "form": "فاطانب", "evidence": "corpus attests it exactly 3 time(s) vs 1 [exact 3/1; map 0/0; phon 1.83/1.50; counts 3/1]"}
+{"id": "s0353", "form": "ፍትት", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0354", "form": "فاططا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0355", "form": "ፈትቲስ ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0356", "form": "فاطط ا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.25) [exact 1/1; map 0/0; phon 0.80/0.25; counts 1/1]"}
+{"id": "s0357", "form": "فاي سس", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0358", "form": "فيدا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0359", "form": "ፍይደ ሰ", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0360", "form": "فيدا سا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0361", "form": "فيدا زلبا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0362", "form": "فجفجا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.57) [exact 1/1; map 0/0; phon 0.80/0.57; counts 1/1]"}
+{"id": "s0363", "form": "فلفل", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.00) [exact 1/1; map 0/0; phon 2.00/1.00; counts 1/1]"}
+{"id": "s0364", "form": "فت اكوفالا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.60) [exact 1/1; map 0/0; phon 0.67/0.60; counts 1/1]"}
+{"id": "s0365", "form": "فت لافت", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.75) [exact 1/1; map 0/0; phon 1.00/0.75; counts 1/1]"}
+{"id": "s0366", "form": "فتان فت", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.50/1.12; counts 2/1]"}
+{"id": "s0367", "form": "فز", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/0.67; counts 2/1]"}
+{"id": "s0368", "form": "فللا", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0369", "form": "في", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.33) [exact 1/1; map 0/0; phon 2.00/1.33; counts 1/1]"}
+{"id": "s0370", "form": "فرن", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.50) [exact 1/1; map 0/0; phon 2.00/1.50; counts 1/1]"}
+{"id": "s0371", "form": "ፉልለሰ ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0372", "form": "فللاسا اا", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.67) [exact 1/1; map 0/0; phon 0.75/0.67; counts 1/1]"}
+{"id": "s0373", "form": "جب", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0374", "form": "ገበአ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 2.00/2.00; counts 1/1]"}
+{"id": "s0375", "form": "جباا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 0/0; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0376", "form": "ابار", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.50/2.00; counts 1/1]"}
+{"id": "s0377", "form": "جبتا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0378", "form": "ገበተ ለህሀሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0379", "form": "جاباطا لاههاسا", "evidence": "phoneme sequence fits the headwords better (0.38 vs 0.31) [exact 1/1; map 0/0; phon 0.38/0.31; counts 1/1]"}
+{"id": "s0380", "form": "جبت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0381", "form": "جدب", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0382", "form": "جادادا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0383", "form": "جدام", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0384", "form": "جددافا", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.29) [exact 1/1; map 0/0; phon 0.33/0.29; counts 1/1]"}
+{"id": "s0385", "form": "جددل", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0386", "form": "جاد", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0387", "form": "جادد", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0388", "form": "جاد", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0389", "form": "جف", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0390", "form": "جفا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0391", "form": "ججما", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0392", "form": "جاجرا", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.33) [exact 1/1; map 0/0; phon 0.40/0.33; counts 1/1]"}
+{"id": "s0393", "form": "ግሀተ", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0394", "form": "جهاتا", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0395", "form": "ህለ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/1.00; counts 1/1]"}
+{"id": "s0396", "form": "هلا", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0397", "form": "جلل بيا", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.89) [exact 1/1; map 0/0; phon 1.33/0.89; counts 1/1]"}
+{"id": "s0398", "form": "جللا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0399", "form": "جلتا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0400", "form": "جل", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0401", "form": "جللا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0402", "form": "جلما", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0403", "form": "جل", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0404", "form": "جالزاو بيا", "evidence": "phoneme sequence fits the headwords better (0.89 vs 0.80) [exact 1/1; map 0/0; phon 0.89/0.80; counts 1/1]"}
+{"id": "s0405", "form": "جاملا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0406", "form": "جامالا جج", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.44) [exact 1/1; map 0/0; phon 0.50/0.44; counts 1/1]"}
+{"id": "s0407", "form": "جانا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0408", "form": "ገነን ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.50/0.67; counts 1/1]"}
+{"id": "s0409", "form": "جانان اا", "evidence": "phoneme sequence fits the headwords better (0.57 vs 0.50) [exact 1/1; map 0/0; phon 0.57/0.50; counts 1/1]"}
+{"id": "s0410", "form": "جندا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0411", "form": "جانجرا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0412", "form": "جننا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0413", "form": "ገር ፎጨ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.50/0.67; counts 1/1]"}
+{"id": "s0414", "form": "جار افوا", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.57/0.57; counts 1/1]"}
+{"id": "s0415", "form": "جار اسن", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.57) [exact 1/1; map 0/0; phon 0.67/0.57; counts 1/1]"}
+{"id": "s0416", "form": "ገር ሀወዝ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.20/1.40; counts 1/1]"}
+{"id": "s0417", "form": "جار حاوز", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.75) [exact 1/1; map 0/0; phon 1.00/0.75; counts 1/1]"}
+{"id": "s0418", "form": "ገር መሀወ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.80/0.80; counts 1/1]"}
+{"id": "s0419", "form": "جار محاوا", "evidence": "phoneme sequence fits the headwords better (0.88 vs 0.67) [exact 1/1; map 0/0; phon 0.88/0.67; counts 1/1]"}
+{"id": "s0420", "form": "جر زل", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0421", "form": "ግር ብት", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 1.50/1.50; counts 1/1]"}
+{"id": "s0422", "form": "جر ابت", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0423", "form": "جراد", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0424", "form": "جردا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0425", "form": "جاربر", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0426", "form": "جارجرا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0427", "form": "اواب", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.50/2.00; counts 1/1]"}
+{"id": "s0428", "form": "ገወብ ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.50/1.50; counts 1/1]"}
+{"id": "s0429", "form": "جواب سا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0430", "form": "اي", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 2.00/2.00; counts 1/1]"}
+{"id": "s0431", "form": "جييا متتا", "evidence": "phoneme sequence fits the headwords better (1.12 vs 1.00) [exact 1/1; map 0/0; phon 1.12/1.00; counts 1/1]"}
+{"id": "s0432", "form": "جزن", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0433", "form": "ج", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0434", "form": "ጌ ልድ", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 1.50/1.50; counts 1/2]"}
+{"id": "s0435", "form": "ج لاد", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.60) [exact 1/1; map 0/0; phon 0.75/0.60; counts 1/1]"}
+{"id": "s0436", "form": "جي جار", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.40/0.50; counts 2/1]"}
+{"id": "s0437", "form": "ج كاليتا", "evidence": "phoneme sequence fits the headwords better (0.86 vs 0.67) [exact 1/1; map 0/0; phon 0.86/0.67; counts 1/1]"}
+{"id": "s0438", "form": "ج مز", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0439", "form": "جي سنان", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.67/0.80; counts 2/1]"}
+{"id": "s0440", "form": "ጌ ኡሱ", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0441", "form": "جي أس", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.00) [exact 1/1; map 0/0; phon 0.50/0.00; counts 1/1]"}
+{"id": "s0442", "form": "جل", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0443", "form": "جسا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1; grammar headword 2]"}
+{"id": "s0444", "form": "جسس", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0445", "form": "جداجاد", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0446", "form": "جج", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0447", "form": "ጊሀ", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.50/0.00; counts 2/1]"}
+{"id": "s0448", "form": "ها", "evidence": "it occurs inside corpus headwords 2 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0449", "form": "جلا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0450", "form": "جيست", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0451", "form": "جفاا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 0/0; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0452", "form": "جفاي", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0453", "form": "جفتا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0454", "form": "ججا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0455", "form": "جراا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 0/0; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0456", "form": "جز بايا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.57) [exact 1/1; map 0/0; phon 0.67/0.57; counts 1/1]"}
+{"id": "s0457", "form": "ጉዶር ቶምፈስ ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.38/0.50; counts 1/1]"}
+{"id": "s0458", "form": "جدور تمفا اا", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.55) [exact 1/1; map 0/0; phon 0.60/0.55; counts 1/1]"}
+{"id": "s0459", "form": "جرد", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0460", "form": "جراننت", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.75) [exact 1/1; map 0/0; phon 1.00/0.75; counts 1/1]"}
+{"id": "s0461", "form": "ጉይ ት", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 1.33/1.33; counts 1/1]"}
+{"id": "s0462", "form": "جي اط", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.50) [exact 1/1; map 0/0; phon 0.75/0.50; counts 1/1]"}
+{"id": "s0463", "form": "جز", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0464", "form": "ሀብል", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0465", "form": "هابل", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0466", "form": "ሐ", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.00) [exact 1/1; map 0/0; phon 1.00/0.00; counts 1/1]"}
+{"id": "s0467", "form": "حا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.00) [exact 1/1; map 0/0; phon 0.50/0.00; counts 1/1]"}
+{"id": "s0468", "form": "ሀደገ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0469", "form": "حادجا", "evidence": "phoneme sequence fits the headwords better (0.20 vs 0.00) [exact 1/1; map 0/0; phon 0.20/0.00; counts 1/1]"}
+{"id": "s0470", "form": "ሐፈሰ", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.00) [exact 0/0; map 0/0; phon 0.33/0.00; counts 1/1]"}
+{"id": "s0471", "form": "حافاسا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0472", "form": "ሐገ ፍገ", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0473", "form": "حاجا فجا", "evidence": "phoneme sequence fits the headwords better (0.43 vs 0.25) [exact 1/1; map 0/0; phon 0.43/0.25; counts 1/1]"}
+{"id": "s0474", "form": "ሀግጊ", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.00) [exact 1/1; map 0/0; phon 1.33/0.00; counts 1/1]"}
+{"id": "s0475", "form": "حا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.00) [exact 1/1; map 0/0; phon 0.50/0.00; counts 1/1]"}
+{"id": "s0476", "form": "ሀጊስ", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.00) [exact 1/1; map 0/0; phon 0.67/0.00; counts 1/1]"}
+{"id": "s0477", "form": "حاس", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.00) [exact 1/1; map 0/0; phon 0.33/0.00; counts 1/1]"}
+{"id": "s0478", "form": "ሀጊስቤ", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0479", "form": "حاسب", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.40) [exact 1/1; map 0/0; phon 0.75/0.40; counts 1/1]"}
+{"id": "s0480", "form": "ሀለ መል", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 2/1]"}
+{"id": "s0481", "form": "هالا امال", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.12/1.25; counts 2/1]"}
+{"id": "s0482", "form": "ሀለፍ ሀለፍ በየ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0483", "form": "حالف حالف بايا", "evidence": "phoneme sequence fits the headwords better (1.17 vs 0.86) [exact 1/1; map 0/0; phon 1.17/0.86; counts 1/1]"}
+{"id": "s0484", "form": "ሀለት", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0485", "form": "حلت", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.40) [exact 1/1; map 0/0; phon 1.00/0.40; counts 1/1]"}
+{"id": "s0486", "form": "ሀልትቤ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0487", "form": "حالاتب", "evidence": "phoneme sequence fits the headwords better (0.83 vs 0.80) [exact 1/1; map 0/0; phon 0.83/0.80; counts 1/1]"}
+{"id": "s0488", "form": "ሀልለሌ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0489", "form": "حاللل", "evidence": "phoneme sequence fits the headwords better (1.40 vs 1.00) [exact 1/1; map 0/0; phon 1.40/1.00; counts 1/1]"}
+{"id": "s0490", "form": "ሀልሌ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0491", "form": "حلل", "evidence": "phoneme sequence fits the headwords better (1.67 vs 1.00) [exact 1/1; map 0/0; phon 1.67/1.00; counts 1/1]"}
+{"id": "s0492", "form": "ሀመኩ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0493", "form": "حامك", "evidence": "phoneme sequence fits the headwords better (1.25 vs 0.80) [exact 1/1; map 0/0; phon 1.25/0.80; counts 1/1]"}
+{"id": "s0494", "form": "ሀመት", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0495", "form": "حاماط", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.40) [exact 1/1; map 0/0; phon 0.80/0.40; counts 1/1]"}
+{"id": "s0496", "form": "ሐምዲ ሰ", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0497", "form": "حامد سا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.29) [exact 1/1; map 0/0; phon 0.50/0.29; counts 1/1]"}
+{"id": "s0498", "form": "حانكا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0499", "form": "ሀነት", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 2/1]"}
+{"id": "s0500", "form": "هانات", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.60/1.00; counts 2/1]"}
+{"id": "s0501", "form": "ህንግር", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0502", "form": "هنجر", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0503", "form": "هانجرام", "evidence": "phoneme sequence fits the headwords better (0.86 vs 0.75) [exact 1/1; map 0/0; phon 0.86/0.75; counts 1/1]"}
+{"id": "s0504", "form": "ሀንጉስ በየ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.00/1.20; counts 1/1]"}
+{"id": "s0505", "form": "حانج بايا", "evidence": "phoneme sequence fits the headwords better (0.88 vs 0.67) [exact 1/1; map 0/0; phon 0.88/0.67; counts 1/1]"}
+{"id": "s0506", "form": "ሀረግ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0507", "form": "حارج", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.40) [exact 1/1; map 0/0; phon 0.75/0.40; counts 1/1]"}
+{"id": "s0508", "form": "ሀረረ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0509", "form": "هاررا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0510", "form": "ሀረረ ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.25/0.33; counts 1/1]"}
+{"id": "s0511", "form": "حارارا اا", "evidence": "phoneme sequence fits the headwords better (0.62 vs 0.44) [exact 1/1; map 0/0; phon 0.62/0.44; counts 1/1]"}
+{"id": "s0512", "form": "ሀረስ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.33/0.33; counts 1/1]"}
+{"id": "s0513", "form": "حارا", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 1.25/1.25; counts 1/1]"}
+{"id": "s0514", "form": "ሀረሰ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0515", "form": "حارسا", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.33) [exact 1/1; map 0/0; phon 0.60/0.33; counts 1/1]"}
+{"id": "s0516", "form": "ሀረትተን", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0517", "form": "حارتتاني", "evidence": "phoneme sequence fits the headwords better (0.62 vs 0.50) [exact 1/1; map 0/0; phon 0.62/0.50; counts 1/1]"}
+{"id": "s0518", "form": "ሀርበንኞ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.40/0.40; counts 1/1]"}
+{"id": "s0519", "form": "هاربانني", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.90) [exact 1/1; map 0/0; phon 1.00/0.90; counts 1/1]"}
+{"id": "s0520", "form": "ሐርግብ", "evidence": "phoneme sequence fits the headwords better (1.75 vs 1.50) [exact 1/1; map 0/0; phon 1.75/1.50; counts 1/1]"}
+{"id": "s0521", "form": "حارجب", "evidence": "phoneme sequence fits the headwords better (1.40 vs 1.00) [exact 1/1; map 0/0; phon 1.40/1.00; counts 1/1]"}
+{"id": "s0522", "form": "ሀርገብ ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.80/1.00; counts 1/1]"}
+{"id": "s0523", "form": "هارجاب اا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.44) [exact 1/1; map 0/0; phon 0.50/0.44; counts 1/1]"}
+{"id": "s0524", "form": "ህሪ", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0525", "form": "هر", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.50) [exact 1/1; map 0/0; phon 1.00/0.50; counts 1/1]"}
+{"id": "s0526", "form": "ሐር", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0527", "form": "حار", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.50) [exact 1/1; map 0/0; phon 1.00/0.50; counts 1/1]"}
+{"id": "s0528", "form": "ሀርሲ ተወቅ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.67/0.80; counts 1/1]"}
+{"id": "s0529", "form": "حارس اتاواك", "evidence": "phoneme sequence fits the headwords better (0.70 vs 0.67) [exact 1/1; map 0/0; phon 0.70/0.67; counts 1/1]"}
+{"id": "s0530", "form": "ሐ", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.00) [exact 1/1; map 0/0; phon 1.00/0.00; counts 1/1]"}
+{"id": "s0531", "form": "حاا", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.00) [exact 1/1; map 0/0; phon 0.33/0.00; counts 1/1]"}
+{"id": "s0532", "form": "ሀሰመ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0533", "form": "حااما", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.33) [exact 1/1; map 0/0; phon 0.60/0.33; counts 1/1]"}
+{"id": "s0534", "form": "ሀር ቀህወ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.60/0.67; counts 1/1]"}
+{"id": "s0535", "form": "حاسار كاهوا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.44) [exact 1/1; map 0/0; phon 0.50/0.44; counts 1/1]"}
+{"id": "s0536", "form": "ሀሰወ", "evidence": "more frequent spelling in the corpus (1 vs 0) [exact 0/0; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0537", "form": "حاساوا اا", "evidence": "phoneme sequence fits the headwords better (0.38 vs 0.25) [exact 1/1; map 0/0; phon 0.38/0.25; counts 1/1]"}
+{"id": "s0538", "form": "ሐጺር", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.00) [exact 1/1; map 0/0; phon 0.33/0.00; counts 1/1]"}
+{"id": "s0539", "form": "حاصر", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.50) [exact 1/1; map 0/0; phon 1.00/0.50; counts 1/1]"}
+{"id": "s0540", "form": "ሀተበ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0541", "form": "حاتبا", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.33) [exact 1/1; map 0/0; phon 0.60/0.33; counts 1/1]"}
+{"id": "s0542", "form": "ሀተፈ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0543", "form": "حاتفا", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.33) [exact 1/1; map 0/0; phon 0.60/0.33; counts 1/1]"}
+{"id": "s0544", "form": "ሀተንነኮስ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.50/0.60; counts 1/1]"}
+{"id": "s0545", "form": "حاتنناكو", "evidence": "phoneme sequence fits the headwords better (1.38 vs 1.00) [exact 1/1; map 0/0; phon 1.38/1.00; counts 1/1]"}
+{"id": "s0546", "form": "ሐጥረ", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.00) [exact 1/1; map 0/0; phon 0.33/0.00; counts 1/1]"}
+{"id": "s0547", "form": "حاطرا", "evidence": "phoneme sequence fits the headwords better (1.60 vs 1.33) [exact 1/1; map 0/0; phon 1.60/1.33; counts 1/1]"}
+{"id": "s0548", "form": "ሀትቲስ በየ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.67/0.80; counts 1/1]"}
+{"id": "s0549", "form": "حاطط بايا", "evidence": "phoneme sequence fits the headwords better (0.88 vs 0.44) [exact 1/1; map 0/0; phon 0.88/0.44; counts 1/1]"}
+{"id": "s0550", "form": "ሀየአም", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.00/1.00; counts 1/1; grammar headword 2]"}
+{"id": "s0551", "form": "حاياأام", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.86) [exact 1/1; map 0/0; phon 1.00/0.86; counts 1/1; grammar headword 2]"}
+{"id": "s0552", "form": "ሀዘዘ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0553", "form": "حاززا", "evidence": "phoneme sequence fits the headwords better (0.20 vs 0.00) [exact 1/1; map 0/0; phon 0.20/0.00; counts 1/1]"}
+{"id": "s0554", "form": "ሄብል", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0555", "form": "هيبل", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0556", "form": "ሄገ", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 2.50/0.00; counts 3/1]"}
+{"id": "s0557", "form": "هيجا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.00/0.33; counts 2/1]"}
+{"id": "s0558", "form": "ሄምልል", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0559", "form": "هيملل ا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0560", "form": "ሄመለል ጠነ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0561", "form": "حملال كانا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0562", "form": "ሄተረ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0563", "form": "حيطارا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.83) [exact 1/1; map 0/0; phon 1.00/0.83; counts 1/1]"}
+{"id": "s0564", "form": "ሂበበለ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 1.33/1.33; counts 1/1]"}
+{"id": "s0565", "form": "حبابالا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.86) [exact 1/1; map 0/0; phon 1.00/0.86; counts 1/1]"}
+{"id": "s0566", "form": "ሂልበት", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0567", "form": "حلبت", "evidence": "phoneme sequence fits the headwords better (1.25 vs 0.80) [exact 1/1; map 0/0; phon 1.25/0.80; counts 1/1]"}
+{"id": "s0568", "form": "ሂስቲ ሰ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0569", "form": "حست اا", "evidence": "phoneme sequence fits the headwords better (0.20 vs 0.00) [exact 1/1; map 0/0; phon 0.20/0.00; counts 1/1]"}
+{"id": "s0570", "form": "ሂት በየ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0571", "form": "حط بايا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0572", "form": "ሂየጭ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.67/1.00; counts 1/1]"}
+{"id": "s0573", "form": "هيا", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0574", "form": "ሆብለብል", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.33/1.33; counts 1/1]"}
+{"id": "s0575", "form": "هوبلابل", "evidence": "phoneme sequence fits the headwords better (1.14 vs 1.00) [exact 1/1; map 0/0; phon 1.14/1.00; counts 1/1]"}
+{"id": "s0576", "form": "ሆጊ", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.00) [exact 1/1; map 0/0; phon 1.00/0.00; counts 1/1]"}
+{"id": "s0577", "form": "حو", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.00) [exact 1/1; map 0/0; phon 0.50/0.00; counts 1/1]"}
+{"id": "s0578", "form": "هج مي", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0579", "form": "ሖርተልም", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0580", "form": "حرتالم", "evidence": "phoneme sequence fits the headwords better (1.17 vs 0.86) [exact 1/1; map 0/0; phon 1.17/0.86; counts 1/1]"}
+{"id": "s0581", "form": "ሁፉስ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0582", "form": "حف", "evidence": "phoneme sequence fits the headwords better (1.50 vs 0.67) [exact 1/1; map 0/0; phon 1.50/0.67; counts 1/1]"}
+{"id": "s0583", "form": "ሁሉፍ ዘየ መት", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.33/0.33; counts 1/1]"}
+{"id": "s0584", "form": "حلف زايا امات", "evidence": "phoneme sequence fits the headwords better (0.82 vs 0.73) [exact 1/1; map 0/0; phon 0.82/0.73; counts 1/1]"}
+{"id": "s0585", "form": "ሁስመት ቀሊል", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.40/0.20; counts 1/1]"}
+{"id": "s0586", "form": "حصمات كالل", "evidence": "phoneme sequence fits the headwords better (0.89 vs 0.67) [exact 1/1; map 0/0; phon 0.89/0.67; counts 1/1]"}
+{"id": "s0587", "form": "ሑቱር", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.25) [exact 1/1; map 0/0; phon 0.33/0.25; counts 1/1]"}
+{"id": "s0588", "form": "حتر ا", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.33) [exact 1/1; map 0/0; phon 0.75/0.33; counts 1/1]"}
+{"id": "s0589", "form": "ሑቱር ጠለ", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0590", "form": "حتر كالا", "evidence": "phoneme sequence fits the headwords better (0.71 vs 0.50) [exact 1/1; map 0/0; phon 0.71/0.50; counts 1/1]"}
+{"id": "s0591", "form": "ሑዝኒ", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0592", "form": "حزن اا", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.33) [exact 1/1; map 0/0; phon 0.60/0.33; counts 1/1]"}
+{"id": "s0593", "form": "ህእሚሚ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0594", "form": "حمم", "evidence": "phoneme sequence fits the headwords better (1.67 vs 1.00) [exact 0/0; map 0/0; phon 1.67/1.00; counts 1/1]"}
+{"id": "s0595", "form": "دد", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0596", "form": "ዶ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/2; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0597", "form": "دك", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0598", "form": "ብ", "evidence": "it occurs inside corpus headwords 2 time(s) vs 0 [exact 1/1; map 0/1; phon 3.00/3.00; counts 1/2]"}
+{"id": "s0599", "form": "جاب", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/1.50; counts 2/1]"}
+{"id": "s0600", "form": "ይ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/1; phon 2.00/2.00; counts 1/1]"}
+{"id": "s0601", "form": "اي", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0602", "form": "ጊ መሀተ", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.00) [exact 1/1; map 0/0; phon 0.50/0.00; counts 1/1]"}
+{"id": "s0603", "form": "مهاتا", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.29) [exact 1/1; map 0/0; phon 0.40/0.29; counts 1/1]"}
+{"id": "s0604", "form": "ሕቲ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0605", "form": "حت", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.00) [exact 1/1; map 0/0; phon 0.50/0.00; counts 1/1]"}
+{"id": "s0606", "form": "መልመነ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 1/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0607", "form": "ملمانا", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.14) [exact 1/1; map 0/0; phon 1.33/1.14; counts 1/1]"}
+{"id": "s0608", "form": "ن", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 2.00/1.00; counts 2/1]"}
+{"id": "s0609", "form": "ن بربر بايت", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.56/1.40; counts 1/1]"}
+{"id": "s0610", "form": "ንዶ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/2; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0611", "form": "ندك", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0612", "form": "ندد", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0613", "form": "ر", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 2.00/1.00; counts 1/1]"}
+{"id": "s0614", "form": "ر بربر", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 2.00/1.67; counts 1/1]"}
+{"id": "s0615", "form": "ر بربرت", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 2.50/2.14; counts 1/1]"}
+{"id": "s0616", "form": "ረዝ ሙደይ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 1/0; phon 0.60/0.60; counts 2/1]"}
+{"id": "s0617", "form": "راز مداي", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.29/1.50; counts 2/1]"}
+{"id": "s0618", "form": "ريو ر", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.60) [exact 1/1; map 0/0; phon 2.00/1.60; counts 1/1]"}
+{"id": "s0619", "form": "ሰሐድ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0620", "form": "ساحاد", "evidence": "phoneme sequence fits the headwords better (0.20 vs 0.00) [exact 1/1; map 0/0; phon 0.20/0.00; counts 1/1]"}
+{"id": "s0621", "form": "ሰሐድዞ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0622", "form": "ساحادز", "evidence": "phoneme sequence fits the headwords better (0.17 vs 0.00) [exact 1/1; map 0/0; phon 0.17/0.00; counts 1/1]"}
+{"id": "s0623", "form": "اأ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0624", "form": "ረ", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/1; phon 1.00/0.50; counts 2/1]"}
+{"id": "s0625", "form": "ارا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.67/0.50; counts 2/1]"}
+{"id": "s0626", "form": "ሰት ትለሀደ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0627", "form": "سات اتلاحادا", "evidence": "phoneme sequence fits the headwords better (0.27 vs 0.18) [exact 1/1; map 0/0; phon 0.27/0.18; counts 1/1]"}
+{"id": "s0628", "form": "ሰት በግ ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.80/1.00; counts 1/1]"}
+{"id": "s0629", "form": "سات باج اا", "evidence": "phoneme sequence fits the headwords better (0.25 vs 0.22) [exact 1/1; map 0/0; phon 0.25/0.22; counts 1/1]"}
+{"id": "s0630", "form": "ሰት ጬሀረ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0631", "form": "سات يحارا", "evidence": "phoneme sequence fits the headwords better (0.38 vs 0.25) [exact 1/1; map 0/0; phon 0.38/0.25; counts 1/1]"}
+{"id": "s0632", "form": "سنن", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0633", "form": "ስተዞም", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 3/1]"}
+{"id": "s0634", "form": "ستازم", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.80/0.80; counts 2/1]"}
+{"id": "s0635", "form": "ስቲፍረጥ ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.17/0.20; counts 1/1]"}
+{"id": "s0636", "form": "ستفراك اا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.44) [exact 1/1; map 0/0; phon 0.50/0.44; counts 1/1]"}
+{"id": "s0637", "form": "ወግ", "evidence": "all corpus signals tied; kept the first candidate [exact 1/1; map 3/3; phon 3.00/3.00; counts 1/1]"}
+{"id": "s0638", "form": "وج", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.00) [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0639", "form": "ዝር ጡንልዝጥ", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0640", "form": "زر كنلزك", "evidence": "phoneme sequence fits the headwords better (0.86 vs 0.60) [exact 1/1; map 0/0; phon 0.86/0.60; counts 1/1]"}
+{"id": "s0641", "form": "كبل", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.20) [exact 1/1; map 0/0; phon 2.00/1.20; counts 1/1]"}
+{"id": "s0642", "form": "كبندرن", "evidence": "phoneme sequence fits the headwords better (1.67 vs 1.00) [exact 1/1; map 0/0; phon 1.67/1.00; counts 1/1]"}
+{"id": "s0643", "form": "كابر", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0644", "form": "كدد", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0645", "form": "كف بايا", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.14) [exact 1/1; map 0/0; phon 1.33/1.14; counts 1/1]"}
+{"id": "s0646", "form": "كففا", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.00) [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0647", "form": "كافتا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0648", "form": "كفت", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0649", "form": "ከለሀ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0650", "form": "كلاها", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0651", "form": "كالم", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0652", "form": "كمندرن", "evidence": "phoneme sequence fits the headwords better (1.67 vs 1.00) [exact 1/1; map 0/0; phon 1.67/1.00; counts 1/1]"}
+{"id": "s0653", "form": "كاميل", "evidence": "phoneme sequence fits the headwords better (1.60 vs 1.33) [exact 1/1; map 0/0; phon 1.60/1.33; counts 1/1]"}
+{"id": "s0654", "form": "كنف", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.50) [exact 1/1; map 0/0; phon 2.00/1.50; counts 1/1]"}
+{"id": "s0655", "form": "كرب", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.20) [exact 1/1; map 0/0; phon 2.00/1.20; counts 1/1]"}
+{"id": "s0656", "form": "كرب", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 2.00/1.20; counts 2/1]"}
+{"id": "s0657", "form": "كارامللا", "evidence": "phoneme sequence fits the headwords better (1.25 vs 1.11) [exact 1/1; map 0/0; phon 1.25/1.11; counts 1/1]"}
+{"id": "s0658", "form": "كررا", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.00) [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0659", "form": "كرت", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0660", "form": "كرزان", "evidence": "phoneme sequence fits the headwords better (1.20 vs 0.86) [exact 1/1; map 0/0; phon 1.20/0.86; counts 1/1]"}
+{"id": "s0661", "form": "ክርክበ", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0662", "form": "كركبا اا", "evidence": "phoneme sequence fits the headwords better (1.14 vs 0.80) [exact 1/1; map 0/0; phon 1.14/0.80; counts 1/1]"}
+{"id": "s0663", "form": "ከርሰም", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0664", "form": "كرسام", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0665", "form": "كر", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 3.00/2.00; counts 1/1]"}
+{"id": "s0666", "form": "ክርሲ ረአ", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.75) [exact 1/1; map 0/0; phon 1.00/0.75; counts 1/1]"}
+{"id": "s0667", "form": "كارس اراا", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.38/1.57; counts 1/1]"}
+{"id": "s0668", "form": "كسل", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0669", "form": "كسسا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.50/0.40; counts 2/1]"}
+{"id": "s0670", "form": "كت", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0671", "form": "كتبا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0672", "form": "كاتامبار", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.50/2.40; counts 2/1]"}
+{"id": "s0673", "form": "كترا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0674", "form": "ከዊየ ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.50/2.00; counts 1/1]"}
+{"id": "s0675", "form": "كاويا اا", "evidence": "phoneme sequence fits the headwords better (0.86 vs 0.75) [exact 1/1; map 0/0; phon 0.86/0.75; counts 1/1]"}
+{"id": "s0676", "form": "كيفي", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.33) [exact 1/1; map 0/0; phon 2.00/1.33; counts 1/1]"}
+{"id": "s0677", "form": "كبرت", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0678", "form": "كك", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 2.00/1.00; counts 2/1]"}
+{"id": "s0679", "form": "كربت", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0680", "form": "كرتت", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0681", "form": "كس", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0682", "form": "كرا", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0683", "form": "كت", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0684", "form": "كتالك", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0685", "form": "ኩልን ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.67/1.00; counts 1/1]"}
+{"id": "s0686", "form": "كلن سا", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0687", "form": "كننن", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.60) [exact 1/1; map 0/0; phon 2.00/1.60; counts 1/1]"}
+{"id": "s0688", "form": "كر", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.33) [exact 1/1; map 0/0; phon 2.00/1.33; counts 1/1]"}
+{"id": "s0689", "form": "كس", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0690", "form": "كسر", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0691", "form": "ኩኩ ሰ", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0692", "form": "كك اسا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.57) [exact 1/1; map 0/0; phon 0.80/0.57; counts 1/1]"}
+{"id": "s0693", "form": "لبك بي", "evidence": "phoneme sequence fits the headwords better (2.40 vs 2.00) [exact 1/1; map 0/0; phon 2.40/2.00; counts 1/1]"}
+{"id": "s0694", "form": "لبن", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.50) [exact 1/1; map 0/0; phon 2.00/1.50; counts 1/1]"}
+{"id": "s0695", "form": "ለመአ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0696", "form": "لماأا", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0697", "form": "لامادا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/1.50; counts 2/1]"}
+{"id": "s0698", "form": "لمبا", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0699", "form": "لكما", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0700", "form": "لككا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0701", "form": "ልቅተ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0702", "form": "لاكاطا", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0703", "form": "لاي", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 2.00/3.00; counts 2/1]"}
+{"id": "s0704", "form": "ليب", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.50) [exact 1/1; map 0/0; phon 2.00/1.50; counts 1/1]"}
+{"id": "s0705", "form": "لايل", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 2.25/3.00; counts 2/1]"}
+{"id": "s0706", "form": "لكا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0707", "form": "لج", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.00) [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0708", "form": "لكلكا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.57) [exact 1/1; map 0/0; phon 0.80/0.57; counts 1/1]"}
+{"id": "s0709", "form": "لتارنا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.75) [exact 1/1; map 0/0; phon 1.00/0.75; counts 1/1]"}
+{"id": "s0710", "form": "ምአልቱ", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.00) [exact 1/1; map 0/0; phon 0.33/0.00; counts 1/1]"}
+{"id": "s0711", "form": "مأالت", "evidence": "all corpus signals tied; kept the first candidate [exact 2/2; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0712", "form": "مادابايا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.12/1.80; counts 2/1]"}
+{"id": "s0713", "form": "مادراسا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.86/1.20; counts 2/1]"}
+{"id": "s0714", "form": "መፍተህ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0715", "form": "مفتاح", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0716", "form": "ماجالا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/1.50; counts 2/1]"}
+{"id": "s0717", "form": "مجس جر", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.50) [exact 1/1; map 0/0; phon 0.80/0.50; counts 1/1]"}
+{"id": "s0718", "form": "مجت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0719", "form": "مج", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0720", "form": "مجرب", "evidence": "phoneme sequence fits the headwords better (2.25 vs 1.80) [exact 1/1; map 0/0; phon 2.25/1.80; counts 1/1]"}
+{"id": "s0721", "form": "መሀተ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.33/0.33; counts 1/1]"}
+{"id": "s0722", "form": "مهاطا", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.17) [exact 1/1; map 0/0; phon 1.20/1.17; counts 1/1]"}
+{"id": "s0723", "form": "መሀወ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 1.00/1.00; counts 2/1]"}
+{"id": "s0724", "form": "ماهاوا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/1.40; counts 2/1]"}
+{"id": "s0725", "form": "መሕረ", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.25) [exact 1/1; map 0/0; phon 0.33/0.25; counts 1/1]"}
+{"id": "s0726", "form": "ماحراا", "evidence": "phoneme sequence fits the headwords better (0.83 vs 0.57) [exact 1/1; map 0/0; phon 0.83/0.57; counts 1/1]"}
+{"id": "s0727", "form": "مهر", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0728", "form": "ምሕዘብ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0729", "form": "محزاب", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0730", "form": "مكنا", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0731", "form": "ملا", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0732", "form": "ملك", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.20) [exact 1/1; map 0/0; phon 2.00/1.20; counts 1/1]"}
+{"id": "s0733", "form": "ملتا", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.17) [exact 1/1; map 0/0; phon 1.50/1.17; counts 1/1]"}
+{"id": "s0734", "form": "مالديا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.86) [exact 1/1; map 0/0; phon 1.00/0.86; counts 1/1]"}
+{"id": "s0735", "form": "መልሀግ", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.00) [exact 1/1; map 0/0; phon 1.00/0.00; counts 1/1]"}
+{"id": "s0736", "form": "ملح", "evidence": "phoneme sequence fits the headwords better (2.33 vs 2.00) [exact 1/1; map 0/0; phon 2.33/2.00; counts 1/1]"}
+{"id": "s0737", "form": "ملت", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0738", "form": "مل", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.33) [exact 1/1; map 0/0; phon 2.00/1.33; counts 1/1]"}
+{"id": "s0739", "form": "مامبرت", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.14) [exact 1/1; map 0/0; phon 1.33/1.14; counts 1/1]"}
+{"id": "s0740", "form": "ምምምር ቶር", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.33/0.33; counts 1/1]"}
+{"id": "s0741", "form": "مممر تور اا", "evidence": "phoneme sequence fits the headwords better (1.67 vs 1.36) [exact 1/1; map 0/0; phon 1.67/1.36; counts 1/1]"}
+{"id": "s0742", "form": "መነወጥ", "evidence": "lexicon attestation count 2 vs 1 [exact 0/0; map 0/0; phon 0.75/0.75; counts 2/1]"}
+{"id": "s0743", "form": "ماناواط", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.57/1.29; counts 2/1]"}
+{"id": "s0744", "form": "مندلا", "evidence": "phoneme sequence fits the headwords better (1.20 vs 0.86) [exact 1/1; map 0/0; phon 1.20/0.86; counts 1/1]"}
+{"id": "s0745", "form": "مندل", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0746", "form": "منجد", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0747", "form": "منجاجا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.57) [exact 1/1; map 0/0; phon 0.67/0.57; counts 1/1]"}
+{"id": "s0748", "form": "منجاست", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.57) [exact 1/1; map 0/0; phon 0.67/0.57; counts 1/1]"}
+{"id": "s0749", "form": "منكاب", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0750", "form": "مكس", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0751", "form": "መቀቱ ሰ", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.00) [exact 1/1; map 0/0; phon 0.50/0.00; counts 1/1]"}
+{"id": "s0752", "form": "مكت اا", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.25) [exact 1/1; map 0/0; phon 0.40/0.25; counts 1/1]"}
+{"id": "s0753", "form": "مكوفاي", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/1.00; counts 2/1]"}
+{"id": "s0754", "form": "مكرا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0755", "form": "ምቅት", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0756", "form": "مكط", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0757", "form": "ماراجا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/1.20; counts 2/1]"}
+{"id": "s0758", "form": "مارارا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.50/2.25; counts 2/1]"}
+{"id": "s0759", "form": "ምርጠ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0760", "form": "مرطا", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.00) [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0761", "form": "مرك", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0762", "form": "ماراك ماست", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/1.50; counts 2/1]"}
+{"id": "s0763", "form": "مركا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0764", "form": "مرف", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.50) [exact 1/1; map 0/0; phon 2.00/1.50; counts 1/1]"}
+{"id": "s0765", "form": "ምሪኝ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0766", "form": "مريني", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0767", "form": "مارت", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0768", "form": "ماركاب", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 2.00/3.00; counts 2/1]"}
+{"id": "s0769", "form": "مارما", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.80/1.80; counts 1/1]"}
+{"id": "s0770", "form": "مرت", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0771", "form": "ماأرف", "evidence": "phoneme sequence fits the headwords better (1.60 vs 1.33) [exact 1/1; map 0/0; phon 1.60/1.33; counts 1/1]"}
+{"id": "s0772", "form": "مسرا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0773", "form": "مسسا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0774", "form": "مستا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0775", "form": "መስብቢር", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.80/1.00; counts 1/1]"}
+{"id": "s0776", "form": "مابابر", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.14) [exact 1/1; map 0/0; phon 1.33/1.14; counts 1/1]"}
+{"id": "s0777", "form": "ماسجد", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.33) [exact 1/1; map 0/0; phon 0.40/0.33; counts 1/1]"}
+{"id": "s0778", "form": "مسكابا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.86) [exact 1/1; map 0/0; phon 1.00/0.86; counts 1/1]"}
+{"id": "s0779", "form": "ماسلف", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0780", "form": "مسكل", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0781", "form": "ماا", "evidence": "more frequent spelling in the corpus (6 vs 1) [exact 1/1; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0782", "form": "ماسسا ماسسا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.60/1.00; counts 2/1]"}
+{"id": "s0783", "form": "ምስስ ምስስ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0784", "form": "مسس مسس اا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.44) [exact 1/1; map 0/0; phon 0.50/0.44; counts 1/1]"}
+{"id": "s0785", "form": "مسس مسس كانا", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.43) [exact 1/1; map 0/0; phon 0.60/0.43; counts 1/1]"}
+{"id": "s0786", "form": "مست", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0787", "form": "ماطارا دككان", "evidence": "phoneme sequence fits the headwords better (1.55 vs 1.45) [exact 1/1; map 0/0; phon 1.55/1.45; counts 1/1]"}
+{"id": "s0788", "form": "ምትጠ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0789", "form": "متطا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.83) [exact 1/1; map 0/0; phon 1.00/0.83; counts 1/1]"}
+{"id": "s0790", "form": "መትቦረድ", "evidence": "more frequent spelling in the corpus (1 vs 0) [exact 0/0; map 0/0; phon 0.40/0.40; counts 1/1]"}
+{"id": "s0791", "form": "متبوراد", "evidence": "phoneme sequence fits the headwords better (0.86 vs 0.75) [exact 1/1; map 0/0; phon 0.86/0.75; counts 1/1]"}
+{"id": "s0792", "form": "متجادال", "evidence": "phoneme sequence fits the headwords better (0.57 vs 0.50) [exact 1/1; map 0/0; phon 0.57/0.50; counts 1/1]"}
+{"id": "s0793", "form": "መትሄለድ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0794", "form": "ماثلاد", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0795", "form": "ምትትን", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0796", "form": "متتن", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0797", "form": "مورد م", "evidence": "phoneme sequence fits the headwords better (1.60 vs 1.14) [exact 1/1; map 0/0; phon 1.60/1.14; counts 1/1]"}
+{"id": "s0798", "form": "مككا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0799", "form": "مكرا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0800", "form": "مكتر", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0801", "form": "مكزن", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0802", "form": "مازاجججا", "evidence": "phoneme sequence fits the headwords better (0.25 vs 0.22) [exact 1/1; map 0/0; phon 0.25/0.22; counts 1/1]"}
+{"id": "s0803", "form": "مجال", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0804", "form": "مزانا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0805", "form": "م", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 2.00/1.00; counts 1/1]"}
+{"id": "s0806", "form": "ሚ እስበ", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.67) [exact 1/1; map 0/0; phon 0.75/0.67; counts 1/1]"}
+{"id": "s0807", "form": "مي أسبا", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.83/0.83; counts 1/1]"}
+{"id": "s0808", "form": "م ماجات", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.57) [exact 1/1; map 0/0; phon 0.67/0.57; counts 1/1]"}
+{"id": "s0809", "form": "مي مست", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 1.20/1.20; counts 1/1]"}
+{"id": "s0810", "form": "م كل", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0811", "form": "ميد", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.67/1.00; counts 2/1]"}
+{"id": "s0812", "form": "ሚዱ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0813", "form": "ميد اا", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.40/0.40; counts 1/1]"}
+{"id": "s0814", "form": "ሚሀት", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0815", "form": "محاط", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.50) [exact 1/1; map 0/0; phon 1.00/0.50; counts 1/1]"}
+{"id": "s0816", "form": "ሚልሀግ", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/0.00; counts 2/1]"}
+{"id": "s0817", "form": "ملهاج", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.20/2.67; counts 2/1]"}
+{"id": "s0818", "form": "من", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 2.00/1.33; counts 2/1]"}
+{"id": "s0819", "form": "مر", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.33) [exact 1/1; map 0/0; phon 2.00/1.33; counts 1/1]"}
+{"id": "s0820", "form": "مررت", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0821", "form": "مسكت", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0822", "form": "مي", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 2.00/1.33; counts 2/1]"}
+{"id": "s0823", "form": "مزار", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0824", "form": "مأمن", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.60) [exact 1/1; map 0/0; phon 2.00/1.60; counts 1/1]"}
+{"id": "s0825", "form": "مكا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0826", "form": "مت", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0827", "form": "موتا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.50/0.67; counts 2/1]"}
+{"id": "s0828", "form": "مي", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.33) [exact 1/1; map 0/0; phon 2.00/1.33; counts 1/1]"}
+{"id": "s0829", "form": "مجد", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0830", "form": "مجت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0831", "form": "ملج بيا", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.14) [exact 1/1; map 0/0; phon 1.33/1.14; counts 1/1]"}
+{"id": "s0832", "form": "مرايات", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.50/1.80; counts 2/1]"}
+{"id": "s0833", "form": "مرد", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0834", "form": "ሙብበህ", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0835", "form": "مابباه", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.86) [exact 1/1; map 0/0; phon 1.00/0.86; counts 1/1]"}
+{"id": "s0836", "form": "ሙሀረ", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0837", "form": "ماحارا", "evidence": "phoneme sequence fits the headwords better (1.17 vs 1.00) [exact 1/1; map 0/0; phon 1.17/1.00; counts 1/1]"}
+{"id": "s0838", "form": "مكاط", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.75/0.50; counts 2/1]"}
+{"id": "s0839", "form": "نب", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.33) [exact 1/1; map 0/0; phon 2.00/1.33; counts 1/1]"}
+{"id": "s0840", "form": "ነቢ ድደበ", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.17) [exact 0/0; map 0/0; phon 1.20/1.17; counts 1/1]"}
+{"id": "s0841", "form": "ناب اددابا", "evidence": "all corpus signals tied; kept the first candidate [exact 1/1; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0842", "form": "نادابا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.33/2.00; counts 2/1]"}
+{"id": "s0843", "form": "نددا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0844", "form": "ندفا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0845", "form": "ندلا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0846", "form": "نددلا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.57) [exact 1/1; map 0/0; phon 0.80/0.57; counts 1/1]"}
+{"id": "s0847", "form": "نفا", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0848", "form": "ነፈአ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0849", "form": "نفاا", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 0/0; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0850", "form": "نفاحا", "evidence": "phoneme sequence fits the headwords better (1.60 vs 1.33) [exact 1/1; map 0/0; phon 1.60/1.33; counts 1/1]"}
+{"id": "s0851", "form": "نف كالل", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.14) [exact 1/1; map 0/0; phon 1.33/1.14; counts 1/1]"}
+{"id": "s0852", "form": "نفس", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0853", "form": "نفس", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0854", "form": "نجسا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0855", "form": "نجس", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0856", "form": "نججار", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0857", "form": "ንህቢ", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0858", "form": "نهب ا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.57) [exact 1/1; map 0/0; phon 1.00/0.57; counts 1/1]"}
+{"id": "s0859", "form": "ነከአ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 1.33/1.33; counts 1/1]"}
+{"id": "s0860", "form": "نكاا", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 0/0; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0861", "form": "نامس", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0862", "form": "ناكسا", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.33) [exact 1/1; map 0/0; phon 0.40/0.33; counts 1/1]"}
+{"id": "s0863", "form": "ነሰአ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0864", "form": "نساا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 0/0; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0865", "form": "نسب", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0866", "form": "نسر", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0867", "form": "ነተሀ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0868", "form": "نطاحا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.33) [exact 1/1; map 0/0; phon 0.80/0.33; counts 1/1]"}
+{"id": "s0869", "form": "نكسا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0870", "form": "نازفا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0871", "form": "رساب", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0872", "form": "ركت", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 2.00/1.50; counts 1/1]"}
+{"id": "s0873", "form": "كابلا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0874", "form": "كبرا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0875", "form": "كبكب بايا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0876", "form": "ቀደሀ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0877", "form": "كاداها", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0878", "form": "كدر", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0879", "form": "كففا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0880", "form": "ቀሀር", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0881", "form": "كحار", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.40) [exact 1/1; map 0/0; phon 0.75/0.40; counts 1/1]"}
+{"id": "s0882", "form": "كلبا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0883", "form": "ቀለህ በየ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0884", "form": "كلح بايا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0885", "form": "كلب", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0886", "form": "ቅልቢ", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.00) [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s0887", "form": "كلب اا", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0888", "form": "كان", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0889", "form": "كاننا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0890", "form": "كنن", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0891", "form": "كاناوا جدر", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.60) [exact 1/1; map 0/0; phon 0.67/0.60; counts 1/1]"}
+{"id": "s0892", "form": "كاندل", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0893", "form": "ቀንተ ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.50/0.00; counts 1/1]"}
+{"id": "s0894", "form": "كانتا اا", "evidence": "phoneme sequence fits the headwords better (0.29 vs 0.25) [exact 1/1; map 0/0; phon 0.29/0.25; counts 1/1]"}
+{"id": "s0895", "form": "كنت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0896", "form": "كانن", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0897", "form": "ቀኑን ደመሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.33/0.33; counts 1/1]"}
+{"id": "s0898", "form": "كانن اداماسا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.55/0.55; counts 1/1]"}
+{"id": "s0899", "form": "ككلل", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0900", "form": "كر", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0901", "form": "ቀረአ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0902", "form": "كراا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 0/0; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0903", "form": "ቀረሰ ሰ", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.50) [exact 1/1; map 0/0; phon 0.75/0.50; counts 1/1]"}
+{"id": "s0904", "form": "كرا اا", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.38) [exact 1/1; map 0/0; phon 0.60/0.38; counts 1/1]"}
+{"id": "s0905", "form": "كربت", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0906", "form": "كرفت", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0907", "form": "كرما", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0908", "form": "ቀርሰሰም ሰ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.33/0.33; counts 1/1]"}
+{"id": "s0909", "form": "كارم اا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.36) [exact 1/1; map 0/0; phon 0.67/0.36; counts 1/1]"}
+{"id": "s0910", "form": "ቅጥብ", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.75) [exact 1/1; map 0/0; phon 1.00/0.75; counts 1/1]"}
+{"id": "s0911", "form": "كطب اا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.50) [exact 1/1; map 0/0; phon 0.80/0.50; counts 1/1]"}
+{"id": "s0912", "form": "كاتار", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.60/1.00; counts 2/1]"}
+{"id": "s0913", "form": "كاطاط", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.00) [exact 1/1; map 0/0; phon 0.40/0.00; counts 1/1]"}
+{"id": "s0914", "form": "ቀቲረ ሀደረ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0915", "form": "كاطرا حادارا", "evidence": "phoneme sequence fits the headwords better (0.55 vs 0.36) [exact 1/1; map 0/0; phon 0.55/0.36; counts 1/1]"}
+{"id": "s0916", "form": "كه", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0917", "form": "كس", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0918", "form": "كسس", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0919", "form": "كما", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0920", "form": "ቂሚር", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.33/0.50; counts 1/1]"}
+{"id": "s0921", "form": "كمر اا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0922", "form": "كنت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0923", "form": "ቂተቀጠ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0924", "form": "كتاكاطا", "evidence": "phoneme sequence fits the headwords better (0.29 vs 0.25) [exact 1/1; map 0/0; phon 0.29/0.25; counts 1/1]"}
+{"id": "s0925", "form": "ቂትቴ ሐድ", "evidence": "all corpus signals tied; kept the first candidate [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0926", "form": "كيطط احاد", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.29) [exact 1/1; map 0/0; phon 0.50/0.29; counts 1/1]"}
+{"id": "s0927", "form": "ቂየስ ሰ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.50/0.67; counts 1/1]"}
+{"id": "s0928", "form": "كياس اا", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.29) [exact 1/1; map 0/0; phon 0.33/0.29; counts 1/1]"}
+{"id": "s0929", "form": "كياسب", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.20/1.50; counts 2/1]"}
+{"id": "s0930", "form": "كبا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0931", "form": "كف", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0932", "form": "كر", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0933", "form": "كرام", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s0934", "form": "كراما", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0935", "form": "كرارا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0936", "form": "كررام", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s0937", "form": "كوا ماست", "evidence": "all corpus signals tied; kept the first candidate [exact 1/1; map 0/0; phon 0.43/0.43; counts 1/1]"}
+{"id": "s0938", "form": "كل", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0939", "form": "كللن", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.20) [exact 1/1; map 0/0; phon 1.50/1.20; counts 1/1]"}
+{"id": "s0940", "form": "كماننا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.75) [exact 1/1; map 0/0; phon 1.00/0.75; counts 1/1]"}
+{"id": "s0941", "form": "كران ج", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s0942", "form": "ረገ ተረሀ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.40/0.40; counts 1/1]"}
+{"id": "s0943", "form": "راجا تاراحا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0944", "form": "رجفا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0945", "form": "ረሀብም", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s0946", "form": "راهابم", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.86) [exact 1/1; map 0/0; phon 1.00/0.86; counts 1/1]"}
+{"id": "s0947", "form": "ركا", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.50) [exact 0/0; map 0/0; phon 2.00/1.50; counts 1/1]"}
+{"id": "s0948", "form": "ركك", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.50) [exact 1/1; map 0/0; phon 2.00/1.50; counts 1/1]"}
+{"id": "s0949", "form": "رمدا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0950", "form": "رككا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0951", "form": "ር", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.00/0.33; counts 1/1]"}
+{"id": "s0952", "form": "را", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.00/0.40; counts 1/1]"}
+{"id": "s0953", "form": "رسم", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0954", "form": "ركبا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0955", "form": "ريدا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s0956", "form": "رج", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0957", "form": "رجا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0958", "form": "رج", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.50) [exact 1/1; map 0/0; phon 1.00/0.50; counts 1/1]"}
+{"id": "s0959", "form": "رح", "evidence": "phoneme sequence fits the headwords better (2.50 vs 1.67) [exact 1/1; map 0/0; phon 2.50/1.67; counts 1/1]"}
+{"id": "s0960", "form": "ሰበህ ርረት", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.33/0.33; counts 1/1]"}
+{"id": "s0961", "form": "سبح اررات", "evidence": "phoneme sequence fits the headwords better (0.88 vs 0.60) [exact 1/1; map 0/0; phon 0.88/0.60; counts 1/1]"}
+{"id": "s0962", "form": "سبرا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1; grammar headword 2]"}
+{"id": "s0963", "form": "سبر", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0964", "form": "سبت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0965", "form": "سادادا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0966", "form": "ساداكا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0967", "form": "سف", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0968", "form": "سفر", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s0969", "form": "سفرا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0970", "form": "سافارجن", "evidence": "phoneme sequence fits the headwords better (0.86 vs 0.75) [exact 1/1; map 0/0; phon 0.86/0.75; counts 1/1]"}
+{"id": "s0971", "form": "سجلا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0972", "form": "سجارا", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.33) [exact 1/1; map 0/0; phon 0.40/0.33; counts 1/1]"}
+{"id": "s0973", "form": "سجر", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0974", "form": "ሰሀደ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0975", "form": "اهادا", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0976", "form": "ህደ ልሀደ", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0977", "form": "اهدا لهادا", "evidence": "phoneme sequence fits the headwords better (0.22 vs 0.17) [exact 1/1; map 0/0; phon 0.22/0.17; counts 1/1]"}
+{"id": "s0978", "form": "ሀን", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0979", "form": "اهان", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.75/1.00; counts 1/1]"}
+{"id": "s0980", "form": "ሰሀት", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0981", "form": "حات", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.00) [exact 1/1; map 0/0; phon 0.33/0.00; counts 1/1]"}
+{"id": "s0982", "form": "ሂ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0983", "form": "اه", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0984", "form": "ሂድ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0985", "form": "اهد", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0986", "form": "ሰህነ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0987", "form": "سحنا", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.40) [exact 1/1; map 0/0; phon 0.75/0.40; counts 1/1]"}
+{"id": "s0988", "form": "سكا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s0989", "form": "سككا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s0990", "form": "ክኪ", "evidence": "it occurs inside corpus headwords 2 time(s) vs 1 [exact 1/1; map 0/0; phon 3.00/2.00; counts 1/1]"}
+{"id": "s0991", "form": "كك ا", "evidence": "it occurs inside corpus headwords 2 time(s) vs 1 [exact 1/1; map 0/0; phon 2.00/1.20; counts 1/1]"}
+{"id": "s0992", "form": "ሰለሀ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s0993", "form": "سلها", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0994", "form": "سلسا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s0995", "form": "سلت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s0996", "form": "سالاواط", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s0997", "form": "سال", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s0998", "form": "سلف", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s0999", "form": "ጸሊሕ", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.00) [exact 0/0; map 0/0; phon 0.50/0.00; counts 1/1]"}
+{"id": "s1000", "form": "صالح", "evidence": "phoneme sequence fits the headwords better (1.25 vs 1.00) [exact 1/1; map 0/0; phon 1.25/1.00; counts 1/1]"}
+{"id": "s1001", "form": "ስም", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1002", "form": "سم", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s1003", "form": "ሰመአ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s1004", "form": "سماا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 0/0; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s1005", "form": "سمتا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s1006", "form": "سمو", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s1007", "form": "سامبسا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.57) [exact 1/1; map 0/0; phon 0.67/0.57; counts 1/1]"}
+{"id": "s1008", "form": "سم", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s1009", "form": "سنب", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.80) [exact 1/1; map 0/0; phon 1.33/0.80; counts 1/1]"}
+{"id": "s1010", "form": "سند", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s1011", "form": "ሰኒ", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.00) [exact 0/0; map 0/0; phon 1.00/0.00; counts 1/1]"}
+{"id": "s1012", "form": "سان", "evidence": "more frequent spelling in the corpus (3 vs 1) [exact 0/0; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s1013", "form": "ساك", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1014", "form": "ስርፍ", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/1.50; counts 2/1]"}
+{"id": "s1015", "form": "سرف اا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.20/1.00; counts 2/1]"}
+{"id": "s1016", "form": "سر", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.33) [exact 1/1; map 0/0; phon 1.50/1.33; counts 1/1]"}
+{"id": "s1017", "form": "ارك كانا", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.86/0.75; counts 1/1]"}
+{"id": "s1018", "form": "سرسرا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.57) [exact 1/1; map 0/0; phon 0.80/0.57; counts 1/1]"}
+{"id": "s1019", "form": "ساتت", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1020", "form": "سكانا", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.33) [exact 1/1; map 0/0; phon 0.40/0.33; counts 1/1]"}
+{"id": "s1021", "form": "سكرت", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.29) [exact 1/1; map 0/0; phon 0.50/0.29; counts 1/1]"}
+{"id": "s1022", "form": "ስጠተ", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1023", "form": "سكاتا", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1024", "form": "اكاك بايا", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.50/0.44; counts 1/1]"}
+{"id": "s1025", "form": "ساك", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1026", "form": "اي", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.50/1.50; counts 1/1]"}
+{"id": "s1027", "form": "سايدابل", "evidence": "phoneme sequence fits the headwords better (0.86 vs 0.75) [exact 1/1; map 0/0; phon 0.86/0.75; counts 1/1]"}
+{"id": "s1028", "form": "سايسامت", "evidence": "phoneme sequence fits the headwords better (0.57 vs 0.50) [exact 1/1; map 0/0; phon 0.57/0.50; counts 1/1]"}
+{"id": "s1029", "form": "سلان", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s1030", "form": "سنا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s1031", "form": "سنت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s1032", "form": "سستنا", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.33) [exact 1/1; map 0/0; phon 0.40/0.33; counts 1/1]"}
+{"id": "s1033", "form": "سبا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s1034", "form": "سفت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s1035", "form": "سا", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1036", "form": "سلسلت", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s1037", "form": "سنانب كوراما", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.36/1.50; counts 2/1]"}
+{"id": "s1038", "form": "سسا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1039", "form": "ሲስሲት", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1040", "form": "سسست اسا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1041", "form": "ستت بار", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.00/0.86; counts 1/1]"}
+{"id": "s1042", "form": "ستتن", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s1043", "form": "سفا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s1044", "form": "سف", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s1045", "form": "ك", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1046", "form": "بباك", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s1047", "form": "ጹብሒ", "evidence": "phoneme sequence fits the headwords better (1.67 vs 1.00) [exact 1/1; map 0/0; phon 1.67/1.00; counts 1/1]"}
+{"id": "s1048", "form": "صبح", "evidence": "phoneme sequence fits the headwords better (2.33 vs 1.00) [exact 1/1; map 0/0; phon 2.33/1.00; counts 1/1]"}
+{"id": "s1049", "form": "سف", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.00) [exact 1/1; map 0/0; phon 1.50/1.00; counts 1/1]"}
+{"id": "s1050", "form": "ሱግሊ ረዝ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.50/0.67; counts 1/1]"}
+{"id": "s1051", "form": "جل راز", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s1052", "form": "ሱጉልዱም", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.50/0.40; counts 1/1]"}
+{"id": "s1053", "form": "سجلدم اا", "evidence": "phoneme sequence fits the headwords better (0.57 vs 0.50) [exact 1/1; map 0/0; phon 0.57/0.50; counts 1/1]"}
+{"id": "s1054", "form": "ሱህሁን", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1055", "form": "ححن", "evidence": "phoneme sequence fits the headwords better (1.33 vs 0.50) [exact 1/1; map 0/0; phon 1.33/0.50; counts 1/1]"}
+{"id": "s1056", "form": "ሱሁም", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1057", "form": "حم", "evidence": "phoneme sequence fits the headwords better (1.50 vs 0.67) [exact 1/1; map 0/0; phon 1.50/0.67; counts 1/1]"}
+{"id": "s1058", "form": "كك بايا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s1059", "form": "ተአብ", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s1060", "form": "تاأاب اا", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.43/0.43; counts 1/1]"}
+{"id": "s1061", "form": "ተነ", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s1062", "form": "طاأانا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.60) [exact 1/1; map 0/0; phon 0.67/0.60; counts 1/1]"}
+{"id": "s1063", "form": "تابك", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/1.67; counts 2/1]"}
+{"id": "s1064", "form": "تاجبالا", "evidence": "phoneme sequence fits the headwords better (0.57 vs 0.50) [exact 1/1; map 0/0; phon 0.57/0.50; counts 1/1]"}
+{"id": "s1065", "form": "تجر", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.75) [exact 1/1; map 0/0; phon 1.00/0.75; counts 1/1]"}
+{"id": "s1066", "form": "ተሀ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1067", "form": "طها", "evidence": "phoneme sequence fits the headwords better (0.33 vs 0.00) [exact 1/1; map 0/0; phon 0.33/0.00; counts 1/1]"}
+{"id": "s1068", "form": "ጥሂር", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1069", "form": "طهر", "evidence": "phoneme sequence fits the headwords better (1.67 vs 1.25) [exact 1/1; map 0/0; phon 1.67/1.25; counts 1/1]"}
+{"id": "s1070", "form": "ተሂር ከሊም", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.40/0.40; counts 1/1]"}
+{"id": "s1071", "form": "طاهر كالم", "evidence": "phoneme sequence fits the headwords better (1.12 vs 1.00) [exact 1/1; map 0/0; phon 1.12/1.00; counts 1/1]"}
+{"id": "s1072", "form": "تكمبر", "evidence": "phoneme sequence fits the headwords better (1.60 vs 1.00) [exact 1/1; map 0/0; phon 1.60/1.00; counts 1/1]"}
+{"id": "s1073", "form": "ተልሀየ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s1074", "form": "طالحايا", "evidence": "phoneme sequence fits the headwords better (0.86 vs 0.57) [exact 1/1; map 0/0; phon 0.86/0.57; counts 1/1]"}
+{"id": "s1075", "form": "ትሊስ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1076", "form": "تلس اا", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.33) [exact 1/1; map 0/0; phon 0.40/0.33; counts 1/1]"}
+{"id": "s1077", "form": "ተመምም", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1078", "form": "تمامم", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s1079", "form": "تمانن", "evidence": "phoneme sequence fits the headwords better (1.20 vs 1.00) [exact 1/1; map 0/0; phon 1.20/1.00; counts 1/1]"}
+{"id": "s1080", "form": "تن", "evidence": "phoneme sequence fits the headwords better (1.50 vs 1.33) [exact 1/1; map 0/0; phon 1.50/1.33; counts 1/1]"}
+{"id": "s1081", "form": "تننا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s1082", "form": "ጠቄት", "evidence": "lexicon attestation count 2 vs 1 [exact 0/0; map 0/0; phon 0.00/0.00; counts 2/1]"}
+{"id": "s1083", "form": "طاكيط", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.75) [exact 1/1; map 0/0; phon 0.80/0.75; counts 1/1]"}
+{"id": "s1084", "form": "تر", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s1085", "form": "ጥር", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s1086", "form": "طر اا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.60) [exact 1/1; map 0/0; phon 1.00/0.60; counts 1/1]"}
+{"id": "s1087", "form": "ترا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s1088", "form": "ተረ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.33; counts 1/1]"}
+{"id": "s1089", "form": "تاراا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.60/0.60; counts 1/1]"}
+{"id": "s1090", "form": "تاراد", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.60/0.75; counts 2/1]"}
+{"id": "s1091", "form": "ትርፍ", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1092", "form": "طرف", "evidence": "phoneme sequence fits the headwords better (1.67 vs 1.33) [exact 1/1; map 0/0; phon 1.67/1.33; counts 1/1]"}
+{"id": "s1093", "form": "تارفا", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s1094", "form": "تارك", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.40) [exact 2/2; map 0/0; phon 0.50/0.40; counts 2/1]"}
+{"id": "s1095", "form": "تارتب", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.20/1.20; counts 2/1]"}
+{"id": "s1096", "form": "ተስቢህ", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s1097", "form": "تسبيح", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.40) [exact 1/1; map 0/0; phon 0.60/0.40; counts 1/1]"}
+{"id": "s1098", "form": "تاست", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1099", "form": "توبت", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s1100", "form": "تكل", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s1101", "form": "تاكاسا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1102", "form": "تفا", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s1103", "form": "ቲፈቲፈ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1104", "form": "تفاتفا اسا", "evidence": "phoneme sequence fits the headwords better (0.44 vs 0.40) [exact 1/1; map 0/0; phon 0.44/0.40; counts 1/1]"}
+{"id": "s1105", "form": "ቲሂን", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.00/0.00; counts 2/1]"}
+{"id": "s1106", "form": "تهن", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 1.00/2.00; counts 2/1]"}
+{"id": "s1107", "form": "تلمز", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 1/1; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s1108", "form": "تن", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s1109", "form": "ቱልሉል ሰ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1110", "form": "طللل اا", "evidence": "phoneme sequence fits the headwords better (1.17 vs 0.86) [exact 1/1; map 0/0; phon 1.17/0.86; counts 1/1]"}
+{"id": "s1111", "form": "ምምት", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/1; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1112", "form": "ممت", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s1113", "form": "ሪዮወሪ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s1114", "form": "ريوور", "evidence": "phoneme sequence fits the headwords better (1.60 vs 1.33) [exact 1/1; map 0/0; phon 1.60/1.33; counts 1/1]"}
+{"id": "s1115", "form": "ريور", "evidence": "phoneme sequence fits the headwords better (2.00 vs 1.60) [exact 1/1; map 0/0; phon 2.00/1.60; counts 1/1]"}
+{"id": "s1116", "form": "ስሑልሉ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1117", "form": "سحلل", "evidence": "phoneme sequence fits the headwords better (1.25 vs 1.00) [exact 1/1; map 0/0; phon 1.25/1.00; counts 1/1]"}
+{"id": "s1118", "form": "ቶ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/1; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1119", "form": "ات", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1120", "form": "ቱቤ", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/3; phon 1.50/1.00; counts 1/1]"}
+{"id": "s1121", "form": "تب", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 1.50/1.33; counts 1/1]"}
+{"id": "s1122", "form": "ሱእ ወልዲ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 0/0; map 2/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s1123", "form": "س ولد", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.80) [exact 0/0; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s1124", "form": "سول", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.67/1.00; counts 2/1]"}
+{"id": "s1125", "form": "واددا", "evidence": "phoneme sequence fits the headwords better (0.40 vs 0.33) [exact 1/1; map 0/0; phon 0.40/0.33; counts 1/1]"}
+{"id": "s1126", "form": "ውሐሎ", "evidence": "the TECkit map produces it for 2 headword(s) vs 0 [exact 1/1; map 2/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s1127", "form": "وهل", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.25) [exact 1/1; map 0/0; phon 1.33/1.25; counts 1/1]"}
+{"id": "s1128", "form": "ውልድቴ ው", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s1129", "form": "ولدت و", "evidence": "phoneme sequence fits the headwords better (1.20 vs 0.75) [exact 1/1; map 0/0; phon 1.20/0.75; counts 1/1]"}
+{"id": "s1130", "form": "وامبار", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 2.00/3.00; counts 2/1]"}
+{"id": "s1131", "form": "ውንድቅኝት", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.33/0.33; counts 1/1]"}
+{"id": "s1132", "form": "وندكنيت", "evidence": "phoneme sequence fits the headwords better (0.86 vs 0.60) [exact 1/1; map 0/0; phon 0.86/0.60; counts 1/1]"}
+{"id": "s1133", "form": "وكتا", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.50) [exact 1/1; map 0/0; phon 0.75/0.50; counts 1/1]"}
+{"id": "s1134", "form": "واسان", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.80/1.33; counts 2/1]"}
+{"id": "s1135", "form": "وسن داي", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.75) [exact 1/1; map 0/0; phon 1.00/0.75; counts 1/1]"}
+{"id": "s1136", "form": "ወስወስ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.00/0.80; counts 1/1]"}
+{"id": "s1137", "form": "واسواس اا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.44) [exact 1/1; map 0/0; phon 0.50/0.44; counts 1/1]"}
+{"id": "s1138", "form": "كادانا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.50/0.75; counts 2/1]"}
+{"id": "s1139", "form": "كففا", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s1140", "form": "كلكا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s1141", "form": "كلط", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s1142", "form": "كالك", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.50/0.67; counts 2/1]"}
+{"id": "s1143", "form": "كامسين", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.67/0.80; counts 2/1]"}
+{"id": "s1144", "form": "كرزان", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.57) [exact 1/1; map 0/0; phon 0.80/0.57; counts 1/1]"}
+{"id": "s1145", "form": "كرب", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s1146", "form": "كارطا", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.40) [exact 1/1; map 0/0; phon 0.60/0.40; counts 1/1]"}
+{"id": "s1147", "form": "كاا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.00/0.00; counts 2/1]"}
+{"id": "s1148", "form": "ጠተ", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1149", "form": "كاطا", "evidence": "phoneme sequence fits the headwords better (0.75 vs 0.50) [exact 1/1; map 0/0; phon 0.75/0.50; counts 1/1]"}
+{"id": "s1150", "form": "كاتاأ سا", "evidence": "phoneme sequence fits the headwords better (0.29 vs 0.25) [exact 1/1; map 0/0; phon 0.29/0.25; counts 1/1]"}
+{"id": "s1151", "form": "كترا", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s1152", "form": "كاياط", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.60/0.40; counts 2/1]"}
+{"id": "s1153", "form": "كزل", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.40) [exact 1/1; map 0/0; phon 0.67/0.40; counts 1/1]"}
+{"id": "s1154", "form": "كزران", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.57) [exact 1/1; map 0/0; phon 0.80/0.57; counts 1/1]"}
+{"id": "s1155", "form": "كيجا", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1156", "form": "كسنا", "evidence": "attested by higher-weight dictionary sources (3 vs 1) [exact 1/1; map 0/0; phon 0.50/0.50; counts 1/1]"}
+{"id": "s1157", "form": "كولطا", "evidence": "phoneme sequence fits the headwords better (0.60 vs 0.40) [exact 1/1; map 0/0; phon 0.60/0.40; counts 1/1]"}
+{"id": "s1158", "form": "كوك", "evidence": "it occurs inside corpus headwords 1 time(s) vs 0 [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1159", "form": "يجسس", "evidence": "phoneme sequence fits the headwords better (0.50 vs 0.33) [exact 1/1; map 0/0; phon 0.50/0.33; counts 1/1]"}
+{"id": "s1160", "form": "يكنزل", "evidence": "phoneme sequence fits the headwords better (1.20 vs 0.75) [exact 1/1; map 0/0; phon 1.20/0.75; counts 1/1]"}
+{"id": "s1161", "form": "يك", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s1162", "form": "ይጥርትልልሂቤ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s1163", "form": "يكرتللهب", "evidence": "phoneme sequence fits the headwords better (1.25 vs 0.77) [exact 1/1; map 0/0; phon 1.25/0.77; counts 1/1]"}
+{"id": "s1164", "form": "يكنمم", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 2.40/2.00; counts 2/1]"}
+{"id": "s1165", "form": "يبج", "evidence": "phoneme sequence fits the headwords better (1.33 vs 1.00) [exact 1/1; map 0/0; phon 1.33/1.00; counts 1/1]"}
+{"id": "s1166", "form": "يباجز", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s1167", "form": "ዝግ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s1168", "form": "زاج اا", "evidence": "all corpus signals tied; kept the first candidate [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1169", "form": "ዝገህ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s1170", "form": "زاجاه", "evidence": "all corpus signals tied; kept the first candidate [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1171", "form": "ዝገሀ", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s1172", "form": "زجاها", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1173", "form": "ዘሕበብበ", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 1.20/1.20; counts 1/1]"}
+{"id": "s1174", "form": "زاحباببا", "evidence": "phoneme sequence fits the headwords better (0.88 vs 0.86) [exact 1/1; map 0/0; phon 0.88/0.86; counts 1/1]"}
+{"id": "s1175", "form": "ዘሕተን", "evidence": "all corpus signals tied; kept the first candidate [exact 0/0; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1176", "form": "زاحتان", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.67/0.67; counts 1/1]"}
+{"id": "s1177", "form": "زلباد", "evidence": "phoneme sequence fits the headwords better (0.80 vs 0.67) [exact 1/1; map 0/0; phon 0.80/0.67; counts 1/1]"}
+{"id": "s1178", "form": "ዝልሀቢ", "evidence": "attested by higher-weight dictionary sources (5 vs 3) [exact 1/1; map 0/0; phon 1.00/1.00; counts 1/1]"}
+{"id": "s1179", "form": "زلحب", "evidence": "phoneme sequence fits the headwords better (1.75 vs 1.20) [exact 1/1; map 0/0; phon 1.75/1.20; counts 1/1]"}
+{"id": "s1180", "form": "زلتم", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 1/1; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s1181", "form": "زت", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.00/0.00; counts 1/1]"}
+{"id": "s1182", "form": "زايادا", "evidence": "corpus attests it exactly 2 time(s) vs 1 [exact 2/1; map 0/0; phon 0.50/0.75; counts 2/1]"}
+{"id": "s1183", "form": "زيت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.50) [exact 1/1; map 0/0; phon 0.67/0.50; counts 1/1]"}
+{"id": "s1184", "form": "ዚገል", "evidence": "phoneme sequence fits the headwords better (1.00 vs 0.67) [exact 0/0; map 0/0; phon 1.00/0.67; counts 1/1]"}
+{"id": "s1185", "form": "زجال سا", "evidence": "attested by higher-weight dictionary sources (5 vs 1) [exact 1/1; map 0/0; phon 0.33/0.33; counts 1/1]"}
+{"id": "s1186", "form": "زنج جار", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.57) [exact 1/1; map 0/0; phon 0.67/0.57; counts 1/1]"}
+{"id": "s1187", "form": "ዙህሪ ስልት", "evidence": "corpus attests it exactly 1 time(s) vs 0 [exact 1/0; map 0/0; phon 0.20/0.25; counts 1/1]"}
+{"id": "s1188", "form": "زهر سلت", "evidence": "phoneme sequence fits the headwords better (0.67 vs 0.57) [exact 1/1; map 0/0; phon 0.67/0.57; counts 1/1]"}
