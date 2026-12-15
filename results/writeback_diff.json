@@ -1,0 +1,1204 @@
+{
+  "generated_by": "harari_ctx.writeback",
+  "schema_version": "writeback.diff.v1",
+  "definitions": {
+    "lexemes_merged": "output lexemes that folded more than one source entry",
+    "entries_folded": "source entries absorbed by the merge (entries - lexemes)",
+    "headwords_changed": "lexemes whose elected headword differs from the spelling most entries attest (the naive plurality), i.e. where source priority or canonical transliteration decided",
+    "multi_headword_lexemes": "lexemes with more than one raw headword spelling",
+    "script_forms_added": "derived Arabic forms attached, deduplicated by spelling, by confidence; only high is ever attached",
+    "script_forms_rejected": "Arabic proposals computed per Ge'ez form but not attached because they were not high confidence",
+    "pos_resolved": "POS conflicts where one tag holds a strict majority",
+    "pos_flagged": "POS conflicts without a majority (no tag elected)",
+    "script_conflicts": "lexemes with more than one canonical form in a script",
+    "script_conflicts_resolved": "script conflicts where the elected form has a strict majority",
+    "script_conflicts_flagged": "script conflicts without a majority (all forms kept)",
+    "entries_dropped": "source entry ids absent from every derived lexeme",
+    "entries_split": "source entry ids placed in more than one derived lexeme",
+    "entries_duplicated": "source entry ids repeated inside the output"
+  },
+  "summary": {
+    "lexemes_in": 19131,
+    "lexemes_out": 19131,
+    "lexemes_merged": 11464,
+    "entries_folded": 12625,
+    "headwords_elected": 19131,
+    "headwords_changed": 396,
+    "multi_headword_lexemes": 1838,
+    "script_forms_attested": {
+      "latin": 9357,
+      "geez": 19548,
+      "arabic": 7955
+    },
+    "script_forms_added": {
+      "high": 9884,
+      "medium": 0,
+      "low": 0
+    },
+    "script_forms_rejected": {
+      "high": 0,
+      "medium": 0,
+      "low": 1914
+    },
+    "pos_conflicts": 161,
+    "pos_resolved": 16,
+    "pos_flagged": 145,
+    "script_conflicts": {
+      "latin": 0,
+      "geez": 1109,
+      "arabic": 1288
+    },
+    "script_conflicts_resolved": {
+      "latin": 0,
+      "geez": 98,
+      "arabic": 108
+    },
+    "script_conflicts_flagged": {
+      "latin": 0,
+      "geez": 1011,
+      "arabic": 1180
+    },
+    "entries_dropped": 0,
+    "entries_split": 0,
+    "entries_duplicated": 0
+  },
+  "entry_accounting": {
+    "source_entries": 31756,
+    "source_unique_ids": 31756,
+    "accounted": 31756,
+    "dropped": [],
+    "split": [],
+    "duplicated": []
+  },
+  "examples": {
+    "lexemes_merged": [
+      {
+        "lexeme": "-a",
+        "entries": 2,
+        "headword": "-a"
+      },
+      {
+        "lexeme": "-al",
+        "entries": 2,
+        "headword": "-al"
+      },
+      {
+        "lexeme": "-bah",
+        "entries": 2,
+        "headword": "-bah"
+      },
+      {
+        "lexeme": "-be",
+        "entries": 2,
+        "headword": "-be"
+      },
+      {
+        "lexeme": "-bila",
+        "entries": 2,
+        "headword": "-bila"
+      },
+      {
+        "lexeme": "-bilay",
+        "entries": 2,
+        "headword": "-bilay"
+      },
+      {
+        "lexeme": "-de",
+        "entries": 2,
+        "headword": "-de"
+      },
+      {
+        "lexeme": "-it",
+        "entries": 2,
+        "headword": "-it"
+      },
+      {
+        "lexeme": "-ka",
+        "entries": 2,
+        "headword": "-ka"
+      },
+      {
+        "lexeme": "-ku",
+        "entries": 2,
+        "headword": "-ku"
+      },
+      {
+        "lexeme": "-ow",
+        "entries": 2,
+        "headword": "-ow"
+      },
+      {
+        "lexeme": "-wa",
+        "entries": 2,
+        "headword": "-wa"
+      },
+      {
+        "lexeme": "-x",
+        "entries": 2,
+        "headword": "-x"
+      },
+      {
+        "lexeme": "-yow",
+        "entries": 2,
+        "headword": "-yow"
+      },
+      {
+        "lexeme": "a batala",
+        "entries": 2,
+        "headword": "(a)batala"
+      },
+      {
+        "lexeme": "a bsena",
+        "entries": 2,
+        "headword": "(a)bsena"
+      },
+      {
+        "lexeme": "a ceraqa",
+        "entries": 2,
+        "headword": "(a)ceraqa"
+      },
+      {
+        "lexeme": "a gana",
+        "entries": 2,
+        "headword": "(a)gāñā"
+      },
+      {
+        "lexeme": "a leqaha",
+        "entries": 2,
+        "headword": "(a)lēqāḥa"
+      },
+      {
+        "lexeme": "a maga",
+        "entries": 2,
+        "headword": "(a)māga"
+      },
+      {
+        "lexeme": "a molasa",
+        "entries": 2,
+        "headword": "(a)mōlāsa"
+      },
+      {
+        "lexeme": "a nagasa",
+        "entries": 2,
+        "headword": "(a)näġäsa"
+      },
+      {
+        "lexeme": "a tehana",
+        "entries": 2,
+        "headword": "(a)tēḥana"
+      },
+      {
+        "lexeme": "abad",
+        "entries": 2,
+        "headword": "abad"
+      },
+      {
+        "lexeme": "abadan",
+        "entries": 3,
+        "headword": "abadan"
+      }
+    ],
+    "headwords_changed": [
+      {
+        "lexeme": "a leqaha",
+        "elected": "(a)lēqāḥa",
+        "plurality": "(a)lēqäha",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "a molasa",
+        "elected": "(a)mōlāsa",
+        "plurality": "(a)mōläsa",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "abi",
+        "elected": "ạbi",
+        "plurality": "ħabi",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "ad dabaqa",
+        "elected": "(ad)dābāqa",
+        "plurality": "(ad)dabaqa",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "adab",
+        "elected": "adāb",
+        "plurality": "adab",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "adab qalil",
+        "elected": "adāb qalil",
+        "plurality": "adab qalil",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "adab zala",
+        "elected": "adäb zala",
+        "plurality": "adab zala",
+        "criterion": "transliteration"
+      },
+      {
+        "lexeme": "aflala uffa",
+        "elected": "aflāla uffa",
+        "plurality": "aflala uffa",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "afwi asa",
+        "elected": "afwi āša",
+        "plurality": "afwi asa",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "aga",
+        "elected": "aga",
+        "plurality": "Aga",
+        "criterion": "transliteration"
+      },
+      {
+        "lexeme": "agaib",
+        "elected": "aǧāʾib",
+        "plurality": "aġāʼib",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "agal",
+        "elected": "ağal",
+        "plurality": "agal",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "ahad abba",
+        "elected": "aḥad abba",
+        "plurality": "ahad abba",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "ahad ahad",
+        "elected": "aḥad aḥad",
+        "plurality": "ahad ahad",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "ahad attay-be",
+        "elected": "aḥad attāy-be",
+        "plurality": "ahad attay-be",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "ahad kut-be",
+        "elected": "aḥad kut-be",
+        "plurality": "ahad kut-be",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "ahadu-m",
+        "elected": "aḥadu-m",
+        "plurality": "ahadu-m",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "alay inta",
+        "elected": "alāy inta",
+        "plurality": "alay inta",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "alay-zo",
+        "elected": "alāy-zo",
+        "plurality": "alay-zo",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "alta girum",
+        "elected": "altā girum",
+        "plurality": "alta girum",
+        "criterion": "transliteration"
+      },
+      {
+        "lexeme": "amam-be",
+        "elected": "amām-be",
+        "plurality": "amam-be",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "aman baya",
+        "elected": "amān bāya",
+        "plurality": "aman baya",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "aman-be",
+        "elected": "amān-be",
+        "plurality": "aman-be",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "amana",
+        "elected": "amāna",
+        "plurality": "amäna",
+        "criterion": "source_priority"
+      },
+      {
+        "lexeme": "arab sama",
+        "elected": "arāb šama",
+        "plurality": "arab sama",
+        "criterion": "source_priority"
+      }
+    ],
+    "script_forms_added": [
+      {
+        "lexeme": "si'i",
+        "form": "ا",
+        "from_geez": [
+          "ኢ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9773
+      },
+      {
+        "lexeme": "ሀረሪ",
+        "form": "هارار",
+        "from_geez": [
+          "ሀረሪ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9857
+      },
+      {
+        "lexeme": "ሀረር",
+        "form": "هارار",
+        "from_geez": [
+          "ሀረር"
+        ],
+        "confidence": "high",
+        "min_share": 0.9857
+      },
+      {
+        "lexeme": "ሁል",
+        "form": "هل",
+        "from_geez": [
+          "ሁል"
+        ],
+        "confidence": "high",
+        "min_share": 0.9857
+      },
+      {
+        "lexeme": "ሁልላ",
+        "form": "هللا",
+        "from_geez": [
+          "ሁልላ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9835
+      },
+      {
+        "lexeme": "ሁልቁም",
+        "form": "هلكم",
+        "from_geez": [
+          "ሁልቁም"
+        ],
+        "confidence": "high",
+        "min_share": 0.9857
+      },
+      {
+        "lexeme": "ሁምማ",
+        "form": "همما",
+        "from_geez": [
+          "ሁምማ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9835
+      },
+      {
+        "lexeme": "ሁሩርባያ",
+        "form": "هرربايا",
+        "from_geez": [
+          "ሁሩርባያ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9835
+      },
+      {
+        "lexeme": "ሁርሹም",
+        "form": "هرشم",
+        "from_geez": [
+          "ሁርሹም"
+        ],
+        "confidence": "high",
+        "min_share": 0.9857
+      },
+      {
+        "lexeme": "ሁርዲ",
+        "form": "هرد",
+        "from_geez": [
+          "ሁርዲ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9857
+      },
+      {
+        "lexeme": "ሁንቃ",
+        "form": "هنكا",
+        "from_geez": [
+          "ሁንቃ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9835
+      },
+      {
+        "lexeme": "ሁዱግ",
+        "form": "هدج",
+        "from_geez": [
+          "ሁዱግ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9857
+      },
+      {
+        "lexeme": "ሁድሁዳ",
+        "form": "هدهدا",
+        "from_geez": [
+          "ሁድሁዳ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9835
+      },
+      {
+        "lexeme": "ሂልቂ",
+        "form": "هلك",
+        "from_geez": [
+          "ሂልቂ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9857
+      },
+      {
+        "lexeme": "ሂሚላል",
+        "form": "هملال",
+        "from_geez": [
+          "ሂሚላል"
+        ],
+        "confidence": "high",
+        "min_share": 0.9835
+      },
+      {
+        "lexeme": "ሂሚሚ",
+        "form": "همم",
+        "from_geez": [
+          "ሂሚሚ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9857
+      },
+      {
+        "lexeme": "ሂምመት",
+        "form": "هممات",
+        "from_geez": [
+          "ሂምመት"
+        ],
+        "confidence": "high",
+        "min_share": 0.9857
+      },
+      {
+        "lexeme": "ሂሪራ",
+        "form": "هررا",
+        "from_geez": [
+          "ሂሪራ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9835
+      },
+      {
+        "lexeme": "ሂርሂርቲ",
+        "form": "هرهرت",
+        "from_geez": [
+          "ሂርሂርቲ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9857
+      },
+      {
+        "lexeme": "ሂባበላ",
+        "form": "هبابالا",
+        "from_geez": [
+          "ሂባበላ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9835
+      },
+      {
+        "lexeme": "ሂብሪ",
+        "form": "هبر",
+        "from_geez": [
+          "ሂብሪ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9857
+      },
+      {
+        "lexeme": "ሂናጭ",
+        "form": "هناك",
+        "from_geez": [
+          "ሂናጭ"
+        ],
+        "confidence": "high",
+        "min_share": 0.8561
+      },
+      {
+        "lexeme": "ሂካሞት",
+        "form": "هكامت",
+        "from_geez": [
+          "ሂካሞት"
+        ],
+        "confidence": "high",
+        "min_share": 0.9835
+      },
+      {
+        "lexeme": "ሂጅሪያ",
+        "form": "هجريا",
+        "from_geez": [
+          "ሂጅሪያ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9835
+      },
+      {
+        "lexeme": "ሂፍዚ",
+        "form": "هفز",
+        "from_geez": [
+          "ሂፍዚ"
+        ],
+        "confidence": "high",
+        "min_share": 0.9857
+      }
+    ],
+    "pos_resolved": [
+      {
+        "lexeme": "amin",
+        "pos": "adjective",
+        "candidates": [
+          {
+            "tag": "adjective",
+            "entries": 2
+          },
+          {
+            "tag": "noun",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "besa",
+        "pos": "noun",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 2
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "massa",
+        "pos": "adjective",
+        "candidates": [
+          {
+            "tag": "adjective",
+            "entries": 2
+          },
+          {
+            "tag": "noun",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "misti",
+        "pos": "pronoun",
+        "candidates": [
+          {
+            "tag": "pronoun",
+            "entries": 2
+          },
+          {
+            "tag": "noun",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "qala",
+        "pos": "noun",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 2
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "qaraba",
+        "pos": "noun",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 2
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "qumqum baya",
+        "pos": "verb",
+        "candidates": [
+          {
+            "tag": "verb",
+            "entries": 2
+          },
+          {
+            "tag": "noun",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "raga",
+        "pos": "noun",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 2
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "sahat",
+        "pos": "noun",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 2
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "sakki",
+        "pos": "noun",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 2
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "sara",
+        "pos": "noun",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 2
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "sena",
+        "pos": "noun",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 2
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "sitti bari",
+        "pos": "noun",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 2
+          },
+          {
+            "tag": "phrase",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "taana",
+        "pos": "verb",
+        "candidates": [
+          {
+            "tag": "verb",
+            "entries": 2
+          },
+          {
+            "tag": "noun",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "tay",
+        "pos": "adjective",
+        "candidates": [
+          {
+            "tag": "adjective",
+            "entries": 2
+          },
+          {
+            "tag": "noun",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "tora",
+        "pos": "verb",
+        "candidates": [
+          {
+            "tag": "verb",
+            "entries": 2
+          },
+          {
+            "tag": "noun",
+            "entries": 1
+          }
+        ]
+      }
+    ],
+    "pos_flagged": [
+      {
+        "lexeme": "-x",
+        "candidates": [
+          {
+            "tag": "particle",
+            "entries": 1
+          },
+          {
+            "tag": "suffix",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "-yow",
+        "candidates": [
+          {
+            "tag": "interjection",
+            "entries": 1
+          },
+          {
+            "tag": "suffix",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "a wazaa",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 1
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "abala",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 1
+          },
+          {
+            "tag": "phrase",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "abo",
+        "candidates": [
+          {
+            "tag": "interjection",
+            "entries": 1
+          },
+          {
+            "tag": "noun",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "abzah",
+        "candidates": [
+          {
+            "tag": "adjective",
+            "entries": 1
+          },
+          {
+            "tag": "adverb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "ahar-be",
+        "candidates": [
+          {
+            "tag": "adverb",
+            "entries": 1
+          },
+          {
+            "tag": "preposition",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "askakahti",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 1
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "atti",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 1
+          },
+          {
+            "tag": "pronoun",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "aw baya",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 1
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "axxa",
+        "candidates": [
+          {
+            "tag": "adverb",
+            "entries": 1
+          },
+          {
+            "tag": "interjection",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "ayde",
+        "candidates": [
+          {
+            "tag": "adverb",
+            "entries": 1
+          },
+          {
+            "tag": "pronoun",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "ayku t",
+        "candidates": [
+          {
+            "tag": "adverb",
+            "entries": 1
+          },
+          {
+            "tag": "pronoun",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "bala",
+        "candidates": [
+          {
+            "tag": "phrase",
+            "entries": 1
+          },
+          {
+            "tag": "pronoun",
+            "entries": 1
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "banana",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 1
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "baqla",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 1
+          },
+          {
+            "tag": "numeral",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "barasa",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 1
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "bari goyta",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 1
+          },
+          {
+            "tag": "phrase",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "basara",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 1
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "biliss",
+        "candidates": [
+          {
+            "tag": "adjective",
+            "entries": 1
+          },
+          {
+            "tag": "noun",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "boy iraz",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 1
+          },
+          {
+            "tag": "phrase",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "cif baya",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 1
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "colle",
+        "candidates": [
+          {
+            "tag": "adjective",
+            "entries": 1
+          },
+          {
+            "tag": "noun",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "dilaga",
+        "candidates": [
+          {
+            "tag": "noun",
+            "entries": 1
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      },
+      {
+        "lexeme": "dilliq asa",
+        "candidates": [
+          {
+            "tag": "phrase",
+            "entries": 1
+          },
+          {
+            "tag": "verb",
+            "entries": 1
+          }
+        ]
+      }
+    ]
+  },
+  "inputs": {
+    "lexicon": "results/lexicon_v1.json",
+    "source_dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json",
+    "arabic_derivation": "results/arabic_derivation.json"
+  },
+  "invariants": {
+    "ok": true,
+    "checks": [
+      {
+        "name": "entry_ids_covered",
+        "ok": true,
+        "detail": "missing=0 unknown=0 of 31756 source ids"
+      },
+      {
+        "name": "entry_ids_unique",
+        "ok": true,
+        "detail": "0 ids appear more than once"
+      },
+      {
+        "name": "entry_count_matches_entries",
+        "ok": true,
+        "detail": "0 lexemes disagree with their entries list"
+      },
+      {
+        "name": "sense_entry_ids_belong_to_lexeme",
+        "ok": true,
+        "detail": "0 lexemes have a sense id outside their entries"
+      },
+      {
+        "name": "counts_reconcile",
+        "ok": true,
+        "detail": "stats entries=31756 accounted=31756 lexemes=19131/19131"
+      },
+      {
+        "name": "headword_elected_from_lexeme",
+        "ok": true,
+        "detail": "0 lexemes have no headword among their spellings"
+      },
+      {
+        "name": "pos_elected_from_candidates",
+        "ok": true,
+        "detail": "0 lexemes elect a POS they do not list"
+      },
+      {
+        "name": "script_forms_unique_per_script",
+        "ok": true,
+        "detail": "0 duplicated script forms"
+      }
+    ]
+  },
+  "arabic_derivation_check": {
+    "artifact": {
+      "mappable": 21826,
+      "high": 18243,
+      "medium": 0,
+      "low": 3583
+    },
+    "recomputed": {
+      "mappable": 21826,
+      "high": 18243,
+      "medium": 0,
+      "low": 3583
+    },
+    "match": true,
+    "note": "entry-level coverage recomputed from the saved tables; only possible when data/script_maps is available"
+  }
+}
