@@ -1,0 +1,364 @@
+{
+  "generated_by": "harari_ctx.examples",
+  "inputs": {
+    "dataset_entries": 31756,
+    "parallel_pairs": 27483,
+    "lexemes": 19131
+  },
+  "totals": {
+    "raw_examples": 29196,
+    "unique_examples": 22248,
+    "duplicates_collapsed": 6948,
+    "records_with_translation": 22240,
+    "records_without_translation": 8,
+    "records_with_literal_translation": 502,
+    "records_with_lexemes": 22077,
+    "total_lexeme_matches": 22564,
+    "distinct_lexemes_matched": 18899
+  },
+  "by_type": {
+    "word": {
+      "total": 15284,
+      "with_translation": 15284,
+      "without_translation": 0
+    },
+    "phrase": {
+      "total": 6941,
+      "with_translation": 6937,
+      "without_translation": 4
+    },
+    "sentence": {
+      "total": 22,
+      "with_translation": 18,
+      "without_translation": 4
+    },
+    "idiom": {
+      "total": 0,
+      "with_translation": 0,
+      "without_translation": 0
+    },
+    "proverb": {
+      "total": 0,
+      "with_translation": 0,
+      "without_translation": 0
+    },
+    "unknown": {
+      "total": 1,
+      "with_translation": 1,
+      "without_translation": 0
+    }
+  },
+  "by_translation_language": {
+    "en": 11790,
+    "am": 10450,
+    "other": 0,
+    "unknown": 8
+  },
+  "by_source_records": {
+    "dataset.slim.json": 15496,
+    "text/HarariDictionary-quraseh.txt": 9524,
+    "vision": 1433,
+    "corpus/harari_oromo_amharic.jsonl": 448,
+    "ocr+vision": 79,
+    "usuʼ 'man, mankind, somebody'; usuʼ wäldi 'highborn, freeborn' (see wäldi); aḥad usuʼu-m 'none', with negative verb (see aḥad); zixaśew usuʼum 'anyone', lit. 'the man who wants it' (see xaśa); bääd-zo usuʼ 'native', lit. 'man of the country' (see bääd); gé usuʼ 'an inhabitant of Harar, people (in general)', lit. 'a man of the city' (see gē); gē usuʼ 'a Harari' (not a Galla nor an Amhara); the meaning of the last two expressions is differentiated by the stress: gé in the first expression, usuʼ in the second expression; därga usuʼ 'country man', lit. 'the man of the outside of the city' (see därga); alla usuʼ 'pious man', lit. 'man of Allah' (see alla); Ethiopic: G. ሰበ 'man', Te. Tna. Gur. säb, Amh. säw, Gaf. säwwä, Arg. su; see also suʼu(m).": 8,
+    "ēsäba 'insert, introduce, put in, share with, include'; mī ēsäba 'pour water on something (f. in. hands or cloth)', see mī; luqma ēsäba 'take a mouthful' (see luqma); tənśäś ēsäba 'inhale' (see tənśäś); dūf ēsäba 'let the air through', lit. 'insert the air' (see dūf); qulufa ēsäba 'entangle the feet of a person or of cattle to make it fall' (see qulufa); mən ēsäbäñ 'what do I care?, I don't mind'; kuša čāt ēsäbu 'the parents of the boy concluded the engagement', lit. 'they introduced the čāt of engagement' (see kuša, čāt); waʼdi čāt ēsäbu 'the parents of the boy concluded the pre-engagement agreement for marriage' (this is done when the boy is still young), lit. 'they introduced the čāt of the promise' (see čāt, waʼdi).": 8,
+    "āča 'take off, take out, make go out, bring out, reveal, vomit'; āča in its meaning 'make go out' is used as euphemism for 'vomit'; attāča 'contribute'; maḥallāq āča 'spend money', lit. 'make go out money' (see maḥallāq); qaru āča 'stretch the members of the body after sleep or to feel relieved from fatigue', lit. 'make go out the shoulder blade' (see qaru); ṭonfāš āča 'breathe, take a rest', lit. 'make go out the breath' (see ṭonfāš); ruh-zo āča 'withdraw oneself' (see ruh); ṭumṭum-be čiġāy āča 'split hair', lit. 'take out the eggs of a louse from the armband' (which is a very difficult thing to do), see čiġāy, ṭumṭum; is to be derived from *awəṭaʻa (causative of wəṭaʻa 'go out') > āṭaʻa > āča; see wəṭaʻa, below, and Leslau, Verb, p. 39; see also ačāča and (a)wčāča, below.": 6,
+    "ṭāy 'sheep'; korma ṭāy 'ram' (see korma); ənəšti ṭāy 'she-sheep' (see ənəšti); ṭāy wəldi 'lamb' (see wəldi); ṭāy lət 'tail of sheep' (see lət); ṭāy išiš 'tail of sheep prepared for drinking as medicine', lit. 'butter of sheep' (see išiš); Sem. Heb. ṭəleč(h) 'lamb', Ar. ṭala'; Ethiopic: G. ṭali 'goat', Tna. ṭel, Te. ṭälit, En. ṭä 'sheep', E. Gt. Ed. S. W. Z. ṭay, M. Ms. te, Go. te, äte, A. ätay, S. ṭäy. For the forms with palatalized l, see p. 5. For Soqotri ṭayeh 'sheep whose ears are short', see Leslau, Lex. Soq. 203.": 6,
+    "isaḥad 'some, several, each'; isaḥad-zo 'each one, some (pronoun)'; isaḥad ... isaḥad 'some...others'; isaḥad-zo ... isaḥad-zōm 'some...others'; isaḥad-zo bilāy 'except for some' (see bilāy); isaḥad-zo zälta 'except for some' (see zälta); see is, aḥad.": 5,
+    "wa'di 'promise'; wa'di adāmäsa 'annul the promise' (see a-dāmäsa); wa'di abäläla 'not fulfill the promise' (see a-bäläla); wa'di al-mäla'a 'not fulfill the promise' (see mäla'a); wa'di čāt qāmaḥu 'the parents of the girl accepted the pre-engagement agreement' (see qāmaḥa); wa'di čāt ēsäbu 'the parents of the boy concluded the pre-engagement agreement for marriage' (see ēsäba); from Ar. wa'd 'promise'; also in Ga. wada.": 5,
+    "basdla 'be ripe, be cooked well'; Sem. basal boil...": 4,
+    "basar 'meat': šiš basara 'boneless meat taken from three different places of the animal'...": 4,
+    "qāmaha 'take a mouthful'; čāt qāmaha 'take čāt' (see čāt); bun qāmaha 'take a mouthful of roasted coffee grain' (see bun); kuša čāt qāmaḫu 'the parents of the girl concluded the engagement', lit. 'they tasted the čāt of the engaged couple' (see čāt, kuša); wa'di čāt qāmaḫu 'the parents of the girl accepted the conclusion of the engagement period', lit. 'they ate the čāt of the promise' (see wa'di, čāt); Sem. Ar. (Datina) qamaḥ 'eat'; Ethiopic: G. ḥmḥm qāhamä, mainly ḥmḥm qāmha 'graze, eat', Tna. qʷāhamā 'take a mouthful of flour or tobacco', Amh. qamä 'swallow without chewing', W. qamā 'chew čāt', S. qāmä, Arg. čad qāhamä; also in Cushitic: Qab. čatá qám'mo, Ga. qama.": 4,
+    "abzaḥ 'most, majority, mostly, the greatest part'; abzaḥōm 'most'; abzaḥ usu' 'most people' (see usu'); abzaḥ gir(um) 'most often' (see gir); is an elative form (probably influenced by the Arabic form) of the root baẓāḥa 'be abundant' (see below).": 3,
+    "muʼdäy, 'kind of basket with conical cover used as container'; maʼaz muʼdäy, 'basket for clothes' (see maʼaz); brīṣä muʼdäy, 'small basket for chewing gum' (see brīṣä); šām muʼdäy, 'basket for incense' (see šāna); Amh. Caft. muʼdäy, 'kind of basket', M. märrä. For a Semitic etymology, see Praetorius 157.": 3,
+    "qām 'body, member of the body'; qām āša 'put on weight and height'; qāmābäsär ähli 'blood relatives', lit. 'relatives of body and flesh' (see bäsär, ähli); sāt al-qām 'the whole body' (see sāt); South Arg. qam 'body', S. qām, W. qam, qwam; also in Ga. qāma; probably from Ar. qāma 'stature'.": 3,
+    "tälīs 'slow, lingering, careless'; tälīs āša 'delay, neglect' (v.); tälīs xāna 'be careless, work slackly'; tälīsām 'careless'; is perhaps connected with S. W. Z. däläsä 'last, delay, wait'; also in Cushitic: Kam. dalaśśo, Tem. däläśśe', Ga. tälīsa.": 3,
+    "abbāyyo 'lady' (if one does not know her name or does not want to mention her name); gāre abbāyyo 'wife', lit. 'the lady of my house' (see gār); abbāyyoye 'my wife'; Som. abbaya 'lady'; see abba, abbāy.": 2,
+    "bisdya 'fruit'; hav&i bisdya 'farm products'; bisi-wa bisdya 'all kinds of fruit'; see basdla.": 2,
+    "bissi 'fruit'; ddr bissi 'lemon'; bissi-wa bisdya 'all kinds of fruit'...": 2,
+    "wāčāra 'donkey'; dārga wāčāra 'zebra' (see dārga); gufur wāčāra 'who is without restriction', lit. 'a released donkey' (see gäfärä); Amh. wärənča 'donkey' (Praetorius 99), Tna. wärənča; Amh. also wärənčalla. The various comparisons with Cushitic proposed by Conti Rossini, Kemant 184, are doubtful.": 2,
+    "abāt 'yard, court-yard, compound'; gārā abāt 'house and yard' (see gār); qala abāt 'veranda for the upper story', lit. 'the court-yard of the upper story' (see qala); also in Cushitic: Ga. abata. This root is probably the same as abāḍ 'threshold' of Cerulli 230.": 2,
+    "taḥay 'down, under, beneath, lower'; kim taḥay 'downwards' (see kim); kil taḥay 'slope downwards' (see kil); Sem. Ar. taḥta 'under, down'; Ethiopic: G. taḥt, Te. täḥat, Tna. taḥti, Amh. tač, Gaf. taččä, En. ta'aččä, Ed. ta'aččä, Ms. täṭṭe, Č. Gt. täṭe, M. Go. tät, A. tatä, S. tät, W. tat.": 2,
+    "(a)ṭēḥara 'clean' (v.); ṭāḥir 'pure, clean, neat'; ṭāḥir kalīm 'prayer mat', lit. 'pure mat' (see kalīm); zimbi ṭāḥir 'a person who tries to be always clean in an exaggerated way', lit. 'clean flea' (see zimbi); from Ar. ṭaḥhara 'clean' (v.), ṭāhir 'clean' (adj.).": 2,
+    "ṭäläb 'lukewarm (liquids), tepid'; ṭäläb bāya 'be lukewarm'; ṭäläb āša 'heat slightly'; it is tempting to connect it with Tna. ləbəṭ bälä 'be lukewarm', Č. E. En. Ed. Gt. S. läbäč 'lukewarm', W. läbäč, M. läbbäṭä-m 'be lukewarm', from the root lbṭ (> lbč) of which ṭlb of Harari might be a metathesis.": 2,
+    "(at)täläla 'deceive, cheat'; attäläy 'cunning'; Amh. M. attallälä(m) 'deceive', W. attalälä, A. atallälä-m.": 1,
+    "tēḥara 'end up, be later, come later'; atēḥara 'delay, stay behind, postpone'; the root is 'ḥr (see äḥär, above) with an agglutinated t of the t-stem in the form of a type B (tēḥara), and not dḥr, dhr (G. Te. Tna.) as suggested by Cerulli 237.": 1,
+    "berzaz 'dream' (n.); barzaz ata 'dream' (v.); Ethiopic: Gaf. barzazē...": 1,
+    "birzi 'honeyed water'; birzi Ga 'dilute honey with water'; Tna. bavzi, Amh. barz...": 1,
+    "busul 'ripe'; busul hurdi 'dark yellow', lit. 'cooked or ripe yellow'; see hurdi.": 1,
+    "qimčir bāya 'wrinkle'; täq̇mäčära 'wrinkle'; fisso qimčir āša 'frown', lit. 'he wrinkled his face up' (see fit); qimčir 'a wrinkle'; W. tä-qʷmačārə 'be wrinkled', and probably also M. (tä)qʷmattārā-m, A. täkʷmattārā-m, kumət balä-m.": 1,
+    "mäčča, 'wash clothes, (in slang) sell'; gäru mäčču, he sold the house, lt. he washed away the house, (see gäru); männäyäčča, 'place of washing clothes'; Q. mäčča(m), E. M. mäčča-m, Ms. Go. mäčča(m), A. mäčča-m, S. mäčče, W. mäčče(m), Z. mäčči, En. Ed. mäčču. It is true that Ar. has mašša, 'wash', but the Ethiopic root is probably taken from Cushitic: Ga. mičču, Kam. mäčče, Qab. mäčči-yo.": 1,
+    "mäʼdrasa, 'school'; Hoʼottān darrga mäʼdrasa, secondary school; lit. the school of the second grade; (see Hoʼottān, darrga); from Ar. madrasa.": 1,
+    "qillāta 'as if'; käräbu qillāta 'as if it were a drum' (see käräbu).": 1,
+    "mäččirb, 'spittle in spirits'; mäččirb ašša, spit in spirits, (the action is used by the women to show contempt): W. mäččirb baṭa, A. mäččirb baṭa, Go. mäččirb baṭa-m, S. baṭäq baṭa; also in Ga. muččirg; is perhaps a contamination of mārāg.": 1,
+    "ṭäläla 'be filtered, pure'; (a)ṭäläla 'filter, strain' (v.); mäṭlāy 'filter' (n.); ṭalila 'filtered, limpid, pure, innocent, simpleton, mild of disposition'; qälbi ṭalila 'pure-hearted' (see qälbi); ṭilla 'innocence'; Sem. ṣll 'be pure' (see Gesenius-Buhl 684, ṣll II); Ethiopic: Tna. aslālā 'filter', Amh. ṭällälä 'be pure, filtered', Gur. ṭll 'be filtered'; also in Cushitic: Qab. ṭälallo' 'be filtered', Ga. talila 'pure'.": 1,
+    "qīma 'cost, price'; qīma āša 'estimate, evaluate'; from Ar. qīma 'price'.": 1,
+    "tullu 'hill, hunch'; tullu ḥalba 'hunchbacked', lit. 'he has a hunch'; from Ga. tullu 'hill, hunch', Som. tūlo 'hunch'; Cerulli 274 derives the Har. root from Cushitic *tul, *tūr 'accumulate, unite'.": 1,
+    "tägän 'curtain, shelter'; tägän āša 'to curtain off'; Amh. M. A. W. tägän 'shelter'; the other Gurage dialects have čägän.": 1,
+    "wādäda 'love' (v.); täwādäda 'be preferred'; Sem. Ar. wadda 'love'; Ethiopic: Arg.": 1,
+    "täxäl 'with, together with'; täxäl — baḥ 'with, together with'.": 1,
+    "täxäsa 'press or squeeze down to make room for more objects, stuff, stuff in'; təxus 'stocky and short(man)', lit. 'pressed down'; also in Ga. täxäśe, Som. täxis.": 1,
+    "mäʼddabaya, 'meeting point, center'; uqa mäʼddabaya, 'crossroad', lt. meeting point of roads (see uqa); see däbäla, above.": 1,
+    "qammāna 'the fact of being sour, sourness'; is used as qualifier: ḥay qammāna xāna 'the milk became sour'; from Ga. qammāna.": 1,
+    "ṭayyār 'ready'; ṭayyār āša 'make ready'; also in Ga. ṭayyār; from Ar. (Aden) ṭayyār 'ready'.": 1,
+    "ṭilli 'hawk'; ṭilli ṭāqeṭ 'the niche above the ēqäḍ ṭāqeṭ', lit. 'nook of the hawk' (see ṭāqeṭ); it is named thus because it is so high that only the hawk can reach it; Z. čululle 'hawk', Amh. čəlat; from Cushitic: Kam. ṭillilliču-ṭa, Qab. ṭilïlú-ṭa, Sid. čululle, Ga. čululle (see also Cerulli 275).": 1
+  },
+  "by_source_provenance": {
+    "dataset.slim.json": 17063,
+    "text/HarariDictionary-quraseh.txt": 9525,
+    "vision": 1535,
+    "corpus/harari_oromo_amharic.jsonl": 448,
+    "ocr+vision": 79,
+    "usuʼ 'man, mankind, somebody'; usuʼ wäldi 'highborn, freeborn' (see wäldi); aḥad usuʼu-m 'none', with negative verb (see aḥad); zixaśew usuʼum 'anyone', lit. 'the man who wants it' (see xaśa); bääd-zo usuʼ 'native', lit. 'man of the country' (see bääd); gé usuʼ 'an inhabitant of Harar, people (in general)', lit. 'a man of the city' (see gē); gē usuʼ 'a Harari' (not a Galla nor an Amhara); the meaning of the last two expressions is differentiated by the stress: gé in the first expression, usuʼ in the second expression; därga usuʼ 'country man', lit. 'the man of the outside of the city' (see därga); alla usuʼ 'pious man', lit. 'man of Allah' (see alla); Ethiopic: G. ሰበ 'man', Te. Tna. Gur. säb, Amh. säw, Gaf. säwwä, Arg. su; see also suʼu(m).": 8,
+    "ēsäba 'insert, introduce, put in, share with, include'; mī ēsäba 'pour water on something (f. in. hands or cloth)', see mī; luqma ēsäba 'take a mouthful' (see luqma); tənśäś ēsäba 'inhale' (see tənśäś); dūf ēsäba 'let the air through', lit. 'insert the air' (see dūf); qulufa ēsäba 'entangle the feet of a person or of cattle to make it fall' (see qulufa); mən ēsäbäñ 'what do I care?, I don't mind'; kuša čāt ēsäbu 'the parents of the boy concluded the engagement', lit. 'they introduced the čāt of engagement' (see kuša, čāt); waʼdi čāt ēsäbu 'the parents of the boy concluded the pre-engagement agreement for marriage' (this is done when the boy is still young), lit. 'they introduced the čāt of the promise' (see čāt, waʼdi).": 8,
+    "āča 'take off, take out, make go out, bring out, reveal, vomit'; āča in its meaning 'make go out' is used as euphemism for 'vomit'; attāča 'contribute'; maḥallāq āča 'spend money', lit. 'make go out money' (see maḥallāq); qaru āča 'stretch the members of the body after sleep or to feel relieved from fatigue', lit. 'make go out the shoulder blade' (see qaru); ṭonfāš āča 'breathe, take a rest', lit. 'make go out the breath' (see ṭonfāš); ruh-zo āča 'withdraw oneself' (see ruh); ṭumṭum-be čiġāy āča 'split hair', lit. 'take out the eggs of a louse from the armband' (which is a very difficult thing to do), see čiġāy, ṭumṭum; is to be derived from *awəṭaʻa (causative of wəṭaʻa 'go out') > āṭaʻa > āča; see wəṭaʻa, below, and Leslau, Verb, p. 39; see also ačāča and (a)wčāča, below.": 6,
+    "ṭāy 'sheep'; korma ṭāy 'ram' (see korma); ənəšti ṭāy 'she-sheep' (see ənəšti); ṭāy wəldi 'lamb' (see wəldi); ṭāy lət 'tail of sheep' (see lət); ṭāy išiš 'tail of sheep prepared for drinking as medicine', lit. 'butter of sheep' (see išiš); Sem. Heb. ṭəleč(h) 'lamb', Ar. ṭala'; Ethiopic: G. ṭali 'goat', Tna. ṭel, Te. ṭälit, En. ṭä 'sheep', E. Gt. Ed. S. W. Z. ṭay, M. Ms. te, Go. te, äte, A. ätay, S. ṭäy. For the forms with palatalized l, see p. 5. For Soqotri ṭayeh 'sheep whose ears are short', see Leslau, Lex. Soq. 203.": 6,
+    "isaḥad 'some, several, each'; isaḥad-zo 'each one, some (pronoun)'; isaḥad ... isaḥad 'some...others'; isaḥad-zo ... isaḥad-zōm 'some...others'; isaḥad-zo bilāy 'except for some' (see bilāy); isaḥad-zo zälta 'except for some' (see zälta); see is, aḥad.": 5,
+    "wa'di 'promise'; wa'di adāmäsa 'annul the promise' (see a-dāmäsa); wa'di abäläla 'not fulfill the promise' (see a-bäläla); wa'di al-mäla'a 'not fulfill the promise' (see mäla'a); wa'di čāt qāmaḥu 'the parents of the girl accepted the pre-engagement agreement' (see qāmaḥa); wa'di čāt ēsäbu 'the parents of the boy concluded the pre-engagement agreement for marriage' (see ēsäba); from Ar. wa'd 'promise'; also in Ga. wada.": 5,
+    "basdla 'be ripe, be cooked well'; Sem. basal boil...": 4,
+    "basar 'meat': šiš basara 'boneless meat taken from three different places of the animal'...": 4,
+    "qāmaha 'take a mouthful'; čāt qāmaha 'take čāt' (see čāt); bun qāmaha 'take a mouthful of roasted coffee grain' (see bun); kuša čāt qāmaḫu 'the parents of the girl concluded the engagement', lit. 'they tasted the čāt of the engaged couple' (see čāt, kuša); wa'di čāt qāmaḫu 'the parents of the girl accepted the conclusion of the engagement period', lit. 'they ate the čāt of the promise' (see wa'di, čāt); Sem. Ar. (Datina) qamaḥ 'eat'; Ethiopic: G. ḥmḥm qāhamä, mainly ḥmḥm qāmha 'graze, eat', Tna. qʷāhamā 'take a mouthful of flour or tobacco', Amh. qamä 'swallow without chewing', W. qamā 'chew čāt', S. qāmä, Arg. čad qāhamä; also in Cushitic: Qab. čatá qám'mo, Ga. qama.": 4,
+    "abzaḥ 'most, majority, mostly, the greatest part'; abzaḥōm 'most'; abzaḥ usu' 'most people' (see usu'); abzaḥ gir(um) 'most often' (see gir); is an elative form (probably influenced by the Arabic form) of the root baẓāḥa 'be abundant' (see below).": 3,
+    "muʼdäy, 'kind of basket with conical cover used as container'; maʼaz muʼdäy, 'basket for clothes' (see maʼaz); brīṣä muʼdäy, 'small basket for chewing gum' (see brīṣä); šām muʼdäy, 'basket for incense' (see šāna); Amh. Caft. muʼdäy, 'kind of basket', M. märrä. For a Semitic etymology, see Praetorius 157.": 3,
+    "qām 'body, member of the body'; qām āša 'put on weight and height'; qāmābäsär ähli 'blood relatives', lit. 'relatives of body and flesh' (see bäsär, ähli); sāt al-qām 'the whole body' (see sāt); South Arg. qam 'body', S. qām, W. qam, qwam; also in Ga. qāma; probably from Ar. qāma 'stature'.": 3,
+    "tälīs 'slow, lingering, careless'; tälīs āša 'delay, neglect' (v.); tälīs xāna 'be careless, work slackly'; tälīsām 'careless'; is perhaps connected with S. W. Z. däläsä 'last, delay, wait'; also in Cushitic: Kam. dalaśśo, Tem. däläśśe', Ga. tälīsa.": 3,
+    "abbāyyo 'lady' (if one does not know her name or does not want to mention her name); gāre abbāyyo 'wife', lit. 'the lady of my house' (see gār); abbāyyoye 'my wife'; Som. abbaya 'lady'; see abba, abbāy.": 2,
+    "bisdya 'fruit'; hav&i bisdya 'farm products'; bisi-wa bisdya 'all kinds of fruit'; see basdla.": 2,
+    "bissi 'fruit'; ddr bissi 'lemon'; bissi-wa bisdya 'all kinds of fruit'...": 2,
+    "wāčāra 'donkey'; dārga wāčāra 'zebra' (see dārga); gufur wāčāra 'who is without restriction', lit. 'a released donkey' (see gäfärä); Amh. wärənča 'donkey' (Praetorius 99), Tna. wärənča; Amh. also wärənčalla. The various comparisons with Cushitic proposed by Conti Rossini, Kemant 184, are doubtful.": 2,
+    "abāt 'yard, court-yard, compound'; gārā abāt 'house and yard' (see gār); qala abāt 'veranda for the upper story', lit. 'the court-yard of the upper story' (see qala); also in Cushitic: Ga. abata. This root is probably the same as abāḍ 'threshold' of Cerulli 230.": 2,
+    "taḥay 'down, under, beneath, lower'; kim taḥay 'downwards' (see kim); kil taḥay 'slope downwards' (see kil); Sem. Ar. taḥta 'under, down'; Ethiopic: G. taḥt, Te. täḥat, Tna. taḥti, Amh. tač, Gaf. taččä, En. ta'aččä, Ed. ta'aččä, Ms. täṭṭe, Č. Gt. täṭe, M. Go. tät, A. tatä, S. tät, W. tat.": 2,
+    "(a)ṭēḥara 'clean' (v.); ṭāḥir 'pure, clean, neat'; ṭāḥir kalīm 'prayer mat', lit. 'pure mat' (see kalīm); zimbi ṭāḥir 'a person who tries to be always clean in an exaggerated way', lit. 'clean flea' (see zimbi); from Ar. ṭaḥhara 'clean' (v.), ṭāhir 'clean' (adj.).": 2,
+    "ṭäläb 'lukewarm (liquids), tepid'; ṭäläb bāya 'be lukewarm'; ṭäläb āša 'heat slightly'; it is tempting to connect it with Tna. ləbəṭ bälä 'be lukewarm', Č. E. En. Ed. Gt. S. läbäč 'lukewarm', W. läbäč, M. läbbäṭä-m 'be lukewarm', from the root lbṭ (> lbč) of which ṭlb of Harari might be a metathesis.": 2,
+    "(at)täläla 'deceive, cheat'; attäläy 'cunning'; Amh. M. attallälä(m) 'deceive', W. attalälä, A. atallälä-m.": 1,
+    "tēḥara 'end up, be later, come later'; atēḥara 'delay, stay behind, postpone'; the root is 'ḥr (see äḥär, above) with an agglutinated t of the t-stem in the form of a type B (tēḥara), and not dḥr, dhr (G. Te. Tna.) as suggested by Cerulli 237.": 1,
+    "berzaz 'dream' (n.); barzaz ata 'dream' (v.); Ethiopic: Gaf. barzazē...": 1,
+    "birzi 'honeyed water'; birzi Ga 'dilute honey with water'; Tna. bavzi, Amh. barz...": 1,
+    "busul 'ripe'; busul hurdi 'dark yellow', lit. 'cooked or ripe yellow'; see hurdi.": 1,
+    "qimčir bāya 'wrinkle'; täq̇mäčära 'wrinkle'; fisso qimčir āša 'frown', lit. 'he wrinkled his face up' (see fit); qimčir 'a wrinkle'; W. tä-qʷmačārə 'be wrinkled', and probably also M. (tä)qʷmattārā-m, A. täkʷmattārā-m, kumət balä-m.": 1,
+    "mäčča, 'wash clothes, (in slang) sell'; gäru mäčču, he sold the house, lt. he washed away the house, (see gäru); männäyäčča, 'place of washing clothes'; Q. mäčča(m), E. M. mäčča-m, Ms. Go. mäčča(m), A. mäčča-m, S. mäčče, W. mäčče(m), Z. mäčči, En. Ed. mäčču. It is true that Ar. has mašša, 'wash', but the Ethiopic root is probably taken from Cushitic: Ga. mičču, Kam. mäčče, Qab. mäčči-yo.": 1,
+    "mäʼdrasa, 'school'; Hoʼottān darrga mäʼdrasa, secondary school; lit. the school of the second grade; (see Hoʼottān, darrga); from Ar. madrasa.": 1,
+    "qillāta 'as if'; käräbu qillāta 'as if it were a drum' (see käräbu).": 1,
+    "mäččirb, 'spittle in spirits'; mäččirb ašša, spit in spirits, (the action is used by the women to show contempt): W. mäččirb baṭa, A. mäččirb baṭa, Go. mäččirb baṭa-m, S. baṭäq baṭa; also in Ga. muččirg; is perhaps a contamination of mārāg.": 1,
+    "ṭäläla 'be filtered, pure'; (a)ṭäläla 'filter, strain' (v.); mäṭlāy 'filter' (n.); ṭalila 'filtered, limpid, pure, innocent, simpleton, mild of disposition'; qälbi ṭalila 'pure-hearted' (see qälbi); ṭilla 'innocence'; Sem. ṣll 'be pure' (see Gesenius-Buhl 684, ṣll II); Ethiopic: Tna. aslālā 'filter', Amh. ṭällälä 'be pure, filtered', Gur. ṭll 'be filtered'; also in Cushitic: Qab. ṭälallo' 'be filtered', Ga. talila 'pure'.": 1,
+    "qīma 'cost, price'; qīma āša 'estimate, evaluate'; from Ar. qīma 'price'.": 1,
+    "tullu 'hill, hunch'; tullu ḥalba 'hunchbacked', lit. 'he has a hunch'; from Ga. tullu 'hill, hunch', Som. tūlo 'hunch'; Cerulli 274 derives the Har. root from Cushitic *tul, *tūr 'accumulate, unite'.": 1,
+    "tägän 'curtain, shelter'; tägän āša 'to curtain off'; Amh. M. A. W. tägän 'shelter'; the other Gurage dialects have čägän.": 1,
+    "wādäda 'love' (v.); täwādäda 'be preferred'; Sem. Ar. wadda 'love'; Ethiopic: Arg.": 1,
+    "täxäl 'with, together with'; täxäl — baḥ 'with, together with'.": 1,
+    "täxäsa 'press or squeeze down to make room for more objects, stuff, stuff in'; təxus 'stocky and short(man)', lit. 'pressed down'; also in Ga. täxäśe, Som. täxis.": 1,
+    "mäʼddabaya, 'meeting point, center'; uqa mäʼddabaya, 'crossroad', lt. meeting point of roads (see uqa); see däbäla, above.": 1,
+    "qammāna 'the fact of being sour, sourness'; is used as qualifier: ḥay qammāna xāna 'the milk became sour'; from Ga. qammāna.": 1,
+    "ṭayyār 'ready'; ṭayyār āša 'make ready'; also in Ga. ṭayyār; from Ar. (Aden) ṭayyār 'ready'.": 1,
+    "ṭilli 'hawk'; ṭilli ṭāqeṭ 'the niche above the ēqäḍ ṭāqeṭ', lit. 'nook of the hawk' (see ṭāqeṭ); it is named thus because it is so high that only the hawk can reach it; Z. čululle 'hawk', Amh. čəlat; from Cushitic: Kam. ṭillilliču-ṭa, Qab. ṭilïlú-ṭa, Sid. čululle, Ga. čululle (see also Cerulli 275).": 1
+  },
+  "dedupe": {
+    "groups_with_multiple_records": 5076,
+    "records_with_multiple_provenance": 5075,
+    "records_with_spelling_variants": 86,
+    "records_with_multiple_translations": 3659,
+    "largest_group": 20,
+    "max_translations_on_one_record": 20
+  },
+  "skipped": {},
+  "classification": {
+    "sentence_tokens_threshold": 6,
+    "terminal_punctuation": ".!?።፧‽",
+    "rules": [
+      "source hint containing 'proverb' -> proverb",
+      "source hint containing 'idiom' -> idiom",
+      "terminal punctuation or >= threshold tokens -> sentence",
+      "one token -> word",
+      "two to five tokens -> phrase",
+      "no tokens -> unknown"
+    ]
+  },
+  "longest_examples": {
+    "capped_at": 20,
+    "items": [
+      {
+        "text": "lä'ay mōrāğä 'small basket lying on top of a large one'",
+        "type": "sentence",
+        "token_count": 11,
+        "translation": null,
+        "sources": [
+          "vision"
+        ]
+      },
+      {
+        "text": "lā'u ir 'the sun of the time of the greatest heat'",
+        "type": "sentence",
+        "token_count": 11,
+        "translation": null,
+        "sources": [
+          "vision"
+        ]
+      },
+      {
+        "text": "xätti irāz 'precious cloth to be worn only for special occasions'",
+        "type": "sentence",
+        "token_count": 11,
+        "translation": null,
+        "sources": [
+          "vision"
+        ]
+      },
+      {
+        "text": "bād-le bād 'from country to country'",
+        "type": "sentence",
+        "token_count": 6,
+        "translation": null,
+        "sources": [
+          "vision"
+        ]
+      },
+      {
+        "text": "wärhi; for the names of the",
+        "type": "sentence",
+        "token_count": 6,
+        "translation": "month",
+        "sources": [
+          "dataset.slim.json"
+        ]
+      },
+      {
+        "text": "yiizāl (followed by a main verb)",
+        "type": "sentence",
+        "token_count": 6,
+        "translation": "gradually",
+        "sources": [
+          "dataset.slim.json"
+        ]
+      },
+      {
+        "text": "čäf bir bāya, bir čäf bāya",
+        "type": "sentence",
+        "token_count": 6,
+        "translation": "jump around",
+        "sources": [
+          "dataset.slim.json",
+          "vision"
+        ]
+      },
+      {
+        "text": "(a)ṭāmāsa-; see also 'lost'",
+        "type": "phrase",
+        "token_count": 5,
+        "translation": "lose",
+        "sources": [
+          "dataset.slim.json"
+        ]
+      },
+      {
+        "text": "(nāzīfa) given to the bride",
+        "type": "phrase",
+        "token_count": 5,
+        "translation": "kind of",
+        "sources": [
+          "dataset.slim.json"
+        ]
+      },
+      {
+        "text": "afā iǧi; see also 'meal'",
+        "type": "phrase",
+        "token_count": 5,
+        "translation": "food",
+        "sources": [
+          "dataset.slim.json"
+        ]
+      },
+      {
+        "text": "asma' dīn bāri, asmäddīn bāri",
+        "type": "phrase",
+        "token_count": 5,
+        "translation": "the gate that makes hear the religion",
+        "sources": [
+          "dataset.slim.json"
+        ]
+      },
+      {
+        "text": "bārak (used mainly by women)",
+        "type": "phrase",
+        "token_count": 5,
+        "translation": "good",
+        "sources": [
+          "dataset.slim.json"
+        ]
+      },
+      {
+        "text": "fisso (for fit-zo) qiməṭṭə äša",
+        "type": "phrase",
+        "token_count": 5,
+        "translation": "frown",
+        "sources": [
+          "dataset.slim.json",
+          "vision"
+        ]
+      },
+      {
+        "text": "iqi āwādā; see also ‘knuckless’",
+        "type": "phrase",
+        "token_count": 5,
+        "translation": "hit",
+        "sources": [
+          "dataset.slim.json"
+        ]
+      },
+      {
+        "text": "lä'ay-ān lä'ay aša 'heap up'",
+        "type": "phrase",
+        "token_count": 5,
+        "translation": null,
+        "sources": [
+          "vision"
+        ]
+      },
+      {
+        "text": "qätāb äsa; see also 'memory'",
+        "type": "phrase",
+        "token_count": 5,
+        "translation": "remember",
+        "sources": [
+          "dataset.slim.json"
+        ]
+      },
+      {
+        "text": "wāldāče āy; see also 'wives'",
+        "type": "phrase",
+        "token_count": 5,
+        "translation": "wife",
+        "sources": [
+          "dataset.slim.json"
+        ]
+      },
+      {
+        "text": "yī kitāb ān zāṭ inta",
+        "type": "phrase",
+        "token_count": 5,
+        "translation": "this book is my property, this book belongs to me",
+        "sources": [
+          "dataset.slim.json",
+          "vision"
+        ]
+      },
+      {
+        "text": "መክረከም ፣ ጠብሞሻ ፣ መቅነእ",
+        "type": "phrase",
+        "token_count": 5,
+        "translation": "ማስተካከል",
+        "sources": [
+          "dataset.slim.json"
+        ]
+      },
+      {
+        "text": "ሱጉድ አጥ በሪ (ሱቅጣጥ በሪ )",
+        "type": "phrase",
+        "token_count": 5,
+        "translation": "ሰንጋ በር (ከሐረር ከተማ አምስቱ በሮች አንዱ)",
+        "sources": [
+          "dataset.slim.json"
+        ]
+      }
+    ]
+  }
+}
