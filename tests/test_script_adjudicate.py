@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -442,6 +443,45 @@ class RunTests(unittest.TestCase):
         self.assertEqual(saved["savant"]["usage_totals"]["prompt_tokens"], 100)
         self.assertEqual(saved["savant"]["usage_totals"]["reasoning_tokens"], 4)
         self.assertEqual(report["inputs"]["corpus_entries"], 2)
+
+    def test_batch_size_splits_requests_and_merges_choices(self):
+        # 3 items, batch_size=2 -> [s0001, s0002] then [s0003]
+        replies = [
+            [["s0001", "با", "srcA corpus"], ["s0002", "በ", "headword"]],
+            [["s0003", "كا", "corpus"]],
+        ]
+        prompts: list[str] = []
+
+        def fake(prompt, **kwargs):
+            prompts.append(prompt)
+            return {
+                "content": json.dumps({"choices": replies[len(prompts) - 1]}),
+                "usage": {},
+                "seconds": 0.1,
+                "model": "fake-savant",
+            }
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            files = _write_fixtures(root)
+            report = run(
+                files["lexicon"],
+                files["dataset"],
+                files["derivation"],
+                files["grammar"],
+                files["maps"],
+                root / "out.json",
+                complete_fn=fake,
+                batch_size=2,
+            )
+
+        # two requests, and the corpus prefix is shared, so only the item tail
+        # is new to the prompt cache after the first request
+        self.assertEqual(len(prompts), 2)
+        shared = os.path.commonprefix(prompts)
+        self.assertGreater(len(shared), min(len(p) for p in prompts) // 2)
+        self.assertEqual(report["stats"]["savant_answered"], 3)
+        self.assertEqual(report["stats"]["lexeme_methods"], {"map": 2, "savant": 2})
 
     def test_unresolved_slots_stay_unresolved_when_model_fails(self):
         def fake(prompt, **kwargs):

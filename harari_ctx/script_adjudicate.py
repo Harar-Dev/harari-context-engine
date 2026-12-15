@@ -664,8 +664,15 @@ def run(
     complete_fn=complete,
     model: str | None = None,
     max_tokens: int = MAX_TOKENS,
+    batch_size: int | None = None,
 ) -> dict:
-    """End to end: load, pre-resolve, ask Savant once, save the artifact."""
+    """End to end: load, pre-resolve, ask Savant once, save the artifact.
+
+    batch_size splits the conflict items into several requests. The corpus +
+    grammar prefix is byte-identical across batches, so only the first batch
+    pays the full prompt: reasoning per request stays small enough to finish
+    instead of wandering until max_tokens runs out.
+    """
     conflicts = load_conflicts(lexicon_path)
     entries = load_dataset(dataset_path)
     view = build_view(entries)
@@ -678,10 +685,37 @@ def run(
 
     resolved = pre_resolve(conflicts, mapping, derivation)
     items = build_items(resolved)
-    prompt = build_prompt(items, view, grammar)
-    outcome = adjudicate(
-        items, prompt, complete_fn=complete_fn, model=model, max_tokens=max_tokens
-    )
+    if batch_size and 0 < batch_size < len(items):
+        outcomes = []
+        for start in range(0, len(items), batch_size):
+            chunk = items[start : start + batch_size]
+            chunk_prompt = build_prompt(chunk, view, grammar)
+            outcomes.append(
+                adjudicate(
+                    chunk,
+                    chunk_prompt,
+                    complete_fn=complete_fn,
+                    model=model,
+                    max_tokens=max_tokens,
+                )
+            )
+        outcome = {
+            "choices": [c for o in outcomes for c in o["choices"]],
+            "missed": [m for o in outcomes for m in o["missed"]],
+            "rejected": [r for o in outcomes for r in o["rejected"]],
+            "problems": [p for o in outcomes for p in o["problems"]],
+            "attempts": [a for o in outcomes for a in o["attempts"]],
+            "prompt_chars": sum(o["prompt_chars"] for o in outcomes),
+            "prompt_sha256": hashlib.sha256(
+                "".join(o["prompt_sha256"] for o in outcomes).encode()
+            ).hexdigest(),
+            "batches": len(outcomes),
+        }
+    else:
+        prompt = build_prompt(items, view, grammar)
+        outcome = adjudicate(
+            items, prompt, complete_fn=complete_fn, model=model, max_tokens=max_tokens
+        )
     provenance = {
         "lexicon": str(lexicon_path),
         "dataset": str(dataset_path),
@@ -712,6 +746,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--out", default=DEFAULT_OUT)
     parser.add_argument("--model", default=None)
     parser.add_argument("--max-tokens", type=int, default=MAX_TOKENS)
+    parser.add_argument("--batch-size", type=int, default=None)
     args = parser.parse_args(argv)
 
     report = run(
@@ -723,6 +758,7 @@ def main(argv: list[str] | None = None) -> int:
         args.out,
         model=args.model,
         max_tokens=args.max_tokens,
+        batch_size=args.batch_size,
     )
     stats = report["stats"]
     print(
