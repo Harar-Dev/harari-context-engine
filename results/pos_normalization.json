@@ -1,0 +1,1715 @@
+{
+  "schema_version": "pos_normalization.v1",
+  "generated_by": "harari_ctx.pos",
+  "taxonomy": [
+    "noun",
+    "verb",
+    "adjective",
+    "adverb",
+    "pronoun",
+    "numeral",
+    "conjunction",
+    "preposition",
+    "interjection",
+    "particle",
+    "postposition",
+    "phrase",
+    "affix",
+    "expression",
+    "unknown"
+  ],
+  "priority_rule": "A tie between classes attested by the same number of distinct sources is broken by TAXONOMY order: lexical classes first, then function classes, then structural labels, unknown last.",
+  "label_normalization": "casefold; punctuation becomes a separator; '/' separates the classes of a compound label; whitespace collapsed",
+  "corpus": {
+    "entries": 31756,
+    "entries_with_pos": 16958,
+    "entries_without_pos": 14798,
+    "lexemes": 19131,
+    "lexemes_with_pos": 15388
+  },
+  "raw_label_count": 58,
+  "observed_label_count": 49,
+  "unmapped_label_count": 3,
+  "multi_class_label_count": 14,
+  "canonical_counts": {
+    "noun": {
+      "dataset_entries": 9152,
+      "gey_sinan_csv": 2361,
+      "lexicon_v1": 7753,
+      "sample_pages": 27
+    },
+    "verb": {
+      "dataset_entries": 5700,
+      "gey_sinan_csv": 1125,
+      "lexicon_v1": 5306,
+      "sample_pages": 5
+    },
+    "adjective": {
+      "dataset_entries": 1644,
+      "gey_sinan_csv": 339,
+      "lexicon_v1": 1529,
+      "sample_pages": 2
+    },
+    "adverb": {
+      "dataset_entries": 201,
+      "gey_sinan_csv": 145,
+      "lexicon_v1": 189,
+      "sample_pages": 3
+    },
+    "pronoun": {
+      "dataset_entries": 87,
+      "gey_sinan_csv": 41,
+      "lexicon_v1": 74
+    },
+    "numeral": {
+      "dataset_entries": 35,
+      "gey_sinan_csv": 33,
+      "lexicon_v1": 25
+    },
+    "conjunction": {
+      "dataset_entries": 56,
+      "gey_sinan_csv": 38,
+      "lexicon_v1": 46,
+      "sample_pages": 1
+    },
+    "preposition": {
+      "dataset_entries": 54,
+      "gey_sinan_csv": 43,
+      "lexicon_v1": 46
+    },
+    "interjection": {
+      "dataset_entries": 50,
+      "gey_sinan_csv": 32,
+      "lexicon_v1": 39,
+      "sample_pages": 1
+    },
+    "particle": {
+      "dataset_entries": 12,
+      "gey_sinan_csv": 3,
+      "lexicon_v1": 11,
+      "sample_pages": 1
+    },
+    "postposition": {
+      "dataset_entries": 3,
+      "gey_sinan_csv": 1,
+      "lexicon_v1": 3
+    },
+    "phrase": {
+      "dataset_entries": 525,
+      "gey_sinan_csv": 475,
+      "lexicon_v1": 520
+    },
+    "affix": {
+      "dataset_entries": 11,
+      "gey_sinan_csv": 6,
+      "lexicon_v1": 9
+    },
+    "expression": {
+      "dataset_entries": 6,
+      "gey_sinan_csv": 4,
+      "lexicon_v1": 5
+    },
+    "unknown": {
+      "gey_sinan_csv": 9
+    }
+  },
+  "raw_labels": {
+    "adjective/noun": {
+      "canonical": [
+        "noun",
+        "adjective"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "adverb/noun": {
+      "canonical": [
+        "noun",
+        "adverb"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "n.": {
+      "canonical": [
+        "noun"
+      ],
+      "counts": {},
+      "documented_in": [
+        "abbreviation_map"
+      ],
+      "observed": false
+    },
+    "noun": {
+      "canonical": [
+        "noun"
+      ],
+      "counts": {
+        "dataset_entries": 9152,
+        "gey_sinan_csv": 2315,
+        "lexicon_v1": 7753,
+        "sample_pages": 27
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1",
+        "sample_pages"
+      ],
+      "observed": true
+    },
+    "noun/adjective": {
+      "canonical": [
+        "noun",
+        "adjective"
+      ],
+      "counts": {
+        "gey_sinan_csv": 8
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "noun/adverb": {
+      "canonical": [
+        "noun",
+        "adverb"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "noun/animal": {
+      "canonical": [
+        "noun"
+      ],
+      "counts": {
+        "gey_sinan_csv": 3
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true,
+      "note": "the second element is a domain tag, not a part of speech"
+    },
+    "noun/body": {
+      "canonical": [
+        "noun"
+      ],
+      "counts": {
+        "gey_sinan_csv": 6
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true,
+      "note": "the second element is a domain tag, not a part of speech"
+    },
+    "noun/conjunction": {
+      "canonical": [
+        "noun",
+        "conjunction"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "noun/food": {
+      "canonical": [
+        "noun"
+      ],
+      "counts": {
+        "gey_sinan_csv": 14
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true,
+      "note": "the second element is a domain tag, not a part of speech"
+    },
+    "noun/interjection": {
+      "canonical": [
+        "noun",
+        "interjection"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "noun/medicine": {
+      "canonical": [
+        "noun"
+      ],
+      "counts": {
+        "gey_sinan_csv": 2
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true,
+      "note": "the second element is a domain tag, not a part of speech"
+    },
+    "noun/preposition": {
+      "canonical": [
+        "noun",
+        "preposition"
+      ],
+      "counts": {
+        "gey_sinan_csv": 3
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "noun/suffix": {
+      "canonical": [
+        "noun",
+        "affix"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "numeral/noun": {
+      "canonical": [
+        "noun",
+        "numeral"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "proper noun": {
+      "canonical": [
+        "noun"
+      ],
+      "counts": {
+        "gey_sinan_csv": 2
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true,
+      "note": "properness is a feature, not a separate class"
+    },
+    "verb/noun": {
+      "canonical": [
+        "noun",
+        "verb"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "copula": {
+      "canonical": [
+        "verb"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "v.": {
+      "canonical": [
+        "verb"
+      ],
+      "counts": {},
+      "documented_in": [
+        "abbreviation_map"
+      ],
+      "observed": false
+    },
+    "verb": {
+      "canonical": [
+        "verb"
+      ],
+      "counts": {
+        "dataset_entries": 5700,
+        "gey_sinan_csv": 1123,
+        "lexicon_v1": 5306,
+        "sample_pages": 5
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1",
+        "sample_pages"
+      ],
+      "observed": true
+    },
+    "adj.": {
+      "canonical": [
+        "adjective"
+      ],
+      "counts": {},
+      "documented_in": [
+        "abbreviation_map"
+      ],
+      "observed": false
+    },
+    "adjective": {
+      "canonical": [
+        "adjective"
+      ],
+      "counts": {
+        "dataset_entries": 1644,
+        "gey_sinan_csv": 325,
+        "lexicon_v1": 1529,
+        "sample_pages": 2
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1",
+        "sample_pages"
+      ],
+      "observed": true
+    },
+    "adjective/adverb": {
+      "canonical": [
+        "adjective",
+        "adverb"
+      ],
+      "counts": {
+        "gey_sinan_csv": 4
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "preposition/adjective": {
+      "canonical": [
+        "adjective",
+        "preposition"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "adv.": {
+      "canonical": [
+        "adverb"
+      ],
+      "counts": {},
+      "documented_in": [
+        "abbreviation_map"
+      ],
+      "observed": false
+    },
+    "adverb": {
+      "canonical": [
+        "adverb"
+      ],
+      "counts": {
+        "dataset_entries": 201,
+        "gey_sinan_csv": 138,
+        "lexicon_v1": 189,
+        "sample_pages": 3
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1",
+        "sample_pages"
+      ],
+      "observed": true
+    },
+    "interjection/adverb": {
+      "canonical": [
+        "adverb",
+        "interjection"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "pron.": {
+      "canonical": [
+        "pronoun"
+      ],
+      "counts": {},
+      "documented_in": [
+        "abbreviation_map"
+      ],
+      "observed": false
+    },
+    "pronoun": {
+      "canonical": [
+        "pronoun"
+      ],
+      "counts": {
+        "dataset_entries": 87,
+        "gey_sinan_csv": 41,
+        "lexicon_v1": 74
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1"
+      ],
+      "observed": true
+    },
+    "number": {
+      "canonical": [
+        "numeral"
+      ],
+      "counts": {
+        "gey_sinan_csv": 5
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "numeral": {
+      "canonical": [
+        "numeral"
+      ],
+      "counts": {
+        "dataset_entries": 35,
+        "gey_sinan_csv": 20,
+        "lexicon_v1": 25
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1"
+      ],
+      "observed": true
+    },
+    "ordinal": {
+      "canonical": [
+        "numeral"
+      ],
+      "counts": {
+        "gey_sinan_csv": 7
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "conj.": {
+      "canonical": [
+        "conjunction"
+      ],
+      "counts": {},
+      "documented_in": [
+        "abbreviation_map"
+      ],
+      "observed": false
+    },
+    "conjunction": {
+      "canonical": [
+        "conjunction"
+      ],
+      "counts": {
+        "dataset_entries": 56,
+        "gey_sinan_csv": 36,
+        "lexicon_v1": 46,
+        "sample_pages": 1
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1",
+        "sample_pages"
+      ],
+      "observed": true
+    },
+    "preposition/conjunction": {
+      "canonical": [
+        "conjunction",
+        "preposition"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "prep.": {
+      "canonical": [
+        "preposition"
+      ],
+      "counts": {},
+      "documented_in": [
+        "abbreviation_map"
+      ],
+      "observed": false
+    },
+    "preposition": {
+      "canonical": [
+        "preposition"
+      ],
+      "counts": {
+        "dataset_entries": 54,
+        "gey_sinan_csv": 38,
+        "lexicon_v1": 46
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1"
+      ],
+      "observed": true
+    },
+    "exclamation": {
+      "canonical": [
+        "interjection"
+      ],
+      "counts": {
+        "gey_sinan_csv": 3,
+        "sample_pages": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv",
+        "sample_pages"
+      ],
+      "observed": true
+    },
+    "interjection": {
+      "canonical": [
+        "interjection"
+      ],
+      "counts": {
+        "dataset_entries": 50,
+        "gey_sinan_csv": 27,
+        "lexicon_v1": 39
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1"
+      ],
+      "observed": true
+    },
+    "intj.": {
+      "canonical": [
+        "interjection"
+      ],
+      "counts": {},
+      "documented_in": [
+        "abbreviation_map"
+      ],
+      "observed": false
+    },
+    "affirmative particle": {
+      "canonical": [
+        "particle"
+      ],
+      "counts": {
+        "sample_pages": 1
+      },
+      "documented_in": [
+        "sample_pages"
+      ],
+      "observed": true,
+      "note": "affirmative is a semantic modifier of the particle"
+    },
+    "particle": {
+      "canonical": [
+        "particle"
+      ],
+      "counts": {
+        "dataset_entries": 12,
+        "gey_sinan_csv": 3,
+        "lexicon_v1": 11
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1"
+      ],
+      "observed": true
+    },
+    "postposition": {
+      "canonical": [
+        "postposition"
+      ],
+      "counts": {
+        "dataset_entries": 3,
+        "gey_sinan_csv": 1,
+        "lexicon_v1": 3
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1"
+      ],
+      "observed": true
+    },
+    "adjective phrase": {
+      "canonical": [
+        "phrase"
+      ],
+      "counts": {
+        "gey_sinan_csv": 23
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true,
+      "phrase_head": "adjective"
+    },
+    "adverb phrase": {
+      "canonical": [
+        "phrase"
+      ],
+      "counts": {
+        "gey_sinan_csv": 8
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true,
+      "phrase_head": "adverb"
+    },
+    "noun phrase": {
+      "canonical": [
+        "phrase"
+      ],
+      "counts": {
+        "gey_sinan_csv": 132
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true,
+      "phrase_head": "noun",
+      "note": "phrase wins over the head class; the head (noun) is reported separately"
+    },
+    "phrase": {
+      "canonical": [
+        "phrase"
+      ],
+      "counts": {
+        "dataset_entries": 525,
+        "gey_sinan_csv": 30,
+        "lexicon_v1": 520
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1"
+      ],
+      "observed": true
+    },
+    "preposition phrase": {
+      "canonical": [
+        "phrase"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true,
+      "phrase_head": "preposition"
+    },
+    "pronoun phrase": {
+      "canonical": [
+        "phrase"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true,
+      "phrase_head": "pronoun"
+    },
+    "verb phrase": {
+      "canonical": [
+        "phrase"
+      ],
+      "counts": {
+        "gey_sinan_csv": 280
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true,
+      "phrase_head": "verb",
+      "note": "phrase wins over the head class; the head (verb) is reported separately"
+    },
+    "affix": {
+      "canonical": [
+        "affix"
+      ],
+      "counts": {
+        "dataset_entries": 1,
+        "lexicon_v1": 1
+      },
+      "documented_in": [
+        "dataset_entries",
+        "lexicon_v1"
+      ],
+      "observed": true
+    },
+    "prefix": {
+      "canonical": [
+        "affix"
+      ],
+      "counts": {
+        "dataset_entries": 3,
+        "gey_sinan_csv": 1,
+        "lexicon_v1": 2
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1"
+      ],
+      "observed": true
+    },
+    "suffix": {
+      "canonical": [
+        "affix"
+      ],
+      "counts": {
+        "dataset_entries": 7,
+        "gey_sinan_csv": 4,
+        "lexicon_v1": 6
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1"
+      ],
+      "observed": true
+    },
+    "expression": {
+      "canonical": [
+        "expression"
+      ],
+      "counts": {
+        "dataset_entries": 6,
+        "gey_sinan_csv": 3,
+        "lexicon_v1": 5
+      },
+      "documented_in": [
+        "dataset_entries",
+        "gey_sinan_csv",
+        "lexicon_v1"
+      ],
+      "observed": true
+    },
+    "idiom": {
+      "canonical": [
+        "expression"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "food": {
+      "canonical": [
+        "unknown"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "interrogative": {
+      "canonical": [
+        "unknown"
+      ],
+      "counts": {
+        "gey_sinan_csv": 8
+      },
+      "documented_in": [
+        "gey_sinan_csv"
+      ],
+      "observed": true
+    },
+    "onom.": {
+      "canonical": [
+        "unknown"
+      ],
+      "counts": {},
+      "documented_in": [
+        "abbreviation_map"
+      ],
+      "observed": false
+    }
+  },
+  "unmapped": [
+    {
+      "raw": "food",
+      "canonical": [
+        "unknown"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "reason": "semantic domain tag, not a part of speech"
+    },
+    {
+      "raw": "interrogative",
+      "canonical": [
+        "unknown"
+      ],
+      "counts": {
+        "gey_sinan_csv": 8
+      },
+      "reason": "sentence function, not a class: the attested examples are question words spanning pronoun, adverb and numeral"
+    },
+    {
+      "raw": "onom.",
+      "canonical": [
+        "unknown"
+      ],
+      "counts": {},
+      "reason": "onomatopoeia is a word-formation type; it can surface as an interjection, adverb or adjective depending on use"
+    }
+  ],
+  "multi_class_labels": [
+    {
+      "raw": "adjective/adverb",
+      "canonical": [
+        "adjective",
+        "adverb"
+      ],
+      "counts": {
+        "gey_sinan_csv": 4
+      },
+      "note": null
+    },
+    {
+      "raw": "adjective/noun",
+      "canonical": [
+        "noun",
+        "adjective"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "note": null
+    },
+    {
+      "raw": "adverb/noun",
+      "canonical": [
+        "noun",
+        "adverb"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "note": null
+    },
+    {
+      "raw": "interjection/adverb",
+      "canonical": [
+        "adverb",
+        "interjection"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "note": null
+    },
+    {
+      "raw": "noun/adjective",
+      "canonical": [
+        "noun",
+        "adjective"
+      ],
+      "counts": {
+        "gey_sinan_csv": 8
+      },
+      "note": null
+    },
+    {
+      "raw": "noun/adverb",
+      "canonical": [
+        "noun",
+        "adverb"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "note": null
+    },
+    {
+      "raw": "noun/conjunction",
+      "canonical": [
+        "noun",
+        "conjunction"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "note": null
+    },
+    {
+      "raw": "noun/interjection",
+      "canonical": [
+        "noun",
+        "interjection"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "note": null
+    },
+    {
+      "raw": "noun/preposition",
+      "canonical": [
+        "noun",
+        "preposition"
+      ],
+      "counts": {
+        "gey_sinan_csv": 3
+      },
+      "note": null
+    },
+    {
+      "raw": "noun/suffix",
+      "canonical": [
+        "noun",
+        "affix"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "note": null
+    },
+    {
+      "raw": "numeral/noun",
+      "canonical": [
+        "noun",
+        "numeral"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "note": null
+    },
+    {
+      "raw": "preposition/adjective",
+      "canonical": [
+        "adjective",
+        "preposition"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "note": null
+    },
+    {
+      "raw": "preposition/conjunction",
+      "canonical": [
+        "conjunction",
+        "preposition"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "note": null
+    },
+    {
+      "raw": "verb/noun",
+      "canonical": [
+        "noun",
+        "verb"
+      ],
+      "counts": {
+        "gey_sinan_csv": 1
+      },
+      "note": null
+    }
+  ],
+  "phrase_labels": [
+    {
+      "raw": "adjective phrase",
+      "head": "adjective",
+      "counts": {
+        "gey_sinan_csv": 23
+      }
+    },
+    {
+      "raw": "adverb phrase",
+      "head": "adverb",
+      "counts": {
+        "gey_sinan_csv": 8
+      }
+    },
+    {
+      "raw": "noun phrase",
+      "head": "noun",
+      "counts": {
+        "gey_sinan_csv": 132
+      }
+    },
+    {
+      "raw": "phrase",
+      "head": null,
+      "counts": {
+        "dataset_entries": 525,
+        "gey_sinan_csv": 30,
+        "lexicon_v1": 520
+      }
+    },
+    {
+      "raw": "preposition phrase",
+      "head": "preposition",
+      "counts": {
+        "gey_sinan_csv": 1
+      }
+    },
+    {
+      "raw": "pronoun phrase",
+      "head": "pronoun",
+      "counts": {
+        "gey_sinan_csv": 1
+      }
+    },
+    {
+      "raw": "verb phrase",
+      "head": "verb",
+      "counts": {
+        "gey_sinan_csv": 280
+      }
+    }
+  ],
+  "lexemes": {
+    "multi_pos_before": 161,
+    "multi_pos_after": 161,
+    "collapsed_by_mapping": 0,
+    "introduced_by_mapping": 0,
+    "primary_by_source_majority": 17,
+    "primary_by_priority_tie": 144,
+    "secondary_classes_flagged": 167,
+    "examples_collapsed": [],
+    "examples_introduced": [],
+    "examples_resolved": [
+      {
+        "lexeme": "amin",
+        "raw_pos": [
+          "adjective",
+          "noun"
+        ],
+        "pos": [
+          "adjective",
+          "noun"
+        ],
+        "primary": "adjective",
+        "secondary": [
+          "noun"
+        ],
+        "source_counts": {
+          "adjective": 2,
+          "noun": 1
+        },
+        "sources": {
+          "adjective": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+            "vision"
+          ],
+          "noun": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+          ]
+        }
+      },
+      {
+        "lexeme": "besa",
+        "raw_pos": [
+          "noun",
+          "verb"
+        ],
+        "pos": [
+          "noun",
+          "verb"
+        ],
+        "primary": "noun",
+        "secondary": [
+          "verb"
+        ],
+        "source_counts": {
+          "noun": 2,
+          "verb": 1
+        },
+        "sources": {
+          "noun": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+            "vision"
+          ],
+          "verb": [
+            "vision"
+          ]
+        }
+      },
+      {
+        "lexeme": "maga",
+        "raw_pos": [
+          "adjective",
+          "phrase",
+          "verb"
+        ],
+        "pos": [
+          "verb",
+          "adjective",
+          "phrase"
+        ],
+        "primary": "verb",
+        "secondary": [
+          "adjective",
+          "phrase"
+        ],
+        "source_counts": {
+          "verb": 2,
+          "adjective": 1,
+          "phrase": 1
+        },
+        "sources": {
+          "verb": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+            "vision"
+          ],
+          "adjective": [
+            "vision"
+          ],
+          "phrase": [
+            "vision"
+          ]
+        }
+      },
+      {
+        "lexeme": "massa",
+        "raw_pos": [
+          "adjective",
+          "noun"
+        ],
+        "pos": [
+          "adjective",
+          "noun"
+        ],
+        "primary": "adjective",
+        "secondary": [
+          "noun"
+        ],
+        "source_counts": {
+          "adjective": 2,
+          "noun": 1
+        },
+        "sources": {
+          "adjective": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+            "vision"
+          ],
+          "noun": [
+            "vision"
+          ]
+        }
+      },
+      {
+        "lexeme": "misti",
+        "raw_pos": [
+          "noun",
+          "pronoun"
+        ],
+        "pos": [
+          "pronoun",
+          "noun"
+        ],
+        "primary": "pronoun",
+        "secondary": [
+          "noun"
+        ],
+        "source_counts": {
+          "pronoun": 2,
+          "noun": 1
+        },
+        "sources": {
+          "pronoun": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+            "vision"
+          ],
+          "noun": [
+            "vision"
+          ]
+        }
+      },
+      {
+        "lexeme": "qala",
+        "raw_pos": [
+          "noun",
+          "verb"
+        ],
+        "pos": [
+          "noun",
+          "verb"
+        ],
+        "primary": "noun",
+        "secondary": [
+          "verb"
+        ],
+        "source_counts": {
+          "noun": 2,
+          "verb": 1
+        },
+        "sources": {
+          "noun": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+            "vision"
+          ],
+          "verb": [
+            "vision"
+          ]
+        }
+      },
+      {
+        "lexeme": "qaraba",
+        "raw_pos": [
+          "noun",
+          "verb"
+        ],
+        "pos": [
+          "noun",
+          "verb"
+        ],
+        "primary": "noun",
+        "secondary": [
+          "verb"
+        ],
+        "source_counts": {
+          "verb": 1,
+          "noun": 2
+        },
+        "sources": {
+          "noun": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+            "vision"
+          ],
+          "verb": [
+            "vision"
+          ]
+        }
+      },
+      {
+        "lexeme": "qumqum baya",
+        "raw_pos": [
+          "noun",
+          "verb"
+        ],
+        "pos": [
+          "verb",
+          "noun"
+        ],
+        "primary": "verb",
+        "secondary": [
+          "noun"
+        ],
+        "source_counts": {
+          "verb": 2,
+          "noun": 1
+        },
+        "sources": {
+          "verb": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+            "qumqum bāya 'peck'; qumqum 'pecking'; see qum bāya, above."
+          ],
+          "noun": [
+            "qumqum bāya 'peck'; qumqum 'pecking'; see qum bāya, above."
+          ]
+        }
+      },
+      {
+        "lexeme": "raga",
+        "raw_pos": [
+          "noun",
+          "verb"
+        ],
+        "pos": [
+          "noun",
+          "verb"
+        ],
+        "primary": "noun",
+        "secondary": [
+          "verb"
+        ],
+        "source_counts": {
+          "noun": 2,
+          "verb": 1
+        },
+        "sources": {
+          "noun": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+            "vision"
+          ],
+          "verb": [
+            "vision"
+          ]
+        }
+      },
+      {
+        "lexeme": "sahat",
+        "raw_pos": [
+          "noun",
+          "verb"
+        ],
+        "pos": [
+          "noun",
+          "verb"
+        ],
+        "primary": "noun",
+        "secondary": [
+          "verb"
+        ],
+        "source_counts": {
+          "noun": 2,
+          "verb": 1
+        },
+        "sources": {
+          "noun": [
+            "Leslau 1963, Harari dictionary (index section)",
+            "vision"
+          ],
+          "verb": [
+            "vision"
+          ]
+        }
+      }
+    ],
+    "examples_flagged": [
+      {
+        "lexeme": "-x",
+        "raw_pos": [
+          "particle",
+          "suffix"
+        ],
+        "pos": [
+          "particle",
+          "affix"
+        ],
+        "primary": "particle",
+        "secondary": [
+          "affix"
+        ],
+        "source_counts": {
+          "particle": 1,
+          "affix": 1
+        },
+        "sources": {
+          "particle": [
+            "vision"
+          ],
+          "affix": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+          ]
+        }
+      },
+      {
+        "lexeme": "-yow",
+        "raw_pos": [
+          "interjection",
+          "suffix"
+        ],
+        "pos": [
+          "interjection",
+          "affix"
+        ],
+        "primary": "interjection",
+        "secondary": [
+          "affix"
+        ],
+        "source_counts": {
+          "affix": 1,
+          "interjection": 1
+        },
+        "sources": {
+          "interjection": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+          ],
+          "affix": [
+            "vision"
+          ]
+        }
+      },
+      {
+        "lexeme": "a wazaa",
+        "raw_pos": [
+          "noun",
+          "verb"
+        ],
+        "pos": [
+          "noun",
+          "verb"
+        ],
+        "primary": "noun",
+        "secondary": [
+          "verb"
+        ],
+        "source_counts": {
+          "verb": 1,
+          "noun": 1
+        },
+        "sources": {
+          "noun": [
+            "vision"
+          ],
+          "verb": [
+            "vision"
+          ]
+        }
+      },
+      {
+        "lexeme": "abala",
+        "raw_pos": [
+          "noun",
+          "phrase"
+        ],
+        "pos": [
+          "noun",
+          "phrase"
+        ],
+        "primary": "noun",
+        "secondary": [
+          "phrase"
+        ],
+        "source_counts": {
+          "noun": 1,
+          "phrase": 1
+        },
+        "sources": {
+          "noun": [
+            "vision"
+          ],
+          "phrase": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+          ]
+        }
+      },
+      {
+        "lexeme": "abo",
+        "raw_pos": [
+          "interjection",
+          "noun"
+        ],
+        "pos": [
+          "noun",
+          "interjection"
+        ],
+        "primary": "noun",
+        "secondary": [
+          "interjection"
+        ],
+        "source_counts": {
+          "interjection": 1,
+          "noun": 1
+        },
+        "sources": {
+          "noun": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+          ],
+          "interjection": [
+            "vision"
+          ]
+        }
+      },
+      {
+        "lexeme": "abzah",
+        "raw_pos": [
+          "adjective",
+          "adverb"
+        ],
+        "pos": [
+          "adjective",
+          "adverb"
+        ],
+        "primary": "adjective",
+        "secondary": [
+          "adverb"
+        ],
+        "source_counts": {
+          "adjective": 1,
+          "adverb": 1
+        },
+        "sources": {
+          "adjective": [
+            "abzaḥ 'most, majority, mostly, the greatest part'; abzaḥōm 'most'; abzaḥ usu' 'most people' (see usu'); abzaḥ gir(um) 'most often' (see gir); is an elative form (probably influenced by the Arabic form) of the root baẓāḥa 'be abundant' (see below)."
+          ],
+          "adverb": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+          ]
+        }
+      },
+      {
+        "lexeme": "ahar-be",
+        "raw_pos": [
+          "adverb",
+          "preposition"
+        ],
+        "pos": [
+          "adverb",
+          "preposition"
+        ],
+        "primary": "adverb",
+        "secondary": [
+          "preposition"
+        ],
+        "source_counts": {
+          "adverb": 1,
+          "preposition": 1
+        },
+        "sources": {
+          "adverb": [
+            "vision"
+          ],
+          "preposition": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+          ]
+        }
+      },
+      {
+        "lexeme": "askakahti",
+        "raw_pos": [
+          "noun",
+          "verb"
+        ],
+        "pos": [
+          "noun",
+          "verb"
+        ],
+        "primary": "noun",
+        "secondary": [
+          "verb"
+        ],
+        "source_counts": {
+          "noun": 1,
+          "verb": 1
+        },
+        "sources": {
+          "noun": [
+            "askākahti 'cackle' (fem.); Amh. aska̱akka, Z. aska̱akä, Č. Gt. ankaka(m), E. Ed. ankakka(m), En. ankakā; also Ar. (Egyptian) kāka."
+          ],
+          "verb": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+          ]
+        }
+      },
+      {
+        "lexeme": "atti",
+        "raw_pos": [
+          "noun",
+          "pronoun"
+        ],
+        "pos": [
+          "noun",
+          "pronoun"
+        ],
+        "primary": "noun",
+        "secondary": [
+          "pronoun"
+        ],
+        "source_counts": {
+          "pronoun": 1,
+          "noun": 1
+        },
+        "sources": {
+          "noun": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+          ],
+          "pronoun": [
+            "vision"
+          ]
+        }
+      },
+      {
+        "lexeme": "aw baya",
+        "raw_pos": [
+          "noun",
+          "verb"
+        ],
+        "pos": [
+          "noun",
+          "verb"
+        ],
+        "primary": "noun",
+        "secondary": [
+          "verb"
+        ],
+        "source_counts": {
+          "noun": 1,
+          "verb": 1
+        },
+        "sources": {
+          "noun": [
+            "vision"
+          ],
+          "verb": [
+            "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+          ]
+        }
+      }
+    ]
+  },
+  "inputs": {
+    "dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json",
+    "lexicon": "results/lexicon_v1.json",
+    "sample_pages": "data/sample_pages",
+    "gey_sinan": "data/external/gey_sinan_dictionary.csv"
+  }
+}
