@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-15T17:40Z",
+  "updated": "2026-12-15T20:35Z",
   "mode": "handoff sessions + parallel worker pool (AX is the PM)",
-  "running": {
-    "H1_writeback": "subagent - data/derived/dataset_v2.json + results/writeback_diff.json",
-    "H2_script_adjudicate": "subagent - results/script_conflict_adjudication.json",
-    "hararibooks_mining": "opencode worker - results/hararibooks_harari.jsonl"
-  },
-  "merged_state": "see QUEUE.md 'Done' table; suite green at last merge",
-  "next": "exports pack after write-back lands",
+  "running": {},
+  "merged_state": "all deliverables merged up to 817003c; 630 unit tests green; see QUEUE.md and docs/report.md",
+  "next": "awaiting Ash's decisions (see QUEUE.md 'Waiting on Ash'); no worker dispatched without a direction",
   "blocked_on_ash": [
-    "X post (twitter CLI not authenticated) + entry form for the Contextmaxxing contest",
-    "go-ahead for harar-corpus integration (Harar project)"
+    "which lexicon is canonical for corpus.harar.dev (23,293-cluster seed vs 19,131 export) + 7 more integration questions",
+    "whether to work the 1,035-item script review queue",
+    "a 200-entry human gold sample",
+    "Contextmaxxing submission (X post + form) or drop it",
+    "ingesting the friends' teaching chat into the harari project"
   ],
   "notes": [
     "PRIORITY (Ash, 2026-12-15): the main goal is digitizing Harari. The Contextmaxxing contest is optional and must not steer engineering decisions; the yardstick is 'does this make the Harari lexicon more correct, more complete, more usable'.",
-    "temperature must be omitted or 1; reasoning burns max_tokens - use >= 16000 for long-context tasks",
+    "temperature must be omitted or 1; reasoning burns max_tokens - use >= 16000 for long-context tasks; batch items when one request would reason too long",
     "whole dataset compact view = 2.33M chars = 1,536,188 prompt tokens, one request",
     "subagents write into the main tree uncommitted - never judge the suite from a half-written child's files; commit only after the completion message",
     "opencode workers commit in their own worktree (detached HEAD) - merge by sha",
-    "run 1-3 opencode workers + 1-2 subagents; more thrashes the laptop and the free model"
+    "run 1-3 opencode workers + 1-2 subagents; more thrashes the laptop and the free model",
+    "single model passes are unreliable on script choices (45.5% agreement between passes): prefer deterministic evidence, send the rest to review"
   ]
 }
