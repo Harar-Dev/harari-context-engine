@@ -1,19 +1,22 @@
 {
-  "updated": "2026-12-15",
-  "current_phase": 0,
-  "done": [
-    "whole-book audit task (152 pages, 834,647 prompt tokens, results/global_audit.json)",
-    "whole-dataset reconcile task (31,756 entries, 1,536,188 prompt tokens, results/dataset_reconcile.json)"
-  ],
-  "next": "Phase 1-4 parallel groundwork dispatched to subagents: verification layer, cross-script maps, sense clustering",
+  "updated": "2026-12-15T17:40Z",
+  "mode": "handoff sessions + parallel worker pool (AX is the PM)",
+  "running": {
+    "H1_writeback": "subagent - data/derived/dataset_v2.json + results/writeback_diff.json",
+    "H2_script_adjudicate": "subagent - results/script_conflict_adjudication.json",
+    "hararibooks_mining": "opencode worker - results/hararibooks_harari.jsonl"
+  },
+  "merged_state": "see QUEUE.md 'Done' table; suite green at last merge",
+  "next": "exports pack after write-back lands",
   "blocked_on_ash": [
-    "X post from his account (twitter CLI not authenticated)",
-    "entry form submission"
+    "X post (twitter CLI not authenticated) + entry form for the Contextmaxxing contest",
+    "go-ahead for harar-corpus integration (Harar project)"
   ],
   "notes": [
-    "work mode: handoff sessions, not cron. Each session: read this ledger, take the next step, use subagents for parallel local work, commit, update this file.",
     "temperature must be omitted or 1; reasoning burns max_tokens - use >= 16000 for long-context tasks",
-    "the whole dataset compact view is 2.33M chars (~1.5M prompt tokens) - fits one request",
-    "subagents must not git commit; parent reviews and commits"
+    "whole dataset compact view = 2.33M chars = 1,536,188 prompt tokens, one request",
+    "subagents write into the main tree uncommitted - never judge the suite from a half-written child's files; commit only after the completion message",
+    "opencode workers commit in their own worktree (detached HEAD) - merge by sha",
+    "run 1-3 opencode workers + 1-2 subagents; more thrashes the laptop and the free model"
   ]
 }
