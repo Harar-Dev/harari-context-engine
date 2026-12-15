@@ -31,6 +31,7 @@ import argparse
 import collections
 import hashlib
 import json
+import math
 import re
 import unicodedata
 from dataclasses import dataclass, field
@@ -64,6 +65,14 @@ VOWEL_LETTERS = frozenset("اوي")
 ETHIOPIC_BASE = 0x1200
 ETHIOPIC_LAST_SYLLABLE = 0x135A
 VOWEL_ORDER_NAMES = ("ä", "u", "i", "a", "e", "ə", "o", "ʷa")
+
+# Latin vowels are the only letters whose Arabic spelling is optional: Arabic
+# writes long vowels as matres lectionis but leaves most short vowels unwritten.
+# The length mark survives fold_latin (macron -> circumflex), so a vowel is
+# keyed by its base letter plus whether it is long.
+LATIN_VOWELS = frozenset("aeiouâêîôû")
+LATIN_LONG_VOWELS = frozenset("âêîôû")
+NO_LETTER = ""  # alignment outcome "this Latin letter emitted no Arabic letter"
 
 EM_ITERATIONS = 8
 HOLDOUT_MOD = 5  # one in five pairs is held out (sha256 bucket)
@@ -138,6 +147,11 @@ def latin_tokens(latin: str) -> list[tuple]:
     counterpart, so they would only soak up alignment mass as empty tokens.
     """
     return [("L", ch) for ch in latin if ch.isalpha()]
+
+
+def latin_letters(latin: str) -> list[str]:
+    """The letters of a Latin headword, in order (the alignment source)."""
+    return [ch for ch in latin if ch.isalpha()]
 
 
 def _clean_latin_headword(raw: str) -> str:
@@ -285,6 +299,64 @@ class AlignmentModel:
         return letter, dist[letter]
 
 
+def align_latin(model: AlignmentModel, latin: str, arabic: str) -> list[int | None]:
+    """Monotone alignment of Latin letters to Arabic letters, with empty outcomes.
+
+    Why this is needed: the EM table only says which Arabic letter a Latin
+    letter *can* write, never that it writes nothing. Arabic leaves most short
+    vowels unwritten, so a vowel predictor that always emits the table's top
+    letter over-writes them. This alignment lets a Latin letter emit either one
+    Arabic letter or nothing, and returns the Arabic index (or None) for every
+    Latin letter.
+
+    Why the scores are not tuned constants: matching scores log P(arabic |
+    letter) and an unmatched Arabic letter scores log P(arabic | NULL), both
+    learned by the same EM; deleting a Latin letter costs 0 because the
+    generative model already allows a source token to emit nothing. So the
+    outcome counts are evidence from the pairs, not from a hand-set penalty.
+    """
+    source = latin_letters(latin)
+    target = list(arabic)
+    n, m = len(source), len(target)
+    neg = -1e18
+    score = [[neg] * (m + 1) for _ in range(n + 1)]
+    back: list[list[tuple | None]] = [[None] * (m + 1) for _ in range(n + 1)]
+    score[0][0] = 0.0
+    for i in range(n + 1):
+        for j in range(m + 1):
+            if score[i][j] == neg:
+                continue
+            if i < n:  # a source letter may emit nothing, at no cost
+                if score[i][j] > score[i + 1][j]:
+                    score[i + 1][j] = score[i][j]
+                    back[i + 1][j] = ("skip", i, j)
+            if j < m:  # an Arabic letter no source explains (NULL)
+                p = model.best(AlignmentModel.NULL, target[j])
+                if p > 0:
+                    value = score[i][j] + math.log(p)
+                    if value > score[i][j + 1]:
+                        score[i][j + 1] = value
+                        back[i][j + 1] = ("insert", i, j)
+            if i < n and j < m:
+                p = model.best(("L", source[i]), target[j])
+                if p > 0:
+                    value = score[i][j] + math.log(p)
+                    if value > score[i + 1][j + 1]:
+                        score[i + 1][j + 1] = value
+                        back[i + 1][j + 1] = ("match", i, j)
+    outcomes: list[int | None] = [None] * n
+    i, j = n, m
+    while i > 0 or j > 0:
+        step = back[i][j]
+        if step is None:
+            break
+        operation, previous_i, previous_j = step
+        if operation == "match":
+            outcomes[previous_i] = previous_j
+        i, j = previous_i, previous_j
+    return outcomes
+
+
 @dataclass
 class Counts:
     """Integer Viterbi support per source token, with capped provenance."""
@@ -384,6 +456,43 @@ def correspondences(
     ]
 
 
+def vowel_key(letter: str) -> tuple[str, str]:
+    """Group a Latin vowel by base letter and length ('a', 'long')."""
+    base = unicodedata.normalize("NFD", letter)[0]
+    return base, "long" if letter in LATIN_LONG_VOWELS else "short"
+
+
+def top_outcome(counter: collections.Counter) -> str:
+    """Most attested outcome, preferring "nothing" on a tie.
+
+    Why prefer the empty outcome: writing a letter Arabic may not spell costs
+    an exact match, while omitting one is the normal case for short vowels, so
+    an undecided context should stay conservative.
+    """
+    return min(counter.items(), key=lambda item: (-item[1], item[0]))[0]
+
+
+def latin_vowel_outcomes(
+    model: AlignmentModel, pairs: list[AttestedPair]
+) -> dict[tuple[str, str], collections.Counter]:
+    """Count what each Latin vowel actually writes in the aligned train pairs.
+
+    Why this is the fix for short vowels: the plain Latin table answers "if this
+    vowel writes something, what is it?" and therefore gives every short 'e' a
+    consonant. Aligning each pair lets a vowel emit nothing, so the counts
+    measure how often it is written at all - which is what Arabic orthography
+    decides. Nothing here is assumed: the only scores are the EM probabilities.
+    """
+    table: dict[tuple[str, str], collections.Counter] = collections.defaultdict(collections.Counter)
+    for pair in pairs:
+        outcomes = align_latin(model, pair.latin, pair.arabic)
+        for letter, target in zip(latin_letters(pair.latin), outcomes):
+            if letter not in LATIN_VOWELS:
+                continue
+            table[vowel_key(letter)][NO_LETTER if target is None else pair.arabic[target]] += 1
+    return dict(table)
+
+
 @dataclass(frozen=True)
 class Prediction:
     """Proposed Arabic spelling plus how well the table supports it."""
@@ -429,10 +538,12 @@ class ArabicModel:
         min_vowel_prob: float = MIN_VOWEL_PROB,
         geez_probs: AlignmentModel | None = None,
         latin_probs: AlignmentModel | None = None,
+        latin_vowel_counts: dict[tuple[str, str], collections.Counter] | None = None,
     ):
         self.geez_counts = geez_counts
         self.latin_counts = latin_counts
         self.min_vowel_prob = min_vowel_prob
+        self._latin_vowel_counts = latin_vowel_counts or {}
         geez_dist = (geez_probs or AlignmentModel({})).probs
         latin_dist = (latin_probs or AlignmentModel({})).probs
         self._row_table = {
@@ -456,6 +567,9 @@ class ArabicModel:
 
     def latin_table(self) -> dict[str, list[Correspondence]]:
         return self._latin_table
+
+    def latin_vowel_table(self) -> dict[tuple[str, str], collections.Counter]:
+        return self._latin_vowel_counts
 
     def predict_geez(self, geez: str) -> Prediction:
         """Spell an Arabic form for a Ge'ez word from the derived tables.
@@ -492,11 +606,26 @@ class ArabicModel:
         return Prediction("".join(out), tuple(misses), confidence, min_share)
 
     def predict_latin(self, latin: str) -> Prediction:
-        """Spell an Arabic form for a Latin headword from the Latin table."""
+        """Spell an Arabic form for a Latin headword from the Latin table.
+
+        Consonants come from the letter table. A vowel instead uses the
+        aligned outcome counts, because Arabic decides whether to write it at
+        all: short e/i/o/u are almost always left unwritten, short a is mostly
+        written as alef, and long vowels are matres lectionis.
+        """
         out: list[str] = []
         misses: list[str] = []
         evidence: list[tuple[int, float]] = []
         for ch in latin:
+            if ch in LATIN_VOWELS and self._latin_vowel_counts:
+                outcomes = self._latin_vowel_counts.get(vowel_key(ch))
+                if outcomes:
+                    letter = top_outcome(outcomes)
+                    if letter != NO_LETTER:
+                        out.append(letter)
+                        total = sum(outcomes.values())
+                        evidence.append((outcomes[letter], outcomes[letter] / total))
+                    continue
             correspondences_ = self._latin_table.get(ch)
             if not correspondences_:
                 misses.append(ch)
@@ -593,12 +722,21 @@ def holdout_geez(pairs: list[AttestedPair], *, holdout_mod: int = HOLDOUT_MOD, m
     return result
 
 
-def holdout_latin(pairs: list[AttestedPair], *, holdout_mod: int = HOLDOUT_MOD) -> dict:
-    """Rebuild the Latin table on train pairs and score the held-out ones."""
+def holdout_latin(
+    pairs: list[AttestedPair], *, holdout_mod: int = HOLDOUT_MOD, use_vowel_outcomes: bool = True
+) -> dict:
+    """Rebuild the Latin table on train pairs and score the held-out ones.
+
+    ``use_vowel_outcomes=False`` reproduces the previous predictor (no empty
+    vowel outcome), so the report can show before/after on the same split.
+    """
     train, test = split_pairs(pairs, holdout_mod)
     model = AlignmentModel.train([(latin_tokens(p.latin), list(p.arabic)) for p in train])
     counts = viterbi_counts(model, train, "latin")
-    predictor = ArabicModel(Counts(), counts, latin_probs=model)
+    vowel_counts = latin_vowel_outcomes(model, train) if use_vowel_outcomes else {}
+    predictor = ArabicModel(
+        Counts(), counts, latin_probs=model, latin_vowel_counts=vowel_counts
+    )
     predictions = [(predictor.predict_latin(p.latin).text, p.arabic) for p in test]
     return {"train": len(train), "test": len(test), **_metrics(predictions)}
 
@@ -746,6 +884,34 @@ def _vowel_table_dict(table: dict[int, list[Correspondence]]) -> dict:
     return out
 
 
+def _vowel_outcomes_dict(table: dict[tuple[str, str], collections.Counter]) -> dict:
+    """Serialize the aligned Latin vowel outcomes, keeping the empty one.
+
+    Why keep "nothing": the whole point is that a vowel may write no Arabic
+    letter, so the report must show that count next to the matres.
+    """
+    out: dict[str, dict] = {}
+    for (base, length), counter in sorted(table.items()):
+        total = sum(counter.values())
+        out[f"{base} ({length})"] = {
+            "total": total,
+            "outcomes": [
+                {
+                    "arabic": letter or None,
+                    "count": count,
+                    "share": round(count / total, 4),
+                }
+                for letter, count in sorted(counter.items(), key=lambda kv: (-kv[1], kv[0]))
+            ],
+        }
+    return out
+
+
+def _metric_summary(holdout: dict) -> dict:
+    """The comparable part of a holdout result, for before/after blocks."""
+    return {key: holdout.get(key) for key in ("entries", "exact_match", "consonant_skeleton", "cer")}
+
+
 def build_report(
     entries: list[dict],
     *,
@@ -761,10 +927,19 @@ def build_report(
     geez_counts = viterbi_counts(geez_model, collection.geez, "geez")
     latin_model = AlignmentModel.train([(latin_tokens(p.latin), list(p.arabic)) for p in collection.latin])
     latin_counts = viterbi_counts(latin_model, collection.latin, "latin")
-    model = ArabicModel(geez_counts, latin_counts, min_vowel_prob, geez_probs=geez_model, latin_probs=latin_model)
+    latin_vowels = latin_vowel_outcomes(latin_model, collection.latin)
+    model = ArabicModel(
+        geez_counts,
+        latin_counts,
+        min_vowel_prob,
+        geez_probs=geez_model,
+        latin_probs=latin_model,
+        latin_vowel_counts=latin_vowels,
+    )
 
     geez_holdout = holdout_geez(collection.geez, holdout_mod=holdout_mod, min_vowel_prob=min_vowel_prob)
-    latin_holdout = holdout_latin(collection.latin, holdout_mod=holdout_mod)
+    latin_before = holdout_latin(collection.latin, holdout_mod=holdout_mod, use_vowel_outcomes=False)
+    latin_after = holdout_latin(collection.latin, holdout_mod=holdout_mod)
     coverage_stats = coverage(entries, model, mapping)
 
     notes = [
@@ -773,7 +948,8 @@ def build_report(
         "alignment is an IBM model-1 style EM over source tokens (Ethiopic consonant row, vowel order, Latin letter, NULL); counts are the Viterbi assignment",
         f"holdout split is sha256(pair) % {holdout_mod} == 0, so identical pairs never straddle train and test",
         "consonant_skeleton drops the matres lectionis ا و ي from both sides; this also drops genuine w/y consonants, so it is a lower bound",
-        "a mater lectionis is only proposed when its vowel order predicts it with probability >= " + str(min_vowel_prob),
+        "Ge'ez vowel orders are unchanged: a mater is only proposed when its ordinal predicts it with probability >= " + str(min_vowel_prob),
+        "Latin vowels use aligned outcome counts that allow a vowel to write nothing: match = log P(arabic|letter), unexplained Arabic letter = log P(arabic|NULL), skipping a letter costs 0, all learned by the same EM",
     ]
     return {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -795,11 +971,22 @@ def build_report(
             "geez_consonants": _table_dict(model.row_table()),
             "vowel_orders": _vowel_table_dict(model.vowel_table()),
             "latin_letters": _table_dict(model.latin_table()),
+            "latin_vowels": _vowel_outcomes_dict(model.latin_vowel_table()),
             "null_arabic": dict(geez_counts.null.most_common()),
         },
         "holdout": {
             "geez_to_arabic": geez_holdout,
-            "latin_to_arabic": latin_holdout,
+            "latin_to_arabic": latin_after,
+        },
+        "comparison": {
+            "geez_to_arabic": {
+                "before": _metric_summary(geez_holdout),
+                "after": _metric_summary(geez_holdout),
+            },
+            "latin_to_arabic": {
+                "before": _metric_summary(latin_before),
+                "after": _metric_summary(latin_after),
+            },
         },
         "coverage": coverage_stats,
         "conflicts": conflicts(geez_counts, max_conflicts=max_conflicts),
