@@ -12,6 +12,7 @@ each task is self-contained, verified on completion, and merged by AX.
 | opencode:eval | OpenCode free Savant, 4.2M ctx, #high | cross-source agreement evaluation | `results/cross_source_eval.json`, `harari_ctx/evaluate.py` | running (worktree `eval`) |
 | opencode:geysinan | OpenCode free Savant, 4.2M ctx, #high | Gey Sinan CSV diff + tri-script gold test | `results/gey_sinan_script_eval.json`, `harari_ctx/geysinan.py` | running (worktree `geysinan`) |
 | opencode:community | OpenCode free Savant, 4.2M ctx, #high | extract + cross-check the shared teaching session | `results/community_forms.json`, `harari_ctx/community.py` | running (worktree `community`) |
+| opencode:morph2 | OpenCode free Savant, 4.2M ctx, #high | morphology annotation: nouns/adjectives/pronouns slice | `results/morph_annotations.jsonl` (extended) | running (worktree `morph2`) |
 | opencode:morph | OpenCode free Savant, 4.2M ctx, #high | resumable morphology annotation pass | `results/morph_annotations.jsonl`, `results/morph_report.json` | running (worktree `morph`) |
 
 ## Done
