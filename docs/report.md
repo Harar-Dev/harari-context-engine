@@ -17,10 +17,13 @@ Starting from 31,756 merged entries across eight source families it produces a
 19,131-lexeme unified lexicon, a derived dataset v2 and a set of usable exports
 (JSONL, JSON-LD, reproducible splits and a read-only API). Measured components
 include a whole-book audit of 152 page extractions at 834,647 prompt tokens, a
-cross-source agreement evaluation on a 400-pair sample, and a Ge'ez-to-Arabic
-derivation holdout at 86.0% consonant-skeleton accuracy. Every result is
-reported with its caveats: much of the work is model-judged or rests on small
-gold sets, and Sections 6 and 8 say exactly where.
+cross-source agreement evaluation on a 400-pair sample, a Ge'ez-to-Arabic
+derivation holdout at 86.0% consonant-skeleton accuracy, and the adjudication of
+all 1,288 script-conflict lexemes, consolidated into 153 automatic decisions and
+a 1,035-item human review queue. A 248-artifact reproducibility audit finds 209
+byte-identical regenerations and 0 different. Every result is reported with its
+caveats: much of the work is model-judged or rests on small gold sets, and
+Sections 6 and 8 say exactly where.
 
 ---
 
@@ -133,7 +136,9 @@ The pipeline as it now stands:
 4. **Verify** every model claim against the full inventory
    (`harari_ctx/verify.py`).
 5. **Cluster and unify** senses, POS, scripts and headwords into
-   `lexicon_v1.json`.
+   `lexicon_v1.json`, then adjudicate the script conflicts (deterministic maps
+   first, a long-context worker for the rest) and consolidate the two passes
+   into a human review queue.
 6. **Write back** to a derived dataset (`dataset_v2.json`) with invariants that
    must pass before anything is written.
 7. **Project** into exports and an API.
@@ -185,6 +190,34 @@ comparable in Ge'ez and **5,911 agreed (66.79%)**, up from **4,317 of 8,832
 Arabic TECkit map has **0 single-letter rules** (595 rules parsed, 521 usable),
 so only 10 entries are fully mappable and **0 of 9** comparable entries agree.
 
+Conflict adjudication followed the alignment (`results/script_conflict_adjudication.json`).
+All **1,288 conflict lexemes** are covered (**1,288 Arabic and 1,109 Ge'ez
+conflict slots**, 6,440 candidates per script). Before the long-context request,
+**429 Arabic and 780 Ge'ez slots were pre-resolved deterministically** (a TECkit
+map match, an Arabic consonant-skeleton match from the derivation table, or the
+only attested form), so **1,188 items were asked** (329 Ge'ez, 859 Arabic); the
+worker answered all of them and **0 remain unresolved**. One canonical form per
+script is recorded for every lexeme: the Ge'ez form was decided by the
+deterministic `map` method for **959** and by the worker for **329**, the Arabic
+form by `map` for **429** and by the worker for **859** (model recorded as
+`opencode-worker`, 168,448 prompt chars).
+
+A second, independent pass over the same 1,188 items tests the first
+(`results/script_adjudication_crosscheck.json`): the passes agree on **541 of
+1,188 (45.5%)** - **199 of 329 (60.5%)** for Ge'ez and **342 of 859 (39.8%)**
+for Arabic - leaving **647 flips**. Independence is enforced by file order, not
+sandboxing, and both passes come from the same model family, so this measures
+consistency, not truth (`docs/script_crosscheck.md`).
+
+The passes were then consolidated by a fixed evidence score (TECkit map 6.0,
+derivation 4.0, fidel exact 2.0 / substring 1.0, attestation count 0.5, each
+pass vote 1.0; a form is final only at a margin of at least 3.0 over the
+runner-up) (`results/script_conflict_final.json`, `docs/script_review.md`).
+That auto-decides **153 items** - **72 by map**, **74 by score**, **7 by pass
+agreement** - and sends **1,035 to human review** (Ge'ez: 72 map, 7 agreed, 250
+review; Arabic: 74 scored, 785 review). Nothing is dropped: every candidate,
+count, score and both model evidences are in the review document.
+
 ### 5.4 Arabic derivation
 
 Because the upstream Arabic map is truncated, the Ge'ez-to-Arabic table is
@@ -195,12 +228,22 @@ alignment (8 iterations) (`results/arabic_derivation.json`,
 | Direction | Exact | Consonant skeleton | CER |
 | --- | ---: | ---: | ---: |
 | Ge'ez → Arabic | **68.63%** | **86.01%** | 0.0945 |
-| Latin → Arabic | 30.95% | 38.9% | 0.2847 |
+| Latin → Arabic, before | 30.95% | 38.9% | 0.2847 |
+| Latin → Arabic, v2 | **68.55%** | **81.68%** | **0.1246** |
+
+The second pass (`results/arabic_derivation_v2.json`) leaves Ge'ez unchanged and
+lets a Latin vowel write nothing. On the 1,774-pair Latin holdout that moves
+exact match from 30.95% to **68.55%**, consonant skeleton from 38.9% to
+**81.68%** and CER from 0.2847 to **0.1246**. The reason is that short vowels are
+mostly unwritten in real Arabic-script Harari: on the train pairs short
+e/i/o/u are written less than 1% of the time (short a 85.2%), while long vowels
+are written 98.7-100% (`docs/arabic.md`).
 
 High-confidence Ge'ez→Arabic predictions reach **90.58%** skeleton accuracy on
 1,529 holdout entries, low-confidence ones only **48.39%** on 186. Of the 22,893
 entries missing Arabic, **21,826 are mappable**, **18,243 at high confidence**
-and 3,583 low (`results/arabic_derivation.json`).
+and 3,583 low (`results/arabic_derivation.json`,
+`results/arabic_derivation_v2.json`).
 
 ### 5.5 Transliteration
 
@@ -317,7 +360,8 @@ folded). Headword election changed the spelling versus the naive plurality for
 **396 of 1,838** multi-headword lexemes. Script forms: 9,357 Latin, 19,548
 Ge'ez, 7,955 Arabic attested, plus **9,884 derived Arabic forms at high
 confidence** (1,914 low proposals rejected, 0 medium). Script conflicts:
-Ge'ez 98 resolved / 1,011 flagged of 1,109; Arabic 108 / 1,180 of 1,288. POS:
+Ge'ez 98 resolved / 1,011 flagged of 1,109; Arabic 108 / 1,180 of 1,288 (these
+are the write-back flags; Section 5.3 adjudicates the same slots downstream). POS:
 16 resolved / 145 flagged of 161. The Arabic coverage check reproduces the
 derivation artifact exactly (21,826 mappable / 18,243 high / 3,583 low;
 `match: true`).
@@ -380,12 +424,25 @@ The exports project the pipeline artifacts into consumer formats
 | `exports/lexicon.jsonld` | the same records as a JSON-LD graph |
 | `exports/splits/dev.jsonl`, `eval.jsonl` | **17,193 / 1,937** manifest ids (hash-based ~90/10) |
 | `exports/dataset_card.md` | provenance, counts, caveats, license note |
-| `exports/api/` | 196 chunks plus a read-only `serve.py` (`/lookup`, `/lexeme/<id>`) |
+| `exports/api/` | 196 chunks plus `index.json` and a read-only `serve.py` (`/lookup`, `/lexeme/<id>`); 198 files |
 
 The dataset card records 18,725 lexemes with concordance (101,839 tokens over
 94,506 lines), 10,026 lemma links attached to 3,144 lexemes, and POS status
 15,227 single / 16 resolved / 145 flagged / 3,743 none
 (`exports/dataset_card.md`).
+
+### 5.22 Reproducibility audit
+
+`REPRODUCIBILITY.md` re-runs every offline generator on a copy of the repository
+at commit `988fcb9` and compares by sha256. Of **248 artifacts**, **209 are
+identical**, **35 are not reproducible offline**, **4 have no generator**, and
+**0 differ** (0 same-modulo-timestamp) (`results/reproducibility.json`). The 35
+need the SubQ API, network, or data outside the repo (the merged dataset, Leslau
+page extractions, external sources, the teaching chat), so they are records of
+a run rather than computed output; the 4 no-generator files include
+`results/grammar_reference.json` and `results/script_alignment_v2.json`. At the
+audited commit only 6 of the 44 files in `results/` regenerate from the repo
+alone, while the whole `exports/` pack (203 files) does.
 
 ---
 
@@ -429,7 +486,7 @@ and the cross-script figure (0.25) is the honest low point.
 | Ge'ez → Arabic, skeleton | 1,715 | **86.01%** (exact 68.63%) | `results/arabic_derivation.json` |
 | Ge'ez → Arabic, high-confidence subset | 1,529 | 90.58% skeleton | `results/arabic_derivation.json` |
 | Ge'ez → Arabic, low-confidence subset | 186 | 48.39% skeleton | `results/arabic_derivation.json` |
-| Latin → Arabic, skeleton | 1,774 | 38.9% (exact 30.95%) | `results/arabic_derivation.json` |
+| Latin → Arabic, skeleton | 1,774 | **81.68%** (exact 68.55%; before 38.9% / 30.95%) | `results/arabic_derivation_v2.json` |
 | Ge'ez script agreement | 8,850 | 66.79% | `results/script_alignment_v2.json` |
 | Gey Sinan Ethiopic phrase generation | 30 | 1 exact (3.3%) | `results/gey_sinan_script_eval.json` |
 | Gey Sinan Arabic phrase generation | 8 | 0 exact (0%) | `results/gey_sinan_script_eval.json` |
@@ -464,6 +521,12 @@ What exists today and how to use it:
   per-letter chunks and `serve.py`. Regenerate with
   `python3 -m harari_ctx.exports`; serve with
   `python3 exports/api/serve.py --port 8000` (`docs/exports.md`).
+- **`proposals/corpus-integration/`** - a design-only proposal to add the
+  lexicon and its review queue to corpus.harar.dev: a Prisma schema patch,
+  migration SQL, a stdlib importer and tests. Nothing was applied; the 8 open
+  questions are in Section 9.1 (`proposals/corpus-integration/DESIGN.md`).
+- **`REPRODUCIBILITY.md`** - the artifact audit in Section 5.22, with the
+  machine-readable form in `results/reproducibility.json`.
 - **Supporting corpora** - `results/parallel_corpus.jsonl` (27,483 pairs),
   `results/example_bank.jsonl` (22,248 examples), `results/hararibooks_harari.jsonl`
   (25,251 mined lines), `results/concordance.jsonl` (18,725 attested lexemes).
@@ -481,9 +544,10 @@ is MIT.
 This is a machine-built resource with real gaps. The honest list:
 
 - **Model-judged where humans were absent.** Sense adjudication (25/25), the
-  cross-source evaluation (400 pairs), the global audit and the reconciliation
-  are Savant judgements verified only where code could check them. The
-  cross-source judge has no inter-annotator agreement.
+  cross-source evaluation (400 pairs), the global audit, the reconciliation and
+  the script-conflict passes (1,188 items) are model judgements verified only
+  where code could check them. The cross-source judge and the script passes
+  have no inter-annotator agreement.
 - **Small gold sets.** The Gey Sinan script test has 30 Ethiopic and 8 Arabic
   phrases; the corpus-attested agreement row has n=9. These are indicative
   only.
@@ -497,7 +561,18 @@ This is a machine-built resource with real gaps. The honest list:
   confidence rather than repairing them.
 - **The Arabic map is incomplete.** The upstream TECkit map has 0 single-letter
   rules; derived Arabic is a proposal from an empirical table (86.01% skeleton
-  holdout), never an attestation. Latin→Arabic is much weaker (38.9%).
+  holdout), never an attestation. Latin→Arabic improved from 38.9% to 81.68%
+  skeleton in v2 but is still a proposal; short vowels are mostly unwritten, so
+  exact match is limited by vowel letters.
+- **Scripts are adjudicated, not verified.** The two passes agree on only 45.5%
+  of 1,188 items (Arabic 39.8%), both come from the same model family, and the
+  consolidated `high` label only means both passes chose a form. 1,035 items
+  still need a human, and the decisions are not yet folded into `dataset_v2` or
+  the exports.
+- **Reproducibility is partial.** 35 of 248 artifacts need the SubQ API,
+  network or data outside the repo, so they are records of a run rather than
+  computed output; at the audited commit only 6 of the 44 `results/` files
+  regenerate from the repo alone.
 - **Script keying is lossy.** Lexemes are keyed by normalized spelling, so a
   Latin and a Ge'ez spelling of one word remain different lexemes; the Ge'ez
   fidel are homographic and short forms are shared by many lexemes.
@@ -518,24 +593,86 @@ This is a machine-built resource with real gaps. The honest list:
 
 ---
 
-## 9. Future work
+## 9. Open questions and decisions needed
+
+These are unresolved. Each is a decision for the project owner (Ash), not a
+number this report can settle.
+
+### 9.1 Corpus integration (8 questions)
+
+`proposals/corpus-integration/DESIGN.md` is design only: no database writes and
+no changes to the corpus repository. A dry run over `exports/lexicon.jsonl`
+shapes 19,131 lexemes, 23,350 senses, 36,860 attested and 9,884 derived forms,
+and would open 145 POS plus 1,288 script review tasks. The corpus repo already
+carries a different seed lexicon (23,293 clusters from 31,387 entries). The 8
+questions, as recorded:
+
+1. **Which lexicon is canonical?** Replace that seed with the 19,131 unified
+   export, or keep both with different roles?
+2. **Should reviews of lexeme flags earn points?** The design reuses
+   `REVIEW_GIVEN` and adds `PointEvent.lexemeReviewTaskId`; if the ledger must
+   stay untouched, reviewers get no points and the column is dropped.
+3. **Who may review?** Contribution review has a tier gate; script conflicts
+   may need a linguist role rather than a points tier.
+4. **Enrich POS payloads from `dataset_v2.json`?** The export drops
+   `pos_candidates`, so a reviewer sees only "no majority".
+5. **Public or authenticated lookup?** `/api/lexemes` is proposed public at
+   600/hour; link and review endpoints are authenticated.
+6. **Child-row pruning on re-import?** v1 is upsert-only; is a `--prune` or a
+   "retire batch" operation needed before the next export?
+7. **Contribution → lexeme matching policy.** Exact/normalized matching is
+   deterministic; fuzzy matching needs a threshold and a review budget (the
+   proposed default queues everything at or below 0.8).
+8. **Pre-annotate script tasks?** The proposal was written when
+   `results/script_conflict_adjudication.json` was absent from that checkout, so
+   no adjudicated decision is imported. It has since landed (Section 5.3);
+   should script tasks start pre-annotated?
+
+### 9.2 Script review queue
+
+The consolidation leaves **1,035 of 1,188** script-conflict items for a human
+(`docs/script_review.md`), each with candidates, counts, scores and both model
+evidences. A `review` decision is a success of the evidence rule - the pipeline
+does not force a guess - but those forms are not canonical until someone
+decides. The adjudicated forms are not yet consumed by the write-back or export
+modules, so `dataset_v2.json` and `exports/` still carry the pre-adjudication
+script forms and conflict flags.
+
+### 9.3 Contest submission
+
+`SUBMISSION.md` records the Contextmaxxing entry: deadline Dec 15, 11:59 PM PT,
+with a public repo, an X post and a form. The post and form are blocked on Ash
+(credentials) according to `STATE.json`; draft post and form text are in
+`SUBMISSION.md`. The project's priority note says the contest is optional and
+must not steer engineering decisions.
+
+### 9.4 Human gold sample
+
+The 200-entry hand check from Phase 7 is still owed. Without it there is no
+headword-canonicalization accuracy, duplicate-merge precision or
+morphology-agreement number against human labels (Section 6.1-bis, Section 8).
+
+## 10. Future work
 
 The plan still owes, from `GRANDPLAN.md` and `QUEUE.md`:
 
-1. **Script-conflict adjudication (H2).** A worker was assigned to produce
-   `results/script_conflict_adjudication.json`; it is listed as running in
-   `STATE.json` and has no merged artifact here.
+1. **Script review.** Adjudication is complete with 0 unresolved, but 1,035
+   items are in the human queue and the decisions are not yet written back. A
+   curator must work the queue (or accept the 153 automatic decisions), and a
+   later write-back should carry the result into `dataset_v2` and the exports.
 2. **Human gold sample.** 200 entries checked by hand (or against Leslau page
    text) to measure headword-canonicalization accuracy, duplicate-merge
    precision and morphology agreement (Phase 7, not done).
-3. **Curator review of flags.** 145 POS conflicts, 1,011 Ge'ez and 1,180 Arabic
-   script conflicts, and 5,404 suspicious lemma links await a human.
+3. **Curator review of flags.** 145 POS conflicts, the 1,035 script items and
+   5,404 suspicious lemma links await a human.
 4. **Arabic mapping.** Improve on the truncated upstream map; the empirical
-   table is a stopgap, and Latin→Arabic is still weak.
-5. **Corpus integration.** Feed the review queue and exports into
-   corpus.harar.dev; this is blocked on a go-ahead for the Harar project from
-   Ash (`STATE.json`).
-6. **Contest submission.** X post and entry form, blocked on Ash (credentials).
+   table is a stopgap, and Latin→Arabic is 81.68% skeleton after v2 but still a
+   proposal.
+5. **Corpus integration.** The design is written; applying it needs Ash's
+   go-ahead for the Harar project and answers to the 8 questions in Section 9.1
+   (`STATE.json`).
+6. **Contest submission.** X post and entry form, blocked on Ash (credentials);
+   deadline Dec 15.
 7. **Spectrogram round** on the mined `hararibooks` output once the mining
    lands.
 8. **More parallel and community data**, since the corpus is lexicographic and
@@ -547,7 +684,7 @@ whether the Harari lexicon becomes "more correct, more complete, more usable".
 
 ---
 
-## 10. Appendix: artifact index
+## 11. Appendix: artifact index
 
 Artifact → what it measures → headline number.
 
@@ -559,7 +696,11 @@ Artifact → what it measures → headline number.
 | `results/dataset_reconcile.json` | cross-source reconciliation | 23 script conflicts, 24 duplicate/split clusters |
 | `results/verification_report.json` | mechanical check of model claims | precision 0.6901 (49 verified / 71 decided of 129) |
 | `results/script_alignment_v2.json` | Latin→Ge'ez agreement | 66.79% (5,911/8,850), up from 43.17% |
+| `results/script_conflict_adjudication.json` | script-conflict pass 1 | 1,288 lexemes, 1,188 asked, 0 unresolved |
+| `results/script_adjudication_crosscheck.json` | independent second pass | 45.5% agreement (Ge'ez 60.5%, Arabic 39.8%) |
+| `results/script_conflict_final.json` | deterministic consolidation | 153 auto-decided, 1,035 sent to review |
 | `results/arabic_derivation.json` | Ge'ez→Arabic holdout | 86.01% skeleton, 68.63% exact (n=1,715) |
+| `results/arabic_derivation_v2.json` | Latin→Arabic holdout | 81.68% skeleton / 68.55% exact / CER 0.1246 (n=1,774), from 38.9 / 30.95 / 0.2847 |
 | `results/translit_collapse.json` | canonicalization | 21,159 raw → 21,105 canonical (54 collapsed) |
 | `results/phonology.json` | phoneme inventory | 34 consonants, 6 vowels, 79 gemination pairs |
 | `results/morph_report.json` | morphology annotation | 16,108 entries, 167 fields |
@@ -583,3 +724,5 @@ Artifact → what it measures → headline number.
 | `results/gey_sinan_script_eval.json` | Gey Sinan diff and gold test | 54 missing headwords; Ethiopic exact 1/30 |
 | `results/cross_source_eval.json` | cross-source agreement | 400 pairs: 284 agree, 58 partial, 46 conflict |
 | `exports/dataset_card.md` | export products | 19,131 lexemes; 10,026 lemma links; 196 API chunks |
+| `results/reproducibility.json` | artifact audit | 248 artifacts: 209 identical, 35 not reproducible offline, 4 no generator, 0 different |
+| `proposals/corpus-integration/DESIGN.md` | corpus.harar.dev integration | design only; 8 open questions |
