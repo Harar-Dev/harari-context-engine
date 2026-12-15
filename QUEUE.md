@@ -10,8 +10,14 @@ each task is self-contained, verified on completion, and merged by AX.
 | subagent A | SubQ API (hermes subagent) | verification layer `harari_ctx/verify.py` | `results/verification_report.json` | running |
 | subagent B | SubQ API (hermes subagent) | cross-script maps `harari_ctx/scripts.py` | `results/script_alignment.json` | running |
 | subagent C | SubQ API (hermes subagent) | sense clustering `harari_ctx/lexicon.py` | `results/sense_clusters.json` | running |
-| opencode:grammar | OpenCode free Savant, 4.2M ctx, #high | machine-readable grammar reference | `docs/grammar_reference.md`, `results/grammar_reference.json` | running (worktree `grammar`) |
 | opencode:parallel | OpenCode free Savant, 4.2M ctx, #high | master parallel-text alignment | `results/parallel_corpus.jsonl`, `results/parallel_report.json` | running (worktree `parallel`) |
+| opencode:morph | OpenCode free Savant, 4.2M ctx, #high | resumable morphology annotation pass | `results/morph_annotations.jsonl`, `results/morph_report.json` | running (worktree `morph`) |
+
+## Done
+
+| worker | deliverable | merged |
+|---|---|---|
+| opencode:grammar | `docs/grammar_reference.md`, `results/grammar_reference.json` (150 attested cells, 91 high / 46 med / 13 low) | yes (39bf27a) |
 
 Logs: `/home/hash/.hermes/cache/scratch/oc-grammar.log`, `oc-parallel.log`.
 Worktrees: `git worktree list`.
