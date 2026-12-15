@@ -1,0 +1,1109 @@
+{
+  "generated_by": "harari_ctx.translit",
+  "dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json",
+  "entries": 31756,
+  "headwords": {
+    "all": {
+      "headwords": 31756,
+      "distinct_raw": 21159,
+      "distinct_canonical": 21105,
+      "collapsed": 54
+    },
+    "latin": {
+      "headwords": 9835,
+      "distinct_raw": 9357,
+      "distinct_canonical": 9305,
+      "collapsed": 52
+    },
+    "non_latin": {
+      "headwords": 21921,
+      "distinct_raw": 11802,
+      "distinct_canonical": 11800,
+      "collapsed": 2
+    }
+  },
+  "idempotent": true,
+  "geez_inventory_size": 205,
+  "geez_inventory": {
+    "መ": 5117,
+    "ት": 4594,
+    "ር": 4564,
+    "አ": 3953,
+    "ን": 3552,
+    "ል": 3116,
+    "በ": 2578,
+    "ስ": 2495,
+    "ተ": 2484,
+    "ረ": 2475,
+    "ለ": 2376,
+    "ም": 2265,
+    "ሐ": 2232,
+    "ቲ": 2215,
+    "ሰ": 2135,
+    "ብ": 1914,
+    "ራ": 1784,
+    "ደ": 1757,
+    "ድ": 1718,
+    "ገ": 1705,
+    "ነ": 1674,
+    "ቀ": 1627,
+    "ባ": 1568,
+    "ላ": 1529,
+    "ይ": 1523,
+    "ቅ": 1426,
+    "ፍ": 1336,
+    "ዘ": 1244,
+    "ፈ": 1232,
+    "ሕ": 1171,
+    "ሪ": 1157,
+    "የ": 1140,
+    "ጥ": 1118,
+    "ዲ": 1090,
+    "ማ": 1080,
+    "ና": 1067,
+    "ጠ": 1065,
+    "ሲ": 1051,
+    "ቢ": 1028,
+    "ሚ": 984,
+    "እ": 968,
+    "ሳ": 963,
+    "ወ": 953,
+    "ያ": 948,
+    "ሊ": 933,
+    "ቤ": 890,
+    "ኢ": 868,
+    "ሻ": 830,
+    "ቃ": 810,
+    "ከ": 806,
+    "ግ": 798,
+    "ው": 793,
+    "ዳ": 784,
+    "ዝ": 708,
+    "ታ": 705,
+    "ቂ": 702,
+    "ዚ": 700,
+    "ጊ": 696,
+    "ሌ": 686,
+    "ሀ": 677,
+    "ኣ": 676,
+    "ጋ": 672,
+    "ቁ": 647,
+    "ሩ": 625,
+    "ጣ": 616,
+    "ኡ": 609,
+    "ሱ": 608,
+    "ዱ": 603,
+    "ኒ": 584,
+    "ሙ": 576,
+    "ዋ": 574,
+    "ቡ": 573,
+    "ሒ": 573,
+    "ጉ": 555,
+    "ሉ": 553,
+    "ፊ": 552,
+    "ጢ": 526,
+    "ፋ": 500,
+    "ክ": 496,
+    "ዪ": 483,
+    "ሓ": 461,
+    "ጌ": 450,
+    "ዛ": 450,
+    "ጃ": 440,
+    "ኪ": 437,
+    "ኩ": 435,
+    "ሞ": 431,
+    "ኸ": 429,
+    "ኛ": 417,
+    "ሸ": 413,
+    "ሑ": 402,
+    "ሽ": 392,
+    "ሔ": 379,
+    "ሴ": 356,
+    "ቆ": 346,
+    "ቦ": 345,
+    "ጂ": 340,
+    "ካ": 325,
+    "ኝ": 316,
+    "ሮ": 306,
+    "ሬ": 303,
+    "ቱ": 290,
+    "ሺ": 287,
+    "ኽ": 279,
+    "ጪ": 277,
+    "ኑ": 273,
+    "ኻ": 273,
+    "ች": 272,
+    "ዞ": 265,
+    "ጡ": 261,
+    "ጎ": 255,
+    "ህ": 254,
+    "ሜ": 253,
+    "ዶ": 253,
+    "ኮ": 247,
+    "ቄ": 234,
+    "ኤ": 234,
+    "ጀ": 232,
+    "ጫ": 220,
+    "ጅ": 218,
+    "ፉ": 215,
+    "ሶ": 198,
+    "ጭ": 196,
+    "ሎ": 187,
+    "ዊ": 186,
+    "ቴ": 185,
+    "ዩ": 179,
+    "ኦ": 172,
+    "ሂ": 168,
+    "ሹ": 166,
+    "ዜ": 164,
+    "ጨ": 164,
+    "ዴ": 159,
+    "ዙ": 157,
+    "ፌ": 149,
+    "ኔ": 145,
+    "ቺ": 144,
+    "ፎ": 130,
+    "ቶ": 125,
+    "ጦ": 123,
+    "ሼ": 122,
+    "ኺ": 108,
+    "ኹ": 106,
+    "ጤ": 102,
+    "ቻ": 97,
+    "ሁ": 94,
+    "ዮ": 88,
+    "ዬ": 87,
+    "ጁ": 87,
+    "ዌ": 83,
+    "ኬ": 82,
+    "ኚ": 78,
+    "ሖ": 78,
+    "ኖ": 77,
+    "ኘ": 75,
+    "ጬ": 62,
+    "ሾ": 62,
+    "ጩ": 60,
+    "ዕ": 52,
+    "ኼ": 52,
+    "ቼ": 48,
+    "ሄ": 46,
+    "ሆ": 42,
+    "ጮ": 42,
+    "ጆ": 38,
+    "ቨ": 34,
+    "ቸ": 32,
+    "ዉ": 29,
+    "ኞ": 27,
+    "ኜ": 23,
+    "ጄ": 21,
+    "ቪ": 20,
+    "ቹ": 20,
+    "ፒ": 16,
+    "ኾ": 15,
+    "ፖ": 14,
+    "ኙ": 13,
+    "ጿ": 11,
+    "ቫ": 10,
+    "ፓ": 10,
+    "ፕ": 9,
+    "ጐ": 9,
+    "ቭ": 8,
+    "ጸ": 8,
+    "ቮ": 7,
+    "ፐ": 7,
+    "ቬ": 6,
+    "ጹ": 6,
+    "ዎ": 6,
+    "ዓ": 5,
+    "ቾ": 5,
+    "ዢ": 4,
+    "ዻ": 4,
+    "ዒ": 3,
+    "ጺ": 3,
+    "ጾ": 3,
+    "፣": 3,
+    "ፑ": 3,
+    "ዐ": 2,
+    "ዠ": 2,
+    "ኀ": 2,
+    "ቩ": 1,
+    "ዥ": 1,
+    "ፔ": 1,
+    "ኃ": 1
+  },
+  "geez_letters": {
+    "ረ": 11214,
+    "መ": 10706,
+    "ተ": 10598,
+    "ለ": 9380,
+    "በ": 8896,
+    "ሰ": 7806,
+    "አ": 7480,
+    "ነ": 7372,
+    "ደ": 6364,
+    "ቀ": 5792,
+    "ሐ": 5296,
+    "ገ": 5131,
+    "የ": 4448,
+    "ፈ": 4114,
+    "ጠ": 3811,
+    "ዘ": 3688,
+    "ከ": 2828,
+    "ወ": 2624,
+    "ሸ": 2272,
+    "ጀ": 1376,
+    "ሀ": 1281,
+    "ኸ": 1262,
+    "ጨ": 1021,
+    "ኘ": 949,
+    "ቸ": 618,
+    "ቨ": 86,
+    "ዐ": 62,
+    "ፐ": 60,
+    "ጸ": 31,
+    "ጐ": 9,
+    "ዠ": 7,
+    "ዸ": 4,
+    "ኀ": 3,
+    "፠": 3
+  },
+  "variant_groups": [
+    {
+      "id": "glottal_apostrophe",
+      "canonical": "ʼ",
+      "members": [
+        "ʼ",
+        "ʾ",
+        "ʔ",
+        "'",
+        "’",
+        "‘",
+        "ˀ"
+      ],
+      "confidence": "high",
+      "evidence": "All are notations of glottal stop / hamza or plain apostrophes. The Ge'ez field writes the same entries with አ (ʾ); the pairs baʾara / ba'ara / baʼara share one Ge'ez (በአረ) and differ only in the apostrophe glyph.  ʿ (ayin, Ge'ez ዐ) is NOT merged in: the script distinguishes አ from ዐ.",
+      "occurrences": {
+        "ʼ": 21,
+        "ʾ": 193,
+        "ʔ": 9,
+        "'": 291,
+        "’": 19,
+        "‘": 5,
+        "ˀ": 6
+      },
+      "headwords_changed": 497,
+      "distinct_raw_forms_changed": 486,
+      "distinct_before": 21155,
+      "distinct_after": 21130,
+      "forms_collapsed_alone": 25,
+      "merged_buckets_alone": 23,
+      "raw_forms_in_merged_buckets": 48,
+      "example_collapses": [
+        {
+          "canonical": "alla usuʼ",
+          "raw_forms": [
+            "alla usu'",
+            "alla usuʾ"
+          ]
+        },
+        {
+          "canonical": "aǧāʼib",
+          "raw_forms": [
+            "aǧā'ib",
+            "aǧāʾib"
+          ]
+        },
+        {
+          "canonical": "aḥad suʼum",
+          "raw_forms": [
+            "aḥad su'um",
+            "aḥad suʾum"
+          ]
+        },
+        {
+          "canonical": "baʼara",
+          "raw_forms": [
+            "ba'ara",
+            "baʾara"
+          ]
+        },
+        {
+          "canonical": "baʼaw",
+          "raw_forms": [
+            "ba'aw",
+            "baʾaw"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "velar_fricative",
+      "canonical": "x",
+      "members": [
+        "kh",
+        "ḫ",
+        "ẋ",
+        "χ"
+      ],
+      "confidence": "high",
+      "evidence": "One Harari phoneme /x/.  The dataset writes all of them with the same fidel: the ኸ row occurs 1,262 times in the Ge'ez fields while the classical ḫ row ኀ occurs only 3 times, so the script makes no ḫ/x distinction.  kh is the ASCII spelling (sikha = ሲኸ), ḫ Leslau's, χ Greek chi.",
+      "occurrences": {
+        "kh": 6,
+        "ḫ": 60,
+        "ẋ": 4,
+        "χ": 5
+      },
+      "headwords_changed": 70,
+      "distinct_raw_forms_changed": 70,
+      "distinct_before": 21155,
+      "distinct_after": 21148,
+      "forms_collapsed_alone": 7,
+      "merged_buckets_alone": 7,
+      "raw_forms_in_merged_buckets": 14,
+      "example_collapses": [
+        {
+          "canonical": "baxti",
+          "raw_forms": [
+            "baxti",
+            "baχti"
+          ]
+        },
+        {
+          "canonical": "burtuxān",
+          "raw_forms": [
+            "burtuxān",
+            "burtuχān"
+          ]
+        },
+        {
+          "canonical": "buxra",
+          "raw_forms": [
+            "buxra",
+            "buχra"
+          ]
+        },
+        {
+          "canonical": "märäx",
+          "raw_forms": [
+            "märäx",
+            "märäḫ"
+          ]
+        },
+        {
+          "canonical": "xayāṭ",
+          "raw_forms": [
+            "xayāṭ",
+            "ḫayāṭ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "affricate_c",
+      "canonical": "č",
+      "members": [
+        "ch",
+        "c"
+      ],
+      "confidence": "high",
+      "evidence": "ch is the ASCII spelling of č (awacha = aወቸ, chara = ቸረ).  Gey Sinan writes plain c for the same affricate (afaca = aፈጨ, buci = ቡጪ).  c is also the base of č̣ (24 raw c+U+0323 forms): mapping c -> č lets the combining dot below survive as the ejective mark instead of being doubled.  Gey Sinan does not distinguish č from č̣; that loss is a source limitation.",
+      "occurrences": {
+        "ch": 5,
+        "c": 150
+      },
+      "headwords_changed": 135,
+      "distinct_raw_forms_changed": 135,
+      "distinct_before": 21155,
+      "distinct_after": 21140,
+      "forms_collapsed_alone": 15,
+      "merged_buckets_alone": 15,
+      "raw_forms_in_merged_buckets": 30,
+      "example_collapses": [
+        {
+          "canonical": "biččo",
+          "raw_forms": [
+            "bicco",
+            "biččo"
+          ]
+        },
+        {
+          "canonical": "buči",
+          "raw_forms": [
+            "buci",
+            "buči"
+          ]
+        },
+        {
+          "canonical": "dinničča",
+          "raw_forms": [
+            "dinnicca",
+            "dinničča"
+          ]
+        },
+        {
+          "canonical": "gingilča",
+          "raw_forms": [
+            "gingilca",
+            "gingilča"
+          ]
+        },
+        {
+          "canonical": "kamačina",
+          "raw_forms": [
+            "kamacina",
+            "kamačina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sibilant_sh",
+      "canonical": "š",
+      "members": [
+        "sh"
+      ],
+      "confidence": "high",
+      "evidence": "sh is the ASCII spelling of š; the Ge'ez field uses ሸ for both (nushi = ኑሺ, rashada = ረሸደ; 5 of 6 clean alignments).  ś (Ge'ez ሠ) and s (Ge'ez ሰ) stay separate.",
+      "occurrences": {
+        "sh": 7
+      },
+      "headwords_changed": 7,
+      "distinct_raw_forms_changed": 6,
+      "distinct_before": 21155,
+      "distinct_after": 21155,
+      "forms_collapsed_alone": 0,
+      "merged_buckets_alone": 0,
+      "raw_forms_in_merged_buckets": 0,
+      "example_collapses": []
+    },
+    {
+      "id": "palatal_nasal",
+      "canonical": "ñ",
+      "members": [
+        "gn"
+      ],
+      "confidence": "high",
+      "evidence": "gn is the Italian/French spelling of ñ; all 7 clean alignments have Ge'ez ኘ (agnabi = aኘቢ, higna = ሂኘ, Gnuziriti = ኙዚሪቲ).  ny is NOT folded: addinya is aድዲንየ, i.e. n+y, not ñ.",
+      "occurrences": {
+        "gn": 10
+      },
+      "headwords_changed": 10,
+      "distinct_raw_forms_changed": 10,
+      "distinct_before": 21155,
+      "distinct_after": 21155,
+      "forms_collapsed_alone": 0,
+      "merged_buckets_alone": 0,
+      "raw_forms_in_merged_buckets": 0,
+      "example_collapses": []
+    },
+    {
+      "id": "ejective_t",
+      "canonical": "ṭ",
+      "members": [
+        "ț"
+      ],
+      "confidence": "high",
+      "evidence": "ț (t with comma below) is the Unicode alternative to ṭ (dot below) for the ejective; Ge'ez ጠ.  Pure notation, same phoneme.",
+      "occurrences": {
+        "ț": 4
+      },
+      "headwords_changed": 4,
+      "distinct_raw_forms_changed": 4,
+      "distinct_before": 21155,
+      "distinct_after": 21153,
+      "forms_collapsed_alone": 2,
+      "merged_buckets_alone": 2,
+      "raw_forms_in_merged_buckets": 4,
+      "example_collapses": [
+        {
+          "canonical": "abulṭayni",
+          "raw_forms": [
+            "abulțayni",
+            "abulṭayni"
+          ]
+        },
+        {
+          "canonical": "aṭir",
+          "raw_forms": [
+            "ațir",
+            "aṭir"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schwa",
+      "canonical": "ə",
+      "members": [
+        "ǝ"
+      ],
+      "confidence": "high",
+      "evidence": "ǝ (turned e) and ə (schwa) are two Unicode spellings of the same central vowel; Ge'ez 6th order.",
+      "occurrences": {
+        "ǝ": 2
+      },
+      "headwords_changed": 2,
+      "distinct_raw_forms_changed": 2,
+      "distinct_before": 21155,
+      "distinct_after": 21155,
+      "forms_collapsed_alone": 0,
+      "merged_buckets_alone": 0,
+      "raw_forms_in_merged_buckets": 0,
+      "example_collapses": []
+    },
+    {
+      "id": "labialization",
+      "canonical": "w",
+      "members": [
+        "ʷ"
+      ],
+      "confidence": "high",
+      "evidence": "Superscript ʷ is the labialization mark (gʷ, qʷ, xʷ); the Ge'ez spells labialized consonants with the WA order, i.e. a full w.",
+      "occurrences": {
+        "ʷ": 4
+      },
+      "headwords_changed": 3,
+      "distinct_raw_forms_changed": 3,
+      "distinct_before": 21155,
+      "distinct_after": 21155,
+      "forms_collapsed_alone": 0,
+      "merged_buckets_alone": 0,
+      "raw_forms_in_merged_buckets": 0,
+      "example_collapses": []
+    },
+    {
+      "id": "palatal_affricate_j",
+      "canonical": "ǧ",
+      "members": [
+        "j"
+      ],
+      "confidence": "medium",
+      "evidence": "j is the English spelling of the voiced palatal affricate.  Ge'ez ጀ backs this up: Gey Sinan ajar = aጀር, anajaha = aነጀሀ, qujti = ቁጅቲ; Leslau ajōča = aጆ፞ča.  g is NOT merged in - ገ and ጀ are different letters - and ğ/ġ are left alone (no script evidence either way).",
+      "occurrences": {
+        "j": 23
+      },
+      "headwords_changed": 23,
+      "distinct_raw_forms_changed": 23,
+      "distinct_before": 21155,
+      "distinct_after": 21155,
+      "forms_collapsed_alone": 0,
+      "merged_buckets_alone": 0,
+      "raw_forms_in_merged_buckets": 0,
+      "example_collapses": []
+    },
+    {
+      "id": "long_vowel_circumflex",
+      "canonical": "macron",
+      "members": [
+        "â",
+        "ê",
+        "î",
+        "ô",
+        "û"
+      ],
+      "confidence": "high",
+      "evidence": "Circumflex and macron are two notations of the same long vowel (the TECkit Latin-Ethiopic map itself writes length as circumflex while the dataset writes macron).  Length is confirmed by the Ge'ez combining length mark U+135E, which aligns with the macron.  Only the notation is unified; short a stays distinct from ā.",
+      "occurrences": {
+        "â": 14,
+        "ê": 0,
+        "î": 2,
+        "ô": 0,
+        "û": 1
+      },
+      "headwords_changed": 14,
+      "distinct_raw_forms_changed": 14,
+      "distinct_before": 21155,
+      "distinct_after": 21154,
+      "forms_collapsed_alone": 1,
+      "merged_buckets_alone": 1,
+      "raw_forms_in_merged_buckets": 2,
+      "example_collapses": [
+        {
+          "canonical": "wānāg",
+          "raw_forms": [
+            "wânâg",
+            "wānāg"
+          ]
+        }
+      ]
+    }
+  ],
+  "kept_distinct": [
+    {
+      "id": "h_vs_h_pharyngeal",
+      "members": [
+        "h",
+        "ḥ"
+      ],
+      "script": [
+        "ሀ",
+        "ሐ"
+      ],
+      "evidence": "Clean alignment: h -> ሀ 731/731, ḥ -> ሐ 357/357.  Gloss-matched cross-source pairs that differ h/ḥ never share a Ge'ez field (0 of 185) - the script differs exactly when the Latin does."
+    },
+    {
+      "id": "s_vs_sh",
+      "members": [
+        "s",
+        "š"
+      ],
+      "script": [
+        "ሰ",
+        "ሸ"
+      ],
+      "evidence": "s -> ሰ 1305/1307.  Cross-source pairs differing s/š share Ge'ez 0 of 92.  Gey Sinan's s for š is a source limitation, not a license to merge."
+    },
+    {
+      "id": "s_vs_s_emphatic",
+      "members": [
+        "s",
+        "ṣ"
+      ],
+      "script": [
+        "ሰ",
+        "ጸ"
+      ],
+      "evidence": "ṣ -> ጸ in 15 of 15 clean alignments."
+    },
+    {
+      "id": "s_vs_s_lateral",
+      "members": [
+        "s",
+        "ś"
+      ],
+      "script": [
+        "ሰ",
+        "ሠ"
+      ],
+      "evidence": "ś is the Semiticist lateral sibilant, a different phoneme from s.  The Ge'ez fields never use its row ሠ, so there is no positive evidence to merge it - kept separate rather than guessed."
+    },
+    {
+      "id": "t_vs_t_ejective",
+      "members": [
+        "t",
+        "ṭ"
+      ],
+      "script": [
+        "ተ",
+        "ጠ"
+      ],
+      "evidence": "t -> ተ 1605/1607, ṭ -> ጠ 277/279.  Cross-source pairs differing t/ṭ share Ge'ez 0 of 82."
+    },
+    {
+      "id": "d_vs_d_emphatic",
+      "members": [
+        "d",
+        "ḍ"
+      ],
+      "script": [
+        "ደ",
+        "ዳ/ፀ"
+      ],
+      "evidence": "ደ (DA) and the emphatic row are different fidel in the corpus."
+    },
+    {
+      "id": "k_vs_q",
+      "members": [
+        "k",
+        "q"
+      ],
+      "script": [
+        "ከ",
+        "ቀ"
+      ],
+      "evidence": "ቀ and ከ are different rows (5,792 vs 2,828 occurrences); k -> ከ 622/623 and q -> ቀ 958/958 in clean alignment; cross-source pairs share Ge'ez 0 of 23."
+    },
+    {
+      "id": "g_vs_g_palatal",
+      "members": [
+        "g",
+        "ǧ"
+      ],
+      "script": [
+        "ገ",
+        "ጀ"
+      ],
+      "evidence": "Both letters are used (ገ 5,131 vs ጀ 1,376 in the Ge'ez fields).  Latin g is ambiguous - it corresponds to ጀ in many entries - but merging would collapse two phonemes, so the ambiguity is left visible."
+    },
+    {
+      "id": "z_vs_z_caron",
+      "members": [
+        "z",
+        "ž"
+      ],
+      "script": [
+        "ዘ",
+        "ዠ"
+      ],
+      "evidence": "ዘ (ZA) and ዠ (ZHA) are different fidel rows; ዠ is attested 7 times."
+    },
+    {
+      "id": "b_vs_p_v",
+      "members": [
+        "b",
+        "p",
+        "v"
+      ],
+      "script": [
+        "በ",
+        "ፐ",
+        "ቨ"
+      ],
+      "evidence": "p and v are the loan phonemes and have their own fidel rows (ፐ 60, ቨ 86 occurrences); they are not b."
+    },
+    {
+      "id": "n_vs_n_palatal",
+      "members": [
+        "n",
+        "ñ"
+      ],
+      "script": [
+        "ነ",
+        "ኘ"
+      ],
+      "evidence": "ነ and ኘ are different rows (7,372 vs 949 occurrences); n -> ነ 1938/1945 and ñ -> ኘ 61/61 in clean alignment."
+    },
+    {
+      "id": "glottal_vs_pharyngeal",
+      "members": [
+        "ʾ",
+        "ʿ"
+      ],
+      "script": [
+        "አ",
+        "ዐ"
+      ],
+      "evidence": "The apostrophe merge stops at ʾ: አ and ዐ are different letters (the ዐ row occurs 62 times in the Ge'ez fields)."
+    },
+    {
+      "id": "vowel_a_vs_a_central",
+      "members": [
+        "a",
+        "ä"
+      ],
+      "script": [
+        "1st order",
+        "also 1st order"
+      ],
+      "evidence": "425 gloss-matched cross-source pairs differ a/ä and NONE shares a Ge'ez field.  ä is also written where the script has no vowel (6th order, epenthetic).  Without a shared-script pair the merge is not supported, so both are kept."
+    },
+    {
+      "id": "vowel_e_i_schwa",
+      "members": [
+        "e",
+        "i",
+        "ə"
+      ],
+      "script": [
+        "5th",
+        "3rd",
+        "6th order"
+      ],
+      "evidence": "The script has three distinct vowel orders (ኤ, ኢ, እ).  The attested alternations (enach/inach, ənəsti/anasti) are free variation in unstressed syllables, not a notation difference, and pairs differing only in these vowels share Ge'ez 0 times."
+    },
+    {
+      "id": "short_vs_long_vowel",
+      "members": [
+        "a",
+        "ā"
+      ],
+      "script": [
+        "no length mark",
+        "U+135E length mark"
+      ],
+      "evidence": "The Ge'ez combining length mark aligns with the macron, so length is phonemic information the script can carry.  Sources often omit it (298 gloss-matched pairs differ only ā/a), which will under-merge - accepted, because collapsing length would merge minimal pairs."
+    },
+    {
+      "id": "gemination",
+      "members": [
+        "b vs bb",
+        "d vs dd",
+        "..."
+      ],
+      "script": [
+        "single syllable",
+        "doubled syllable"
+      ],
+      "evidence": "Same-source headword pairs that differ only by a doubled consonant have different Ge'ez fields in 46 of 46 cases: the field literally doubles the syllable (dabal ደበል vs dabbal ደብበል).  Gemination is contrastive in Harari, so it is preserved."
+    }
+  ],
+  "unresolved_letters": {
+    "å": "14 occurrences, no Ge'ez field; probably OCR of ä or a - not guessed",
+    "ą": "8 occurrences, no Ge'ez field; probably OCR of ä",
+    "à": "7 occurrences, no Ge'ez field",
+    "ạ": "1 occurrence, no Ge'ez field",
+    "á": "1 occurrence, no Ge'ez field",
+    "è": "1 occurrence, no Ge'ez field",
+    "ù": "1 occurrence, no Ge'ez field",
+    "ę": "1 occurrence, no Ge'ez field",
+    "ɔ": "1 occurrence, no Ge'ez field",
+    "é": "83 occurrences; Gey Sinan uses it alongside e, sometimes where Leslau has ē - could be length, could be stress, so not folded",
+    "ü": "31 occurrences, no Ge'ez field; could be u or ū",
+    "ö": "25 occurrences, no Ge'ez field; could be o or ō",
+    "ï": "19 occurrences, no Ge'ez field",
+    "ń": "2 occurrences, no Ge'ez field",
+    "ṅ": "1 occurrence, no Ge'ez field",
+    "ṇ": "3 occurrences, no Ge'ez field",
+    "ṛ": "3 occurrences, no Ge'ez field",
+    "ḷ": "2 occurrences, no Ge'ez field",
+    "ḡ": "1 occurrence, no Ge'ez field",
+    "ḵ": "1 occurrence, no Ge'ez field",
+    "ġ": "106 occurrences; no fidel row exists for it, script evidence is only via Latin ġ inside Ge'ez fields",
+    "ğ": "64 occurrences; looks like g or ǧ depending on source, no evidence to choose",
+    "ħ": "11 occurrences; IPA value is ḥ but one gloss pair (ħabi/habi) has Ge'ez ሀ, so it is ambiguous",
+    "ḳ": "12 occurrences, no Ge'ez field",
+    "ŋ": "6 occurrences; some sources use it inside the Ge'ez field for the nasal, but it has no fidel"
+  },
+  "canonical_buckets_with_multiple_raw_forms": 52,
+  "suspicious_collapses": {
+    "total": 15,
+    "capped_examples": [
+      {
+        "canonical": "biččo",
+        "raw_forms": [
+          "bicco",
+          "biččo"
+        ],
+        "geez_by_form": {
+          "bicco": [
+            "ቢጭጮ"
+          ],
+          "biččo": [
+            "ቢ"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "buči",
+        "raw_forms": [
+          "buci",
+          "buči"
+        ],
+        "geez_by_form": {
+          "buci": [
+            "ቡጪ"
+          ],
+          "buči": [
+            "ቡ"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "dinničča",
+        "raw_forms": [
+          "dinnicca",
+          "dinničča"
+        ],
+        "geez_by_form": {
+          "dinnicca": [
+            "ዲንኒጭጨ"
+          ],
+          "dinničča": [
+            "ዲንኒ"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "gingilča",
+        "raw_forms": [
+          "gingilca",
+          "gingilča"
+        ],
+        "geez_by_form": {
+          "gingilca": [
+            "ጊንጊልጨ"
+          ],
+          "gingilča": [
+            "ጊንጊል"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "kamačina",
+        "raw_forms": [
+          "kamacina",
+          "kamačina"
+        ],
+        "geez_by_form": {
+          "kamacina": [
+            "ከመጪነ"
+          ],
+          "kamačina": [
+            "ከመነ"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "qalličča",
+        "raw_forms": [
+          "qallicca",
+          "qalličča"
+        ],
+        "geez_by_form": {
+          "qallicca": [
+            "ቀልሊጭጨ"
+          ],
+          "qalličča": [
+            "ቀልሊ"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "qinčib",
+        "raw_forms": [
+          "qincib",
+          "qinčib"
+        ],
+        "geez_by_form": {
+          "qincib": [
+            "ቂንጪብ"
+          ],
+          "qinčib": [
+            "ቂንብ"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "čahčah",
+        "raw_forms": [
+          "cahcah",
+          "čahčah"
+        ],
+        "geez_by_form": {
+          "cahcah": [
+            "ጨህጨህ"
+          ],
+          "čahčah": [
+            "ህህ"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "čakka",
+        "raw_forms": [
+          "cakka",
+          "čakka"
+        ],
+        "geez_by_form": {
+          "cakka": [
+            "ጨክከ"
+          ],
+          "čakka": [
+            "ክከ"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "čiba",
+        "raw_forms": [
+          "ciba",
+          "čiba"
+        ],
+        "geez_by_form": {
+          "ciba": [
+            "ጪበ"
+          ],
+          "čiba": [
+            "በ"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "čifa",
+        "raw_forms": [
+          "cifa",
+          "čifa"
+        ],
+        "geez_by_form": {
+          "cifa": [
+            "ጪፈ"
+          ],
+          "čifa": [
+            "ፈ"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "čifti",
+        "raw_forms": [
+          "cifti",
+          "čifti"
+        ],
+        "geez_by_form": {
+          "cifti": [
+            "ጪፍቲ"
+          ],
+          "čifti": [
+            "ፍቲ"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "čohot",
+        "raw_forms": [
+          "cohot",
+          "čohot"
+        ],
+        "geez_by_form": {
+          "cohot": [
+            "ጮሆት"
+          ],
+          "čohot": [
+            "ሆት"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "čolle",
+        "raw_forms": [
+          "colle",
+          "čolle"
+        ],
+        "geez_by_form": {
+          "colle": [
+            "ጮልሌ"
+          ],
+          "čolle": [
+            "ልሌ"
+          ]
+        },
+        "distinct_geez": 2
+      },
+      {
+        "canonical": "čulullu",
+        "raw_forms": [
+          "culullu",
+          "čulullu"
+        ],
+        "geez_by_form": {
+          "culullu": [
+            "ጩሉልሉ"
+          ],
+          "čulullu": [
+            "ሉልሉ"
+          ]
+        },
+        "distinct_geez": 2
+      }
+    ]
+  },
+  "notes": [
+    "Ge'ez-script headwords keep their Ethiopic letters unchanged; only embedded apostrophes and whitespace are normalized, so the collapse counts separate Latin from non-Latin headwords.",
+    "per-group forms_collapsed_alone applies only that group's rules to the whole headword list, so groups are not double-counted.",
+    "suspicious collapses are canonical buckets whose raw forms carry more than one distinct Ge'ez spelling (length marks ignored).",
+    "length is preserved: macron/circumflex are unified but a is not merged with ā."
+  ]
+}
