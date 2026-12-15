@@ -1,0 +1,241 @@
+--- a/prisma/schema.prisma
++++ b/prisma/schema.prisma
+@@ -30,6 +30,10 @@
+   suggestions   ContributionSuggestion[] @relation("SuggestionAuthor")
+   suggestionReviews SuggestionReview[]  @relation("SuggestionReviewer")
+   pointEvents   PointEvent[]
++  lexemeLinksCreated    LexemeLink[]        @relation("LexemeLinkCreatedBy")
++  lexemeLinksReviewed   LexemeLink[]        @relation("LexemeLinkReviewedBy")
++  lexemeReviewsResolved LexemeReviewTask[]  @relation("LexemeReviewResolvedBy")
++  lexemeImports         LexemeImportBatch[] @relation("LexemeImportCreatedBy")
+ 
+   @@map("users")
+ }
+@@ -143,6 +147,7 @@
+   user           User               @relation(fields: [userId], references: [id])
+   reviews        ContributionReview[]
+   suggestions    ContributionSuggestion[]
++  lexemeLinks    LexemeLink[]
+   /// Provenance: was this produced by the extraction pipeline or a person?
+   origin         ContributionOrigin @default(HUMAN)
+   /// Independent verification marks -- set by any review that accepts the
+@@ -193,12 +198,16 @@
+   amount         Int
+   reason         PointReason
+   contributionId String?     @map("contribution_id")
++  /// Optional: set when the event was earned by a lexicon review task.
++  lexemeReviewTaskId String? @map("lexeme_review_task_id")
+   meta           Json?
+   user           User        @relation(fields: [userId], references: [id])
++  lexemeReviewTask LexemeReviewTask? @relation(fields: [lexemeReviewTaskId], references: [id], onDelete: SetNull)
+   createdAt      DateTime    @default(now()) @map("created_at")
+ 
+   @@index([userId, createdAt])
+   @@index([contributionId])
++  @@index([lexemeReviewTaskId])
+   @@map("point_events")
+ }
+ 
+@@ -239,3 +248,202 @@
+   @@index([suggestionId])
+   @@map("suggestion_reviews")
+ }
++
++// ---------------------------------------------------------------------------
++// Lexicon reference layer (proposal: corpus-integration)
++// Imported from the Harari Context Engine export (exports/lexicon.jsonl).
++// Lexemes are reference data; contributions link to them instead of being
++// re-typed. Nothing here deletes or rewrites a Contribution.
++// ---------------------------------------------------------------------------
++
++enum LexemePosStatus {
++  SINGLE
++  RESOLVED
++  FLAGGED
++  NONE
++}
++
++enum LexemeScript {
++  LATIN
++  GEEZ
++  ARABIC
++}
++
++enum LexemeFormStatus {
++  ATTESTED
++  DERIVED
++}
++
++enum LexemeLinkStatus {
++  SUGGESTED
++  CONFIRMED
++  REJECTED
++}
++
++enum LexemeReviewKind {
++  POS_CONFLICT
++  SCRIPT_CONFLICT
++  LOW_CONFIDENCE_LINK
++}
++
++enum LexemeReviewStatus {
++  OPEN
++  IN_REVIEW
++  RESOLVED
++  REJECTED
++}
++
++/// One import of an export file. The id is derived from the file hash, so a
++/// re-run of the same export is a no-op and a rollback can name the batch.
++model LexemeImportBatch {
++  id              String    @id
++  sourcePath      String    @map("source_path")
++  sourceSha256    String    @map("source_sha256")
++  recordCount     Int       @map("record_count")
++  createdByUserId String?   @map("created_by_user_id")
++  createdByUser   User?     @relation("LexemeImportCreatedBy", fields: [createdByUserId], references: [id], onDelete: SetNull)
++  lexemes         Lexeme[]
++  startedAt       DateTime  @default(now()) @map("started_at")
++  finishedAt      DateTime? @map("finished_at")
++
++  @@index([sourceSha256])
++  @@map("lexeme_import_batches")
++}
++
++/// A reference lexeme keyed by the Context Engine's normalized headword
++/// (`id` in exports/lexicon.jsonl). The id is the natural key, not a cuid:
++/// it is stable across imports and is what lookup normalizes a query to.
++model Lexeme {
++  id              String          @id
++  headword        String
++  headwordElected String          @map("headword_elected")
++  headwords       String[]
++  entryCount      Int             @map("entry_count")
++  sources         String[]
++  pos             String?
++  posStatus       LexemePosStatus @map("pos_status")
++  scriptConflict  Boolean         @default(false) @map("script_conflict")
++  concordance     Json?
++  lemmaChildren   Json?           @map("lemma_children")
++  importBatchId   String          @map("import_batch_id")
++  importBatch     LexemeImportBatch @relation(fields: [importBatchId], references: [id], onDelete: Restrict)
++  senses          LexemeSense[]
++  forms           LexemeForm[]
++  links           LexemeLink[]
++  reviewTasks     LexemeReviewTask[]
++  createdAt       DateTime        @default(now()) @map("created_at")
++  updatedAt       DateTime        @updatedAt @map("updated_at")
++
++  @@index([headword])
++  @@index([posStatus])
++  @@index([scriptConflict])
++  @@map("lexemes")
++}
++
++/// One unified sense of a lexeme (s1, s2, ... within the lexeme).
++model LexemeSense {
++  id              String   @id @default(cuid())
++  lexemeId        String   @map("lexeme_id")
++  senseId         String   @map("sense_id")
++  gloss           String
++  normalizedGloss String   @map("normalized_gloss")
++  memberCount     Int      @map("member_count")
++  sources         String[]
++  entryIds        String[] @map("entry_ids")
++  variants        Json
++  adjudication    Json?
++  lexeme          Lexeme   @relation(fields: [lexemeId], references: [id], onDelete: Cascade)
++  links           LexemeLink[]
++  createdAt       DateTime @default(now()) @map("created_at")
++
++  @@unique([lexemeId, senseId])
++  @@index([normalizedGloss])
++  @@map("lexeme_senses")
++}
++
++/// One spelling of a lexeme in one script. Attested and derived forms share
++/// the table but never mix: `status` decides which fields are populated.
++model LexemeForm {
++  id               String           @id @default(cuid())
++  lexemeId         String           @map("lexeme_id")
++  script           LexemeScript
++  form             String
++  status           LexemeFormStatus
++  attestationCount Int              @default(0) @map("attestation_count")
++  attested         String[]
++  sources          String[]
++  entryIds         String[]         @map("entry_ids")
++  elected          Boolean          @default(false)
++  confidence       String?
++  method           String?
++  fromGeez         String[]         @map("from_geez")
++  minShare         Float?           @map("min_share")
++  minSupport       Int?             @map("min_support")
++  lexeme           Lexeme           @relation(fields: [lexemeId], references: [id], onDelete: Cascade)
++  createdAt        DateTime         @default(now()) @map("created_at")
++
++  @@unique([lexemeId, script, form])
++  @@index([script, form])
++  @@index([form])
++  @@map("lexeme_forms")
++}
++
++/// A proposed or confirmed link from a community contribution to a lexeme.
++/// The unique pair keeps one link per contribution/lexeme; a contribution can
++/// still link to several lexemes (homographs) and a sense is optional.
++model LexemeLink {
++  id               String           @id @default(cuid())
++  contributionId   String           @map("contribution_id")
++  lexemeId         String           @map("lexeme_id")
++  lexemeSenseId    String?          @map("lexeme_sense_id")
++  confidence       Float?
++  method           String
++  status           LexemeLinkStatus @default(SUGGESTED)
++  createdByUserId  String?          @map("created_by_user_id")
++  reviewedByUserId String?          @map("reviewed_by_user_id")
++  createdAt        DateTime         @default(now()) @map("created_at")
++  updatedAt        DateTime         @updatedAt @map("updated_at")
++
++  contribution   Contribution     @relation(fields: [contributionId], references: [id], onDelete: Cascade)
++  lexeme         Lexeme           @relation(fields: [lexemeId], references: [id], onDelete: Restrict)
++  sense          LexemeSense?     @relation(fields: [lexemeSenseId], references: [id], onDelete: SetNull)
++  createdByUser  User?            @relation("LexemeLinkCreatedBy", fields: [createdByUserId], references: [id], onDelete: SetNull)
++  reviewedByUser User?            @relation("LexemeLinkReviewedBy", fields: [reviewedByUserId], references: [id], onDelete: SetNull)
++  reviewTasks    LexemeReviewTask[]
++
++  @@unique([contributionId, lexemeId])
++  @@index([lexemeId])
++  @@index([lexemeSenseId])
++  @@index([status, confidence])
++  @@map("lexeme_links")
++}
++
++/// The review queue for lexicon flags. A fingerprint makes import idempotent:
++/// re-importing the same export never duplicates a task or reopens a decided
++/// one. Payload is the evidence a reviewer sees; resolution is the decision.
++model LexemeReviewTask {
++  id               String             @id @default(cuid())
++  fingerprint      String             @unique
++  lexemeId         String             @map("lexeme_id")
++  linkId           String?            @map("link_id")
++  kind             LexemeReviewKind
++  status           LexemeReviewStatus @default(OPEN)
++  priority         Int                @default(0)
++  reason           String
++  payload          Json
++  resolution       Json?
++  resolvedByUserId String?            @map("resolved_by_user_id")
++  resolvedAt       DateTime?          @map("resolved_at")
++  createdAt        DateTime           @default(now()) @map("created_at")
++  updatedAt        DateTime           @updatedAt @map("updated_at")
++
++  lexeme         Lexeme      @relation(fields: [lexemeId], references: [id], onDelete: Cascade)
++  link           LexemeLink? @relation(fields: [linkId], references: [id], onDelete: Cascade)
++  resolvedByUser User?       @relation("LexemeReviewResolvedBy", fields: [resolvedByUserId], references: [id], onDelete: SetNull)
++  pointEvents    PointEvent[]
++
++  @@index([status, kind, priority, createdAt])
++  @@index([lexemeId])
++  @@index([linkId])
++  @@map("lexeme_review_tasks")
++}
