@@ -1,0 +1,55 @@
+{"_header": "Gey Sinan harari-dictionary.csv headwords absent from dataset.slim.json under harari_ctx.normalize.normalize(). Rows after this one are {headword, english, category}.", "_source": "https://github.com/rmzi/gey-sinan", "_csv_url": "https://github.com/rmzi/gey-sinan/blob/main/harari-dictionary.csv", "_csv_sha256": "c458ea062ad2ead2a9d6c519a59fbd891913a2d8b39ef66be5142c472b5edbcc", "_strict_missing": 54, "_with_loose_counterpart": 53, "_without_any_counterpart": 1}
+{"headword": "a%a'ib", "english": "splendid; extraordinary", "category": "adjective"}
+{"headword": "ahad-ku-fo% ariéda", "english": "put aside", "category": "verb"}
+{"headword": "ahiad ko?ot", "english": "argument back and forth", "category": "noun"}
+{"headword": "ahrézo%", "english": "so then", "category": "adverb"}
+{"headword": "alafa?a", "english": "soften hide, knead", "category": "verb"}
+{"headword": "alla usu?", "english": "pious man", "category": "noun"}
+{"headword": "alté?émiiva", "english": "disobey", "category": "verb"}
+{"headword": "axafara?", "english": "snore", "category": "verb"}
+{"headword": "axxa'", "english": "now", "category": "adverb"}
+{"headword": "axxa?", "english": "now", "category": "adverb"}
+{"headword": "daiga?", "english": "mistake", "category": "noun"}
+{"headword": "daw arrat zdla?a", "english": "talkative", "category": "adjective"}
+{"headword": "diga? attaSu", "english": "come face to face unexpectedly", "category": "verb"}
+{"headword": "diga? da", "english": "read or recite making mistakes", "category": "verb"}
+{"headword": "diga?-be", "english": "by mistake or unintentionally", "category": "adverb"}
+{"headword": "duwa'", "english": "blessing", "category": "noun"}
+{"headword": "fida?", "english": "sacrifice", "category": "noun"}
+{"headword": "goto gir dam ziywita?", "english": "miser", "category": "adjective"}
+{"headword": "gulub mo'ot", "english": "basket covered with leather", "category": "noun"}
+{"headword": "gulub mo?ot", "english": "basket covered with leather", "category": "noun"}
+{"headword": "huluf z@ya amét", "english": "last year", "category": "phrase"}
+{"headword": "in¢igdy", "english": "eyelash", "category": "noun"}
+{"headword": "ir kiltabii?", "english": "west", "category": "noun"}
+{"headword": "ir kittabi?", "english": "west", "category": "noun"}
+{"headword": "iy hiltobir?", "english": "west (lit. where the sun sets)", "category": "noun"}
+{"headword": "karsi mullu?", "english": "pregnant", "category": "adjective"}
+{"headword": "la?axa", "english": "send", "category": "verb"}
+{"headword": "la?u", "english": "time of greatest heat of the day (12 to 2)", "category": "noun"}
+{"headword": "la?u ir", "english": "the sun of the time of the greatest heat", "category": "noun"}
+{"headword": "lama?a", "english": "be extinguished (light)", "category": "verb"}
+{"headword": "lifa?a", "english": "become flexible because of being rubbed, exert oneself, toil, be exhausted", "category": "verb"}
+{"headword": "lifa?at", "english": "help, fatigue", "category": "noun"}
+{"headword": "lu?lu?", "english": "pearl", "category": "noun"}
+{"headword": "luqu? luqu? baya", "english": "feel symptoms of sickness", "category": "verb"}
+{"headword": "ma?", "english": "no!", "category": "interjection"}
+{"headword": "ma?ana", "english": "meaning", "category": "noun"}
+{"headword": "ma?at", "english": "silver", "category": "noun"}
+{"headword": "ma?fara dukkan", "english": "grocery store", "category": "noun"}
+{"headword": "ma?ruf", "english": "favor, please!", "category": "noun"}
+{"headword": "madafa?", "english": "cannon", "category": "noun"}
+{"headword": "mi madla?a", "english": "draw water from the river", "category": "verb"}
+{"headword": "mibla?", "english": "food", "category": "noun"}
+{"headword": "mo?min", "english": "faithful", "category": "adjective"}
+{"headword": "mo?ot", "english": "wicker basket", "category": "noun"}
+{"headword": "mo?oy", "english": "the spending of the day, day (24 hours), often", "category": "noun"}
+{"headword": "mu?azzin", "english": "caller to the prayer", "category": "noun"}
+{"headword": "oho? baya", "english": "cough (v.)", "category": "verb"}
+{"headword": "ragaa", "english": "coagulate", "category": "verb"}
+{"headword": "talal mo?ot", "english": "kind of basket used as decoration of the house", "category": "noun"}
+{"headword": "téta@wiga", "english": "be known", "category": "verb"}
+{"headword": "xa?in", "english": "cheater", "category": "noun"}
+{"headword": "xada?a", "english": "abjure, deny, betray", "category": "verb"}
+{"headword": "xata?", "english": "error", "category": "noun"}
+{"headword": "xata? asa", "english": "be mistaken", "category": "verb"}

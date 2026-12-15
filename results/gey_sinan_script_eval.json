@@ -1,0 +1,596 @@
+{
+  "generated_for": "Gey Sinan integration",
+  "inputs": {
+    "dictionary_csv": "data/external/gey_sinan_dictionary.csv",
+    "dictionary_csv_sha256": "c458ea062ad2ead2a9d6c519a59fbd891913a2d8b39ef66be5142c472b5edbcc",
+    "phrases_csv": "data/external/gey_sinan_phrases.csv",
+    "phrases_csv_sha256": "4454d6e9934396537cbaa5fbe08db2c28fa6dbc6a5c5fbc66293c215b1a43370",
+    "dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json",
+    "repo": "https://github.com/rmzi/gey-sinan",
+    "csv_url": "https://github.com/rmzi/gey-sinan/blob/main/harari-dictionary.csv",
+    "phrases_url": "https://github.com/rmzi/gey-sinan/blob/main/phrases.csv",
+    "map_stats": {
+      "resources": {
+        "har-latn2ethi.map": {
+          "rules_parsed": 1025,
+          "forward_rules": 1025,
+          "usable_rules": 995,
+          "single_char_rules": 38,
+          "sha256": "239dd67704d3234fd5f840b6f564b2b590c3c7928eebdd01fe97edfba34ab1ee"
+        },
+        "har-latn2arab.map": {
+          "rules_parsed": 595,
+          "forward_rules": 524,
+          "usable_rules": 521,
+          "single_char_rules": 0,
+          "sha256": "dbf06d2fc4e8f3f939fdeaf3a60823bb8465f75c5bdd0faa00089e0af6fcdef5"
+        },
+        "harari_fidel_lexicon.json": {
+          "words": 0
+        },
+        "amharic_fidel_lexicon.json": {
+          "words": 0
+        }
+      },
+      "duplicate_rules_skipped": 0
+    }
+  },
+  "dictionary_diff": {
+    "csv_rows": 4629,
+    "csv_headwords_unique": 4622,
+    "dataset_entries": 31756,
+    "dataset_headwords_unique": 19131,
+    "geysinan_sourced_headwords_unique": 4488,
+    "missing_from_dataset": 54,
+    "missing_with_loose_counterpart": 53,
+    "missing_without_any_counterpart": 1,
+    "dataset_only_geysinan": 48,
+    "dataset_only_headwords": [
+      "ahad-ku-foʿ ariéda",
+      "ahiad koʾot",
+      "ahrézoʿ",
+      "alafaʾa",
+      "alla usuʾ",
+      "altéʾémiiva",
+      "axafaraʾ",
+      "axxaʾ",
+      "aʿa'ib",
+      "daigaʾ",
+      "daw arrat zdlaʾa",
+      "digaʾ attaSu",
+      "digaʾ da",
+      "digaʾ-be",
+      "fidaʾ",
+      "goto gir dam ziywitaʾ",
+      "gulub moʾot",
+      "huluf zʿya amét",
+      "inčigdy",
+      "ir kiltabiiʾ",
+      "ir kittabiʾ",
+      "iy hiltobirʾ",
+      "lamaʾa",
+      "laʾaxa",
+      "laʾu",
+      "laʾu ir",
+      "lifaʾa",
+      "lifaʾat",
+      "luquʾ luquʾ baya",
+      "luʾluʾ",
+      "madafaʾ",
+      "maʾana",
+      "maʾat",
+      "maʾfara dukkan",
+      "maʾruf",
+      "mi madlaʾa",
+      "miblaʾ",
+      "moʾmin",
+      "moʾot",
+      "moʾoy",
+      "muʾazzin",
+      "ohoʾ baya",
+      "talal moʾot",
+      "tétaʿwiga",
+      "xadaʾa",
+      "xataʾ",
+      "xataʾ asa",
+      "xaʾin"
+    ]
+  },
+  "script_gold_test": {
+    "phrase_rows": 30,
+    "scripts": {
+      "geez": {
+        "phrases_with_reference": 30,
+        "fully_mapped": 30,
+        "exact": 1,
+        "normalized": 1,
+        "exact_rate": 0.0333,
+        "normalized_rate": 0.0333,
+        "failure_count": 29,
+        "failures": [
+          {
+            "id": "phr-1",
+            "latin": "salaam aleykum",
+            "expected": "ሰላም ዐለይኩም",
+            "produced": "ሰለአም አሌይኩም",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-2",
+            "latin": "wa aleykum salaam",
+            "expected": "ወዐለይኩም ሰላም",
+            "produced": "ወ አሌይኩም ሰለአም",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-3",
+            "latin": "zem neh?",
+            "expected": "ዘም ነህ?",
+            "produced": "ዜም ኔሕ?",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-4",
+            "latin": "zem nesh?",
+            "expected": "ዘም ነሽ?",
+            "produced": "ዜም ኔሽ?",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-5",
+            "latin": "bereh halko",
+            "expected": "በረሕ ሃልኮ",
+            "produced": "ቤሬሕ ሐልኮ",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-6",
+            "latin": "alhamdulillah bereh",
+            "expected": "አልሐምዱሊላህ በረሕ",
+            "produced": "አልሐምዱሊልለሕ ቤሬሕ",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-7",
+            "latin": "aw zem al?",
+            "expected": "አው ዘም አል?",
+            "produced": "አው ዜም አል?",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-8",
+            "latin": "ay zem al?",
+            "expected": "አይ ዘም አል?",
+            "produced": "አይ ዜም አል?",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-9",
+            "latin": "ahli zem al?",
+            "expected": "አህሊ ዘም አል?",
+            "produced": "አሕሊ ዜም አል?",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-10",
+            "latin": "gar let",
+            "expected": "ጋር ለት",
+            "produced": "ገር ሌት",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-11",
+            "latin": "insha'allah",
+            "expected": "እንሻአላህ",
+            "produced": "ኢንሸእአልለሕ",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-12",
+            "latin": "jazakallah kheyr",
+            "expected": "ጀዛክአላህ ኸይር",
+            "produced": "ጀዘከልለሕ ኼይር",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-13",
+            "latin": "bismillah",
+            "expected": "ቢስሚላህ",
+            "produced": "ቢስሚልለሕ",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-14",
+            "latin": "masha'allah",
+            "expected": "ማሻአላህ",
+            "produced": "መሸእአልለሕ",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-15",
+            "latin": "subhanallah",
+            "expected": "ሱብሓንአላህ",
+            "produced": "ሱብሐነልለሕ",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-16",
+            "latin": "min isimakh?",
+            "expected": "ምን ኢስማኽ?",
+            "produced": "ሚን ኢሲመኽ?",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-17",
+            "latin": "isimi ... halko",
+            "expected": "ኢስሚ ... ሃልኮ",
+            "produced": "ኢሲሚ ... ሐልኮ",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-18",
+            "latin": "gey usu halko",
+            "expected": "ጌይ ኡሱ ሃልኮ",
+            "produced": "ጌይ ኡሱ ሐልኮ",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-19",
+            "latin": "gey sinan eda",
+            "expected": "ጌይ ሲናን ኤዳ",
+            "produced": "ጌይ ሲነን ኤደ",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-20",
+            "latin": "ney!",
+            "expected": "ነይ!",
+            "produced": "ኔይ!",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-21",
+            "latin": "bun sich",
+            "expected": "ቡን ስች",
+            "produced": "ቡን ሲች",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-22",
+            "latin": "bismillah bila",
+            "expected": "ቢስሚላህ ቢላ",
+            "produced": "ቢስሚልለሕ ቢለ",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-24",
+            "latin": "gey be gey usu",
+            "expected": "ጌይ በ ጌይ ኡሱ",
+            "produced": "ጌይ ቤ ጌይ ኡሱ",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-25",
+            "latin": "sinan yimotu gey yimot",
+            "expected": "ሲናን ይሞቱ ጌይ ይሞት",
+            "produced": "ሲነን ዪሞቱ ጌይ ዪሞት",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-26",
+            "latin": "gey let",
+            "expected": "ጌይ ለት",
+            "produced": "ጌይ ሌት",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-27",
+            "latin": "gar be let",
+            "expected": "ጋር በ ለት",
+            "produced": "ገር ቤ ሌት",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-28",
+            "latin": "ney gar",
+            "expected": "ነይ ጋር",
+            "produced": "ኔይ ገር",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-29",
+            "latin": "ishqi halko",
+            "expected": "ኢሸቂ ሃልኮ",
+            "produced": "ኢሽቂ ሐልኮ",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-30",
+            "latin": "ohfi",
+            "expected": "ኦህፊ",
+            "produced": "ኦሕፊ",
+            "fully_mapped": true,
+            "misses": [],
+            "exact": false,
+            "normalized": false
+          }
+        ]
+      },
+      "arabic": {
+        "phrases_with_reference": 8,
+        "fully_mapped": 0,
+        "exact": 0,
+        "normalized": 0,
+        "exact_rate": 0.0,
+        "normalized_rate": 0.0,
+        "failure_count": 8,
+        "failures": [
+          {
+            "id": "phr-1",
+            "latin": "salaam aleykum",
+            "expected": "سلام عليكم",
+            "produced": " ",
+            "fully_mapped": false,
+            "misses": [
+              "s",
+              "a",
+              "l",
+              "a",
+              "a",
+              "m",
+              "a",
+              "l",
+              "e",
+              "y",
+              "k",
+              "u",
+              "m"
+            ],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-2",
+            "latin": "wa aleykum salaam",
+            "expected": "وعليكم السلام",
+            "produced": "  ",
+            "fully_mapped": false,
+            "misses": [
+              "w",
+              "a",
+              "a",
+              "l",
+              "e",
+              "y",
+              "k",
+              "u",
+              "m",
+              "s",
+              "a",
+              "l",
+              "a",
+              "a",
+              "m"
+            ],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-6",
+            "latin": "alhamdulillah bereh",
+            "expected": "الحمد لله",
+            "produced": " ",
+            "fully_mapped": false,
+            "misses": [
+              "a",
+              "l",
+              "h",
+              "a",
+              "m",
+              "d",
+              "u",
+              "l",
+              "i",
+              "l",
+              "l",
+              "a",
+              "h",
+              "b",
+              "e",
+              "r",
+              "e",
+              "h"
+            ],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-11",
+            "latin": "insha'allah",
+            "expected": "إن شاء الله",
+            "produced": "الله",
+            "fully_mapped": false,
+            "misses": [
+              "i",
+              "n",
+              "s",
+              "h",
+              "a",
+              "ʼ",
+              "h"
+            ],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-12",
+            "latin": "jazakallah kheyr",
+            "expected": "جزاك الله خير",
+            "produced": "الله ",
+            "fully_mapped": false,
+            "misses": [
+              "j",
+              "a",
+              "z",
+              "a",
+              "k",
+              "h",
+              "k",
+              "h",
+              "e",
+              "y",
+              "r"
+            ],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-13",
+            "latin": "bismillah",
+            "expected": "بسم الله",
+            "produced": "",
+            "fully_mapped": false,
+            "misses": [
+              "b",
+              "i",
+              "s",
+              "m",
+              "i",
+              "l",
+              "l",
+              "a",
+              "h"
+            ],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-14",
+            "latin": "masha'allah",
+            "expected": "ما شاء الله",
+            "produced": "الله",
+            "fully_mapped": false,
+            "misses": [
+              "m",
+              "a",
+              "s",
+              "h",
+              "a",
+              "ʼ",
+              "h"
+            ],
+            "exact": false,
+            "normalized": false
+          },
+          {
+            "id": "phr-15",
+            "latin": "subhanallah",
+            "expected": "سبحان الله",
+            "produced": "الله",
+            "fully_mapped": false,
+            "misses": [
+              "s",
+              "u",
+              "b",
+              "h",
+              "a",
+              "n",
+              "h"
+            ],
+            "exact": false,
+            "normalized": false
+          }
+        ]
+      }
+    },
+    "definitions": {
+      "exact": "produced == reference after whitespace collapse",
+      "normalized": "canonicalizer(produced) == canonicalizer(reference); canonicalizer is scripts.normalize_ethiopic / normalize_arabic",
+      "fully_mapped": "every alphabetic Latin character had a mapping rule"
+    }
+  }
+}
