@@ -13,6 +13,7 @@
     "go-ahead for harar-corpus integration (Harar project)"
   ],
   "notes": [
+    "PRIORITY (Ash, 2026-12-15): the main goal is digitizing Harari. The Contextmaxxing contest is optional and must not steer engineering decisions; the yardstick is 'does this make the Harari lexicon more correct, more complete, more usable'.",
     "temperature must be omitted or 1; reasoning burns max_tokens - use >= 16000 for long-context tasks",
     "whole dataset compact view = 2.33M chars = 1,536,188 prompt tokens, one request",
     "subagents write into the main tree uncommitted - never judge the suite from a half-written child's files; commit only after the completion message",
