@@ -1,0 +1,219 @@
+{
+  "generated_by": "harari_ctx.adjudicate",
+  "clusters_source": "results/sense_clusters.json",
+  "dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json",
+  "corpus_entries": 31756,
+  "prompt_chars": 2342855,
+  "clusters_requested": 25,
+  "counts": {
+    "MERGE": 25,
+    "SPLIT": 0,
+    "KEEP": 0
+  },
+  "verdicts": [
+    {
+      "cluster_id": "c001",
+      "verdict": "MERGE",
+      "evidence": "aftir from Gey Sinan and vision both gloss 'first meal taken at sunset in Ramadan period'",
+      "lexeme": "aftir",
+      "normalized_gloss": "first meal taken at sunset in ramadan period"
+    },
+    {
+      "cluster_id": "c002",
+      "verdict": "MERGE",
+      "evidence": "ahad abba 'a certain man' (Gey Sinan) vs 'certain, a man' (Leslau 1963)",
+      "lexeme": "ahad abba",
+      "normalized_gloss": "certain man"
+    },
+    {
+      "cluster_id": "c003",
+      "verdict": "MERGE",
+      "evidence": "aldabra 'sixth period of the bayag/bäyag-season' in both sources",
+      "lexeme": "aldabra",
+      "normalized_gloss": "sixth period of bayag season"
+    },
+    {
+      "cluster_id": "c004",
+      "verdict": "MERGE",
+      "evidence": "awwa 'first period of the zirat/zirāt-season' in both sources",
+      "lexeme": "awwa",
+      "normalized_gloss": "first period of zirat season"
+    },
+    {
+      "cluster_id": "c005",
+      "verdict": "MERGE",
+      "evidence": "azān 'the call to prayer' (Leslau 1963) vs 'call to the prayer' (vision)",
+      "lexeme": "azan",
+      "normalized_gloss": "call to prayer"
+    },
+    {
+      "cluster_id": "c006",
+      "verdict": "MERGE",
+      "evidence": "balda 'second period of the gay/gāy-season' in both sources",
+      "lexeme": "balda",
+      "normalized_gloss": "second period of gay season"
+    },
+    {
+      "cluster_id": "c007",
+      "verdict": "MERGE",
+      "evidence": "barasa 'white earth serving to whitewash wood of writing tablet' in both sources",
+      "lexeme": "barasa",
+      "normalized_gloss": "kind of white earth serving to whitewash wood of writing tablet"
+    },
+    {
+      "cluster_id": "c008",
+      "verdict": "MERGE",
+      "evidence": "barra- 'form of greeting (how are you?) for any time of day' from Gey Sinan and ocr+vision",
+      "lexeme": "barra-",
+      "normalized_gloss": "form of greeting how are you for any time of day"
+    },
+    {
+      "cluster_id": "c009",
+      "verdict": "MERGE",
+      "evidence": "čāt 'narcotic plant' attested by Gey Sinan, Leslau 1963 and vision",
+      "lexeme": "cat",
+      "normalized_gloss": "narcotic plant"
+    },
+    {
+      "cluster_id": "c010",
+      "verdict": "MERGE",
+      "evidence": "dabbal 'small finger ring(s) worn above and below the main finger ring' in both sources",
+      "lexeme": "dabbal",
+      "normalized_gloss": "small finger ring s worn above and below main finger ring"
+    },
+    {
+      "cluster_id": "c011",
+      "verdict": "MERGE",
+      "evidence": "dibaya 'addition, supplementary object given by merchant to buyer' in both sources",
+      "lexeme": "dibaya",
+      "normalized_gloss": "addition supplementary object given by merchant to buyer"
+    },
+    {
+      "cluster_id": "c012",
+      "verdict": "MERGE",
+      "evidence": "dodo asa 'lift someone by arms and legs and carry him' in both sources",
+      "lexeme": "dodo asa",
+      "normalized_gloss": "lift someone by arms and legs and carry him"
+    },
+    {
+      "cluster_id": "c013",
+      "verdict": "MERGE",
+      "evidence": "fahaqa 'the čāt/cat-plant not put in a bundle but in a basket or bag' in both sources",
+      "lexeme": "fahaqa",
+      "normalized_gloss": "cat plant that is not put in bundle but in basket or bag"
+    },
+    {
+      "cluster_id": "c014",
+      "verdict": "MERGE",
+      "evidence": "gabar in qālā ğäbär/ġābār 'middleland' from ocr+vision and vision",
+      "lexeme": "gabar",
+      "normalized_gloss": "in qala gabar middleland"
+    },
+    {
+      "cluster_id": "c015",
+      "verdict": "MERGE",
+      "evidence": "gabha 'first period of the ganna/gänna-season' from Gey Sinan, ocr+vision and vision",
+      "lexeme": "gabha",
+      "normalized_gloss": "first period of ganna season"
+    },
+    {
+      "cluster_id": "c016",
+      "verdict": "MERGE",
+      "evidence": "garad 'tribal chief (lower than damin/dämin)' in both sources",
+      "lexeme": "garad",
+      "normalized_gloss": "tribal chief lower than damin"
+    },
+    {
+      "cluster_id": "c017",
+      "verdict": "MERGE",
+      "evidence": "gel 'companion (girl), friend (girl), member of a girls' mugād/mugad-association' in both sources",
+      "lexeme": "gel",
+      "normalized_gloss": "companion girl friend girl member of girls mugad association"
+    },
+    {
+      "cluster_id": "c018",
+      "verdict": "MERGE",
+      "evidence": "hak 'sound used to make donkey advance or go to the side' from Gey Sinan and ocr+vision",
+      "lexeme": "hak",
+      "normalized_gloss": "sound used to make donkey advance or go to side"
+    },
+    {
+      "cluster_id": "c019",
+      "verdict": "MERGE",
+      "evidence": "han'a 'first period of the ganna/gänna-season' in both sources",
+      "lexeme": "han'a",
+      "normalized_gloss": "first period of ganna season"
+    },
+    {
+      "cluster_id": "c020",
+      "verdict": "MERGE",
+      "evidence": "hayye baya 'approve by saying hayye/ḥayye' from Gey Sinan and ocr+vision",
+      "lexeme": "hayye baya",
+      "normalized_gloss": "approve by saying hayye"
+    },
+    {
+      "cluster_id": "c021",
+      "verdict": "MERGE",
+      "evidence": "kufay 'used leaves of tea or coffee ... after the beverage has been brewed, leftover' in both sources",
+      "lexeme": "kufay",
+      "normalized_gloss": "used leaves of tea or coffee or used husk of coffee beans after beverage has been brewed leftover"
+    },
+    {
+      "cluster_id": "c022",
+      "verdict": "MERGE",
+      "evidence": "sawla 'seventh period of the zirat/zīrāt-season' in both sources",
+      "lexeme": "sawla",
+      "normalized_gloss": "seventh period of zirat season"
+    },
+    {
+      "cluster_id": "c023",
+      "verdict": "MERGE",
+      "evidence": "sunna 'non-obligatory prayers added to obligatory prayers' in both sources",
+      "lexeme": "sunna",
+      "normalized_gloss": "non obligatory prayers added to obligatory prayers"
+    },
+    {
+      "cluster_id": "c024",
+      "verdict": "MERGE",
+      "evidence": "tahlil 'prescription written on a plate by an amulet writer, dissolved in water and drunk as medicine' in both sources",
+      "lexeme": "tahlil",
+      "normalized_gloss": "prescription written on plate by amulet writer dissolved in water and drunk as medicine"
+    },
+    {
+      "cluster_id": "c025",
+      "verdict": "MERGE",
+      "evidence": "zāwiya 'boarding room in the mosque for the guardians' from Leslau 1963 and zāwiya entry",
+      "lexeme": "zawiya",
+      "normalized_gloss": "boarding room in mosque for guardians"
+    }
+  ],
+  "missed_clusters": [],
+  "rejected_verdicts": [],
+  "problems": [],
+  "usage_totals": {
+    "prompt_tokens": 1539100,
+    "completion_tokens": 1125,
+    "total_tokens": 1540225,
+    "reasoning_tokens": 34,
+    "cached_tokens": 0
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "subq-savant-1.4",
+      "seconds": 45.6,
+      "usage": {
+        "prompt_tokens": 1539100,
+        "completion_tokens": 1125,
+        "total_tokens": 1540225,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 34
+        }
+      },
+      "raw": "{\"verdicts\": [\n {\"cluster_id\": \"c001\", \"verdict\": \"MERGE\", \"evidence\": \"aftir from Gey Sinan and vision both gloss 'first meal taken at sunset in Ramadan period'\"},\n {\"cluster_id\": \"c002\", \"verdict\": \"MERGE\", \"evidence\": \"ahad abba 'a certain man' (Gey Sinan) vs 'certain, a man' (Leslau 1963)\"},\n {\"cluster_id\": \"c003\", \"verdict\": \"MERGE\", \"evidence\": \"aldabra 'sixth period of the bayag/bäyag-season' in both sources\"},\n {\"cluster_id\": \"c004\", \"verdict\": \"MERGE\", \"evidence\": \"awwa 'first period of the zirat/zirāt-season' in both sources\"},\n {\"cluster_id\": \"c005\", \"verdict\": \"MERGE\", \"evidence\": \"azān 'the call to prayer' (Leslau 1963) vs 'call to the prayer' (vision)\"},\n {\"cluster_id\": \"c006\", \"verdict\": \"MERGE\", \"evidence\": \"balda 'second period of the gay/gāy-season' in both sources\"},\n {\"cluster_id\": \"c007\", \"verdict\": \"MERGE\", \"evidence\": \"barasa 'white earth serving to whitewash wood of writing tablet' in both sources\"},\n {\"cluster_id\": \"c008\", \"verdict\": \"MERGE\", \"evidence\": \"barra- 'form of greeting (how are you?) for any time of day' from Gey Sinan and ocr+vision\"},\n {\"cluster_id\": \"c009\", \"verdict\": \"MERGE\", \"evidence\": \"čāt 'narcotic plant' attested by Gey Sinan, Leslau 1963 and vision\"},\n {\"cluster_id\": \"c010\", \"verdict\": \"MERGE\", \"evidence\": \"dabbal 'small finger ring(s) worn above and below the main finger ring' in both sources\"},\n {\"cluster_id\": \"c011\", \"verdict\": \"MERGE\", \"evidence\": \"dibaya 'addition, supplementary object given by merchant to buyer' in both sources\"},\n {\"cluster_id\": \"c012\", \"verdict\": \"MERGE\", \"evidence\": \"dodo asa 'lift someone by arms and legs and carry him' in both sources\"},\n {\"cluster_id\": \"c013\", \"verdict\": \"MERGE\", \"evidence\": \"fahaqa 'the čāt/cat-plant not put in a bundle but in a basket or bag' in both sources\"},\n {\"cluster_id\": \"c014\", \"verdict\": \"MERGE\", \"evidence\": \"gabar in qālā ğäbär/ġābār 'middleland' from ocr+vision and vision\"},\n {\"cluster_id\": \"c015\", \"verdict\": \"MERGE\", \"evidence\": \"gabha 'first period of the ganna/gänna-season' from Gey Sinan, ocr+vision and vision\"},\n {\"cluster_id\": \"c016\", \"verdict\": \"MERGE\", \"evidence\": \"garad 'tribal chief (lower than damin/dämin)' in both sources\"},\n {\"cluster_id\": \"c017\", \"verdict\": \"MERGE\", \"evidence\": \"gel 'companion (girl), friend (girl), member of a girls' mugād/mugad-association' in both sources\"},\n {\"cluster_id\": \"c018\", \"verdict\": \"MERGE\", \"evidence\": \"hak 'sound used to make donkey advance or go to the side' from Gey Sinan and ocr+vision\"},\n {\"cluster_id\": \"c019\", \"verdict\": \"MERGE\", \"evidence\": \"han'a 'first period of the ganna/gänna-season' in both sources\"},\n {\"cluster_id\": \"c020\", \"verdict\": \"MERGE\", \"evidence\": \"hayye baya 'approve by saying hayye/ḥayye' from Gey Sinan and ocr+vision\"},\n {\"cluster_id\": \"c021\", \"verdict\": \"MERGE\", \"evidence\": \"kufay 'used leaves of tea or coffee ... after the beverage has been brewed, leftover' in both sources\"},\n {\"cluster_id\": \"c022\", \"verdict\": \"MERGE\", \"evidence\": \"sawla 'seventh period of the zirat/zīrāt-season' in both sources\"},\n {\"cluster_id\": \"c023\", \"verdict\": \"MERGE\", \"evidence\": \"sunna 'non-obligatory prayers added to obligatory prayers' in both sources\"},\n {\"cluster_id\": \"c024\", \"verdict\": \"MERGE\", \"evidence\": \"tahlil 'prescription written on a plate by an amulet writer, dissolved in water and drunk as medicine' in both sources\"},\n {\"cluster_id\": \"c025\", \"verdict\": \"MERGE\", \"evidence\": \"zāwiya 'boarding room in the mosque for the guardians' from Leslau 1963 and zāwiya entry\"}\n]}"
+    }
+  ]
+}

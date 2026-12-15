@@ -14,18 +14,21 @@ import unittest
 from pathlib import Path
 
 from harari_ctx.scripts import (
-    ARAB_MAP_NAME,
     AMHARIC_LEXICON_NAME,
+    ARAB_MAP_NAME,
     ETHI_MAP_NAME,
     HARARI_LEXICON_NAME,
     align_entries,
     build_mapping,
+    canonicalize_arabic_field,
+    canonicalize_geez_field,
     fold_latin,
     load_fidel_lexicon,
     main,
     normalize_arabic,
     normalize_ethiopic,
     parse_teckit_map,
+    resolve_map_path,
 )
 
 # Line numbers matter: rules are asserted through their provenance ("file:line").
@@ -107,6 +110,25 @@ class NormalizeTests(unittest.TestCase):
     def test_ethiopic_vowel_length_mark_becomes_third_order(self):
         self.assertEqual(normalize_ethiopic("በ፞"), "ባ")
 
+    def test_ethiopic_vowel_length_mark_after_other_orders_is_dropped(self):
+        # Long e/i/o/u are written by the map as the same syllable plus a
+        # combining acute, so the plain syllable is the canonical form.
+        self.assertEqual(normalize_ethiopic("ሌ፞"), "ሌ")
+        self.assertEqual(normalize_ethiopic("ሊ፞"), "ሊ")
+        self.assertEqual(normalize_ethiopic("ል፞"), "ል")
+        self.assertEqual(normalize_ethiopic("ሎ፞"), "ሎ")
+        self.assertEqual(normalize_ethiopic("ሉ፞"), "ሉ")
+
+    def test_ethiopic_vowel_length_mark_needs_a_preceding_syllable(self):
+        self.assertEqual(normalize_ethiopic("፞"), "")
+        self.assertEqual(normalize_ethiopic("፞በ"), "በ")
+        self.assertEqual(normalize_ethiopic("በ፞፞"), "ባ")
+
+    def test_ethiopic_punctuation_and_numerals_are_dropped(self):
+        self.assertEqual(normalize_ethiopic("በ፡ረ"), "በረ")
+        self.assertEqual(normalize_ethiopic("በ።"), "በ")
+        self.assertEqual(normalize_ethiopic("በ፩፪"), "በ")
+
     def test_ethiopic_keeps_only_ethiopic_characters(self):
         self.assertEqual(normalize_ethiopic("aብበይ"), "ብበይ")
 
@@ -170,6 +192,69 @@ class MappingTests(unittest.TestCase):
         self.assertEqual(stats["keys_with_arabic"], 4)
         self.assertEqual(stats["keys_with_both"], 2)
         self.assertEqual(self.meta["resources"]["ethi.map"]["usable_rules"], 6)
+        # Single-character rules are what make a map able to spell a word on
+        # its own; the Arabic map is incomplete upstream and has none.
+        self.assertEqual(self.meta["resources"]["ethi.map"]["single_char_rules"], 5)
+        self.assertEqual(self.meta["resources"]["arab.map"]["single_char_rules"], 1)
+
+
+class CanonicalizeTests(unittest.TestCase):
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        d = Path(self._tmp.name)
+        (d / "ethi.map").write_text(ETHI_MAP, encoding="utf-8")
+        (d / "arab.map").write_text(ARAB_MAP, encoding="utf-8")
+        self.mapping, _ = build_mapping(d / "ethi.map", d / "arab.map")
+
+    def tearDown(self):
+        self._tmp.cleanup()
+
+    def test_bracketed_variant_is_removed(self):
+        text, flags = canonicalize_geez_field("ሸንነቅ (ሸንነቆ)", self.mapping)
+        self.assertEqual(text, "ሸንነቅ")
+        self.assertTrue(flags["bracketed"])
+
+    def test_first_variant_is_kept(self):
+        text, flags = canonicalize_geez_field("መሜጫ/ማሕጠብ", self.mapping)
+        self.assertEqual(text, "መሜጫ")
+        self.assertTrue(flags["multi_variant"])
+
+    def test_latin_run_is_transliterated(self):
+        text, flags = canonicalize_geez_field("aበ", self.mapping)
+        self.assertEqual(text, "አበ")
+        self.assertEqual(flags["latin_runs_converted"], 1)
+        self.assertEqual(flags["latin_runs_dropped"], 0)
+
+    def test_wholly_latin_field_becomes_comparable(self):
+        text, _ = canonicalize_geez_field("ba", self.mapping)
+        self.assertEqual(text, "በ")
+
+    def test_unmappable_latin_run_is_dropped(self):
+        text, flags = canonicalize_geez_field("xበ", self.mapping)
+        self.assertEqual(text, "በ")
+        self.assertEqual(flags["latin_runs_dropped"], 1)
+
+    def test_vowel_length_mark_flag_and_rewrite(self):
+        text, flags = canonicalize_geez_field("በ፞", self.mapping)
+        self.assertEqual(text, "ባ")
+        self.assertTrue(flags["vowel_length_mark"])
+
+    def test_arabic_field_canonicalization(self):
+        text, flags = canonicalize_arabic_field("بَحَر (بحر)")
+        self.assertEqual(text, "بحر")
+        self.assertTrue(flags["bracketed"])
+
+
+class MapPathTests(unittest.TestCase):
+    def test_accepts_upstream_and_legacy_names(self):
+        with tempfile.TemporaryDirectory() as td:
+            d = Path(td)
+            (d / ETHI_MAP_NAME).write_text("x", encoding="utf-8")
+            (d / f"enabling_{ARAB_MAP_NAME}").write_text("x", encoding="utf-8")
+            self.assertEqual(resolve_map_path(d, ETHI_MAP_NAME), d / ETHI_MAP_NAME)
+            self.assertEqual(
+                resolve_map_path(d, ARAB_MAP_NAME), d / f"enabling_{ARAB_MAP_NAME}"
+            )
 
 
 class AlignTests(unittest.TestCase):
@@ -199,6 +284,16 @@ class AlignTests(unittest.TestCase):
         self.assertEqual(aligned["scripts"]["arabic"]["entries_missing_existing"], 6)
         self.assertEqual(aligned["scripts"]["arabic"]["entries_checked"], 0)
 
+    def test_mixed_latin_field_can_agree(self):
+        # A wholly Latin field used to normalize to "" (missing existing);
+        # after Latin-run conversion it is the mapped spelling.
+        entries = [{"id": "m1", "headword": "ba", "headword_geez": "ba"}]
+        geez = align_entries(entries, self.mapping)["scripts"]["geez"]
+        self.assertEqual(geez["agree"], 1)
+        self.assertEqual(geez["entries_checked"], 1)
+        self.assertEqual(geez["existing_latin_runs_converted"], 1)
+        self.assertEqual(geez["existing_mixed_script"], 1)
+
 
 class MainTests(unittest.TestCase):
     def test_main_writes_report_from_fixture_resources(self):
@@ -226,6 +321,7 @@ class MainTests(unittest.TestCase):
                         "--external", str(external),
                         "--out", str(out),
                         "--max-examples", "2",
+                        "--baseline", "",
                     ]
                 )
 
@@ -238,6 +334,52 @@ class MainTests(unittest.TestCase):
                 self.assertIn(key, section)
         self.assertEqual(report["scripts"]["geez"]["agree"], 1)
         self.assertEqual(report["mapping"]["resources"][ETHI_MAP_NAME]["rules_parsed"], 7)
+        self.assertFalse(report["before_after"]["available"])
+
+    def test_main_reports_before_after_against_a_baseline(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            external = root / "external"
+            (external / "github").mkdir(parents=True)
+            (external / "corpus").mkdir()
+            (external / "github" / ETHI_MAP_NAME).write_text(ETHI_MAP, encoding="utf-8")
+            (external / "github" / ARAB_MAP_NAME).write_text(ARAB_MAP, encoding="utf-8")
+            (external / "corpus" / HARARI_LEXICON_NAME).write_text("{}", encoding="utf-8")
+            (external / "corpus" / AMHARIC_LEXICON_NAME).write_text("[]", encoding="utf-8")
+            dataset = root / "dataset.json"
+            dataset.write_text(json.dumps({"entries": ENTRIES}), encoding="utf-8")
+            baseline = root / "baseline.json"
+            baseline.write_text(
+                json.dumps(
+                    {
+                        "generated_at": "2026-01-01T00:00:00+00:00",
+                        "scripts": {
+                            "geez": {"entries_checked": 4, "agree": 1, "conflict": 2, "agree_rate": 0.25},
+                            "arabic": {"entries_checked": 0, "agree": 0, "conflict": 0, "agree_rate": None},
+                        },
+                    }
+                ),
+                encoding="utf-8",
+            )
+            out = root / "results" / "v2.json"
+
+            with contextlib.redirect_stdout(io.StringIO()):
+                main(
+                    [
+                        "--dataset", str(dataset),
+                        "--external", str(external),
+                        "--out", str(out),
+                        "--baseline", str(baseline),
+                    ]
+                )
+
+            report = json.loads(out.read_text(encoding="utf-8"))
+        comparison = report["before_after"]
+        self.assertTrue(comparison["available"])
+        self.assertEqual(comparison["scripts"]["geez"]["before"]["agree"], 1)
+        self.assertEqual(comparison["scripts"]["geez"]["after"]["agree"], 1)
+        self.assertEqual(comparison["scripts"]["geez"]["delta"]["agree"], 0)
+        self.assertIsNone(comparison["scripts"]["arabic"]["delta"]["agree_rate"])
 
 
 if __name__ == "__main__":

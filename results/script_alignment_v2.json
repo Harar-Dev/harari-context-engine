@@ -1,0 +1,1231 @@
+{
+  "generated_at": "2026-12-15T15:48:49+00:00",
+  "dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json",
+  "entries_total": 31756,
+  "mapping": {
+    "latin_keys": 1417,
+    "keys_with_geez": 995,
+    "keys_with_arabic": 521,
+    "keys_with_both": 99,
+    "max_key_len": 15,
+    "provenance": {
+      "geez": {
+        "amharic_fidel_lexicon.json": 349,
+        "har-latn2ethi.map": 995,
+        "harari_fidel_lexicon.json": 401
+      },
+      "arabic": {
+        "har-latn2arab.map": 521
+      }
+    },
+    "sample_pairs": [
+      {
+        "latin": "a",
+        "geez": "አ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:933",
+            "harari_fidel_lexicon.json",
+            "amharic_fidel_lexicon.json"
+          ]
+        }
+      },
+      {
+        "latin": "azânkha",
+        "geez": null,
+        "arabic": "اذانخ",
+        "provenance": {
+          "arabic": [
+            "har-latn2arab.map:253"
+          ]
+        }
+      },
+      {
+        "latin": "châ",
+        "geez": "ቻ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:1019",
+            "harari_fidel_lexicon.json",
+            "amharic_fidel_lexicon.json"
+          ]
+        }
+      },
+      {
+        "latin": "cʼâ",
+        "geez": "ጭኣ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:500"
+          ]
+        }
+      },
+      {
+        "latin": "dʼe",
+        "geez": "ድኤ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:511",
+            "amharic_fidel_lexicon.json"
+          ]
+        }
+      },
+      {
+        "latin": "ggheʼ",
+        "geez": null,
+        "arabic": "غي",
+        "provenance": {
+          "arabic": [
+            "har-latn2arab.map:538"
+          ]
+        }
+      },
+      {
+        "latin": "gnû",
+        "geez": "ኙ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:874",
+            "harari_fidel_lexicon.json",
+            "amharic_fidel_lexicon.json"
+          ]
+        }
+      },
+      {
+        "latin": "h",
+        "geez": "ሕ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:1121",
+            "harari_fidel_lexicon.json",
+            "amharic_fidel_lexicon.json"
+          ]
+        }
+      },
+      {
+        "latin": "ju",
+        "geez": "ጁ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:959",
+            "harari_fidel_lexicon.json",
+            "amharic_fidel_lexicon.json"
+          ]
+        }
+      },
+      {
+        "latin": "kû",
+        "geez": "ኩ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:876",
+            "harari_fidel_lexicon.json",
+            "amharic_fidel_lexicon.json"
+          ]
+        }
+      },
+      {
+        "latin": "misrazina",
+        "geez": null,
+        "arabic": "مصرزن",
+        "provenance": {
+          "arabic": [
+            "har-latn2arab.map:314"
+          ]
+        }
+      },
+      {
+        "latin": "qa",
+        "geez": "ቀ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:905",
+            "harari_fidel_lexicon.json",
+            "amharic_fidel_lexicon.json"
+          ]
+        }
+      },
+      {
+        "latin": "rû",
+        "geez": "ሩ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:865",
+            "harari_fidel_lexicon.json",
+            "amharic_fidel_lexicon.json"
+          ]
+        }
+      },
+      {
+        "latin": "shʼâ",
+        "geez": "ሽኣ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:449"
+          ]
+        }
+      },
+      {
+        "latin": "to",
+        "geez": "ቶ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:1092",
+            "harari_fidel_lexicon.json",
+            "amharic_fidel_lexicon.json"
+          ]
+        }
+      },
+      {
+        "latin": "xhâ",
+        "geez": "ዻ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:1032",
+            "harari_fidel_lexicon.json"
+          ]
+        }
+      },
+      {
+        "latin": "xʼho",
+        "geez": "ጥሖ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:366"
+          ]
+        }
+      },
+      {
+        "latin": "zha",
+        "geez": "ዠ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:916",
+            "amharic_fidel_lexicon.json"
+          ]
+        }
+      },
+      {
+        "latin": "zʼzhu",
+        "geez": "ዝዡ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:378"
+          ]
+        }
+      },
+      {
+        "latin": "ȧʼô",
+        "geez": "ዕኦ",
+        "arabic": null,
+        "provenance": {
+          "geez": [
+            "har-latn2ethi.map:477"
+          ]
+        }
+      }
+    ],
+    "resources": {
+      "har-latn2ethi.map": {
+        "rules_parsed": 1025,
+        "forward_rules": 1025,
+        "usable_rules": 995,
+        "single_char_rules": 38,
+        "sha256": "239dd67704d3234fd5f840b6f564b2b590c3c7928eebdd01fe97edfba34ab1ee"
+      },
+      "har-latn2arab.map": {
+        "rules_parsed": 595,
+        "forward_rules": 524,
+        "usable_rules": 521,
+        "single_char_rules": 0,
+        "sha256": "dbf06d2fc4e8f3f939fdeaf3a60823bb8465f75c5bdd0faa00089e0af6fcdef5"
+      },
+      "harari_fidel_lexicon.json": {
+        "words": 9370
+      },
+      "amharic_fidel_lexicon.json": {
+        "words": 8362
+      }
+    },
+    "duplicate_rules_skipped": 0
+  },
+  "canonicalization": {
+    "geez": [
+      "NFC first; only Ethiopic syllables U+1200-U+135A are kept - punctuation U+1360-U+1368, numerals U+1369-U+137C and combining marks are dropped",
+      "U+135E (vowel length mark) after a 1st-order syllable is rewritten to the 3rd order (በ፞ -> ባ); after any other order it is dropped, because the map writes those long vowels as the same syllable plus a combining acute, which is dropped too",
+      "bracketed variants/glosses are removed: 'ሸንነቅ (ሸንነቆ)' -> 'ሸንነቅ'",
+      "comma/slash separated alternatives keep the first non-empty variant",
+      "Latin runs inside the field are transliterated with the same Ethiopic TECkit map (sources use Latin letters as stand-ins for missing fidel); runs that cannot be fully mapped are dropped",
+      "whitespace needs no special case: only Ethiopic syllables survive normalization, so multi-word fields compare as their concatenated syllables"
+    ],
+    "arabic": [
+      "NFC first; combining marks, tatweel, alef forms, alef maksura and ta marbuta are folded to one skeleton",
+      "bracketed variants/glosses are removed and comma/slash separated alternatives keep the first non-empty variant",
+      "Latin letters inside the field are not converted (the Arabic map is incomplete); the field compares on its Arabic skeleton only"
+    ]
+  },
+  "scripts": {
+    "geez": {
+      "entries": 31756,
+      "entries_with_existing": 30688,
+      "entries_missing_existing": 1068,
+      "existing_unusable": 0,
+      "existing_mixed_script": 2892,
+      "existing_bracketed": 78,
+      "existing_multi_variant": 95,
+      "existing_vowel_length_mark": 2300,
+      "existing_latin_runs_converted": 3222,
+      "existing_latin_runs_dropped": 5,
+      "entries_with_full_mapping": 9799,
+      "entries_checked": 8850,
+      "agree": 5911,
+      "conflict": 2926,
+      "agree_ignoring_initial_vowel": 13,
+      "agree_rate": 0.6679,
+      "no_mapping": 21838,
+      "no_mapping_reasons": {
+        "headword_in_target_script": 21826,
+        "unmapped_letter:ʿ": 7,
+        "unmapped_letter:ŋ": 5
+      },
+      "mapped_but_existing_missing": 949,
+      "mapped_word_in_harari_lexicon": 1132,
+      "by_source": {
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)": {
+          "checked": 4380,
+          "agree": 3412,
+          "conflict": 968
+        },
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)": {
+          "checked": 176,
+          "agree": 134,
+          "conflict": 42
+        },
+        "Leslau 1963, Harari dictionary (index section)": {
+          "checked": 1435,
+          "agree": 730,
+          "conflict": 705
+        },
+        "ocr+vision": {
+          "checked": 310,
+          "agree": 186,
+          "conflict": 124
+        },
+        "vision": {
+          "checked": 2387,
+          "agree": 1353,
+          "conflict": 1034
+        },
+        "(other sources)": {
+          "checked": 162,
+          "agree": 96,
+          "conflict": 66
+        }
+      }
+    },
+    "arabic": {
+      "entries": 31756,
+      "entries_with_existing": 8860,
+      "entries_missing_existing": 22896,
+      "existing_unusable": 3,
+      "existing_mixed_script": 734,
+      "existing_bracketed": 0,
+      "existing_multi_variant": 0,
+      "existing_vowel_length_mark": 0,
+      "existing_latin_runs_converted": 0,
+      "existing_latin_runs_dropped": 0,
+      "entries_with_full_mapping": 10,
+      "entries_checked": 9,
+      "agree": 0,
+      "conflict": 9,
+      "agree_ignoring_initial_vowel": 0,
+      "agree_rate": 0.0,
+      "no_mapping": 8851,
+      "no_mapping_reasons": {
+        "unmapped_letter:a": 1082,
+        "unmapped_letter:m": 883,
+        "unmapped_letter:h": 733,
+        "unmapped_letter:s": 687,
+        "unmapped_letter:g": 665,
+        "unmapped_letter:t": 654,
+        "unmapped_letter:q": 567,
+        "unmapped_letter:d": 534,
+        "unmapped_letter:b": 527,
+        "unmapped_letter:k": 384
+      },
+      "mapped_but_existing_missing": 1,
+      "mapped_word_in_harari_lexicon": 0,
+      "by_source": {
+        "(other sources)": {
+          "checked": 9,
+          "agree": 0,
+          "conflict": 9
+        }
+      }
+    }
+  },
+  "before_after": {
+    "available": true,
+    "baseline_file": "results/script_alignment.json",
+    "baseline_generated_at": "2026-12-15T15:14:59+00:00",
+    "scripts": {
+      "geez": {
+        "before": {
+          "entries_with_existing": 30670,
+          "entries_missing_existing": 1086,
+          "entries_with_full_mapping": 9799,
+          "entries_checked": 8832,
+          "agree": 3813,
+          "conflict": 4017,
+          "agree_ignoring_initial_vowel": 1002,
+          "agree_rate": 0.4317
+        },
+        "after": {
+          "entries_with_existing": 30688,
+          "entries_missing_existing": 1068,
+          "entries_with_full_mapping": 9799,
+          "entries_checked": 8850,
+          "agree": 5911,
+          "conflict": 2926,
+          "agree_ignoring_initial_vowel": 13,
+          "agree_rate": 0.6679
+        },
+        "delta": {
+          "entries_with_existing": 18,
+          "entries_missing_existing": -18,
+          "entries_with_full_mapping": 0,
+          "entries_checked": 18,
+          "agree": 2098,
+          "conflict": -1091,
+          "agree_ignoring_initial_vowel": -989,
+          "agree_rate": 0.2362
+        }
+      },
+      "arabic": {
+        "before": {
+          "entries_with_existing": 8860,
+          "entries_missing_existing": 22896,
+          "entries_with_full_mapping": 10,
+          "entries_checked": 9,
+          "agree": 0,
+          "conflict": 9,
+          "agree_ignoring_initial_vowel": 0,
+          "agree_rate": 0.0
+        },
+        "after": {
+          "entries_with_existing": 8860,
+          "entries_missing_existing": 22896,
+          "entries_with_full_mapping": 10,
+          "entries_checked": 9,
+          "agree": 0,
+          "conflict": 9,
+          "agree_ignoring_initial_vowel": 0,
+          "agree_rate": 0.0
+        },
+        "delta": {
+          "entries_with_existing": 0,
+          "entries_missing_existing": 0,
+          "entries_with_full_mapping": 0,
+          "entries_checked": 0,
+          "agree": 0,
+          "conflict": 0,
+          "agree_ignoring_initial_vowel": 0,
+          "agree_rate": 0.0
+        }
+      }
+    }
+  },
+  "conflicts": {
+    "geez": [
+      {
+        "id": "har:bah-f1febf",
+        "headword": "-bah",
+        "existing": "በህ",
+        "mapped": "በሕ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:be-huluf",
+        "headword": "-be huluf",
+        "existing": "ቤሁሉፍ",
+        "mapped": "ቤሑሉፍ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:a-bahara-394870",
+        "headword": "a-bāhara",
+        "existing": "አባሀረ",
+        "mapped": "አባሐረ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:a-falaha",
+        "headword": "a-fäläha",
+        "existing": "አፍልሀ",
+        "mapped": "አፈለሐ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:a-qiraba",
+        "headword": "a-qiräba",
+        "existing": "አቂርበ",
+        "mapped": "አቂረበ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:a-senana-780d1e",
+        "headword": "a-senāña",
+        "existing": "አሴናኘ",
+        "mapped": "አሴናነ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:a-wazaa-c9d4d2",
+        "headword": "a-wäzaʾa",
+        "existing": "አውዘአ",
+        "mapped": "አወዘእአ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:abaara",
+        "headword": "aba'ara",
+        "existing": "አበአረ",
+        "mapped": "አበእአረ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:abahara",
+        "headword": "abahara",
+        "existing": "አበሀረ",
+        "mapped": "አበሐረ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:abala",
+        "headword": "abäla",
+        "existing": "አብለ",
+        "mapped": "አበለ",
+        "source": "vision"
+      },
+      {
+        "id": "har:abaliha",
+        "headword": "abaliha",
+        "existing": "አበሊሀ",
+        "mapped": "አበሊሐ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:abasa",
+        "headword": "abäsa",
+        "existing": "አብሰ",
+        "mapped": "አበሰ",
+        "source": "vision"
+      },
+      {
+        "id": "har:abi",
+        "headword": "əbiʾ",
+        "existing": "እቢ",
+        "mapped": "ቢእ",
+        "source": "vision"
+      },
+      {
+        "id": "har:abilaa",
+        "headword": "abila'a",
+        "existing": "አቢለአ",
+        "mapped": "አቢለእአ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:abok-bah-taraati",
+        "headword": "abōk-baḥ ṭäräʾäti",
+        "existing": "አቦክበሕጥርእቲ",
+        "mapped": "አቦክበሕተረእአቲ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:abultayni",
+        "headword": "abulṭayni",
+        "existing": "አቡልጠይኒ",
+        "mapped": "አቡልተይኒ",
+        "source": "vision"
+      },
+      {
+        "id": "har:abuzaha",
+        "headword": "abuzaha",
+        "existing": "አቡዘሀ",
+        "mapped": "አቡዘሐ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:abzah-872dab",
+        "headword": "abzah",
+        "existing": "አብዘህ",
+        "mapped": "አብዘሕ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:abzah-girum",
+        "headword": "abzah girum",
+        "existing": "አብዘህጊሩም",
+        "mapped": "አብዘሕጊሩም",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:abzah-usu",
+        "headword": "abzah usu",
+        "existing": "አብዘህኡሱ",
+        "mapped": "አብዘሕኡሱ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:abzah-om",
+        "headword": "abzah-ōm",
+        "existing": "አብዘህኦም",
+        "mapped": "አብዘሕኦም",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:abzahem",
+        "headword": "abzahem",
+        "existing": "አብዘሄም",
+        "mapped": "አብዘሔም",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ad-arada",
+        "headword": "äd äräda",
+        "existing": "አድአርደ",
+        "mapped": "አድአረደ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:adab",
+        "headword": "adäb",
+        "existing": "አድብ",
+        "mapped": "አደብ",
+        "source": "vision"
+      },
+      {
+        "id": "har:adab-asa",
+        "headword": "adäb āša",
+        "existing": "አድብኣሰ",
+        "mapped": "አደብኣሰ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:adab-zala-451a60",
+        "headword": "adäb zala",
+        "existing": "አድብዘለ",
+        "mapped": "አደብዘለ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:adab-zala-cc1751",
+        "headword": "adäb zäla",
+        "existing": "አድብዝለ",
+        "mapped": "አደብዘለ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:adab-be",
+        "headword": "adäb-be",
+        "existing": "አድብቤ",
+        "mapped": "አደብቤ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:adam",
+        "headword": "ādäm",
+        "existing": "ኣድም",
+        "mapped": "ኣደም",
+        "source": "vision"
+      },
+      {
+        "id": "har:adaqa",
+        "headword": "ādäqa",
+        "existing": "ኣድቀ",
+        "mapped": "ኣደቀ",
+        "source": "vision"
+      },
+      {
+        "id": "har:adari",
+        "headword": "adäri",
+        "existing": "አድሪ",
+        "mapped": "አደሪ",
+        "source": "vision"
+      },
+      {
+        "id": "har:addalaha",
+        "headword": "addalaha",
+        "existing": "አድደለሀ",
+        "mapped": "አድደለሐ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:adihabi",
+        "headword": "adihabi",
+        "existing": "አዲሀቢ",
+        "mapped": "አዲሐቢ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:adub-qahil",
+        "headword": "adūb qahil",
+        "existing": "አዱብቀሂል",
+        "mapped": "አዱብቀሒል",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:af-fatara",
+        "headword": "af fätärä",
+        "existing": "አፍፍትር",
+        "mapped": "አፍፈተረ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:af-zalela",
+        "headword": "af zälela",
+        "existing": "አፍዝሌለ",
+        "mapped": "አፍዘሌለ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:afaceha",
+        "headword": "afaceha",
+        "existing": "አፈጬሀ",
+        "mapped": "አፈጬሐ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:afar-wanag",
+        "headword": "afār wänāġ",
+        "existing": "አፋርውናግ",
+        "mapped": "አፋርወናግ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:afaraha",
+        "headword": "afaraha",
+        "existing": "አፈረሀ",
+        "mapped": "አፈረሐ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:afulaha",
+        "headword": "afulaha",
+        "existing": "አፉለሀ",
+        "mapped": "አፉለሐ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:agabari",
+        "headword": "agäbāri",
+        "existing": "አግባሪ",
+        "mapped": "አገባሪ",
+        "source": "vision"
+      },
+      {
+        "id": "har:agabari-aqeca",
+        "headword": "agäbäri aqēča",
+        "existing": "አግብሪአቄጨ",
+        "mapped": "አገበሪአቄጨ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:agabari-gehri",
+        "headword": "agabari gehri",
+        "existing": "አገበሪጌህሪ",
+        "mapped": "አገበሪጌሕሪ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:agabari-gerhi",
+        "headword": "agabari gerhi",
+        "existing": "አገበሪጌርሂ",
+        "mapped": "አገበሪጌርሒ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:agabari-qehri",
+        "headword": "agabari qehri",
+        "existing": "አገበሪቄህሪ",
+        "mapped": "አገበሪቄሕሪ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:agada",
+        "headword": "agäda",
+        "existing": "አግደ",
+        "mapped": "አገደ",
+        "source": "vision"
+      },
+      {
+        "id": "har:agadu",
+        "headword": "agädu",
+        "existing": "አግዱ",
+        "mapped": "አገዱ",
+        "source": "vision"
+      },
+      {
+        "id": "har:agaguid-xana",
+        "headword": "agäguid xāna",
+        "existing": "አግጉኢድጣነ",
+        "mapped": "አገጉኢድጣነ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:aganew",
+        "headword": "agāñew",
+        "existing": "አጋኜው",
+        "mapped": "አጋኔው",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:agara-gazi",
+        "headword": "agärä gäži",
+        "existing": "አግርግዚ",
+        "mapped": "አገረገዚ",
+        "source": "vision"
+      },
+      {
+        "id": "har:agargara",
+        "headword": "agärgära",
+        "existing": "አግርግረ",
+        "mapped": "አገርገረ",
+        "source": "vision"
+      },
+      {
+        "id": "har:aggar-be",
+        "headword": "äggär-be",
+        "existing": "አግግርቤ",
+        "mapped": "አግገርቤ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:agnabi",
+        "headword": "aġnabī",
+        "existing": "አግነቢ",
+        "mapped": "አኘቢ",
+        "source": "vision"
+      },
+      {
+        "id": "har:agranna",
+        "headword": "agräñña",
+        "existing": "አግርኝኘ",
+        "mapped": "አግረንነ",
+        "source": "vision"
+      },
+      {
+        "id": "har:agrawaram",
+        "headword": "agrāwāräm",
+        "existing": "አግራዋርም",
+        "mapped": "አግራዋረም",
+        "source": "vision"
+      },
+      {
+        "id": "har:ah-fd0aa9-2",
+        "headword": "ah",
+        "existing": "አህ",
+        "mapped": "አሕ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-322266-2",
+        "headword": "ahad",
+        "existing": "አሀድ",
+        "mapped": "አሐድ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-abba",
+        "headword": "ahad abba",
+        "existing": "አሀድአብበ",
+        "mapped": "አሐድአብበ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-ahad",
+        "headword": "ahad ahad",
+        "existing": "አሀድአሀድ",
+        "mapped": "አሐድአሐድ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-ahad-le",
+        "headword": "ahad ahad-le",
+        "existing": "አሀድአሀድሌ",
+        "mapped": "አሐድአሐድሌ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-attay-be",
+        "headword": "ahad attay-be",
+        "existing": "አሀድአትተይቤ",
+        "mapped": "አሐድአትተይቤ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-ayna",
+        "headword": "ahad ayna",
+        "existing": "አሀድአይነ",
+        "mapped": "አሐድአይነ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahad-gir-um",
+        "headword": "ahad gir-um",
+        "existing": "አሀድጊርኡም",
+        "mapped": "አሐድጊርኡም",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahad-girum",
+        "headword": "ahad girum",
+        "existing": "አሀድጊሩም",
+        "mapped": "አሐድጊሩም",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-kut-be",
+        "headword": "ahad kut-be",
+        "existing": "አሀድኩትቤ",
+        "mapped": "አሐድኩትቤ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-mas",
+        "headword": "aḥad mäš",
+        "existing": "አሐድምስ",
+        "mapped": "አሐድመስ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahad-meg",
+        "headword": "ahad meg",
+        "existing": "አሀድሜግ",
+        "mapped": "አሐድሜግ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-suum",
+        "headword": "aḥad su'um",
+        "existing": "አሐድሱኡም",
+        "mapped": "አሐድሱእኡም",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahad-suum-62f379",
+        "headword": "aḥad suʾum",
+        "existing": "አሐድሱኡም",
+        "mapped": "አሐድሱእኡም",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahad-swum",
+        "headword": "ahad swum",
+        "existing": "አሀድስዉም",
+        "mapped": "አሐድስዉም",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-usuum",
+        "headword": "ahad usu'um",
+        "existing": "አሀድኡሱኡም",
+        "mapped": "አሐድኡሱእኡም",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-usuum-905248",
+        "headword": "aḥad usuʾum",
+        "existing": "አሐድኡሱኡም",
+        "mapped": "አሐድኡሱእኡም",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahad-uswwn",
+        "headword": "ahad uswwn",
+        "existing": "አሀድኡስውውን",
+        "mapped": "አሐድኡስውውን",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-hit-fod-arada",
+        "headword": "ahad-hit fod arada",
+        "existing": "አሀድሂትፎድአረደ",
+        "mapped": "አሐድሒትፎድአረደ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-hu-fon-arada",
+        "headword": "ahad-hu fon arada",
+        "existing": "አሀድሁፎንአረደ",
+        "mapped": "አሐድሑፎንአረደ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahad-ku-fon-arada",
+        "headword": "aḥad-ku fōn äräda",
+        "existing": "አሐድኩፎንአርደ",
+        "mapped": "አሐድኩፎንአረደ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahad-qassi",
+        "headword": "ahad-qässi",
+        "existing": "አሀድቅስሲ",
+        "mapped": "አሐድቀስሲ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahad-ziyu-akad-ziyu",
+        "headword": "ahad-ziyu akad-ziyu",
+        "existing": "አሀድዚዩአከድዚዩ",
+        "mapped": "አሐድዚዩአከድዚዩ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahadde-40edae",
+        "headword": "ahadde",
+        "existing": "አሀድዴ",
+        "mapped": "አሐድዴ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahadde-be",
+        "headword": "ahadde-be",
+        "existing": "አሀድዴቤ",
+        "mapped": "አሐድዴቤ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahade-koot",
+        "headword": "ahade ko'ot",
+        "existing": "አሀዴኮኦት",
+        "mapped": "አሐዴኮእኦት",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahadnat-be",
+        "headword": "aḥadnät-be",
+        "existing": "አሐድንትቤ",
+        "mapped": "አሐድነትቤ",
+        "source": "vision"
+      },
+      {
+        "id": "har:ahadndt-be",
+        "headword": "ahadndt-be",
+        "existing": "አሀድንድትቤ",
+        "mapped": "አሐድንድትቤ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahadnit-be",
+        "headword": "ahadnit-be",
+        "existing": "አሀድኒትቤ",
+        "mapped": "አሐድኒትቤ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahadsii",
+        "headword": "ahadsii",
+        "existing": "አሀድሲኢ",
+        "mapped": "አሐድሲኢ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahadu-m",
+        "headword": "ahadu-m",
+        "existing": "አሀዱም",
+        "mapped": "አሐዱም",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahar",
+        "headword": "ähär",
+        "existing": "አህር",
+        "mapped": "አሐር",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahar-amat",
+        "headword": "äḥär amät",
+        "existing": "አሕርአምት",
+        "mapped": "አሐርአመት",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahar-amat-18fa77",
+        "headword": "āhär amät",
+        "existing": "ኣህርአምት",
+        "mapped": "ኣሐርአመት",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahar-taqet",
+        "headword": "āhār ṭāqēt",
+        "existing": "ኣሃርጣቄት",
+        "mapped": "ኣሓርታቄት",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahar-be",
+        "headword": "äḥär-be",
+        "existing": "አሕርቤ",
+        "mapped": "አሐርቤ",
+        "source": "vision"
+      },
+      {
+        "id": "har:ahar-be-c4a607",
+        "headword": "ahar-be",
+        "existing": "አሀርቤ",
+        "mapped": "አሐርቤ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahar-le",
+        "headword": "ahar-le",
+        "existing": "አሀርሌ",
+        "mapped": "አሐርሌ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:aharezox",
+        "headword": "äḥärezox",
+        "existing": "አሕሬዞጥ",
+        "mapped": "አሐሬዞጥ",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahassii",
+        "headword": "aḥaššiʾi",
+        "existing": "አሐስሲኢ",
+        "mapped": "አሐስሲእኢ",
+        "source": "vision"
+      },
+      {
+        "id": "har:ahassri",
+        "headword": "ahaSsri",
+        "existing": "አሀስስሪ",
+        "mapped": "አሐስስሪ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahassuum",
+        "headword": "aḥassuʾum",
+        "existing": "አሐስሱኡም",
+        "mapped": "አሐስሱእኡም",
+        "source": "Leslau 1963, Harari dictionary (index section)"
+      },
+      {
+        "id": "har:ahasswum",
+        "headword": "ahasswum",
+        "existing": "አሀስስዉም",
+        "mapped": "አሐስስዉም",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahatiai",
+        "headword": "ahatiai",
+        "existing": "አሀቲአኢ",
+        "mapped": "አሐቲአኢ",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:ahatim",
+        "headword": "ahatim",
+        "existing": "አሀቲም",
+        "mapped": "አሐቲም",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      }
+    ],
+    "arabic": [
+      {
+        "id": "har:alla",
+        "headword": "alla",
+        "existing": "اللا",
+        "mapped": "الله",
+        "source": "vision"
+      },
+      {
+        "id": "har:alla-295479-2",
+        "headword": "alla",
+        "existing": "اللا",
+        "mapped": "الله",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:alla-295479-3",
+        "headword": "alla",
+        "existing": "اللا",
+        "mapped": "الله",
+        "source": "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)"
+      },
+      {
+        "id": "har:alla-alla",
+        "headword": "alla alla",
+        "existing": "اللااللا",
+        "mapped": "اللهالله",
+        "source": "vision"
+      },
+      {
+        "id": "har:alla-alla-363e94-2",
+        "headword": "alla alla",
+        "existing": "اللااللا",
+        "mapped": "اللهالله",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      },
+      {
+        "id": "har:azan",
+        "headword": "azān",
+        "existing": "ازان",
+        "mapped": "اذان",
+        "source": "vision"
+      },
+      {
+        "id": "har:azan-19e7f9-2",
+        "headword": "azān",
+        "existing": "ازان",
+        "mapped": "اذان",
+        "source": "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)"
+      },
+      {
+        "id": "har:fardi",
+        "headword": "fardi",
+        "existing": "فارد",
+        "mapped": "فرض",
+        "source": "vision"
+      },
+      {
+        "id": "har:fardi-eebe1a-2",
+        "headword": "fardi",
+        "existing": "فارد",
+        "mapped": "فرض",
+        "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+      }
+    ]
+  },
+  "notes": [
+    "mapping pairs come only from the TECkit maps; the fidel lexicons attest Ge'ez targets, they never invent Latin keys",
+    "existing fields are canonicalized before comparison (see the canonicalization block): U+135E is resolved, mixed Latin is transliterated, bracketed/variant noise is removed",
+    "agree_ignoring_initial_vowel counts strict conflicts that disappear when one word-initial glottal carrier (አ/ዐ series) is dropped from both sides; after Latin-run conversion it only catches leftovers",
+    "Arabic is only mappable for 10 entries (the map has no single-letter rules) and none of the 9 comparable ones agreed",
+    "the Arabic map is incomplete upstream too (https://github.com/enabling-languages/harari, mapping/teckit): it ends at '; dʼdh' with 0 single-letter rules; see data/script_maps/PROVENANCE.md",
+    "most unmatched Ge'ez entries have headwords already written in Ethiopic script, so a Latin mapping cannot apply to them"
+  ]
+}
