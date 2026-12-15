@@ -5,15 +5,15 @@
     "whole-book audit task (152 pages, 834,647 prompt tokens, results/global_audit.json)",
     "whole-dataset reconcile task (31,756 entries, 1,536,188 prompt tokens, results/dataset_reconcile.json)"
   ],
-  "next": "Phase 0: make repo public, screenshots, X post, form (Ash)",
+  "next": "Phase 1-4 parallel groundwork dispatched to subagents: verification layer, cross-script maps, sense clustering",
   "blocked_on_ash": [
     "X post from his account (twitter CLI not authenticated)",
-    "entry form submission",
-    "approval to make the repo public"
+    "entry form submission"
   ],
   "notes": [
+    "work mode: handoff sessions, not cron. Each session: read this ledger, take the next step, use subagents for parallel local work, commit, update this file.",
     "temperature must be omitted or 1; reasoning burns max_tokens - use >= 16000 for long-context tasks",
     "the whole dataset compact view is 2.33M chars (~1.5M prompt tokens) - fits one request",
-    "work sessions: one step per session, always commit results and update this file"
+    "subagents must not git commit; parent reviews and commits"
   ]
 }
