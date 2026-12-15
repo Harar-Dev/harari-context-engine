@@ -1,0 +1,18 @@
+{
+  "task": "dataset_reconcile",
+  "entries": 31756,
+  "context_chars": 2332271,
+  "usage": {
+    "prompt_tokens": 1536188,
+    "completion_tokens": 8330,
+    "total_tokens": 1544518,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4477
+    }
+  },
+  "seconds": 185.6,
+  "model": "subq-savant-1.4"
+}

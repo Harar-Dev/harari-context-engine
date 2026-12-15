@@ -1,0 +1,501 @@
+{
+  "dangling_refs": [
+    {
+      "target": "abāṭ",
+      "from_page": 25
+    },
+    {
+      "target": "qalil",
+      "from_page": 26
+    },
+    {
+      "target": "tufṭi",
+      "from_page": 28
+    },
+    {
+      "target": "qābqāb āśa",
+      "from_page": 28
+    },
+    {
+      "target": "laʾay",
+      "from_page": 36
+    },
+    {
+      "target": "iẓi",
+      "from_page": 40
+    },
+    {
+      "target": "fäläṭa",
+      "from_page": 40
+    },
+    {
+      "target": "yūqzāl",
+      "from_page": 38
+    },
+    {
+      "target": "tənśäś",
+      "from_page": 41
+    },
+    {
+      "target": "sox",
+      "from_page": 41
+    },
+    {
+      "target": "gala",
+      "from_page": 41
+    },
+    {
+      "target": "fazdéza",
+      "from_page": 57
+    },
+    {
+      "target": "vōqqe",
+      "from_page": 58
+    },
+    {
+      "target": "təy",
+      "from_page": 59
+    },
+    {
+      "target": "debābeh",
+      "from_page": 62
+    },
+    {
+      "target": "mādōšä",
+      "from_page": 65
+    },
+    {
+      "target": "agolalla",
+      "from_page": 73
+    },
+    {
+      "target": "asxora",
+      "from_page": 73
+    },
+    {
+      "target": "ušn",
+      "from_page": 73
+    },
+    {
+      "target": "aṭṭir",
+      "from_page": 74
+    },
+    {
+      "target": "ənǧära",
+      "from_page": 78
+    },
+    {
+      "target": "gaŋǧir",
+      "from_page": 78
+    },
+    {
+      "target": "bārāva",
+      "from_page": 52
+    },
+    {
+      "target": "mōqa",
+      "from_page": 35
+    },
+    {
+      "target": "ṭari",
+      "from_page": 35
+    },
+    {
+      "target": "fāqär",
+      "from_page": 162
+    },
+    {
+      "target": "amästi",
+      "from_page": 73
+    },
+    {
+      "target": "däläga",
+      "from_page": 32
+    },
+    {
+      "target": "-be",
+      "from_page": 48
+    },
+    {
+      "target": "ḥatāḥa",
+      "from_page": 127
+    }
+  ],
+  "inconsistent_headwords": [
+    {
+      "variants": [
+        "absum zālāśo",
+        "absum zälāšo",
+        "absum žālāšo"
+      ],
+      "pages": [
+        26
+      ]
+    },
+    {
+      "variants": [
+        "čäle",
+        "čälle"
+      ],
+      "pages": [
+        59
+      ]
+    },
+    {
+      "variants": [
+        "dil",
+        "dal",
+        "del"
+      ],
+      "pages": [
+        63
+      ]
+    },
+    {
+      "variants": [
+        "dilädäla",
+        "dilladala"
+      ],
+      "pages": [
+        63
+      ]
+    },
+    {
+      "variants": [
+        "dildila",
+        "dillila"
+      ],
+      "pages": [
+        63
+      ]
+    },
+    {
+      "variants": [
+        "däläga",
+        "dilāga"
+      ],
+      "pages": [
+        63,
+        64
+      ]
+    },
+    {
+      "variants": [
+        "dufun",
+        "duffun"
+      ],
+      "pages": [
+        62
+      ]
+    },
+    {
+      "variants": [
+        "gäba'a",
+        "gəbaʼa"
+      ],
+      "pages": [
+        75
+      ]
+    },
+    {
+      "variants": [
+        "gänän",
+        "gännān"
+      ],
+      "pages": [
+        81
+      ]
+    },
+    {
+      "variants": [
+        "gudor",
+        "gudōr"
+      ],
+      "pages": [
+        77
+      ]
+    },
+    {
+      "variants": [
+        "ḥadāra",
+        "ḥadära"
+      ],
+      "pages": [
+        88
+      ]
+    },
+    {
+      "variants": [
+        "ḥaläb",
+        "ḥalāb"
+      ],
+      "pages": [
+        90,
+        91
+      ]
+    },
+    {
+      "variants": [
+        "ḥaräq",
+        "ḥaraq"
+      ],
+      "pages": [
+        94
+      ]
+    },
+    {
+      "variants": [
+        "ḥači",
+        "ḥaṭi"
+      ],
+      "pages": [
+        87,
+        93
+      ]
+    },
+    {
+      "variants": [
+        "ko'ot",
+        "kōʾot",
+        "koʔot"
+      ],
+      "pages": [
+        98,
+        104,
+        112
+      ]
+    },
+    {
+      "variants": [
+        "laʾay",
+        "lāy"
+      ],
+      "pages": [
+        106
+      ]
+    },
+    {
+      "variants": [
+        "lēli",
+        "lāyli"
+      ],
+      "pages": [
+        108
+      ]
+    },
+    {
+      "variants": [
+        "mäxaṭa",
+        "mäḥaṭa",
+        "māhaṭa"
+      ],
+      "pages": [
+        92,
+        113,
+        114
+      ]
+    },
+    {
+      "variants": [
+        "mōt",
+        "moʾot"
+      ],
+      "pages": [
+        110,
+        122
+      ]
+    },
+    {
+      "variants": [
+        "mōy",
+        "moʼoy"
+      ],
+      "pages": [
+        111,
+        124
+      ]
+    },
+    {
+      "variants": [
+        "muṭṭï",
+        "mutti"
+      ],
+      "pages": [
+        41,
+        123
+      ]
+    },
+    {
+      "variants": [
+        "nädäba",
+        "nāḍäba"
+      ],
+      "pages": [
+        76,
+        125
+      ]
+    },
+    {
+      "variants": [
+        "näččih",
+        "nāčīh"
+      ],
+      "pages": [
+        125
+      ]
+    },
+    {
+      "variants": [
+        "nəsfi",
+        "nišfi",
+        "nisfi"
+      ],
+      "pages": [
+        40,
+        127
+      ]
+    },
+    {
+      "variants": [
+        "qälbi",
+        "qalbi"
+      ],
+      "pages": [
+        132,
+        142
+      ]
+    },
+    {
+      "variants": [
+        "qulu'",
+        "quluʾ"
+      ],
+      "pages": [
+        132,
+        139
+      ]
+    },
+    {
+      "variants": [
+        "šelāda",
+        "šēläda"
+      ],
+      "pages": [
+        60,
+        153
+      ]
+    },
+    {
+      "variants": [
+        "ṭäbäqä",
+        "ṭäbäqa"
+      ],
+      "pages": [
+        98,
+        160
+      ]
+    },
+    {
+      "variants": [
+        "ṭäläqä",
+        "ṭäläqa"
+      ],
+      "pages": [
+        162
+      ]
+    },
+    {
+      "variants": [
+        "wäldi",
+        "wəldi",
+        "wäldï"
+      ],
+      "pages": [
+        55,
+        167
+      ]
+    }
+  ],
+  "cognate_mismatches": [
+    {
+      "cognate": "indōč",
+      "headword": "idōč"
+    },
+    {
+      "cognate": "baẓāḥa",
+      "headword": "bäzäha"
+    },
+    {
+      "cognate": "abäžah",
+      "headword": "abzaḥ"
+    },
+    {
+      "cognate": "yibäžih",
+      "headword": "yibäzhi"
+    },
+    {
+      "cognate": "wəṭaʻa",
+      "headword": "wāṭaʔa"
+    },
+    {
+      "cognate": "wäṭa'a",
+      "headword": "wāṭaʔa"
+    },
+    {
+      "cognate": "mihdār",
+      "headword": "miḥdār"
+    },
+    {
+      "cognate": "mät-nāsa'",
+      "headword": "mätnāsa'"
+    },
+    {
+      "cognate": "qābri",
+      "headword": "qäbri"
+    },
+    {
+      "cognate": "igi",
+      "headword": "iġi"
+    },
+    {
+      "cognate": "zambī",
+      "headword": "zəmbi"
+    },
+    {
+      "cognate": "gäba'ä",
+      "headword": "gəbaʼa"
+    },
+    {
+      "cognate": "gäbaʼa",
+      "headword": "gəbaʼa"
+    },
+    {
+      "cognate": "gāf",
+      "headword": "gäf"
+    },
+    {
+      "cognate": "dūsär",
+      "headword": "dūssär"
+    },
+    {
+      "cognate": "arāb",
+      "headword": "aräb"
+    },
+    {
+      "cognate": "näčih",
+      "headword": "näččih"
+    },
+    {
+      "cognate": "däläga",
+      "headword": "dilāga"
+    },
+    {
+      "cognate": "gudor",
+      "headword": "gudōr"
+    },
+    {
+      "cognate": "ḥamāči",
+      "headword": "ḥamāṭ"
+    }
+  ]
+}

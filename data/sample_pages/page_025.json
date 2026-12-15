@@ -1,0 +1,1116 @@
+{
+ "page": 25,
+ "entries": [
+  {
+   "headword": "—ā",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "conjunction",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "and (used only when the two connected terms belong to a common semantic sphere)",
+     "part_of_speech": null,
+     "usage_notes": "Used in common semantic sphere, e.g. gār-ā abāt 'compound' (lit. 'house and courtyard')",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "gār-ā abāt",
+       "translation": "compound",
+       "literal_translation": "house and courtyard",
+       "cross_references": [
+        "gār"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "Cohen, Nouv. ét. 97; cf. also -wa, below"
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "cf",
+     "target": "-wa"
+    }
+   ],
+   "source": {
+    "page": 25,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "i",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "affirmative particle",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "yes, certainly",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Gt.",
+     "word": "ī",
+     "meaning": "yes, certainly!",
+     "notes": null
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Gt.",
+        "word": "ī",
+        "meaning": "yes, certainly!"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 25,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "abba",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "elder brother; form of address to the father or to an older brother or to a male person that is older than the speaker; any young man acting as 'brother' to the bride during the wedding ceremonies",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "gāre abba",
+       "translation": "husband",
+       "literal_translation": "the man of my house",
+       "cross_references": [
+        "gār"
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "abba mśiṭi",
+       "translation": "sister-in-law",
+       "literal_translation": "the wife of the elder brother",
+       "cross_references": [
+        "mśiṭi"
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "abba gē",
+       "translation": "boss",
+       "literal_translation": null,
+       "cross_references": [
+        "gē"
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "aḥad abba",
+       "translation": "a certain man",
+       "literal_translation": null,
+       "cross_references": [
+        "aḥad"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "abbiyye",
+        "meaning": "big brother!, uncle!"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Had.",
+        "word": "abbaayyo",
+        "meaning": "brother"
+       },
+       {
+        "language": "Ga.",
+        "word": "abba",
+        "meaning": "father, person"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "abbāy"
+    },
+    {
+     "type": "see",
+     "target": "abbāyyo"
+    }
+   ],
+   "source": {
+    "page": 25,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "abō",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "exclamation",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "exclamation of embarrassment or of boredom",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 25,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "ēb",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "disgrace",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ʿayb",
+     "meaning": "disgrace, shame",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "aybi"
+    }
+   ],
+   "source": {
+    "page": 25,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "ēbo",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "small spear",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "yäbbo",
+        "meaning": "small spear"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "ēbo",
+        "meaning": "small spear"
+       },
+       {
+        "language": "Som.",
+        "word": "ebo",
+        "meaning": "small spear"
+       },
+       {
+        "language": "Al.",
+        "word": "ēbú-ta",
+        "meaning": "small spear"
+       },
+       {
+        "language": "Had.",
+        "word": "hēbōʾo",
+        "meaning": "small spear"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 25,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "əbiʾ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "tear (n.)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "nəbāʿ",
+        "meaning": "flow"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Gt.",
+        "word": "ʾənbaʿ",
+        "meaning": "tear"
+       },
+       {
+        "language": "Tna.",
+        "word": "nəbʿat",
+        "meaning": "tear"
+       },
+       {
+        "language": "Arg.",
+        "word": "əmbi",
+        "meaning": "tear"
+       },
+       {
+        "language": "Gaf.",
+        "word": "əmbwā",
+        "meaning": "tear"
+       },
+       {
+        "language": "Č.",
+        "word": "əmba",
+        "meaning": "tear"
+       },
+       {
+        "language": "M.",
+        "word": "əmba",
+        "meaning": "tear"
+       },
+       {
+        "language": "Ms.",
+        "word": "əmba",
+        "meaning": "tear"
+       },
+       {
+        "language": "Amh.",
+        "word": "ənba",
+        "meaning": "tear"
+       },
+       {
+        "language": "Ed.",
+        "word": "imba",
+        "meaning": "tear"
+       },
+       {
+        "language": "Go.",
+        "word": "imba",
+        "meaning": "tear"
+       },
+       {
+        "language": "Gt.",
+        "word": "imba",
+        "meaning": "tear"
+       },
+       {
+        "language": "S.",
+        "word": "əmb",
+        "meaning": "tear"
+       },
+       {
+        "language": "Z.",
+        "word": "əmb",
+        "meaning": "tear"
+       },
+       {
+        "language": "W.",
+        "word": "imb",
+        "meaning": "tear"
+       },
+       {
+        "language": "A.",
+        "word": "əmbä",
+        "meaning": "tear"
+       }
+      ]
+     }
+    ],
+    "notes": "From Semitic root n-b-ʿ 'flow'"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 25,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "abōč",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "male, husband, courageous, brave hero, bold",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Z.",
+        "word": "obač",
+        "meaning": "male"
+       },
+       {
+        "language": "S.",
+        "word": "abač",
+        "meaning": "brave"
+       },
+       {
+        "language": "W.",
+        "word": "abač",
+        "meaning": "brave"
+       }
+      ]
+     }
+    ],
+    "notes": "Undoubtedly related to the Semitic root ʾb 'father'. For the ending -ōč, cf. also Har. indōč 'woman'."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "cf",
+     "target": "indōč"
+    }
+   ],
+   "source": {
+    "page": 25,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "abād",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "adverb",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "never",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "abadan"
+    }
+   ],
+   "source": {
+    "page": 25,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "abāḍ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "see abāṭ",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "abāṭ"
+    }
+   ],
+   "source": {
+    "page": 25,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "ābid",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "worshipper",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ʿābid",
+     "meaning": "worshipper",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "ibāda"
+    }
+   ],
+   "source": {
+    "page": 25,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "ibāda",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "prayer, worship",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "ibāḍ āša",
+       "translation": "pray",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ʿibāda",
+     "meaning": "prayer, worship",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "ābid"
+    }
+   ],
+   "source": {
+    "page": 25,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "abadan",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "adverb",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "never",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ʾabadan",
+     "meaning": "never",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "abäḍ"
+    }
+   ],
+   "source": {
+    "page": 25,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "abuğaḍid",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "kind of cloth",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Semitic",
+     "word": "South Arabian abu gidi",
+     "meaning": "cloth bearing the imprint of a goat or kid",
+     "notes": "R. B. Serjeant, in BSOAS 19 [1957], p. 236"
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "abuğādid",
+        "meaning": "kind of cloth"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "abuğadi",
+        "meaning": "kind of cloth"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 25,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "abäla",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "refuse",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Sid.",
+     "word": "abälla",
+     "meaning": "no!",
+     "notes": "Cerulli"
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ancient Har.",
+        "word": "ʿabala",
+        "meaning": "refuse"
+       }
+      ]
+     }
+    ],
+    "notes": "Not connected with Amh. abbälä 'cheat' (Cerulli 230), for which see ḥibābäla, below."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "ḥibābäla"
+    }
+   ],
+   "source": {
+    "page": 25,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "abulṭayni",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "the fourth period of the bäyag-season",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ʾal-buṭayn",
+     "meaning": "the fourth period of the bäyag-season",
+     "notes": "see Hommel 600, and manzil, below"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "manzīl"
+    }
+   ],
+   "source": {
+    "page": 25,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "abār",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "famine",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Gt.",
+        "word": "ʾabrä",
+        "meaning": "be dry"
+       },
+       {
+        "language": "Tna.",
+        "word": "ʿabra",
+        "meaning": "be dry"
+       },
+       {
+        "language": "Gur.",
+        "word": "abar",
+        "meaning": "dry season"
+       },
+       {
+        "language": "Tna.",
+        "word": "ʾabārä",
+        "meaning": "be meager"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "abār",
+        "meaning": "famine"
+       },
+       {
+        "language": "Som.",
+        "word": "abār",
+        "meaning": "dryness, famine"
+       },
+       {
+        "language": "Bil.",
+        "word": "ʿabār",
+        "meaning": "dryness"
+       }
+      ]
+     }
+    ],
+    "notes": "Probably connected with Semitic root ʿ-b-r 'dry'"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 25,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "abūra āša",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "verb",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "investigate, determine",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ʿabbara",
+     "meaning": "interpret",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 25,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "abäsa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "trouble, misfortune",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "abäsa",
+        "meaning": "trouble"
+       },
+       {
+        "language": "Gt.",
+        "word": "'abbäsä",
+        "meaning": "sin"
+       },
+       {
+        "language": "Gt.",
+        "word": "'abäsa",
+        "meaning": "delict, sin"
+       }
+      ]
+     }
+    ],
+    "notes": "Meaning derived from Gt. 'abbäsä 'sin', 'abäsa 'delict, sin'"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 25,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "absa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "whey",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 25,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "absum",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "circumcision",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "absum āša",
+       "translation": "circumcise",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "Cerulli 252 has habsum āša as an alternative form"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 25,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision"
+   }
+  },
+  {
+   "headword": "-ā",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "‘and’; is used only if the two terms are in a common semantic sphere, such as gār-ā abāt ‘compound’, lit. ‘house and courtyard’ (see RSE 16 [1960]. 26); perhaps also in Amharic expressions such as wänz-a-wänz ‘following the bed of the river’, lit. ‘river-and-river’; see Cohen, Nouv. ét. 97; see also -wa, below.",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 25,
+    "column": null,
+    "raw_text": null,
+    "confidence": 0.7,
+    "method": "ocr+vision"
+   }
+  }
+ ]
+}

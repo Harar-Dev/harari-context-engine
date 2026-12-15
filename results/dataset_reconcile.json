@@ -1,0 +1,583 @@
+{
+  "cross_script_conflicts": [
+    {
+      "forms": [
+        "gār",
+        "ገ፞ር",
+        "جار"
+      ],
+      "problem": "same 'house' lexeme is written ገር/ገ፞ር with different vowel marks and Arabic جار; other entries use the shorter gar"
+    },
+    {
+      "forms": [
+        "mi",
+        "ሚ",
+        "م"
+      ],
+      "problem": "water appears as mi/ሚ/م, miy/ሚይ/مي and mī/ሚ፞/مي"
+    },
+    {
+      "forms": [
+        "inči",
+        "iንči",
+        "نč"
+      ],
+      "problem": "wood is inči/iንči/نč, but also ingi/iንጊ/نج and inete/iኔት/نت"
+    },
+    {
+      "forms": [
+        "aṭān ḥūl",
+        "aጠ፞ን ሑ፞ል",
+        "اطان حول"
+      ],
+      "problem": "plant used as medicine also appears as atan hil/aተን ሂል/اتان هل"
+    },
+    {
+      "forms": [
+        "hači",
+        "ሀči",
+        "هاč"
+      ],
+      "problem": "back of body is hači/ሀči/هاč in one entry but ḥači/ሐči/حاč in another"
+    },
+    {
+      "forms": [
+        "subax",
+        "ሱበጥ",
+        "سباك"
+      ],
+      "problem": "dye is written ሱበጥ in one entry and ሱበ፞ጥ in subāx"
+    },
+    {
+      "forms": [
+        "guma",
+        "ጉመ",
+        "جما"
+      ],
+      "problem": "guma is glossed 'blood-money | Friday' while gum'a/ጉምአ is separately glossed 'Friday'"
+    },
+    {
+      "forms": [
+        "ġum'a",
+        "ġuምአ",
+        "ġما"
+      ],
+      "problem": "Friday is entered both with ġ and with g (gum'a/ጉምአ/جما)"
+    },
+    {
+      "forms": [
+        "abōč",
+        "aቦ፞č",
+        "ابوč"
+      ],
+      "problem": "husband/hero appears as abōč, aböč and abde/አባው"
+    },
+    {
+      "forms": [
+        "adurru",
+        "aዱርሩ",
+        "ادرر"
+      ],
+      "problem": "cat occurs as adurru, aden/አዴን and adān/አደ፞ን with different Arabic spellings"
+    },
+    {
+      "forms": [
+        "ax",
+        "aጥ",
+        "اك"
+      ],
+      "problem": "you (sg. fem.) is ax/aጥ/اك, while axax is 'you sg. masc.' and axāx 'you (sing.)'"
+    },
+    {
+      "forms": [
+        "hogi",
+        "ሆጊ",
+        "هج"
+      ],
+      "problem": "today is hogi/ሆጊ/هج and ḥōġi/ሖ፞ġi/حوġ"
+    },
+    {
+      "forms": [
+        "huluf baya",
+        "ሁሉፍ በየ",
+        "هلف بايا"
+      ],
+      "problem": "pass/exceed is written with h in one entry and ḥ (ḥuluf bāya/ሑሉፍ/حلف) in another"
+    },
+    {
+      "forms": [
+        "isat",
+        "iሰት",
+        "سات"
+      ],
+      "problem": "fire appears as isat/iሰት, isāt/iሰ፞ት and əsāt/እሰ፞ት"
+    },
+    {
+      "forms": [
+        "azar",
+        "iዘር",
+        "زار"
+      ],
+      "problem": "paternal uncle is azar/iዘር/زار but also izēr/iዜ፞ር/زير"
+    },
+    {
+      "forms": [
+        "qarsi",
+        "ቀርሲ",
+        "كارس"
+      ],
+      "problem": "Maria Theresa thaler is qarsi/ቀርሲ but also qärši/ቅርši/كرš"
+    },
+    {
+      "forms": [
+        "qahwa",
+        "ቀህወ",
+        "كاهوا"
+      ],
+      "problem": "coffee drink appears as qahwa/ቀህወ/كاهوا and qaḥwa/ቀሕወ/كاحوا"
+    },
+    {
+      "forms": [
+        "sam",
+        "ሰም",
+        "سام"
+      ],
+      "problem": "sam means both 'share, portion' and 'owner of a butcher's shop'"
+    },
+    {
+      "forms": [
+        "šama",
+        "šaመ",
+        "šاما"
+      ],
+      "problem": "candle is šama/šaመ/šاما but also sama/ሰመ/ساما"
+    },
+    {
+      "forms": [
+        "tay",
+        "ተይ",
+        "تاي"
+      ],
+      "problem": "tay is 'black', while ṭäy is 'black | sheep' and the entries differ in script"
+    },
+    {
+      "forms": [
+        "hurdi",
+        "ሁርዲ",
+        "هرد"
+      ],
+      "problem": "yellow is hurdi/ሁርዲ/هرد and ḥurdi/ሑርዲ/حرد"
+    },
+    {
+      "forms": "gidir",
+      "geez": "ጊዲር",
+      "arabic": "جدر",
+      "problem": "gidir 'big' is separate from gidra 'rank' though both share Arabic جدر"
+    },
+    {
+      "forms": [
+        "xamis",
+        "ጠሚስ",
+        "كامس"
+      ],
+      "problem": "Thursday is xamis/ጠሚስ/كامس and yawm al-xamis/የውም aል-ጠሚስ/ياوم ال-كامس"
+    }
+  ],
+  "duplicate_or_split_entries": [
+    {
+      "canonical": "dukkān",
+      "variants": [
+        "dukkan",
+        "dukkān",
+        "dukan"
+      ],
+      "sources": [
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963",
+        "vision"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "gār",
+      "variants": [
+        "gar",
+        "gār"
+      ],
+      "sources": [
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963",
+        "vision"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "hammisti",
+      "variants": [
+        "ḥammisti",
+        "hammisti"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "mi",
+      "variants": [
+        "miy",
+        "mī",
+        "mii"
+      ],
+      "sources": [
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963",
+        "vision"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "adurru",
+      "variants": [
+        "aden",
+        "adān",
+        "adurru"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "isat",
+      "variants": [
+        "isāt",
+        "əsāt",
+        "osat"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "guma",
+      "variants": [
+        "gum'a",
+        "guma",
+        "guma may"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963"
+      ],
+      "verdict": "homograph"
+    },
+    {
+      "canonical": "sam",
+      "variants": [
+        "sām",
+        "sam"
+      ],
+      "sources": [
+        "Gey Sinan Harari dictionary",
+        "vision"
+      ],
+      "verdict": "homograph"
+    },
+    {
+      "canonical": "tay",
+      "variants": [
+        "ṭäy",
+        "tay",
+        "ṭāy"
+      ],
+      "sources": [
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963",
+        "vision"
+      ],
+      "verdict": "different sense"
+    },
+    {
+      "canonical": "bāri",
+      "variants": [
+        "biri",
+        "beri",
+        "bāri"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "hogi",
+      "variants": [
+        "ḥōgi",
+        "hogi"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "wärhi",
+      "variants": [
+        "wārhi",
+        "waḥri",
+        "wäḥri"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "gidir",
+      "variants": [
+        "gidra",
+        "gidir"
+      ],
+      "sources": [
+        "Gey Sinan Harari dictionary",
+        "vision"
+      ],
+      "verdict": "homograph"
+    },
+    {
+      "canonical": "qarsi",
+      "variants": [
+        "qärši",
+        "qarsi"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "mēt",
+      "variants": [
+        "mit",
+        "mēt"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "miz",
+      "variants": [
+        "mūz",
+        "miz"
+      ],
+      "sources": [
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963"
+      ],
+      "verdict": "homograph"
+    },
+    {
+      "canonical": "subax",
+      "variants": [
+        "sibāx",
+        "subāx",
+        "subx"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "hay",
+      "variants": [
+        "ḥay",
+        "hay"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "ān",
+      "variants": [
+        "an",
+        "ānn"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "axax",
+      "variants": [
+        "aḫāḫ",
+        "axāx"
+      ],
+      "sources": [
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963",
+        "vision"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "faraz",
+      "variants": [
+        "färäz",
+        "feres",
+        "faraz"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "galib",
+      "variants": [
+        "gäläb",
+        "galib",
+        "gilib"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "hamburti",
+      "variants": [
+        "hambirti",
+        "hambūrti",
+        "hamburti"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963"
+      ],
+      "verdict": "duplicate"
+    },
+    {
+      "canonical": "qitte",
+      "variants": [
+        "qitti",
+        "qitte",
+        "qitfe"
+      ],
+      "sources": [
+        "vision",
+        "Gey Sinan Harari dictionary",
+        "Leslau 1963"
+      ],
+      "verdict": "duplicate"
+    }
+  ],
+  "morphology": {
+    "gender": {
+      "rule": "gender is partly lexical and partly marked: feminine is often marked by -it/-t or by a distinct lexeme, while male defaults are unmarked or end in -a/-o",
+      "examples": [
+        "absuma 'grandchild (male)' -> absumit 'grandchild (female)'",
+        "armalla 'widow, divorced' -> armallīt 'widow, divorced' (fem.)",
+        "gumna 'person leading a promiscuous life (male)' -> gumnit '(female)'",
+        "abba 'elder brother' -> abbāy 'elder sister, mother'",
+        "axax 'you (sg. masc.)' -> axāš 'you (sg. fem.)'",
+        "azzo 'he, that' -> azze 'she, that'",
+        "korma 'male (animal)' -> anasti 'female'"
+      ]
+    },
+    "plural": {
+      "rules": [
+        "-āč marks plural in pronouns and some nouns (əňňāč 'we', aḫāḫät 'you pl.', hiyāč 'these')",
+        "plural of demonstratives is formed with -āč (azziyāč 'those')",
+        "many nouns use collective/unmarked forms or a separate plural lexeme rather than a regular suffix"
+      ],
+      "examples": [
+        "əňňa 'we' alongside əňňāč 'we'",
+        "axax 'you sg.' -> axāxāč 'you pl.'",
+        "hiya 'this (fem.)' -> hiyāč 'these'",
+        "azzo 'he/that' -> azziyāč 'those (adj.), they'",
+        "aḫāḫ 'you (sg. masc.)' -> aḫāḫät 'you (pl. masc./fem.)'"
+      ]
+    },
+    "honorific_register": {
+      "examples": [
+        "aḫāḫu 'you (polite)'",
+        "axāxu 'you (polite, speaking to someone)'",
+        "azziyu 'he (polite form when speaking of someone)'",
+        "abbāyyo 'lady' (used if one does not know her name or does not want to mention it)",
+        "ināy 'respectable lady, matron'",
+        "gifi / gīfti 'lady'",
+        "abba 'form of address to father or to an older brother or to an older male person'",
+        "abbāy 'elder sister, mother'"
+      ]
+    },
+    "tense_aspect": {
+      "forms": [
+        "perfect",
+        "imperfect",
+        "relative imperfect",
+        "jussive",
+        "imperative",
+        "negative (al-)",
+        "converb/verbal noun (mä-)"
+      ],
+      "examples": [
+        "bäla 'eat' (perfect) vs yibla 'may he eat' (jussive)",
+        "mäḥaṭa 'hit' (perfect) vs yimaḥaṭ 'he hits' (imperative/imperfect pattern)",
+        "yimāǧ 'which is better' (relative imperfect of māġa)",
+        "yäxni-mäm 'whatever it is, however' (jussive of xāna + -mäm)",
+        "al-nāra 'he is not' (negative)",
+        "yäx 'take!, here!' (imperative)",
+        "tägäbäla 'sit down' (perfect)"
+      ]
+    }
+  },
+  "data_quality": {
+    "geez_coverage": "Ge'ez is given for most Leslau, Gey Sinan and 'vision' entries, but it is missing for many entries (e.g. (altä')ēmāra, (č̣āt), aböč, abzah girum) and for most corpus-attested items; some Ge'ez fields merely repeat the Latin headword (ሀረሪ, ሀረር, ሙሒጥ) or contain an Amharic/Oromo gloss instead of a script rendering.",
+    "worst_sources": [
+      "Leslau 1963 OCR fragments (truncated entries with ' S:vision' appended)",
+      "Glosbe English-Harari dictionary entries whose Ge'ez equals the headword",
+      "vision-only entries with truncated definitions ('D:of', 'D:the', 'D:- --')",
+      "Harari Ritma Academy entries lacking Ge'ez or Arabic script",
+      "duplicated headwords split across ṭ/t, ḥ/h, š/s and ġ/g spellings"
+    ],
+    "recommended_fixes": [
+      "merge duplicate headwords by Arabic script and Ge'ez form, not by Latin spelling",
+      "normalize transliteration (ḥ/h, ṭ/t, š/s, x/ḫ, ġ/g) across sources",
+      "recover missing Ge'ez from Leslau's original entries and mark entries that have none",
+      "correct Arabic script where it disagrees with the Ge'ez (e.g. abät, aṭān ḥūl)",
+      "split homographs such as guma 'blood-money' vs gum'a 'Friday' and sam 'share' vs sam 'butcher-shop owner'",
+      "remove placeholder glosses such as 'unknown noun example' and truncated 'of the' fragments",
+      "record gender and plural productively (absuma/absumit) instead of listing them as unrelated entries"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "task": "global_audit",
+  "pages": 152,
+  "context_chars": 2655357,
+  "usage": {
+    "prompt_tokens": 834647,
+    "completion_tokens": 14835,
+    "total_tokens": 849482,
+    "prompt_tokens_details": {
+      "cached_tokens": 834560
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 13441
+    }
+  },
+  "seconds": 203.6,
+  "model": "subq-savant-1.4"
+}

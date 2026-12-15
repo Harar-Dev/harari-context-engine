@@ -1,0 +1,2 @@
+# No third-party dependencies: the engine is stdlib-only (urllib, json, argparse).
+# Optional: pytest, for tests.
