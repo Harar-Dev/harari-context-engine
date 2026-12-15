@@ -8,6 +8,7 @@ and hermetic.
 from __future__ import annotations
 
 import contextlib
+import collections
 import io
 import json
 import tempfile
@@ -15,6 +16,7 @@ import unittest
 from pathlib import Path
 
 from harari_ctx.arabic import (
+    NO_LETTER,
     AlignmentModel,
     ArabicModel,
     AttestedPair,
@@ -22,6 +24,8 @@ from harari_ctx.arabic import (
     _clean_latin_headword,
     _levenshtein,
     _metrics,
+    _vowel_outcomes_dict,
+    align_latin,
     collect_pairs,
     conflicts,
     consonant_skeleton,
@@ -29,11 +33,15 @@ from harari_ctx.arabic import (
     fold_arabic_letters,
     geez_tokens,
     holdout_geez,
+    holdout_latin,
     latin_tokens,
+    latin_vowel_outcomes,
     main,
     split_pairs,
     split_syllable,
+    top_outcome,
     viterbi_counts,
+    vowel_key,
 )
 from harari_ctx.scripts import build_mapping
 
@@ -184,7 +192,72 @@ class TableAndPredictionTests(unittest.TestCase):
         self.assertEqual(arabic.predict_latin("br").text, "بر")
 
 
-class HoldoutTests(unittest.TestCase):
+class VowelOutcomeTests(unittest.TestCase):
+    """The aligned outcome model that lets a Latin vowel write nothing."""
+
+    def setUp(self):
+        # A hand-set model: the Latin vowels only ever write their own mater,
+        # except short e, which has no Arabic spelling in these pairs.
+        self.pairs = [
+            pair("", "با", latin="ba"),
+            pair("", "ب", latin="be"),
+            pair("", "بي", latin="bê"),
+        ]
+        self.model = AlignmentModel(
+            {
+                ("L", "b"): {"ب": 0.8, "ا": 0.01},
+                ("L", "a"): {"ا": 0.8, "ب": 0.01},
+                ("L", "e"): {"ت": 0.8},
+                ("L", "ê"): {"ي": 0.8},
+                AlignmentModel.NULL: {"ب": 0.01, "ا": 0.01, "ي": 0.01},
+            }
+        )
+
+    def test_vowel_key_groups_by_base_and_length(self):
+        self.assertEqual(vowel_key("a"), ("a", "short"))
+        self.assertEqual(vowel_key("â"), ("a", "long"))
+        self.assertEqual(vowel_key("ê"), ("e", "long"))
+
+    def test_tie_prefers_the_empty_outcome(self):
+        self.assertEqual(top_outcome(collections.Counter({"ا": 2, NO_LETTER: 2})), NO_LETTER)
+
+    def test_alignment_can_leave_a_letter_unmatched(self):
+        outcomes = align_latin(self.model, "be", "ب")
+        self.assertEqual(len(outcomes), 2)
+        self.assertIsNone(outcomes[1])  # the short e writes nothing
+
+    def test_outcomes_count_written_and_unwritten_vowels(self):
+        table = latin_vowel_outcomes(self.model, self.pairs)
+        self.assertGreaterEqual(table[("a", "short")]["ا"], 1)
+        self.assertGreaterEqual(table[("e", "short")][NO_LETTER], 1)
+        self.assertGreaterEqual(table[("e", "long")]["ي"], 1)
+
+    def test_prediction_skips_a_vowel_with_no_attested_letter(self):
+        counts = Counts()
+        counts.latin["b"]["ب"] = 10
+        model = AlignmentModel({("L", "b"): {"ب": 1.0}})
+        vowels = {("e", "short"): collections.Counter({NO_LETTER: 5})}
+        arabic = ArabicModel(Counts(), counts, latin_probs=model, latin_vowel_counts=vowels)
+        self.assertEqual(arabic.predict_latin("be").text, "ب")
+
+    def test_report_table_keeps_the_empty_outcome(self):
+        rendered = _vowel_outcomes_dict({("e", "short"): collections.Counter({NO_LETTER: 3, "ث": 1})})
+        outcomes = rendered["e (short)"]["outcomes"]
+        self.assertIsNone(outcomes[0]["arabic"])
+        self.assertEqual(outcomes[0]["count"], 3)
+
+    def test_holdout_latin_reports_both_predictors(self):
+        # The same split is scored with and without the vowel outcome model;
+        # both must return a full metric block.
+        improved = holdout_latin(self.pairs, holdout_mod=2)
+        baseline = holdout_latin(self.pairs, holdout_mod=2, use_vowel_outcomes=False)
+        for result in (improved, baseline):
+            self.assertIn("exact_match", result)
+            self.assertIn("consonant_skeleton", result)
+            self.assertIn("cer", result)
+
+
+
     def test_split_is_deterministic_and_disjoint(self):
         pairs = CONSISTENT + [pair("በረ", "بر")]  # duplicated spelling
         train, test = split_pairs(pairs, holdout_mod=2)
@@ -340,7 +413,9 @@ class MainTests(unittest.TestCase):
             report = json.loads(out.read_text(encoding="utf-8"))
         self.assertEqual(report["pairs"]["geez_arabic_pairs"], 5)
         self.assertIn("geez_consonants", report["tables"])
+        self.assertIn("latin_vowels", report["tables"])
         self.assertIn("geez_to_arabic", report["holdout"])
+        self.assertIn("latin_to_arabic", report["comparison"])
         self.assertIn("coverage", report)
         self.assertIn("conflicts", report)
         self.assertEqual(report["method"]["holdout_mod"], 2)

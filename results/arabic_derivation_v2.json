@@ -1,0 +1,1755 @@
+{
+  "generated_at": "2026-12-15T20:05:26+00:00",
+  "dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json",
+  "method": {
+    "em_iterations": 8,
+    "holdout_mod": 5,
+    "min_vowel_prob": 0.9,
+    "vowel_letters": [
+      "ا",
+      "و",
+      "ي"
+    ],
+    "vowel_order_names": {
+      "0": "ä",
+      "1": "u",
+      "2": "i",
+      "3": "a",
+      "4": "e",
+      "5": "ə",
+      "6": "o",
+      "7": "ʷa"
+    },
+    "confidence": {
+      "high": "all letters attested, min share >= 0.85, min support >= 5",
+      "medium": "all letters attested, min share >= 0.6",
+      "low": "an unattested syllable or a weaker correspondence"
+    }
+  },
+  "pairs": {
+    "entries": 31756,
+    "entries_with_arabic": 8863,
+    "geez_skipped_mixed_latin": 5,
+    "arabic_unusable": 3,
+    "geez_arabic_pairs": 8854,
+    "latin_arabic_pairs": 8860
+  },
+  "tables": {
+    "geez_consonants": {
+      "ሀ": {
+        "total": 1204,
+        "correspondences": [
+          {
+            "arabic": "ه",
+            "count": 1194,
+            "share": 0.9857,
+            "examples": [
+              "በህ>باه (har:bah-f1febf)",
+              "ቤሁሉፍ>بهلف (har:be-huluf)",
+              "አባሀረ>اباهارا (har:a-bahara-394870)"
+            ]
+          },
+          {
+            "arabic": "ث",
+            "count": 7,
+            "share": 0.0074,
+            "examples": [
+              "አትሀደረ>اثادارا (har:athadara)",
+              "አትሀክአ>اثاكا (har:athaka)",
+              "አትሀረረ>اثارارا (har:atharara)"
+            ]
+          },
+          {
+            "arabic": "ذ",
+            "count": 3,
+            "share": 0.0023,
+            "examples": [
+              "ሚድሀ>مذا (har:midha)",
+              "ቴረድሀመ>تراذاما (har:teradhama)",
+              "የእውድሂ>يااوذ (har:ya-wadhi)"
+            ]
+          }
+        ]
+      },
+      "ለ": {
+        "total": 2651,
+        "correspondences": [
+          {
+            "arabic": "ل",
+            "count": 2651,
+            "share": 0.997,
+            "examples": [
+              "ኣል>ال (har:al-53172d)",
+              "አል>ال (har:al-435a64)",
+              "ቤሁሉፍ>بهلف (har:be-huluf)"
+            ]
+          }
+        ]
+      },
+      "ሐ": {
+        "total": 558,
+        "correspondences": [
+          {
+            "arabic": "ح",
+            "count": 558,
+            "share": 0.9976,
+            "examples": [
+              "በሕ>باح (har:bah)",
+              "ቤሕ>بح (har:beh)",
+              "አቦክበሕጥርእቲ>ابوكباحطرات (har:abok-bah-taraati)"
+            ]
+          }
+        ]
+      },
+      "መ": {
+        "total": 2412,
+        "correspondences": [
+          {
+            "arabic": "م",
+            "count": 2412,
+            "share": 0.9969,
+            "examples": [
+              "ቤሜጌል>بمجل (har:be-megel)",
+              "ቤቲትሜሌከ>بتتملكا (har:be-titmeleka)",
+              "ም>م (har:m-8cc195)"
+            ]
+          }
+        ]
+      },
+      "ረ": {
+        "total": 3173,
+        "correspondences": [
+          {
+            "arabic": "ر",
+            "count": 3173,
+            "share": 0.9938,
+            "examples": [
+              "ትረፍ>تراف (har:traf)",
+              "አባሀረ>اباهارا (har:a-bahara-394870)",
+              "አቂርበ>اكربا (har:a-qiraba)"
+            ]
+          }
+        ]
+      },
+      "ሰ": {
+        "total": 2325,
+        "correspondences": [
+          {
+            "arabic": "س",
+            "count": 2325,
+            "share": 0.992,
+            "examples": [
+              "ቄስሲ>كسس (har:qessi-851e8f)",
+              "አሴናኘ>اسنانيا (har:a-senana-780d1e)",
+              "አብሰ>ابسا (har:abasa)"
+            ]
+          }
+        ]
+      },
+      "ሸ": {
+        "total": 7,
+        "correspondences": [
+          {
+            "arabic": "ش",
+            "count": 7,
+            "share": 0.999,
+            "examples": [
+              "አሺይየ>اشييا (har:ashiyya)",
+              "ኢሹልሉቤ>شللب (har:ishullu-be)",
+              "ኑሺ>نش (har:nushi)"
+            ]
+          }
+        ]
+      },
+      "ቀ": {
+        "total": 1495,
+        "correspondences": [
+          {
+            "arabic": "ك",
+            "count": 1495,
+            "share": 0.9936,
+            "examples": [
+              "ቀደ>كادا (har:qada-22732f)",
+              "ቄስሲ>كسس (har:qessi-851e8f)",
+              "አቂርበ>اكربا (har:a-qiraba)"
+            ]
+          }
+        ]
+      },
+      "በ": {
+        "total": 2608,
+        "correspondences": [
+          {
+            "arabic": "ب",
+            "count": 2608,
+            "share": 0.995,
+            "examples": [
+              "በሕ>باح (har:bah)",
+              "በህ>باه (har:bah-f1febf)",
+              "ቤ>ب (har:be)"
+            ]
+          }
+        ]
+      },
+      "ቨ": {
+        "total": 41,
+        "correspondences": [
+          {
+            "arabic": "ف",
+            "count": 41,
+            "share": 0.996,
+            "examples": [
+              "አልለዪቨል>اللايفال (har:alla-yival)",
+              "አትታይዚቦቫደ>اتتايزبوفادا (har:attay-zibovada)",
+              "አቭቄ>افك (har:avaqe)"
+            ]
+          }
+        ]
+      },
+      "ተ": {
+        "total": 2768,
+        "correspondences": [
+          {
+            "arabic": "ت",
+            "count": 2768,
+            "share": 0.9951,
+            "examples": [
+              "ቤቲትሜሌከ>بتتملكا (har:be-titmeleka)",
+              "ኢት>ت (har:it)",
+              "ኢት>ت (har:it-cac319-2)"
+            ]
+          }
+        ]
+      },
+      "ቸ": {
+        "total": 6,
+        "correspondences": [
+          {
+            "arabic": "ت",
+            "count": 3,
+            "share": 0.4523,
+            "examples": [
+              "አወቸ>اواتشا (har:awacha)",
+              "ቸረ>تشارا (har:chara)",
+              "ሴኤአልሶቺልድሬን>سالستشلدرن (har:see-also-children)"
+            ]
+          },
+          {
+            "arabic": "ش",
+            "count": 3,
+            "share": 0.5474,
+            "examples": [
+              "አወቸ>اواتشا (har:awacha)",
+              "ቸረ>تشارا (har:chara)",
+              "ሴኤአልሶቺልድሬን>سالستشلدرن (har:see-also-children)"
+            ]
+          }
+        ]
+      },
+      "ነ": {
+        "total": 1981,
+        "correspondences": [
+          {
+            "arabic": "ن",
+            "count": 1981,
+            "share": 0.998,
+            "examples": [
+              "ፈኒ>فان (har:fani)",
+              "አናቀከ>اناكاكا (har:a-naqaka)",
+              "አናዋተ>اناواتا (har:a-nawata)"
+            ]
+          }
+        ]
+      },
+      "ኘ": {
+        "total": 202,
+        "correspondences": [
+          {
+            "arabic": "ي",
+            "count": 106,
+            "share": 0.4775,
+            "examples": [
+              "አኘቢ>انياب (har:agnabi-a9bc53)",
+              "አግርኝኘ>اجرنينيا (har:agranna)",
+              "አሐትታኝ>احاتتاني (har:ahattan)"
+            ]
+          },
+          {
+            "arabic": "ن",
+            "count": 96,
+            "share": 0.5224,
+            "examples": [
+              "አጋኜው>اجانيو (har:aganew)",
+              "አኘቢ>انياب (har:agnabi-a9bc53)",
+              "አግርኝኘ>اجرنينيا (har:agranna)"
+            ]
+          }
+        ]
+      },
+      "አ": {
+        "total": 18,
+        "correspondences": [
+          {
+            "arabic": "ا",
+            "count": 18,
+            "share": 0.9773,
+            "examples": [
+              "ቡኡር>بار (har:buur)",
+              "ጭእልልሞኦት>للمات (har:calal-moot)",
+              "ጌኡሱ>جياس (har:ge-usu-79c9a5)"
+            ]
+          }
+        ]
+      },
+      "ከ": {
+        "total": 916,
+        "correspondences": [
+          {
+            "arabic": "ك",
+            "count": 916,
+            "share": 0.9962,
+            "examples": [
+              "ቤቲትሜሌከ>بتتملكا (har:be-titmeleka)",
+              "ከ>كا (har:ka)",
+              "ከ>كا (har:ka-5cb95e)"
+            ]
+          }
+        ]
+      },
+      "ኸ": {
+        "total": 6,
+        "correspondences": [
+          {
+            "arabic": "خ",
+            "count": 6,
+            "share": 0.9939,
+            "examples": [
+              "አሚርሲኸ>امرسخا (har:amir-sikha)",
+              "ገበተለኸሰ>جاباتالاخاسا (har:gabata-lakhasa)",
+              "ሐሪርዱኻን>حاريردخان (har:harir-dukhan)"
+            ]
+          }
+        ]
+      },
+      "ወ": {
+        "total": 764,
+        "correspondences": [
+          {
+            "arabic": "و",
+            "count": 764,
+            "share": 0.9963,
+            "examples": [
+              "ኤው>و (har:ew)",
+              "ኦው>و (har:ow-310f15)",
+              "ኦው>و (har:ow-310f15-2)"
+            ]
+          }
+        ]
+      },
+      "ዐ": {
+        "total": 6,
+        "correspondences": [
+          {
+            "arabic": "ع",
+            "count": 6,
+            "share": 0.9916,
+            "examples": [
+              "አዐኢብ>اعاب (har:aaib)",
+              "አርበዒን>ارباعين (har:arbain)",
+              "ላዐይኣንላይኣሰ>لاعايانلاياا (har:laay-an-lay-asa)"
+            ]
+          }
+        ]
+      },
+      "ዘ": {
+        "total": 757,
+        "correspondences": [
+          {
+            "arabic": "ز",
+            "count": 757,
+            "share": 0.9991,
+            "examples": [
+              "ዞ>ز (har:zo)",
+              "ዞም>زم (har:zom)",
+              "ዞዞም>ززم (har:zozom)"
+            ]
+          }
+        ]
+      },
+      "ዠ": {
+        "total": 7,
+        "correspondences": [
+          {
+            "arabic": "ج",
+            "count": 7,
+            "share": 0.9274,
+            "examples": [
+              "ቢዠ>بجا (har:bizha)",
+              "ምዥብ>مجب (har:mazhab)",
+              "ሚዠብ>مجاب (har:mizhab)"
+            ]
+          }
+        ]
+      },
+      "የ": {
+        "total": 1224,
+        "correspondences": [
+          {
+            "arabic": "ي",
+            "count": 1224,
+            "share": 0.9929,
+            "examples": [
+              "ቢላይ>بلاي (har:bilay-c250bd)",
+              "ቢለይ>بلاي (har:bilay-d03c27)",
+              "ዬው>يو (har:yew)"
+            ]
+          }
+        ]
+      },
+      "ደ": {
+        "total": 1998,
+        "correspondences": [
+          {
+            "arabic": "د",
+            "count": 1998,
+            "share": 0.9981,
+            "examples": [
+              "ዴ>د (har:de)",
+              "ዴ>د (har:de-baa0b2)",
+              "ዲሌ>دل (har:dile)"
+            ]
+          }
+        ]
+      },
+      "ጀ": {
+        "total": 17,
+        "correspondences": [
+          {
+            "arabic": "ج",
+            "count": 17,
+            "share": 0.9883,
+            "examples": [
+              "አፊይአጀር>افياجار (har:afiy-ajar)",
+              "አጆጨ>اجوا (har:ajoca)",
+              "አነጀሀ>اناجاها (har:anajaha)"
+            ]
+          }
+        ]
+      },
+      "ገ": {
+        "total": 1946,
+        "correspondences": [
+          {
+            "arabic": "ج",
+            "count": 1946,
+            "share": 0.9968,
+            "examples": [
+              "ቤሜጌል>بمجل (har:be-megel)",
+              "አብበጌ>ابباج (har:abba-ge)",
+              "አቤገለ>ابجالا (har:abegala)"
+            ]
+          }
+        ]
+      },
+      "ጠ": {
+        "total": 940,
+        "correspondences": [
+          {
+            "arabic": "ك",
+            "count": 501,
+            "share": 0.4849,
+            "examples": [
+              "ጥ>ك (har:x)",
+              "ጥ>ك (har:x-b858f5)",
+              "አግጉኢድጣነ>اججدكانا (har:agaguid-xana)"
+            ]
+          },
+          {
+            "arabic": "ط",
+            "count": 439,
+            "share": 0.5104,
+            "examples": [
+              "አቦክበሕጥርእቲ>ابوكباحطرات (har:abok-bah-taraati)",
+              "አቡልጠይኒ>ابلطاين (har:abultayni)",
+              "ኣሃርጣቄት>اهارطاكيت (har:ahar-taqet)"
+            ]
+          }
+        ]
+      },
+      "ጨ": {
+        "total": 99,
+        "correspondences": [
+          {
+            "arabic": "ك",
+            "count": 99,
+            "share": 0.8561,
+            "examples": [
+              "አፈጨ>افاكا (har:afaca)",
+              "አፈጬሀ>افاكها (har:afaceha)",
+              "አፎጨ>افكا (har:afoca-406344)"
+            ]
+          }
+        ]
+      },
+      "ጸ": {
+        "total": 31,
+        "correspondences": [
+          {
+            "arabic": "ص",
+            "count": 31,
+            "share": 0.9967,
+            "examples": [
+              "አጿሓብ>اصحاب (har:ashab)",
+              "ባረጿ>باراص (har:baras-9f7655)",
+              "ቤሕጿእመት>بحصمات (har:behsamat)"
+            ]
+          }
+        ]
+      },
+      "ፈ": {
+        "total": 1275,
+        "correspondences": [
+          {
+            "arabic": "ف",
+            "count": 1275,
+            "share": 0.9984,
+            "examples": [
+              "ቤሁሉፍ>بهلف (har:be-huluf)",
+              "ፈኒ>فان (har:fani)",
+              "ትረፍ>تراف (har:traf)"
+            ]
+          }
+        ]
+      },
+      "ፐ": {
+        "total": 11,
+        "correspondences": [
+          {
+            "arabic": "ب",
+            "count": 11,
+            "share": 0.9894,
+            "examples": [
+              "ደልለፒ>داللاب (har:dallapi)",
+              "ፈለክፈተፕሌ>فالاكفاتابل (har:falak-fatap-le)",
+              "ሀርደዞውዚፐፊሶ>هاردازوزبافس (har:harda-zow-zipafiso)"
+            ]
+          }
+        ]
+      }
+    },
+    "vowel_orders": {
+      "0 (ä)": {
+        "total": 13789,
+        "correspondences": [
+          {
+            "arabic": "ا",
+            "count": 13789,
+            "share": 0.9926,
+            "examples": [
+              "አ>ا (har:a-6db1fa-2)",
+              "አል>ال (har:al-435a64)",
+              "በሕ>باح (har:bah)"
+            ]
+          }
+        ]
+      },
+      "1 (u)": {
+        "total": 196,
+        "correspondences": [
+          {
+            "arabic": "و",
+            "count": 196,
+            "share": 0.4042,
+            "examples": [
+              "አቡረኣሰ>ابورااا (har:abura-asa)",
+              "አድዱንየ>اددونيا (har:addunya)",
+              "አዱብቀሂል>ادوبكاهل (har:adub-qahil)"
+            ]
+          }
+        ]
+      },
+      "2 (i)": {
+        "total": 194,
+        "correspondences": [
+          {
+            "arabic": "ي",
+            "count": 193,
+            "share": 0.2037,
+            "examples": [
+              "አዲም>اديم (har:adim-160e4a-2)",
+              "አፍዲገኡን>افديجاون (har:afdiga-un)",
+              "አግነቢ>انابي (har:agnabi)"
+            ]
+          },
+          {
+            "arabic": "ه",
+            "count": 1,
+            "share": 0.0016,
+            "examples": [
+              "መሕሪ>مهر (har:mahri)"
+            ]
+          }
+        ]
+      },
+      "3 (a)": {
+        "total": 1012,
+        "correspondences": [
+          {
+            "arabic": "ا",
+            "count": 1011,
+            "share": 0.9835,
+            "examples": [
+              "ኣ>ا (har:a-61fd85)",
+              "ኣል>ال (har:al-53172d)",
+              "ቢላ>بلا (har:bila)"
+            ]
+          },
+          {
+            "arabic": "ط",
+            "count": 1,
+            "share": 0.0009,
+            "examples": [
+              "በቃስ>طكسا (har:taqasa)"
+            ]
+          }
+        ]
+      },
+      "4 (e)": {
+        "total": 304,
+        "correspondences": [
+          {
+            "arabic": "ي",
+            "count": 296,
+            "share": 0.7343,
+            "examples": [
+              "ሌል>ليل (har:lel)",
+              "አሴናኘ>اسنانيا (har:a-senana-780d1e)",
+              "አፌት>افيت (har:afet)"
+            ]
+          },
+          {
+            "arabic": "ث",
+            "count": 8,
+            "share": 0.0116,
+            "examples": [
+              "አትሄበረ>اثبارا (har:athebara)",
+              "አትሄወ>اثوا (har:athewa)",
+              "በራሰኤአርትህ>باراساارث (har:barasa-earth)"
+            ]
+          }
+        ]
+      },
+      "5 (ə)": {
+        "total": 1,
+        "correspondences": [
+          {
+            "arabic": "ف",
+            "count": 1,
+            "share": 0.0009,
+            "examples": [
+              "ምሐልላቅ>محلف (har:mahallaq)"
+            ]
+          }
+        ]
+      },
+      "6 (o)": {
+        "total": 252,
+        "correspondences": [
+          {
+            "arabic": "و",
+            "count": 252,
+            "share": 0.8356,
+            "examples": [
+              "አቦ>ابو (har:abo)",
+              "አቦጭ>ابو (har:aboc)",
+              "አቦክበሕጥርእቲ>ابوكباحطرات (har:abok-bah-taraati)"
+            ]
+          }
+        ]
+      }
+    },
+    "latin_letters": {
+      "a": {
+        "total": 13019,
+        "correspondences": [
+          {
+            "arabic": "ا",
+            "count": 13019,
+            "share": 0.9891,
+            "examples": [
+              "-a>ا (har:a-6db1fa-2)",
+              "-al>ال (har:al-435a64)",
+              "-bah>باح (har:bah)"
+            ]
+          }
+        ]
+      },
+      "b": {
+        "total": 2610,
+        "correspondences": [
+          {
+            "arabic": "ب",
+            "count": 2610,
+            "share": 0.9913,
+            "examples": [
+              "-bah>باح (har:bah)",
+              "-bah>باه (har:bah-f1febf)",
+              "-be>ب (har:be)"
+            ]
+          }
+        ]
+      },
+      "c": {
+        "total": 88,
+        "correspondences": [
+          {
+            "arabic": "ك",
+            "count": 85,
+            "share": 0.7959,
+            "examples": [
+              "afaca>افاكا (har:afaca)",
+              "afaceha>افاكها (har:afaceha)",
+              "afoca>افكا (har:afoca-406344)"
+            ]
+          },
+          {
+            "arabic": "ش",
+            "count": 3,
+            "share": 0.0134,
+            "examples": [
+              "awacha>اواتشا (har:awacha)",
+              "chara>تشارا (har:chara)",
+              "see also children>سالستشلدرن (har:see-also-children)"
+            ]
+          }
+        ]
+      },
+      "d": {
+        "total": 1999,
+        "correspondences": [
+          {
+            "arabic": "د",
+            "count": 1999,
+            "share": 0.9957,
+            "examples": [
+              "-de>د (har:de)",
+              "-de>د (har:de-baa0b2)",
+              "-dile>دل (har:dile)"
+            ]
+          }
+        ]
+      },
+      "e": {
+        "total": 8,
+        "correspondences": [
+          {
+            "arabic": "ث",
+            "count": 7,
+            "share": 0.0191,
+            "examples": [
+              "athebara>اثبارا (har:athebara)",
+              "athewa>اثوا (har:athewa)",
+              "barâsa-earth>باراساارث (har:barasa-earth)"
+            ]
+          },
+          {
+            "arabic": "ذ",
+            "count": 1,
+            "share": 0.0026,
+            "examples": [
+              "teradhama>تراذاما (har:teradhama)"
+            ]
+          }
+        ]
+      },
+      "f": {
+        "total": 1277,
+        "correspondences": [
+          {
+            "arabic": "ف",
+            "count": 1277,
+            "share": 0.9965,
+            "examples": [
+              "-be huluf>بهلف (har:be-huluf)",
+              "-fani>فان (har:fani)",
+              "-traf>تراف (har:traf)"
+            ]
+          }
+        ]
+      },
+      "g": {
+        "total": 1950,
+        "correspondences": [
+          {
+            "arabic": "ج",
+            "count": 1950,
+            "share": 0.9934,
+            "examples": [
+              "-be megel>بمجل (har:be-megel)",
+              "abba ge>ابباج (har:abba-ge)",
+              "abegala>ابجالا (har:abegala)"
+            ]
+          }
+        ]
+      },
+      "h": {
+        "total": 1771,
+        "correspondences": [
+          {
+            "arabic": "ه",
+            "count": 1196,
+            "share": 0.6667,
+            "examples": [
+              "-bah>باه (har:bah-f1febf)",
+              "-be huluf>بهلف (har:be-huluf)",
+              "a-bâhara>اباهارا (har:a-bahara-394870)"
+            ]
+          },
+          {
+            "arabic": "ح",
+            "count": 559,
+            "share": 0.314,
+            "examples": [
+              "-bah>باح (har:bah)",
+              "-beh>بح (har:beh)",
+              "abôk-bah taraʼati>ابوكباحطرات (har:abok-bah-taraati)"
+            ]
+          },
+          {
+            "arabic": "ث",
+            "count": 8,
+            "share": 0.0041,
+            "examples": [
+              "athadara>اثادارا (har:athadara)",
+              "athakʼa>اثاكا (har:athaka)",
+              "atharara>اثارارا (har:atharara)"
+            ]
+          },
+          {
+            "arabic": "ش",
+            "count": 7,
+            "share": 0.0033,
+            "examples": [
+              "ashiyya>اشييا (har:ashiyya)",
+              "ishullu-be>شللب (har:ishullu-be)",
+              "nushi>نش (har:nushi)"
+            ]
+          },
+          {
+            "arabic": "ذ",
+            "count": 1,
+            "share": 0.0005,
+            "examples": [
+              "midha>مذا (har:midha)"
+            ]
+          }
+        ]
+      },
+      "i": {
+        "total": 4,
+        "correspondences": [
+          {
+            "arabic": "ج",
+            "count": 4,
+            "share": 0.0175,
+            "examples": [
+              "bizha>بجا (har:bizha)",
+              "mizhab>مجاب (har:mizhab)",
+              "yibazhi>يبج (har:yibazhi)"
+            ]
+          }
+        ]
+      },
+      "j": {
+        "total": 17,
+        "correspondences": [
+          {
+            "arabic": "ج",
+            "count": 17,
+            "share": 0.9793,
+            "examples": [
+              "afiy ajar>افياجار (har:afiy-ajar)",
+              "ajôca>اجوا (har:ajoca)",
+              "anajaha>اناجاها (har:anajaha)"
+            ]
+          }
+        ]
+      },
+      "k": {
+        "total": 891,
+        "correspondences": [
+          {
+            "arabic": "ك",
+            "count": 885,
+            "share": 0.9902,
+            "examples": [
+              "-be titmeleka>بتتملكا (har:be-titmeleka)",
+              "-ka>كا (har:ka)",
+              "-ka>كا (har:ka-5cb95e)"
+            ]
+          },
+          {
+            "arabic": "خ",
+            "count": 6,
+            "share": 0.0047,
+            "examples": [
+              "amir sikha>امرسخا (har:amir-sikha)",
+              "gabata lakhasa>جاباتالاخاسا (har:gabata-lakhasa)",
+              "harîr dukhân>حاريردخان (har:harir-dukhan)"
+            ]
+          }
+        ]
+      },
+      "l": {
+        "total": 2651,
+        "correspondences": [
+          {
+            "arabic": "ل",
+            "count": 2651,
+            "share": 0.9944,
+            "examples": [
+              "-âl>ال (har:al-53172d)",
+              "-al>ال (har:al-435a64)",
+              "-be huluf>بهلف (har:be-huluf)"
+            ]
+          }
+        ]
+      },
+      "m": {
+        "total": 2413,
+        "correspondences": [
+          {
+            "arabic": "م",
+            "count": 2413,
+            "share": 0.9946,
+            "examples": [
+              "-be megel>بمجل (har:be-megel)",
+              "-be titmeleka>بتتملكا (har:be-titmeleka)",
+              "-m>م (har:m-8cc195)"
+            ]
+          }
+        ]
+      },
+      "n": {
+        "total": 2174,
+        "correspondences": [
+          {
+            "arabic": "ن",
+            "count": 2078,
+            "share": 0.9666,
+            "examples": [
+              "-fani>فان (har:fani)",
+              "a-nâqaka>اناكاكا (har:a-naqaka)",
+              "a-nâwâta>اناواتا (har:a-nawata)"
+            ]
+          },
+          {
+            "arabic": "ي",
+            "count": 96,
+            "share": 0.03,
+            "examples": [
+              "a-senâna>اسنانيا (har:a-senana-780d1e)",
+              "agânew>اجانيو (har:aganew)",
+              "agnabi>انياب (har:agnabi-a9bc53)"
+            ]
+          }
+        ]
+      },
+      "o": {
+        "total": 3,
+        "correspondences": [
+          {
+            "arabic": "ج",
+            "count": 2,
+            "share": 0.0284,
+            "examples": [
+              "yibâzhî-zo>يباجيز (har:yibazhi-zo)",
+              "yibazhi-zo>يباجز (har:yibazhi-zo-8529b1)"
+            ]
+          },
+          {
+            "arabic": "ت",
+            "count": 1,
+            "share": 0.1998,
+            "examples": [
+              "see also children>سالستشلدرن (har:see-also-children)"
+            ]
+          }
+        ]
+      },
+      "p": {
+        "total": 11,
+        "correspondences": [
+          {
+            "arabic": "ب",
+            "count": 11,
+            "share": 0.9877,
+            "examples": [
+              "dallapi>داللاب (har:dallapi)",
+              "falak fatap-le>فالاكفاتابل (har:falak-fatap-le)",
+              "harda-zow zipafiso>هاردازوزبافس (har:harda-zow-zipafiso)"
+            ]
+          }
+        ]
+      },
+      "q": {
+        "total": 1529,
+        "correspondences": [
+          {
+            "arabic": "ك",
+            "count": 1529,
+            "share": 0.9927,
+            "examples": [
+              "-qada>كادا (har:qada-22732f)",
+              "-qessi>كسس (har:qessi-851e8f)",
+              "a-nâqaka>اناكاكا (har:a-naqaka)"
+            ]
+          }
+        ]
+      },
+      "r": {
+        "total": 3173,
+        "correspondences": [
+          {
+            "arabic": "ر",
+            "count": 3173,
+            "share": 0.9913,
+            "examples": [
+              "-traf>تراف (har:traf)",
+              "a-bâhara>اباهارا (har:a-bahara-394870)",
+              "a-qiraba>اكربا (har:a-qiraba)"
+            ]
+          }
+        ]
+      },
+      "s": {
+        "total": 2356,
+        "correspondences": [
+          {
+            "arabic": "س",
+            "count": 2325,
+            "share": 0.9722,
+            "examples": [
+              "-qessi>كسس (har:qessi-851e8f)",
+              "a-senâna>اسنانيا (har:a-senana-780d1e)",
+              "abasa>ابسا (har:abasa)"
+            ]
+          },
+          {
+            "arabic": "ص",
+            "count": 31,
+            "share": 0.0112,
+            "examples": [
+              "ashâb>اصحاب (har:ashab)",
+              "bâras>باراص (har:baras-9f7655)",
+              "behsmat>بحصمات (har:behsamat)"
+            ]
+          }
+        ]
+      },
+      "t": {
+        "total": 3208,
+        "correspondences": [
+          {
+            "arabic": "ت",
+            "count": 2768,
+            "share": 0.8493,
+            "examples": [
+              "-be titmeleka>بتتملكا (har:be-titmeleka)",
+              "-it>ت (har:it)",
+              "-it>ت (har:it-cac319-2)"
+            ]
+          },
+          {
+            "arabic": "ط",
+            "count": 440,
+            "share": 0.1408,
+            "examples": [
+              "abôk-bah taraʼati>ابوكباحطرات (har:abok-bah-taraati)",
+              "abultayni>ابلطاين (har:abultayni)",
+              "âhâr tâqêt>اهارطاكيت (har:ahar-taqet)"
+            ]
+          }
+        ]
+      },
+      "v": {
+        "total": 41,
+        "correspondences": [
+          {
+            "arabic": "ف",
+            "count": 41,
+            "share": 0.9904,
+            "examples": [
+              "alla yival>اللايفال (har:alla-yival)",
+              "attây zibôvâda>اتتايزبوفادا (har:attay-zibovada)",
+              "avaqe>افك (har:avaqe)"
+            ]
+          }
+        ]
+      },
+      "w": {
+        "total": 710,
+        "correspondences": [
+          {
+            "arabic": "و",
+            "count": 710,
+            "share": 0.9938,
+            "examples": [
+              "-ew>و (har:ew)",
+              "-ow>و (har:ow-310f15)",
+              "-ow>و (har:ow-310f15-2)"
+            ]
+          }
+        ]
+      },
+      "x": {
+        "total": 515,
+        "correspondences": [
+          {
+            "arabic": "ك",
+            "count": 515,
+            "share": 0.9882,
+            "examples": [
+              "-x>ك (har:x)",
+              "-x>ك (har:x-b858f5)",
+              "agaguid xâna>اججدكانا (har:agaguid-xana)"
+            ]
+          }
+        ]
+      },
+      "y": {
+        "total": 1154,
+        "correspondences": [
+          {
+            "arabic": "ي",
+            "count": 1154,
+            "share": 0.9908,
+            "examples": [
+              "-bilây>بلاي (har:bilay-c250bd)",
+              "-bilay>بلاي (har:bilay-d03c27)",
+              "-yew>يو (har:yew)"
+            ]
+          }
+        ]
+      },
+      "z": {
+        "total": 757,
+        "correspondences": [
+          {
+            "arabic": "ز",
+            "count": 757,
+            "share": 0.9972,
+            "examples": [
+              "-zo>ز (har:zo)",
+              "-zom>زم (har:zom)",
+              "-zozom>ززم (har:zozom)"
+            ]
+          }
+        ]
+      },
+      "â": {
+        "total": 890,
+        "correspondences": [
+          {
+            "arabic": "ا",
+            "count": 890,
+            "share": 0.963,
+            "examples": [
+              "-â>ا (har:a-61fd85)",
+              "-âl>ال (har:al-53172d)",
+              "-bilâ>بلا (har:bila)"
+            ]
+          }
+        ]
+      },
+      "ê": {
+        "total": 298,
+        "correspondences": [
+          {
+            "arabic": "ي",
+            "count": 298,
+            "share": 0.9968,
+            "examples": [
+              "-lêl->ليل (har:lel)",
+              "afêt>افيت (har:afet)",
+              "âga lêta>اجاليتا (har:aga-leta)"
+            ]
+          }
+        ]
+      },
+      "î": {
+        "total": 272,
+        "correspondences": [
+          {
+            "arabic": "ي",
+            "count": 272,
+            "share": 0.9993,
+            "examples": [
+              "adîm>اديم (har:adim-160e4a-2)",
+              "afdîga ûn>افديجاون (har:afdiga-un)",
+              "agnabî>انابي (har:agnabi)"
+            ]
+          }
+        ]
+      },
+      "ô": {
+        "total": 281,
+        "correspondences": [
+          {
+            "arabic": "و",
+            "count": 281,
+            "share": 0.9984,
+            "examples": [
+              "abô>ابو (har:abo)",
+              "abôc>ابو (har:aboc)",
+              "abôk-bah taraʼati>ابوكباحطرات (har:abok-bah-taraati)"
+            ]
+          }
+        ]
+      },
+      "û": {
+        "total": 221,
+        "correspondences": [
+          {
+            "arabic": "و",
+            "count": 221,
+            "share": 0.9975,
+            "examples": [
+              "abûra âsa>ابورااا (har:abura-asa)",
+              "addûnya>اددونيا (har:addunya)",
+              "adûb qahil>ادوبكاهل (har:adub-qahil)"
+            ]
+          }
+        ]
+      },
+      "ŋ": {
+        "total": 1,
+        "correspondences": [
+          {
+            "arabic": "ط",
+            "count": 1,
+            "share": 0.2549,
+            "examples": [
+              "faŋqât>فكاط (har:fangqat)"
+            ]
+          }
+        ]
+      },
+      "ʼ": {
+        "total": 915,
+        "correspondences": [
+          {
+            "arabic": "ا",
+            "count": 914,
+            "share": 0.9908,
+            "examples": [
+              "a-wazaʼa>اوزااا (har:a-wazaa-c9d4d2)",
+              "aʿaʼib>اعاب (har:aaib)",
+              "abaʼara>اباارا (har:abaara)"
+            ]
+          },
+          {
+            "arabic": "ذ",
+            "count": 1,
+            "share": 0.0045,
+            "examples": [
+              "yaʼ wadhi>يااوذ (har:ya-wadhi)"
+            ]
+          }
+        ]
+      },
+      "ʿ": {
+        "total": 6,
+        "correspondences": [
+          {
+            "arabic": "ع",
+            "count": 6,
+            "share": 0.9883,
+            "examples": [
+              "aʿaʼib>اعاب (har:aaib)",
+              "arbaʿîn>ارباعين (har:arbain)",
+              "lâʿay-ân lây âsa>لاعايانلاياا (har:laay-an-lay-asa)"
+            ]
+          }
+        ]
+      }
+    },
+    "latin_vowels": {
+      "a (long)": {
+        "total": 2562,
+        "outcomes": [
+          {
+            "arabic": "ا",
+            "count": 2521,
+            "share": 0.984
+          },
+          {
+            "arabic": null,
+            "count": 34,
+            "share": 0.0133
+          },
+          {
+            "arabic": "ي",
+            "count": 7,
+            "share": 0.0027
+          }
+        ]
+      },
+      "a (short)": {
+        "total": 14048,
+        "outcomes": [
+          {
+            "arabic": "ا",
+            "count": 11963,
+            "share": 0.8516
+          },
+          {
+            "arabic": null,
+            "count": 2084,
+            "share": 0.1483
+          },
+          {
+            "arabic": "ه",
+            "count": 1,
+            "share": 0.0001
+          }
+        ]
+      },
+      "e (long)": {
+        "total": 286,
+        "outcomes": [
+          {
+            "arabic": "ي",
+            "count": 286,
+            "share": 1.0
+          }
+        ]
+      },
+      "e (short)": {
+        "total": 814,
+        "outcomes": [
+          {
+            "arabic": null,
+            "count": 810,
+            "share": 0.9951
+          },
+          {
+            "arabic": "ث",
+            "count": 4,
+            "share": 0.0049
+          }
+        ]
+      },
+      "i (long)": {
+        "total": 236,
+        "outcomes": [
+          {
+            "arabic": "ي",
+            "count": 236,
+            "share": 1.0
+          }
+        ]
+      },
+      "i (short)": {
+        "total": 4642,
+        "outcomes": [
+          {
+            "arabic": null,
+            "count": 4630,
+            "share": 0.9974
+          },
+          {
+            "arabic": "ي",
+            "count": 7,
+            "share": 0.0015
+          },
+          {
+            "arabic": "ج",
+            "count": 5,
+            "share": 0.0011
+          }
+        ]
+      },
+      "o (long)": {
+        "total": 261,
+        "outcomes": [
+          {
+            "arabic": "و",
+            "count": 261,
+            "share": 1.0
+          }
+        ]
+      },
+      "o (short)": {
+        "total": 703,
+        "outcomes": [
+          {
+            "arabic": null,
+            "count": 699,
+            "share": 0.9943
+          },
+          {
+            "arabic": "ي",
+            "count": 3,
+            "share": 0.0043
+          },
+          {
+            "arabic": "ت",
+            "count": 1,
+            "share": 0.0014
+          }
+        ]
+      },
+      "u (long)": {
+        "total": 214,
+        "outcomes": [
+          {
+            "arabic": "و",
+            "count": 214,
+            "share": 1.0
+          }
+        ]
+      },
+      "u (short)": {
+        "total": 1938,
+        "outcomes": [
+          {
+            "arabic": null,
+            "count": 1937,
+            "share": 0.9995
+          },
+          {
+            "arabic": "ي",
+            "count": 1,
+            "share": 0.0005
+          }
+        ]
+      }
+    },
+    "null_arabic": {}
+  },
+  "holdout": {
+    "geez_to_arabic": {
+      "train": 7139,
+      "test": 1715,
+      "entries": 1715,
+      "exact_match": 0.6863,
+      "consonant_skeleton": 0.8601,
+      "cer": 0.0945,
+      "by_confidence": {
+        "high": {
+          "entries": 1529,
+          "exact_match": 0.7214,
+          "consonant_skeleton": 0.9058,
+          "cer": 0.0837
+        },
+        "low": {
+          "entries": 186,
+          "exact_match": 0.3978,
+          "consonant_skeleton": 0.4839,
+          "cer": 0.1837
+        }
+      },
+      "by_source": {
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)": {
+          "entries": 817,
+          "exact_match": 0.8923,
+          "consonant_skeleton": 0.9914,
+          "cer": 0.0276
+        },
+        "(unknown)": {
+          "entries": 540,
+          "exact_match": 0.5093,
+          "consonant_skeleton": 0.7389,
+          "cer": 0.1727
+        },
+        "Leslau 1963, Harari dictionary (index section)": {
+          "entries": 295,
+          "exact_match": 0.4678,
+          "consonant_skeleton": 0.7322,
+          "cer": 0.1297
+        },
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)": {
+          "entries": 34,
+          "exact_match": 0.5882,
+          "consonant_skeleton": 0.8235,
+          "cer": 0.112
+        }
+      }
+    },
+    "latin_to_arabic": {
+      "train": 7086,
+      "test": 1774,
+      "entries": 1774,
+      "exact_match": 0.6855,
+      "consonant_skeleton": 0.8168,
+      "cer": 0.1246
+    }
+  },
+  "comparison": {
+    "geez_to_arabic": {
+      "before": {
+        "entries": 1715,
+        "exact_match": 0.6863,
+        "consonant_skeleton": 0.8601,
+        "cer": 0.0945
+      },
+      "after": {
+        "entries": 1715,
+        "exact_match": 0.6863,
+        "consonant_skeleton": 0.8601,
+        "cer": 0.0945
+      }
+    },
+    "latin_to_arabic": {
+      "before": {
+        "entries": 1774,
+        "exact_match": 0.3095,
+        "consonant_skeleton": 0.389,
+        "cer": 0.2847
+      },
+      "after": {
+        "entries": 1774,
+        "exact_match": 0.6855,
+        "consonant_skeleton": 0.8168,
+        "cer": 0.1246
+      }
+    }
+  },
+  "coverage": {
+    "entries_missing_arabic": 22893,
+    "no_geez": 1067,
+    "mappable": 21826,
+    "high": 18243,
+    "low": 3583,
+    "low_ambiguous": 3569,
+    "low_with_misses": 14,
+    "examples": {
+      "high": [
+        {
+          "id": "har:harari",
+          "geez": "ሀረሪ",
+          "proposed": "هارار",
+          "confidence": "high",
+          "misses": [],
+          "min_share": 0.9857
+        },
+        {
+          "id": "har:harara-cea801",
+          "geez": "ሀረር",
+          "proposed": "هارار",
+          "confidence": "high",
+          "misses": [],
+          "min_share": 0.9857
+        },
+        {
+          "id": "har:hula",
+          "geez": "ሁል",
+          "proposed": "هل",
+          "confidence": "high",
+          "misses": [],
+          "min_share": 0.9857
+        },
+        {
+          "id": "har:hulala",
+          "geez": "ሁልላ",
+          "proposed": "هللا",
+          "confidence": "high",
+          "misses": [],
+          "min_share": 0.9835
+        },
+        {
+          "id": "har:hulaquma",
+          "geez": "ሁልቁም",
+          "proposed": "هلكم",
+          "confidence": "high",
+          "misses": [],
+          "min_share": 0.9857
+        },
+        {
+          "id": "har:humama",
+          "geez": "ሁምማ",
+          "proposed": "همما",
+          "confidence": "high",
+          "misses": [],
+          "min_share": 0.9835
+        },
+        {
+          "id": "har:hururabaya",
+          "geez": "ሁሩርባያ",
+          "proposed": "هرربايا",
+          "confidence": "high",
+          "misses": [],
+          "min_share": 0.9835
+        },
+        {
+          "id": "har:hurasuma",
+          "geez": "ሁርሹም",
+          "proposed": "هرشم",
+          "confidence": "high",
+          "misses": [],
+          "min_share": 0.9857
+        }
+      ],
+      "medium": [],
+      "low": [
+        {
+          "id": "har:hulalanana",
+          "geez": "ሁልለኝኛ",
+          "proposed": "هللاييا",
+          "confidence": "low",
+          "misses": [],
+          "min_share": 0.4775
+        },
+        {
+          "id": "har:hulasani",
+          "geez": "ሁልሰኚ",
+          "proposed": "هلساي",
+          "confidence": "low",
+          "misses": [],
+          "min_share": 0.4775
+        },
+        {
+          "id": "har:hubuta",
+          "geez": "ሁቡጥ",
+          "proposed": "هبك",
+          "confidence": "low",
+          "misses": [],
+          "min_share": 0.4849
+        },
+        {
+          "id": "har:hutuba",
+          "geez": "ሁጡብ",
+          "proposed": "هكب",
+          "confidence": "low",
+          "misses": [],
+          "min_share": 0.4849
+        },
+        {
+          "id": "har:hitara",
+          "geez": "ሂጥራ",
+          "proposed": "هكرا",
+          "confidence": "low",
+          "misses": [],
+          "min_share": 0.4849
+        },
+        {
+          "id": "har:heda-mata",
+          "geez": "ሄደመጣ",
+          "proposed": "هداماكا",
+          "confidence": "low",
+          "misses": [],
+          "min_share": 0.4849
+        },
+        {
+          "id": "har:labina-hutura",
+          "geez": "ለቢንሑጡር",
+          "proposed": "لابنحكر",
+          "confidence": "low",
+          "misses": [],
+          "min_share": 0.4849
+        },
+        {
+          "id": "har:labina-hutura-d7d263",
+          "geez": "ለቢንሑጡር",
+          "proposed": "لابنحكر",
+          "confidence": "low",
+          "misses": [],
+          "min_share": 0.4849
+        }
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "family": "geez_row",
+      "token": "ጠ",
+      "total": 940,
+      "candidates": [
+        {
+          "arabic": "ك",
+          "count": 501,
+          "share": 0.533,
+          "examples": [
+            "ጥ>ك (har:x)",
+            "ጥ>ك (har:x-b858f5)",
+            "አግጉኢድጣነ>اججدكانا (har:agaguid-xana)"
+          ]
+        },
+        {
+          "arabic": "ط",
+          "count": 439,
+          "share": 0.467,
+          "examples": [
+            "አቦክበሕጥርእቲ>ابوكباحطرات (har:abok-bah-taraati)",
+            "አቡልጠይኒ>ابلطاين (har:abultayni)",
+            "ኣሃርጣቄት>اهارطاكيت (har:ahar-taqet)"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "geez_row",
+      "token": "ኘ",
+      "total": 202,
+      "candidates": [
+        {
+          "arabic": "ي",
+          "count": 106,
+          "share": 0.5248,
+          "examples": [
+            "አኘቢ>انياب (har:agnabi-a9bc53)",
+            "አግርኝኘ>اجرنينيا (har:agranna)",
+            "አሐትታኝ>احاتتاني (har:ahattan)"
+          ]
+        },
+        {
+          "arabic": "ن",
+          "count": 96,
+          "share": 0.4752,
+          "examples": [
+            "አጋኜው>اجانيو (har:aganew)",
+            "አኘቢ>انياب (har:agnabi-a9bc53)",
+            "አግርኝኘ>اجرنينيا (har:agranna)"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "geez_row",
+      "token": "ቸ",
+      "total": 6,
+      "candidates": [
+        {
+          "arabic": "ت",
+          "count": 3,
+          "share": 0.5,
+          "examples": [
+            "አወቸ>اواتشا (har:awacha)",
+            "ቸረ>تشارا (har:chara)",
+            "ሴኤአልሶቺልድሬን>سالستشلدرن (har:see-also-children)"
+          ]
+        },
+        {
+          "arabic": "ش",
+          "count": 3,
+          "share": 0.5,
+          "examples": [
+            "አወቸ>اواتشا (har:awacha)",
+            "ቸረ>تشارا (har:chara)",
+            "ሴኤአልሶቺልድሬን>سالستشلدرن (har:see-also-children)"
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "the upstream har-latn2arab.map is truncated (no single-letter rules), so this table is derived from dataset attestations, not from the map",
+    "pairs are entries that carry Arabic plus Ge'ez or Latin; nothing one-sided is used",
+    "alignment is an IBM model-1 style EM over source tokens (Ethiopic consonant row, vowel order, Latin letter, NULL); counts are the Viterbi assignment",
+    "holdout split is sha256(pair) % 5 == 0, so identical pairs never straddle train and test",
+    "consonant_skeleton drops the matres lectionis ا و ي from both sides; this also drops genuine w/y consonants, so it is a lower bound",
+    "Ge'ez vowel orders are unchanged: a mater is only proposed when its ordinal predicts it with probability >= 0.9",
+    "Latin vowels use aligned outcome counts that allow a vowel to write nothing: match = log P(arabic|letter), unexplained Arabic letter = log P(arabic|NULL), skipping a letter costs 0, all learned by the same EM"
+  ]
+}

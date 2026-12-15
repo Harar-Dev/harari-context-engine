@@ -53,9 +53,10 @@ cannot be converted are skipped, and 3 Arabic fields normalize to nothing.
    keeps identical spellings on one side, rebuilds the table on the train
    part and scores the held-out entries.
 6. **Apply and bucket.** Entries missing Arabic are converted syllable by
-   syllable; a mater lectionis (ا و ي) is added only when its vowel order
-   predicts it with probability >= 0.9, because Arabic does not spell short
-   vowels and a weak vowel guess costs an exact match.
+   syllable; for Ge'ez a mater lectionis (ا و ي) is added only when its vowel
+   order predicts it with probability >= 0.9, because Arabic does not spell
+   short vowels and a weak vowel guess costs an exact match. For Latin, each
+   vowel uses the aligned outcome counts instead, so it can write nothing.
 
 ## The derived table
 
@@ -85,6 +86,45 @@ Vowel orders (same fields): ä -> ا (0.99), a -> ا (0.98), e -> ي (0.73), o -
 (0.84); i and u are too weak to be emitted. The full 30-row table, the vowel
 orders and the 33 Latin letters are in the results file.
 
+Latin vowels are not predicted from that letter table. An aligned outcome table
+(`tables.latin_vowels`) counts what each vowel *actually writes* on the train
+pairs, including the option of writing nothing:
+
+| vowel | written | nothing | most common mater |
+|---|---|---|---|
+| a (short) | 85.2% | 14.8% | ا (11,963) |
+| e (short) | 0.5% | 99.5% | - |
+| i (short) | 0.3% | 99.7% | - |
+| o (short) | 0.6% | 99.4% | - |
+| u (short) | 0.1% | 99.9% | - |
+| a (long, â) | 98.7% | 1.3% | ا (2,521) |
+| e (long, ê) | 100% | 0% | ي (286) |
+| i (long, î) | 100% | 0% | ي (236) |
+| o (long, ô) | 100% | 0% | و (261) |
+| u (long, û) | 100% | 0% | و (214) |
+
+## Short-vowel diagnosis (train only)
+
+The old Latin table answered "if this vowel writes something, what is it?", so
+the rare Arabic letters that happened to align to short `e/i/o/u` became their
+top correspondence (`e -> ث`, `i -> ج`, `o -> ج`) and every one of those vowels
+was written. Short `a` was worse in volume: it absorbed all 13,019 alefs
+because it is the most frequent Latin letter, so it was always written even
+where Arabic leaves it out.
+
+Aligning each pair fixes the question. A Latin letter may emit one Arabic
+letter or nothing; matching scores `log P(arabic | letter)`, an unmatched
+Arabic letter scores `log P(arabic | NULL)`, and skipping a Latin letter costs
+0. All three quantities come from the same EM, so no hand-set rule decides the
+outcome. The counts above are the result: only short `a` is written often, and
+every long vowel is a mater.
+
+Finer contexts were measured on a dev slice of the train split and did **not**
+improve it: position (initial/medial/final), previous letter, next letter and
+previous+next letter all scored within 0.001 of the plain base+length grouping
+(exact 66.6% vs 66.6%, skeleton 82.0% in every variant). They are therefore not
+shipped. The consonant table is unchanged.
+
 ## Holdout results
 
 Ge'ez -> Arabic, 7,139 train / 1,715 test pairs:
@@ -108,12 +148,21 @@ By proposed confidence: high-confidence predictions reach 90.6% skeleton
 accuracy on holdout (1,529 entries), low-confidence ones only 48.4% (186) -
 so the coverage buckets below do separate reliable from unreliable proposals.
 
-Latin -> Arabic is much weaker: exact 30.9%, skeleton 38.9%, CER 0.285 on
-1,774 test pairs. The table itself is clean for consonants and long vowels
-(b -> ب 0.99, h -> ه/ح, x -> ك 0.99, â -> ا 0.96, ê -> ي 0.997, ô -> و 0.999),
-but short Latin vowels are over-written: the model has no way to emit
-*nothing* for a short vowel, so every Arabic alef is claimed by the dominant
-`a` token and the predictor writes vowels Arabic does not spell.
+Ge'ez is unchanged: the aligned-outcome treatment was also tried on vowel
+orders, but its counts coincide with the existing 0.9 threshold (only orders
+ä and a have a mater as their majority), so it was not shipped.
+
+Latin -> Arabic, 1,774 test pairs, same split and same protocol:
+
+| metric | before | after |
+|---|---|---|
+| exact match | 30.9% | **68.5%** |
+| consonant skeleton | 38.9% | **81.7%** |
+| character error rate | 0.285 | **0.125** |
+
+The consonant table is untouched; the whole change is that a Latin vowel may
+now write nothing. `results/arabic_derivation_v2.json` records both runs in
+its `comparison` section.
 
 ## Coverage
 
@@ -165,5 +214,6 @@ counts and examples. Three rows qualify:
 
 ```bash
 python3 -m harari_ctx.arabic          # writes results/arabic_derivation.json
-python3 -m unittest discover tests    # 254 tests, hermetic
+python3 -m harari_ctx.arabic --out results/arabic_derivation_v2.json  # with before/after
+python3 -m unittest discover tests    # 593 tests, hermetic
 ```
