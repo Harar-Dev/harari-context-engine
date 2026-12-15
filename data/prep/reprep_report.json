@@ -1,0 +1,356 @@
+{
+ "inputs": {
+  "page_completeness": "/home/hash/.local/share/opencode/worktree/c6f6ae/reprep/results/page_completeness.json",
+  "extraction_prompt": "/home/hash/projects/harari/extracted/extraction_prompt.md",
+  "dictionary_pages": "/home/hash/projects/harari/extracted/dictionary",
+  "page_images": "/home/hash/projects/harari/pagepics",
+  "crops": "/home/hash/projects/harari/crops",
+  "printed_index": "/home/hash/projects/harari/headwords/headwords_index.txt",
+  "manifest": "/home/hash/projects/harari/external_sources/scans/manifest.json"
+ },
+ "note": "The brief pointed at scans/manifest.json + scans/<book>/page_NNN.png, but the manifest lives at external_sources/scans/manifest.json and its dictionary entry (hararibooks_etymological-dictionary-of-harari-hqq, 246 pages) holds OCR .txt only. The rendered page PNGs actually used by the extraction pipeline are pagepics/page_NNN.png (246 files, matching the manifest page count). Page numbers map 1:1 to those images.",
+ "pages_mapped": 18,
+ "images_missing": [
+  {
+   "page": 143,
+   "missing": "half-column crops",
+   "fallback": "pagepics/page_143.png"
+  }
+ ],
+ "jobs_built": 69,
+ "pages": [
+  {
+   "page": 26,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_026_left_top.png",
+    "/home/hash/projects/harari/crops/page_026_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_026_right_top.png",
+    "/home/hash/projects/harari/crops/page_026_right_bottom.png"
+   ],
+   "current_entries": 25,
+   "index_expected": 17,
+   "status": "suspicious",
+   "flags": [
+    "truncated_last_entry",
+    "above_index",
+    "quality_stale"
+   ]
+  },
+  {
+   "page": 48,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_048_left_top.png",
+    "/home/hash/projects/harari/crops/page_048_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_048_right_top.png",
+    "/home/hash/projects/harari/crops/page_048_right_bottom.png"
+   ],
+   "current_entries": 26,
+   "index_expected": 26,
+   "status": "suspicious",
+   "flags": [
+    "headword_mismatch"
+   ]
+  },
+  {
+   "page": 55,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_055_left_top.png",
+    "/home/hash/projects/harari/crops/page_055_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_055_right_top.png",
+    "/home/hash/projects/harari/crops/page_055_right_bottom.png"
+   ],
+   "current_entries": 27,
+   "index_expected": 20,
+   "status": "suspicious",
+   "flags": [
+    "truncated_last_entry",
+    "above_index",
+    "headword_mismatch_stale",
+    "quality_stale"
+   ]
+  },
+  {
+   "page": 65,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_065_left_top.png",
+    "/home/hash/projects/harari/crops/page_065_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_065_right_top.png",
+    "/home/hash/projects/harari/crops/page_065_right_bottom.png"
+   ],
+   "current_entries": 16,
+   "index_expected": 19,
+   "status": "suspicious",
+   "flags": [
+    "below_index"
+   ]
+  },
+  {
+   "page": 74,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_074_left_top.png",
+    "/home/hash/projects/harari/crops/page_074_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_074_right_top.png",
+    "/home/hash/projects/harari/crops/page_074_right_bottom.png"
+   ],
+   "current_entries": 28,
+   "index_expected": 29,
+   "status": "suspicious",
+   "flags": [
+    "truncated_last_entry",
+    "headword_mismatch_stale",
+    "quality_stale"
+   ]
+  },
+  {
+   "page": 98,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_098_left_top.png",
+    "/home/hash/projects/harari/crops/page_098_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_098_right_top.png",
+    "/home/hash/projects/harari/crops/page_098_right_bottom.png"
+   ],
+   "current_entries": 17,
+   "index_expected": 19,
+   "status": "suspicious",
+   "flags": [
+    "below_index"
+   ]
+  },
+  {
+   "page": 107,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_107_left_top.png",
+    "/home/hash/projects/harari/crops/page_107_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_107_right_top.png",
+    "/home/hash/projects/harari/crops/page_107_right_bottom.png"
+   ],
+   "current_entries": 28,
+   "index_expected": 17,
+   "status": "suspicious",
+   "flags": [
+    "truncated_last_entry",
+    "above_index",
+    "headword_mismatch_stale",
+    "quality_stale",
+    "duplicate_last_entry",
+    "repeated_entry_run",
+    "hyphen_headword_run"
+   ]
+  },
+  {
+   "page": 108,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_108_left_top.png",
+    "/home/hash/projects/harari/crops/page_108_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_108_right_top.png",
+    "/home/hash/projects/harari/crops/page_108_right_bottom.png"
+   ],
+   "current_entries": 22,
+   "index_expected": 24,
+   "status": "suspicious",
+   "flags": [
+    "below_index",
+    "headword_mismatch"
+   ]
+  },
+  {
+   "page": 110,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_110_left_top.png",
+    "/home/hash/projects/harari/crops/page_110_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_110_right_top.png",
+    "/home/hash/projects/harari/crops/page_110_right_bottom.png"
+   ],
+   "current_entries": 19,
+   "index_expected": 20,
+   "status": "suspicious",
+   "flags": [
+    "truncated_last_entry"
+   ]
+  },
+  {
+   "page": 118,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_118_left_top.png",
+    "/home/hash/projects/harari/crops/page_118_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_118_right_top.png",
+    "/home/hash/projects/harari/crops/page_118_right_bottom.png"
+   ],
+   "current_entries": 24,
+   "index_expected": 26,
+   "status": "suspicious",
+   "flags": [
+    "below_index"
+   ]
+  },
+  {
+   "page": 120,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_120_left_top.png",
+    "/home/hash/projects/harari/crops/page_120_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_120_right_top.png",
+    "/home/hash/projects/harari/crops/page_120_right_bottom.png"
+   ],
+   "current_entries": 25,
+   "index_expected": 25,
+   "status": "suspicious",
+   "flags": [
+    "headword_mismatch"
+   ]
+  },
+  {
+   "page": 142,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_142_left_top.png",
+    "/home/hash/projects/harari/crops/page_142_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_142_right_top.png",
+    "/home/hash/projects/harari/crops/page_142_right_bottom.png"
+   ],
+   "current_entries": 21,
+   "index_expected": 23,
+   "status": "suspicious",
+   "flags": [
+    "below_index"
+   ]
+  },
+  {
+   "page": 143,
+   "image_mode": "full_page_fallback",
+   "images": [
+    "/home/hash/projects/harari/pagepics/page_143.png"
+   ],
+   "current_entries": 29,
+   "index_expected": 28,
+   "status": "suspicious",
+   "flags": [
+    "headword_mismatch"
+   ]
+  },
+  {
+   "page": 146,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_146_left_top.png",
+    "/home/hash/projects/harari/crops/page_146_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_146_right_top.png",
+    "/home/hash/projects/harari/crops/page_146_right_bottom.png"
+   ],
+   "current_entries": 30,
+   "index_expected": 32,
+   "status": "suspicious",
+   "flags": [
+    "below_index",
+    "headword_mismatch_stale",
+    "quality_stale"
+   ]
+  },
+  {
+   "page": 148,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_148_left_top.png",
+    "/home/hash/projects/harari/crops/page_148_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_148_right_top.png",
+    "/home/hash/projects/harari/crops/page_148_right_bottom.png"
+   ],
+   "current_entries": 23,
+   "index_expected": 23,
+   "status": "suspicious",
+   "flags": [
+    "truncated_last_entry",
+    "duplicate_last_entry"
+   ]
+  },
+  {
+   "page": 162,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_162_left_top.png",
+    "/home/hash/projects/harari/crops/page_162_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_162_right_top.png",
+    "/home/hash/projects/harari/crops/page_162_right_bottom.png"
+   ],
+   "current_entries": 15,
+   "index_expected": 19,
+   "status": "suspicious",
+   "flags": [
+    "below_index",
+    "headword_mismatch_stale",
+    "quality_stale",
+    "short_text"
+   ]
+  },
+  {
+   "page": 168,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_168_left_top.png",
+    "/home/hash/projects/harari/crops/page_168_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_168_right_top.png",
+    "/home/hash/projects/harari/crops/page_168_right_bottom.png"
+   ],
+   "current_entries": 23,
+   "index_expected": 26,
+   "status": "suspicious",
+   "flags": [
+    "below_index"
+   ]
+  },
+  {
+   "page": 174,
+   "image_mode": "crops",
+   "images": [
+    "/home/hash/projects/harari/crops/page_174_left_top.png",
+    "/home/hash/projects/harari/crops/page_174_left_bottom.png",
+    "/home/hash/projects/harari/crops/page_174_right_top.png",
+    "/home/hash/projects/harari/crops/page_174_right_bottom.png"
+   ],
+   "current_entries": 22,
+   "index_expected": 25,
+   "status": "suspicious",
+   "flags": [
+    "truncated_last_entry",
+    "below_index"
+   ]
+  }
+ ],
+ "estimated_full_run": {
+  "requests": 69,
+  "workers_recommended": 3,
+  "note": "One request per job (retries add more only on failure). SubQ publishes no per-token price in the provided docs, so no dollar figure is invented; the prompt text alone is ~74168 tokens at 4 chars/token, plus one image per request."
+ },
+ "trial": {
+  "page": 65,
+  "why": "below_index: the printed index lists 19 headwords but only 16 were extracted",
+  "jobs": 4,
+  "outputs": [
+   "/home/hash/.local/share/opencode/worktree/c6f6ae/reprep/data/prep/repage/page_065_left_top.json",
+   "/home/hash/.local/share/opencode/worktree/c6f6ae/reprep/data/prep/repage/page_065_left_bottom.json",
+   "/home/hash/.local/share/opencode/worktree/c6f6ae/reprep/data/prep/repage/page_065_right_top.json",
+   "/home/hash/.local/share/opencode/worktree/c6f6ae/reprep/data/prep/repage/page_065_right_bottom.json"
+  ],
+  "failed_outputs": [],
+  "old_entries": 16,
+  "old_unique_headwords": 16,
+  "new_entries_raw": 19,
+  "new_entries_with_headword": 18,
+  "new_unique_headwords": 16,
+  "index_rows": 19,
+  "index_unique_headwords": 17,
+  "improved_over_old": true,
+  "reached_index": false,
+  "note": "Repeated headwords are kept in the entry counts because the printed index lists them as separate homonyms (din twice, dōni twice). One crop also returned a '[continuation]' pseudo-entry, excluded above."
+ }
+}

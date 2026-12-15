@@ -1,0 +1,390 @@
+{
+  "entries": [
+    {
+      "headword": "dinadin",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "tortoise, slow in action",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Som.",
+          "word": "dīn",
+          "meaning": null,
+          "notes": "Cerulli 245"
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 65,
+        "column": "right",
+        "raw_text": "dinadin tortoise, slow in action; from Som. dīn (Cerulli 245).",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "dāngulle",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "pea",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Cushitic",
+          "word": "Ga. dāngulle",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Ar.",
+                "word": "dağr",
+                "meaning": null
+              },
+              {
+                "language": "Mehri",
+                "word": "değir",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "Perhaps connected with Ar. dağr, Mehri değir as suggested in Leslau 576 (see also Lex. Soq. 122, under digir). For the other Ethiopic languages, see Cerulli 245."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 65,
+        "column": "right",
+        "raw_text": "dāngulle 'pea'; from Cushitic: Ga. dāngulle; perhaps connected with Ar. dağr, Mehri değir as suggested in Leslau 576 (see also Lex. Soq. 122, under digir). For the other Ethiopic languages, see Cerulli 245.",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "dongora",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "n.",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "pick",
+          "part_of_speech": "n.",
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ga.",
+          "word": "dōngora",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Amh.",
+                "word": "dongora",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 65,
+        "column": "right",
+        "raw_text": "dongora 'pick' (n.); Amh. dongora; from Ga. dōngora.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "dengaš bāya",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "become numb (foot, hand)",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Sidamo",
+          "word": "Qab. dingižž iyo, Al. dingižžo",
+          "meaning": null,
+          "notes": "perhaps"
+        },
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Go.",
+                "word": "dängäžaž bea-",
+                "meaning": null
+              }
+            ]
+          },
+          {
+            "language_family": "Omotic",
+            "forms": [
+              {
+                "language": "W.",
+                "word": "dängäžäž balä",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "perhaps from Sidamo"
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 65,
+        "column": "right",
+        "raw_text": "dengaš bāya 'become numb (foot, hand)'; W. dängäžäž balä, Go. dängäžaž bea-; perhaps from Sidamo: Qab. dingižž iyo, Al. dingižžo.",
+        "confidence": 0.75,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "dənki",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "midget, dwarf",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Tna.",
+                "word": "dənki",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "dənkit",
+                "meaning": null
+              },
+              {
+                "language": "Amh.",
+                "word": "dənk",
+                "meaning": null
+              },
+              {
+                "language": "S.",
+                "word": "dənk",
+                "meaning": null
+              },
+              {
+                "language": "Z.",
+                "word": "dənki",
+                "meaning": null
+              },
+              {
+                "language": "M.",
+                "word": "dənkiyyä",
+                "meaning": null
+              }
+            ]
+          },
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {
+                "language": "Ga.",
+                "word": "dinki",
+                "meaning": null
+              },
+              {
+                "language": "Kam.",
+                "word": "dənka",
+                "meaning": null
+              },
+              {
+                "language": "Tem.",
+                "word": "dinka",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "also in Cushitic"
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 65,
+        "column": "right",
+        "raw_text": "dənki 'midget, dwarf'; Tna. dənki, dənkit, Amh. S. dənk, Z. dənki, M. dənkiyyä; also in Cushitic: Ga. dinki, Kam. dənka, Tem. dinka.",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "dankay",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "clod of earth",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ga.",
+          "word": "dānkaya",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Tna.",
+                "word": "dənkul",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "cf. perhaps also Tna. dənkul"
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 65,
+        "column": "right",
+        "raw_text": "dankay 'clod of earth'; from Ga. dānkaya; cf. perhaps also Tna. dənkul.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "(ad)dänän-ti",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "carry something on the head without supporting it with the hand",
+          "part_of_speech": null,
+          "usage_notes": "fem.",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 65,
+        "column": "right",
+        "raw_text": "(ad)dänän-ti (fem.) 'carry something on the head without supporting it with the hand'.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "dänäqa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "be amazing, be surprising",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "[unclear] entry is cut off at the end of the crop; further text and etymology are not visible"
+      },
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "dänäqa-",
+          "definition": "be surprised, be amazed, be astonished, wonder"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 65,
+        "column": "right",
+        "raw_text": "dänäqa 'be amazing, be surprising'; dänäqa- 'be surprised, be amazed, be astonished, wonder';",
+        "confidence": 0.6,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}
