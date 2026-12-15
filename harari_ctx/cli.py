@@ -8,6 +8,7 @@ from pathlib import Path
 
 from .context import context_stats, load_pages
 from .dataset import load_dataset, view_stats
+from .parallel import build_parallel_corpus, write_outputs
 from .tasks import dataset_reconcile, global_audit
 
 
@@ -46,6 +47,14 @@ def _reconcile(args: argparse.Namespace) -> int:
     return 0
 
 
+def _parallel(args: argparse.Namespace) -> int:
+    records, report = build_parallel_corpus(args.external, args.dataset)
+    write_outputs(records, report, args.out)
+    print(f"total_pairs={report['total_pairs']} per_language={report['per_language']}")
+    print(f"wrote {Path(args.out) / 'parallel_corpus.jsonl'} and parallel_report.json")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="harari_ctx")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -63,6 +72,14 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--model", default=None)
     r.add_argument("--max-tokens", type=int, default=24000)
     r.set_defaults(fn=_reconcile)
+
+    pl = sub.add_parser("parallel", help="deterministic parallel-text alignment over the Harari sources")
+    pl.add_argument("--external", default="/home/hash/projects/harari/external_sources",
+                    help="external_sources root (text/, ia/, corpus/)")
+    pl.add_argument("--dataset", default="/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json",
+                    help="merged dataset.slim.json")
+    pl.add_argument("--out", default="results", help="output directory")
+    pl.set_defaults(fn=_parallel)
 
     args = p.parse_args(argv)
     return args.fn(args)
