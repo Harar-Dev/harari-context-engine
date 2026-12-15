@@ -1,0 +1,1160 @@
+{
+  "pronouns": [
+    {
+      "form": "aan",
+      "gloss": "I",
+      "register": "neutral",
+      "evidence": {
+        "quote": "I - aan",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "agree"
+    },
+    {
+      "form": "akhakh",
+      "gloss": "you (male singular)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "you (male) - akhakh",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "agree"
+    },
+    {
+      "form": "akhash",
+      "gloss": "you (female singular)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "you (female) - akhash",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "agree"
+    },
+    {
+      "form": "akhakhach",
+      "gloss": "you (plural)",
+      "register": "plural",
+      "evidence": {
+        "quote": "you (plural) - akhakhach",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "agree"
+    },
+    {
+      "form": "akhakhu",
+      "gloss": "you (respect, elders)",
+      "register": "honorific",
+      "evidence": {
+        "quote": "you plural to old ppl (respect) - akhakhu",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "agree"
+    },
+    {
+      "form": "enach",
+      "gloss": "we, us",
+      "register": "neutral",
+      "evidence": {
+        "quote": "us/we - enach",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "agree"
+    },
+    {
+      "form": "ezo",
+      "gloss": "he",
+      "register": "neutral",
+      "evidence": {
+        "quote": "he - ezo",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "agree"
+    },
+    {
+      "form": "eze",
+      "gloss": "she",
+      "register": "neutral",
+      "evidence": {
+        "quote": "she - eze",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "agree"
+    },
+    {
+      "form": "ezeyach",
+      "gloss": "they",
+      "register": "neutral",
+      "evidence": {
+        "quote": "they - ezeyach",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "agree"
+    }
+  ],
+  "verb_forms": [
+    {
+      "form": "meleta",
+      "gloss": "to go (infinitive/verbal noun)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "To go - meleta",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "leta",
+      "gloss": "he went (past, 3m sg)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "he went - ezo leta",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "conflict"
+    },
+    {
+      "form": "leti",
+      "gloss": "she went (past, 3f sg)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "she went - eze leti",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "letu",
+      "gloss": "they went (past, 3pl)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "they went - ezeyach letu",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "agree"
+    },
+    {
+      "form": "letkhi",
+      "gloss": "you (m. sg) went (past)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "you went male - akhakh letkhi",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "letshi",
+      "gloss": "you (f. sg) went (past)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "you went female - akhash letshi",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "letkhu",
+      "gloss": "you (pl.) went (past)",
+      "register": "plural addressee",
+      "evidence": {
+        "quote": "you went plural - akhash letkhu",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "letna",
+      "gloss": "we went (past)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "We went - letna",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "letkhu",
+      "gloss": "I went (past)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "i went is aan letkhu",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "alletkhum",
+      "gloss": "I did not go (past negative)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "i didnt go is alletkhum",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "alletkhum",
+      "gloss": "you (pl.) did not go (past negative)",
+      "register": "plural addressee",
+      "evidence": {
+        "quote": "so alletkhum is you guys plural didnt go",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "alletam",
+      "gloss": "he did not go (past negative)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "he didnt go is alletam",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "ilitibehalkhu",
+      "gloss": "I am going (present progressive)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "i am going - ilitibehalkhu",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "halkhu",
+      "gloss": "I am (present; in 'I am coming home')",
+      "register": "neutral",
+      "evidence": {
+        "quote": "I am coming home. Gar edijibe halkhu",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "agree"
+    },
+    {
+      "form": "halkhi",
+      "gloss": "you (m.) are (present; in 'are you coming home')",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "gar tidijibe halkhi",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "agree"
+    },
+    {
+      "form": "tilitinakhu",
+      "gloss": "future of 'to go' (-khu ending; no person gloss given)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future is tilitinakhu, tilintinash, tilitinakh etc",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "tilintinash",
+      "gloss": "future of 'to go' (-sh ending; no person gloss given)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future is tilitinakhu, tilintinash, tilitinakh etc",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "tilitinakh",
+      "gloss": "future of 'to go' (-kh ending; no person gloss given)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future is tilitinakhu, tilintinash, tilitinakh etc",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "tilitumekhu",
+      "gloss": "negative future of 'to go' (-khu ending; no person gloss given)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "tilitumesh",
+      "gloss": "negative future of 'to go' (-sh ending; no person gloss given)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "tilitumekh",
+      "gloss": "negative future of 'to go' (-kh ending; no person gloss given)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "almeleta",
+      "gloss": "to not go (negative infinitive)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "almeleta to not go",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "al-...-m",
+      "gloss": "past negative circumfix (al- + verb + -m)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "u basically add al for itself so almeleta to not go",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "ti-...",
+      "gloss": "future/imperfective prefix; negative future also carries -me-",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "illitebemelkhum",
+      "gloss": "I am not going anywhere (present negative, il- ... -m)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Ahad ataym illitebemelkhum im not going anywhere",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "tilitakh",
+      "gloss": "you (m.) go (imperfective)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Where are you going? (boy) Ayde tilitakh?",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "tilitash",
+      "gloss": "you (f.) go (imperfective)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Where are you going? (girl) Ayde tilitash?",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "edijibe",
+      "gloss": "I come (in 'I am coming home')",
+      "register": "neutral",
+      "evidence": {
+        "quote": "I am coming home. Gar edijibe halkhu",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "tidijibe",
+      "gloss": "you (m.) come (in 'are you coming home')",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "gar tidijibe halkhi",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "mosha",
+      "gloss": "to do",
+      "register": "neutral",
+      "evidence": {
+        "quote": "to do is mosha",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "asha",
+      "gloss": "he did",
+      "register": "neutral",
+      "evidence": {
+        "quote": "he did is ezo asha",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "ashti",
+      "gloss": "she did",
+      "register": "neutral",
+      "evidence": {
+        "quote": "eze ashti",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "ush",
+      "gloss": "you (m.) did",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "you did is akhakh ush",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "ushi",
+      "gloss": "do! (to a woman)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Ushi",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    }
+  ],
+  "phrases": [
+    {
+      "form": "assalamualaikum",
+      "gloss": "hello (greeting)",
+      "register": "formal greeting",
+      "evidence": {
+        "quote": "Hello assalamualaikum",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "amantakhi",
+      "gloss": "how are you? (to a boy)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "How are you? (boy) Amantakhi?",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "amantashi",
+      "gloss": "how are you? (to a girl)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "How are you? (girl) Amantashi?",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "amanintagn",
+      "gloss": "I am fine",
+      "register": "neutral",
+      "evidence": {
+        "quote": "I am fine Alhamdulilah amanintagn",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "amanintegn",
+      "gloss": "I am fine (e-spelling)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Alhamdulillah amanintegn minkut behalkhi",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "sumkhash maninta",
+      "gloss": "what is your name?",
+      "register": "neutral",
+      "evidence": {
+        "quote": "What is your name? Sumkhash maninta?",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "sume Ahmed enta",
+      "gloss": "my name is Ahmed",
+      "register": "neutral",
+      "evidence": {
+        "quote": "My name is Ahmed. Sume Ahmed enta",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "shukran",
+      "gloss": "thank you",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Thank you Shukran",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "aman tekhi",
+      "gloss": "hello; are you well? (to a man)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Assalamualaikum aman tekhi",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "minkut behalkhi",
+      "gloss": "how are you doing?",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Alhamdulillah amanintegn minkut behalkhi",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "aman haderkhi",
+      "gloss": "good morning (to a boy)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Good morning (boy) Aman haderkhi",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "aman hadershi",
+      "gloss": "good morning (to a girl)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Good morning (girl) Aman hadershi",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "aman be hadershi",
+      "gloss": "good morning (to a girl; literally 'did you sleep well')",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Aman be hadershi (literal: did you sleep well) Good morning (to a girl)",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "na'",
+      "gloss": "come here (to a boy)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Come here (boy) Na'",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "nay",
+      "gloss": "come here (to a girl)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Come here (girl) Nay",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "tegebel",
+      "gloss": "sit down (to a boy)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Sit down (boy) Tegebel",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "tegebay",
+      "gloss": "sit down (to a girl)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Sit down (girl) Tegebay",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "ayde tilitakh",
+      "gloss": "where are you going? (to a boy)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Where are you going? (boy) Ayde tilitakh?",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "ayde tilitash",
+      "gloss": "where are you going? (to a girl)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Where are you going? (girl) Ayde tilitash?",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "ayde behakhi",
+      "gloss": "where are you?",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "ayde behakhi where are you",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "gar edijibe halkhu",
+      "gloss": "I am coming home",
+      "register": "neutral",
+      "evidence": {
+        "quote": "I am coming home. Gar edijibe halkhu",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "gar tidijibe halkhi",
+      "gloss": "are you coming home?",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "It should have been gar tidijibe halkhi for are you coming home.",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "ahad ataym illitebemelkhum",
+      "gloss": "I am not going anywhere",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Ahad ataym illitebemelkhum im not going anywhere",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "meche",
+      "gloss": "when",
+      "register": "neutral",
+      "evidence": {
+        "quote": "meche is when",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "minkut",
+      "gloss": "how",
+      "register": "neutral",
+      "evidence": {
+        "quote": "yes minkut is how are",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "agree"
+    },
+    {
+      "form": "ayde",
+      "gloss": "where",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Where are you going? (boy) Ayde tilitakh?",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "agree"
+    },
+    {
+      "form": "gar",
+      "gloss": "home",
+      "register": "neutral",
+      "evidence": {
+        "quote": "I am coming home. Gar edijibe halkhu",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "agree"
+    },
+    {
+      "form": "udakhakh",
+      "gloss": "I love you (to a boy/man)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "I love you (boy) Udakhakh",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "udeshakh",
+      "gloss": "I love you (to a girl)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "I love you (girl) Udeshakh",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "udashakh",
+      "gloss": "I love you (to a male; variant spelling)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Udashakh (to male) I love you",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "anum udakhakh",
+      "gloss": "I love you too (to a male)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Anum udakhakh (to male) I love you too",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "hafkan",
+      "gloss": "I miss you (to a boy)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "I miss you (boy) Hafkan",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "hafshin",
+      "gloss": "I miss you (to a girl)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "I miss you (girl) Hafshin",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "hafshign",
+      "gloss": "I have missed you",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Hafshign Ive missed you",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "hafkhush",
+      "gloss": "I miss you",
+      "register": "neutral",
+      "evidence": {
+        "quote": "hafkhush i miss u",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "fizbe hafshign",
+      "gloss": "I miss you very much",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Fizbe hafshign I miss you very much",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "hangur",
+      "gloss": "food",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Hangur Food",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "agree"
+    },
+    {
+      "form": "beleshi",
+      "gloss": "did you eat? (to a female)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Beleshi? Did you eat? female (inferred food)",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "hangur balashi",
+      "gloss": "did you eat food? (more literal)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Hangur balashi? Did you eat food? (more literal)",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "rahabesh",
+      "gloss": "are you hungry? (to a girl)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Are you hungry? (girl) Rahabesh?",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "rahabekh",
+      "gloss": "are you hungry? (to a boy)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Are you hungry? (boy) Rahabekh?",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "hangur rahabash",
+      "gloss": "are you hungry for food? (to a girl)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Are you hungry for food? (girl) Hangur rahabash ?",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "hangur atbelena",
+      "gloss": "let us eat food",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Let's eat food. Hangur Atbelena",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "cross_check": "new"
+    },
+    {
+      "form": "rahabekh manta",
+      "gloss": "is it because you are hungry?",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Rahabekh manta? ... Its like is it because you are hungry",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    },
+    {
+      "form": "alrahabegnum",
+      "gloss": "I am not hungry",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Yeah alrahabegnum bekhum is when talking to a guy",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "cross_check": "new"
+    }
+  ],
+  "inferred_by_model": [
+    {
+      "form": "alletim",
+      "gloss": "she did not go (past negative)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "She didn't go: alletim (al- + leti + -m)",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "medium",
+      "speaker_note": "speaker replied 'Yes that is correct'",
+      "cross_check": "new"
+    },
+    {
+      "form": "alletnam",
+      "gloss": "we did not go (past negative)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "We didn't go: alletnam (al- + letna + -m)",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "medium",
+      "speaker_note": "speaker replied 'Yes that is correct'",
+      "cross_check": "new"
+    },
+    {
+      "form": "alletum",
+      "gloss": "they did not go (past negative)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "They didn't go: alletum (al- + letu + -m)",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "medium",
+      "speaker_note": "speaker replied 'Yes that is correct'",
+      "cross_check": "new"
+    },
+    {
+      "form": "belekhi",
+      "gloss": "did you eat? (to a boy)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "would it be Belekhi? (or Balakhi?)",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "low",
+      "speaker_note": "speaker said a or e are both used, prefers e",
+      "cross_check": "new"
+    },
+    {
+      "form": "balakhi",
+      "gloss": "did you eat? (to a boy; a-spelling)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "would it be Belekhi? (or Balakhi?)",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "low",
+      "speaker_note": "speaker said a or e are both used, prefers e",
+      "cross_check": "new"
+    },
+    {
+      "form": "aman teshi",
+      "gloss": "are you well? (to a girl)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "does it become Aman teshi?",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "low",
+      "speaker_note": "not answered",
+      "cross_check": "new"
+    },
+    {
+      "form": "aan amanintagn",
+      "gloss": "I am fine (with pronoun)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "would I say Amanintagn (or Aan amanintagn)?",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "low",
+      "speaker_note": "speaker said Amanintagn is more natural",
+      "cross_check": "new"
+    },
+    {
+      "form": "gar edijibe halkhi",
+      "gloss": "are you coming home? (model's first try)",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Gar edijibe halkhi?",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "low",
+      "speaker_note": "corrected to gar tidijibe halkhi",
+      "cross_check": "new"
+    },
+    {
+      "form": "alrahabegnm",
+      "gloss": "I am not hungry",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Alrahabegnm (or Alrahabekhum)",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "low",
+      "speaker_note": "speaker corrected the spelling to alrahabegnum",
+      "cross_check": "new"
+    },
+    {
+      "form": "alrahabekhum",
+      "gloss": "you (m.) are not hungry",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Alrahabegnm (or Alrahabekhum)",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "low",
+      "speaker_note": "speaker wrote 'bekhum is when talking to a guy'",
+      "cross_check": "new"
+    },
+    {
+      "form": "ushay",
+      "gloss": "do! (to a woman)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Ushay (or Ashay)",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "low",
+      "speaker_note": "corrected to Ushi",
+      "cross_check": "new"
+    },
+    {
+      "form": "ashay",
+      "gloss": "do! (to a woman)",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Ushay (or Ashay)",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "low",
+      "speaker_note": "corrected to Ushi",
+      "cross_check": "new"
+    },
+    {
+      "form": "meche gar tidijibe halkhi",
+      "gloss": "when are you coming home?",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Meche gar tidijibe halkhi?",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "medium",
+      "speaker_note": "speaker replied 'Yes thats correct'",
+      "cross_check": "new"
+    },
+    {
+      "form": "ahad ataym albehalkhum",
+      "gloss": "I am not at ... (invented negative)",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Ahad ataym albehalkhum",
+        "speaker_stated": false
+      },
+      "inferred_by_model": true,
+      "confidence": "low",
+      "speaker_note": "no speaker confirmation",
+      "cross_check": "new"
+    }
+  ]
+}

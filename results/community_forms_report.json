@@ -1,0 +1,241 @@
+{
+  "source": {
+    "file": "gemini-harari-chat-2026-12-15.txt",
+    "path": "/home/hash/projects/contextmaxxing/inbox/gemini-harari-chat-2026-12-15.txt",
+    "published": "2026-12-15",
+    "speakers": "Harari speakers (friends of the project owner) teaching the model",
+    "note": "Shared Gemini chat; the raw text is not copied into the repository."
+  },
+  "method": {
+    "attestation": "Only forms a human wrote in the chat count. Forms the model produced are listed under inferred_by_model, even when a speaker confirmed them.",
+    "cross_check": "Each form is matched by harari_ctx.normalize.normalize() against results/grammar_reference.json and dataset.slim.json; variant_key() additionally folds x/kh, a/e and doubled letters.",
+    "classes": {
+      "agree": "same form or documented spelling variant with overlapping gloss",
+      "new": "no attested match",
+      "conflict": "same normalized spelling but a different gloss"
+    },
+    "spelling": "Forms are kept exactly as written; variants are listed, not corrected."
+  },
+  "counts": {
+    "attested_total": 88,
+    "inferred_by_model_total": 14,
+    "by_kind": {
+      "pronouns": 9,
+      "verb_forms": 34,
+      "phrases": 45
+    },
+    "attested_by_confidence": {
+      "high": 48,
+      "medium": 40
+    },
+    "inferred_by_confidence": {
+      "low": 10,
+      "medium": 4
+    }
+  },
+  "cross_check": {
+    "attested": {
+      "agree": 16,
+      "new": 71,
+      "conflict": 1
+    },
+    "inferred_by_model": {
+      "agree": 0,
+      "new": 14,
+      "conflict": 0
+    },
+    "by_kind": {
+      "pronouns": {
+        "attested": 9,
+        "agree": 9,
+        "new": 0,
+        "conflict": 0
+      },
+      "verb_forms": {
+        "attested": 34,
+        "agree": 3,
+        "new": 30,
+        "conflict": 1
+      },
+      "phrases": {
+        "attested": 45,
+        "agree": 4,
+        "new": 41,
+        "conflict": 0
+      }
+    }
+  },
+  "agreements": [
+    {
+      "form": "aan",
+      "gloss": "I",
+      "matched_form": "an",
+      "matched_gloss": "I",
+      "matched_source": "grammar_reference",
+      "reason": "spelling variant, compatible gloss"
+    },
+    {
+      "form": "akhakh",
+      "gloss": "you (male singular)",
+      "matched_form": "akhakh",
+      "matched_gloss": "you (masculine singular)",
+      "matched_source": "grammar_reference",
+      "reason": "exact spelling, compatible gloss"
+    },
+    {
+      "form": "akhash",
+      "gloss": "you (female singular)",
+      "matched_form": "akhash",
+      "matched_gloss": "you (feminine singular)",
+      "matched_source": "grammar_reference",
+      "reason": "exact spelling, compatible gloss"
+    },
+    {
+      "form": "akhakhach",
+      "gloss": "you (plural)",
+      "matched_form": "akhakhach",
+      "matched_gloss": "you (plural)",
+      "matched_source": "grammar_reference",
+      "reason": "exact spelling, compatible gloss"
+    },
+    {
+      "form": "akhakhu",
+      "gloss": "you (respect, elders)",
+      "matched_form": "axāxu",
+      "matched_gloss": "you (polite, speaking to someone)",
+      "matched_source": "grammar_reference",
+      "reason": "spelling variant, compatible gloss"
+    },
+    {
+      "form": "enach",
+      "gloss": "we, us",
+      "matched_form": "enach",
+      "matched_gloss": "we",
+      "matched_source": "grammar_reference",
+      "reason": "exact spelling, compatible gloss"
+    },
+    {
+      "form": "ezo",
+      "gloss": "he",
+      "matched_form": "azo",
+      "matched_gloss": "he",
+      "matched_source": "grammar_reference",
+      "reason": "spelling variant, compatible gloss"
+    },
+    {
+      "form": "eze",
+      "gloss": "she",
+      "matched_form": "azze",
+      "matched_gloss": "she",
+      "matched_source": "grammar_reference",
+      "reason": "spelling variant, compatible gloss"
+    },
+    {
+      "form": "ezeyach",
+      "gloss": "they",
+      "matched_form": "azeyach",
+      "matched_gloss": "they",
+      "matched_source": "grammar_reference",
+      "reason": "spelling variant, compatible gloss"
+    },
+    {
+      "form": "letu",
+      "gloss": "they went (past, 3pl)",
+      "matched_form": "letu",
+      "matched_gloss": "they went",
+      "matched_source": "grammar_reference",
+      "reason": "exact spelling, compatible gloss"
+    },
+    {
+      "form": "halkhu",
+      "gloss": "I am (present; in 'I am coming home')",
+      "matched_form": "halkhu",
+      "matched_gloss": "I am (present)",
+      "matched_source": "grammar_reference",
+      "reason": "exact spelling, compatible gloss"
+    },
+    {
+      "form": "halkhi",
+      "gloss": "you (m.) are (present; in 'are you coming home')",
+      "matched_form": "halkhi",
+      "matched_gloss": "you are (m., present)",
+      "matched_source": "grammar_reference",
+      "reason": "exact spelling, compatible gloss"
+    },
+    {
+      "form": "minkut",
+      "gloss": "how",
+      "matched_form": "minkut",
+      "matched_gloss": "minkut-be :: 'how?, how!'; lit. 'like what?', composed of m… 'what?' and kūt 'as, like'.",
+      "matched_source": "dataset.slim.json",
+      "reason": "exact spelling, compatible gloss"
+    },
+    {
+      "form": "ayde",
+      "gloss": "where",
+      "matched_form": "āyde",
+      "matched_gloss": "where?",
+      "matched_source": "dataset.slim.json",
+      "reason": "exact spelling, compatible gloss"
+    },
+    {
+      "form": "gar",
+      "gloss": "home",
+      "matched_form": "gār",
+      "matched_gloss": "house, room",
+      "matched_source": "dataset.slim.json",
+      "reason": "exact spelling, compatible gloss"
+    },
+    {
+      "form": "hangur",
+      "gloss": "food",
+      "matched_form": "ḥangūr",
+      "matched_gloss": "throat, food",
+      "matched_source": "dataset.slim.json",
+      "reason": "exact spelling, compatible gloss"
+    }
+  ],
+  "conflicts": [
+    {
+      "form": "leta",
+      "gloss": "he went (past, 3m sg)",
+      "register": "neutral",
+      "matched_form": "lēṭa",
+      "matched_gloss": "leave, walk",
+      "matched_source": "dataset.slim.json",
+      "note": "Same spelling after normalize() but a different meaning; review whether this is a homograph or a normalization collision."
+    }
+  ],
+  "spelling_variants": [
+    {
+      "key": "emenintegn",
+      "forms": [
+        "amanintagn",
+        "amanintegn"
+      ]
+    },
+    {
+      "key": "beleshi",
+      "forms": [
+        "balashi",
+        "beleshi"
+      ]
+    },
+    {
+      "key": "rehebesh",
+      "forms": [
+        "rahabash",
+        "rahabesh"
+      ]
+    },
+    {
+      "key": "udeshekh",
+      "forms": [
+        "udashakh",
+        "udeshakh"
+      ]
+    }
+  ],
+  "spelling_variants_note": "Groups are computed with variant_key(); they show a/e and doubled-letter variants. The pair udakhakh/udashakh also varies kh/sh by the speaker's own choice and is not grouped by the key.",
+  "dataset_note": ""
+}
