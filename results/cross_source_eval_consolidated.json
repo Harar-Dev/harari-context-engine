@@ -1,0 +1,1520 @@
+{
+  "meta": {
+    "pass1": ".tmp/cross_source_eval_pass1.jsonl",
+    "pass2": "results/cross_source_eval_pass2.jsonl"
+  },
+  "pairs": 400,
+  "missing": {
+    "in_pass1_only": [],
+    "in_pass2_only": []
+  },
+  "pass1": {
+    "pairs": 400,
+    "counts": {
+      "agree": 284,
+      "partial": 58,
+      "conflict": 46,
+      "insufficient": 12
+    },
+    "comparable": 388,
+    "compatible": 342,
+    "compatible_rate": 0.8814,
+    "conflict_rate": 0.1186,
+    "insufficient_rate": 0.03
+  },
+  "pass2": {
+    "pairs": 400,
+    "counts": {
+      "agree": 275,
+      "partial": 76,
+      "conflict": 43,
+      "insufficient": 6
+    },
+    "comparable": 394,
+    "compatible": 351,
+    "compatible_rate": 0.8909,
+    "conflict_rate": 0.1091,
+    "insufficient_rate": 0.015
+  },
+  "consolidated": {
+    "pairs": 400,
+    "counts": {
+      "agree": 260,
+      "partial": 77,
+      "conflict": 49,
+      "insufficient": 14
+    },
+    "comparable": 386,
+    "compatible": 337,
+    "compatible_rate": 0.8731,
+    "conflict_rate": 0.1269,
+    "insufficient_rate": 0.035
+  },
+  "stability": {
+    "compared": 400,
+    "exact": {
+      "agree": 351,
+      "compared": 400,
+      "flips": 49,
+      "rate": 0.8775
+    },
+    "collapsed": {
+      "agree": 380,
+      "compared": 400,
+      "flips": 20,
+      "rate": 0.95
+    },
+    "compatible_vs_conflict": {
+      "compared": 385,
+      "agree": 377,
+      "flips": 8,
+      "rate": 0.9792
+    },
+    "flips_by_verdict": {
+      "agree": {
+        "insufficient": 2,
+        "partial": 22
+      },
+      "conflict": {
+        "agree": 1,
+        "insufficient": 1,
+        "partial": 4
+      },
+      "insufficient": {
+        "agree": 7,
+        "partial": 2
+      },
+      "partial": {
+        "agree": 7,
+        "conflict": 3
+      }
+    }
+  },
+  "labelled": {
+    "stable": 351,
+    "unstable": 49
+  },
+  "by_source": {
+    "Corpus-attested (machine-checked language, machine gloss)": {
+      "pass1": {
+        "pairs": 9,
+        "counts": {
+          "agree": 1,
+          "partial": 4,
+          "conflict": 4,
+          "insufficient": 0
+        },
+        "comparable": 9,
+        "compatible": 5,
+        "compatible_rate": 0.5556,
+        "conflict_rate": 0.4444,
+        "insufficient_rate": 0.0
+      },
+      "pass2": {
+        "pairs": 9,
+        "counts": {
+          "agree": 1,
+          "partial": 3,
+          "conflict": 5,
+          "insufficient": 0
+        },
+        "comparable": 9,
+        "compatible": 4,
+        "compatible_rate": 0.4444,
+        "conflict_rate": 0.5556,
+        "insufficient_rate": 0.0
+      },
+      "consolidated": {
+        "pairs": 9,
+        "counts": {
+          "agree": 1,
+          "partial": 3,
+          "conflict": 5,
+          "insufficient": 0
+        },
+        "comparable": 9,
+        "compatible": 4,
+        "compatible_rate": 0.4444,
+        "conflict_rate": 0.5556,
+        "insufficient_rate": 0.0
+      },
+      "stability": {
+        "compared": 9,
+        "exact": {
+          "agree": 8,
+          "compared": 9,
+          "flips": 1,
+          "rate": 0.8889
+        },
+        "collapsed": {
+          "agree": 8,
+          "compared": 9,
+          "flips": 1,
+          "rate": 0.8889
+        },
+        "compatible_vs_conflict": {
+          "compared": 9,
+          "agree": 8,
+          "flips": 1,
+          "rate": 0.8889
+        },
+        "flips_by_verdict": {
+          "partial": {
+            "conflict": 1
+          }
+        }
+      },
+      "unstable": 1
+    },
+    "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)": {
+      "pass1": {
+        "pairs": 101,
+        "counts": {
+          "agree": 76,
+          "partial": 6,
+          "conflict": 18,
+          "insufficient": 1
+        },
+        "comparable": 100,
+        "compatible": 82,
+        "compatible_rate": 0.82,
+        "conflict_rate": 0.18,
+        "insufficient_rate": 0.0099
+      },
+      "pass2": {
+        "pairs": 101,
+        "counts": {
+          "agree": 75,
+          "partial": 8,
+          "conflict": 17,
+          "insufficient": 1
+        },
+        "comparable": 100,
+        "compatible": 83,
+        "compatible_rate": 0.83,
+        "conflict_rate": 0.17,
+        "insufficient_rate": 0.0099
+      },
+      "consolidated": {
+        "pairs": 101,
+        "counts": {
+          "agree": 74,
+          "partial": 8,
+          "conflict": 18,
+          "insufficient": 1
+        },
+        "comparable": 100,
+        "compatible": 82,
+        "compatible_rate": 0.82,
+        "conflict_rate": 0.18,
+        "insufficient_rate": 0.0099
+      },
+      "stability": {
+        "compared": 101,
+        "exact": {
+          "agree": 97,
+          "compared": 101,
+          "flips": 4,
+          "rate": 0.9604
+        },
+        "collapsed": {
+          "agree": 100,
+          "compared": 101,
+          "flips": 1,
+          "rate": 0.9901
+        },
+        "compatible_vs_conflict": {
+          "compared": 100,
+          "agree": 99,
+          "flips": 1,
+          "rate": 0.99
+        },
+        "flips_by_verdict": {
+          "agree": {
+            "partial": 2
+          },
+          "conflict": {
+            "partial": 1
+          },
+          "partial": {
+            "agree": 1
+          }
+        }
+      },
+      "unstable": 4
+    },
+    "Glosbe English-Harari dictionary (community-contributed)": {
+      "pass1": {
+        "pairs": 89,
+        "counts": {
+          "agree": 48,
+          "partial": 24,
+          "conflict": 15,
+          "insufficient": 2
+        },
+        "comparable": 87,
+        "compatible": 72,
+        "compatible_rate": 0.8276,
+        "conflict_rate": 0.1724,
+        "insufficient_rate": 0.0225
+      },
+      "pass2": {
+        "pairs": 89,
+        "counts": {
+          "agree": 41,
+          "partial": 32,
+          "conflict": 14,
+          "insufficient": 2
+        },
+        "comparable": 87,
+        "compatible": 73,
+        "compatible_rate": 0.8391,
+        "conflict_rate": 0.1609,
+        "insufficient_rate": 0.0225
+      },
+      "consolidated": {
+        "pairs": 89,
+        "counts": {
+          "agree": 41,
+          "partial": 29,
+          "conflict": 17,
+          "insufficient": 2
+        },
+        "comparable": 87,
+        "compatible": 70,
+        "compatible_rate": 0.8046,
+        "conflict_rate": 0.1954,
+        "insufficient_rate": 0.0225
+      },
+      "stability": {
+        "compared": 89,
+        "exact": {
+          "agree": 76,
+          "compared": 89,
+          "flips": 13,
+          "rate": 0.8539
+        },
+        "collapsed": {
+          "agree": 83,
+          "compared": 89,
+          "flips": 6,
+          "rate": 0.9326
+        },
+        "compatible_vs_conflict": {
+          "compared": 86,
+          "agree": 82,
+          "flips": 4,
+          "rate": 0.9535
+        },
+        "flips_by_verdict": {
+          "agree": {
+            "partial": 7
+          },
+          "conflict": {
+            "insufficient": 1,
+            "partial": 2
+          },
+          "insufficient": {
+            "partial": 1
+          },
+          "partial": {
+            "conflict": 2
+          }
+        }
+      },
+      "unstable": 13
+    },
+    "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC": {
+      "pass1": {
+        "pairs": 101,
+        "counts": {
+          "agree": 79,
+          "partial": 11,
+          "conflict": 8,
+          "insufficient": 3
+        },
+        "comparable": 98,
+        "compatible": 90,
+        "compatible_rate": 0.9184,
+        "conflict_rate": 0.0816,
+        "insufficient_rate": 0.0297
+      },
+      "pass2": {
+        "pairs": 101,
+        "counts": {
+          "agree": 76,
+          "partial": 17,
+          "conflict": 6,
+          "insufficient": 2
+        },
+        "comparable": 99,
+        "compatible": 93,
+        "compatible_rate": 0.9394,
+        "conflict_rate": 0.0606,
+        "insufficient_rate": 0.0198
+      },
+      "consolidated": {
+        "pairs": 101,
+        "counts": {
+          "agree": 70,
+          "partial": 19,
+          "conflict": 8,
+          "insufficient": 4
+        },
+        "comparable": 97,
+        "compatible": 89,
+        "compatible_rate": 0.9175,
+        "conflict_rate": 0.0825,
+        "insufficient_rate": 0.0396
+      },
+      "stability": {
+        "compared": 101,
+        "exact": {
+          "agree": 85,
+          "compared": 101,
+          "flips": 16,
+          "rate": 0.8416
+        },
+        "collapsed": {
+          "agree": 96,
+          "compared": 101,
+          "flips": 5,
+          "rate": 0.9505
+        },
+        "compatible_vs_conflict": {
+          "compared": 97,
+          "agree": 95,
+          "flips": 2,
+          "rate": 0.9794
+        },
+        "flips_by_verdict": {
+          "agree": {
+            "insufficient": 1,
+            "partial": 8
+          },
+          "conflict": {
+            "agree": 1,
+            "partial": 1
+          },
+          "insufficient": {
+            "agree": 2
+          },
+          "partial": {
+            "agree": 3
+          }
+        }
+      },
+      "unstable": 16
+    },
+    "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)": {
+      "pass1": {
+        "pairs": 100,
+        "counts": {
+          "agree": 80,
+          "partial": 13,
+          "conflict": 1,
+          "insufficient": 6
+        },
+        "comparable": 94,
+        "compatible": 93,
+        "compatible_rate": 0.9894,
+        "conflict_rate": 0.0106,
+        "insufficient_rate": 0.06
+      },
+      "pass2": {
+        "pairs": 100,
+        "counts": {
+          "agree": 82,
+          "partial": 16,
+          "conflict": 1,
+          "insufficient": 1
+        },
+        "comparable": 99,
+        "compatible": 98,
+        "compatible_rate": 0.9899,
+        "conflict_rate": 0.0101,
+        "insufficient_rate": 0.01
+      },
+      "consolidated": {
+        "pairs": 100,
+        "counts": {
+          "agree": 74,
+          "partial": 18,
+          "conflict": 1,
+          "insufficient": 7
+        },
+        "comparable": 93,
+        "compatible": 92,
+        "compatible_rate": 0.9892,
+        "conflict_rate": 0.0108,
+        "insufficient_rate": 0.07
+      },
+      "stability": {
+        "compared": 100,
+        "exact": {
+          "agree": 85,
+          "compared": 100,
+          "flips": 15,
+          "rate": 0.85
+        },
+        "collapsed": {
+          "agree": 93,
+          "compared": 100,
+          "flips": 7,
+          "rate": 0.93
+        },
+        "compatible_vs_conflict": {
+          "compared": 93,
+          "agree": 93,
+          "flips": 0,
+          "rate": 1.0
+        },
+        "flips_by_verdict": {
+          "agree": {
+            "insufficient": 1,
+            "partial": 5
+          },
+          "insufficient": {
+            "agree": 5,
+            "partial": 1
+          },
+          "partial": {
+            "agree": 3
+          }
+        }
+      },
+      "unstable": 15
+    }
+  },
+  "flips": [
+    {
+      "pair_id": "har:alay-inta~har:alay-inta-adc0d8",
+      "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+      "source_headword": "alay inta",
+      "leslau_headword": "alāy inta",
+      "source_gloss": "except this",
+      "leslau_gloss": "this",
+      "authority_gloss": null,
+      "pass1": {
+        "verdict": "conflict",
+        "evidence": "Gey Sinan 'except this' vs Leslau 'this'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'except this' vs Leslau 'this'"
+      },
+      "consolidated": {
+        "verdict": "conflict",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:ashab~har:ashab-57b238",
+      "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+      "source_headword": "aṣḥāb",
+      "leslau_headword": "ašhāb",
+      "source_gloss": "companions of the prophet",
+      "leslau_gloss": "s of the prophet",
+      "authority_gloss": null,
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Gey Sinan 'companions of the prophet' = Leslau 's of the prophet' (truncated same sense)"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'companions of the prophet' vs Leslau 's of the prophet'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:banadara~har:bandar",
+      "source": "Glosbe English-Harari dictionary (community-contributed)",
+      "source_headword": "በንደር",
+      "leslau_headword": "bandar",
+      "source_gloss": "village",
+      "leslau_gloss": "city",
+      "authority_gloss": "city",
+      "pass1": {
+        "verdict": "partial",
+        "evidence": "Glosbe 'village' vs Leslau 'city' (both settlement types, not the same)"
+      },
+      "pass2": {
+        "verdict": "conflict",
+        "evidence": "different referents: source 'village' vs Leslau 'city'"
+      },
+      "consolidated": {
+        "verdict": "conflict",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:basaso-25b3a0~har:basso",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "በስሶ",
+      "leslau_headword": "bāsso",
+      "source_gloss": "በሶ",
+      "leslau_gloss": "'flour made from roasted barley';",
+      "authority_gloss": "'flour made from roasted barley';",
+      "pass1": {
+        "verdict": "partial",
+        "evidence": "Ritma 'በሶ' (basso food) vs Leslau 'flour made from roasted barley' (food vs ingredient)"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'በሶ' vs Leslau \"'flour made from roasted barley';\""
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:basaso~har:basso-4de80e",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "በስሶ",
+      "leslau_headword": "bāsso",
+      "source_gloss": "በሶ",
+      "leslau_gloss": "roasted — of barley before being ground",
+      "authority_gloss": "'flour made from roasted barley';",
+      "pass1": {
+        "verdict": "partial",
+        "evidence": "Harari-Amharic 'በሶ' vs Leslau 'roasted -- of barley before being ground'"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'በሶ' vs Leslau 'roasted — of barley before being ground'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:bayi-af42dd-2~har:bayi",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "በዪ",
+      "leslau_headword": "bāyi",
+      "source_gloss": "በይ",
+      "leslau_gloss": "value, cost, price",
+      "authority_gloss": "value, cost, price",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Ritma 'በይ' (price) = Leslau 'value, cost, price'"
+      },
+      "pass2": {
+        "verdict": "insufficient",
+        "evidence": "no comparable meaning: source 'በይ' vs Leslau 'value, cost, price'"
+      },
+      "consolidated": {
+        "verdict": "insufficient",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:bayi-af42dd~har:bayi",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "በዪ",
+      "leslau_headword": "bāyi",
+      "source_gloss": "በይ",
+      "leslau_gloss": "value, cost, price",
+      "authority_gloss": "value, cost, price",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Harari-Amharic 'በይ' (price) = Leslau 'value, cost, price'"
+      },
+      "pass2": {
+        "verdict": "insufficient",
+        "evidence": "no comparable meaning: source 'በይ' vs Leslau 'value, cost, price'"
+      },
+      "consolidated": {
+        "verdict": "insufficient",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:buqa~har:buq",
+      "source": "Glosbe English-Harari dictionary (community-contributed)",
+      "source_headword": "ቡቅ",
+      "leslau_headword": "būq",
+      "source_gloss": "Bamboo | efficient",
+      "leslau_gloss": "thin kind of bamboo | bride's quarters | butchery | thin kind of bamboo, bride's quarters (it consists of bamboo canes placed between the bride's and the bridegroom's section of the house), butchery (probably because the shop was made of bamboo)",
+      "authority_gloss": "thin kind of bamboo | bride's quarters | butchery",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Glosbe 'Bamboo | efficient' = Leslau 'thin kind of bamboo' (one sense)"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'Bamboo | efficient' vs Leslau \"thin kind of bamboo | bride's quarters | butchery | thin kind of bamboo, bride's quarters (it consists of bamboo canes placed between the bride's and the bridegroom's section of the house), butchery (probably because the shop was made of bamboo)\""
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:bura~har:bur",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "ቡር",
+      "leslau_headword": "būr",
+      "source_gloss": "ጎርጓዳ",
+      "leslau_gloss": "deep",
+      "authority_gloss": "deep",
+      "pass1": {
+        "verdict": "insufficient",
+        "evidence": "Harari-Amharic 'ጎርጓዳ' is not confidently interpretable against Leslau 'deep'"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'ጎርጓዳ' vs Leslau 'deep'"
+      },
+      "consolidated": {
+        "verdict": "insufficient",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:bura~har:bur-35ea70",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "ቡር",
+      "leslau_headword": "būr",
+      "source_gloss": "ጎርጓዳ",
+      "leslau_gloss": "'deep'",
+      "authority_gloss": "'deep'",
+      "pass1": {
+        "verdict": "insufficient",
+        "evidence": "Harari-Amharic 'ጎርጓዳ' is not confidently interpretable against Leslau 'deep'"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'ጎርጓዳ' vs Leslau \"'deep'\""
+      },
+      "consolidated": {
+        "verdict": "insufficient",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:doni-1162ce-2~har:doni-7ab0ff",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "ዶኒ",
+      "leslau_headword": "dōni",
+      "source_gloss": "ቡናማ | ጀልባ",
+      "leslau_gloss": "small boat",
+      "authority_gloss": "small boat",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Ritma 'ጀልባ' (boat) = Leslau 'small boat' (one sense)"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'ቡናማ | ጀልባ' vs Leslau 'small boat'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:dura-199d8b-2~har:dur",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "ዱር",
+      "leslau_headword": "dūr",
+      "source_gloss": "እምስ",
+      "leslau_gloss": "vagina",
+      "authority_gloss": "vagina",
+      "pass1": {
+        "verdict": "insufficient",
+        "evidence": "Harari-Amharic 'እምስ' is not confidently interpretable against Leslau 'vagina'"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'እምስ' vs Leslau 'vagina'"
+      },
+      "consolidated": {
+        "verdict": "insufficient",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:fata-81628e~har:fat",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "ፈጥ",
+      "leslau_headword": "fāṭ",
+      "source_gloss": "ምሶሶ",
+      "leslau_gloss": "pole with bifurcation on the top serving as support",
+      "authority_gloss": "pole with bifurcation on the top serving as support",
+      "pass1": {
+        "verdict": "insufficient",
+        "evidence": "Harari-Amharic 'ምሶሶ' is not confidently interpretable against Leslau 'pole with bifurcation'"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'ምሶሶ' vs Leslau 'pole with bifurcation on the top serving as support'"
+      },
+      "consolidated": {
+        "verdict": "insufficient",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:fatana-7979ec~har:fatan",
+      "source": "Glosbe English-Harari dictionary (community-contributed)",
+      "source_headword": "ፈጠን",
+      "leslau_headword": "fāṭan",
+      "source_gloss": "Habile",
+      "leslau_gloss": "fast, quick, rapid’;",
+      "authority_gloss": "fast, quick, rapid’;",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Glosbe 'Habile' (skillful/quick) = Leslau 'fast, quick, rapid'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'Habile' vs Leslau 'fast, quick, rapid’;'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:fiza-4f1d13~har:fiz-dd8f2d",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "ፊዝ",
+      "leslau_headword": "fīz",
+      "source_gloss": "ቀና/ ቀጥታ | ፈርጥ (የቀለበት)",
+      "leslau_gloss": "stone of",
+      "authority_gloss": "stone of finger ring",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Ritma 'ፈርጥ (የቀለበት)' = Leslau 'stone of' (truncated)"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'ቀና/ ቀጥታ | ፈርጥ (የቀለበት)' vs Leslau 'stone of'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:fiza~har:fiz-dd8f2d",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "ፊዝ",
+      "leslau_headword": "fīz",
+      "source_gloss": "ቀጥ ፥ ቀና ፥  ቀጥታ ፥ የቀለበት ፈርጥ",
+      "leslau_gloss": "stone of",
+      "authority_gloss": "stone of finger ring",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Harari-Amharic 'የቀለበት ፈርጥ' = Leslau 'stone of'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'ቀጥ ፥ ቀና ፥  ቀጥታ ፥ የቀለበት ፈርጥ' vs Leslau 'stone of'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:foya-b46edb-2~har:foy",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "ፎይ",
+      "leslau_headword": "fōy",
+      "source_gloss": "ገመና",
+      "leslau_gloss": "pelvic region, lap",
+      "authority_gloss": "pelvic region, lap",
+      "pass1": {
+        "verdict": "insufficient",
+        "evidence": "Ritma 'ገመና' is not confidently interpretable against Leslau 'pelvic region, lap'"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'ገመና' vs Leslau 'pelvic region, lap'"
+      },
+      "consolidated": {
+        "verdict": "insufficient",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:gallo-986d4b~har:gallo-0f75a6-2",
+      "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+      "source_headword": "gallo",
+      "leslau_headword": "ğällo",
+      "source_gloss": "bent; not straight; crooked",
+      "leslau_gloss": "bent dugun",
+      "authority_gloss": "bent, not straight, crooked",
+      "pass1": {
+        "verdict": "partial",
+        "evidence": "Gey Sinan 'bent; not straight; crooked' vs Leslau 'bent dugun' (bent overlaps)"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'bent; not straight; crooked' vs Leslau 'bent dugun'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:gisati~har:gisti-991cdf",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "ጊስቲ",
+      "leslau_headword": "gīsti",
+      "source_gloss": "ልዕልት",
+      "leslau_gloss": "mistress of the",
+      "authority_gloss": "mistress of the house, lady, queen",
+      "pass1": {
+        "verdict": "partial",
+        "evidence": "Harari-Amharic 'ልዕልት' (noblewoman) vs Leslau 'mistress of the'"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'ልዕልት' vs Leslau 'mistress of the'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:gunado-aa8bcb~har:gundo",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "ጉንዶ",
+      "leslau_headword": "gundo",
+      "source_gloss": "ሰፌድ(በቆዳ የተለበደ)",
+      "leslau_gloss": "kind of small basket",
+      "authority_gloss": "kind of small basket",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Ritma 'leather-covered basket' = Leslau 'kind of small basket'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'ሰፌድ(በቆዳ የተለበደ)' vs Leslau 'kind of small basket'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:gunado~har:gundo",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "ጉንዶ",
+      "leslau_headword": "gundo",
+      "source_gloss": "በቆዳ የተለበደ ሰፌድ",
+      "leslau_gloss": "kind of small basket",
+      "authority_gloss": "kind of small basket",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Harari-Amharic 'leather-covered basket' = Leslau 'kind of small basket'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'በቆዳ የተለበደ ሰፌድ' vs Leslau 'kind of small basket'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:gurabota-25ab0a~har:gurbot",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "ጉርቦት",
+      "leslau_headword": "gurbōt",
+      "source_gloss": "መጫኛ",
+      "leslau_gloss": "saddle-like sac made of leather and placed on the back of the donkey | saddle-like sac made of leather and placed on the back of the donkey (it has two pockets on both sides into which things are placed)",
+      "authority_gloss": "saddle-like sac made of leather and placed on the back of the donkey",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Ritma 'መጫኛ' (load/saddle) = Leslau 'saddle-like sac placed on the donkey'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'መጫኛ' vs Leslau 'saddle-like sac made of leather and placed on the back of the donkey | saddle-like sac made of leather and placed on the back of the donkey (it has two pockets on both sides into which things are placed)'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:gurumati~har:gurumti-b9a568",
+      "source": "Glosbe English-Harari dictionary (community-contributed)",
+      "source_headword": "ጉሩምቲ",
+      "leslau_headword": "gurumti",
+      "source_gloss": "grumble | rumour",
+      "leslau_gloss": "rumor",
+      "authority_gloss": null,
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Glosbe 'rumour' = Leslau 'rumor' (one sense of 'grumble | rumour')"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'grumble | rumour' vs Leslau 'rumor'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:harabi~har:harbi",
+      "source": "Glosbe English-Harari dictionary (community-contributed)",
+      "source_headword": "ሐርቢ",
+      "leslau_headword": "ḥarbi",
+      "source_gloss": "war field | yoke",
+      "leslau_gloss": "battle, war",
+      "authority_gloss": "battle, war",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Glosbe 'war field | yoke' = Leslau 'battle, war' (war sense)"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'war field | yoke' vs Leslau 'battle, war'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:hawakara~har:hawkar-735681",
+      "source": "Glosbe English-Harari dictionary (community-contributed)",
+      "source_headword": "ሐውከር",
+      "leslau_headword": "ḥawkar",
+      "source_gloss": "ረብሻ",
+      "leslau_gloss": "produced by arguing people",
+      "authority_gloss": "‘noise produced by arguing people’; ḥawkar āša ‘chatter making noise’; ḥawkarām ‘noisy’",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Glosbe 'ረብሻ' = Leslau 'produced by arguing people' (truncated same sense)"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'ረብሻ' vs Leslau 'produced by arguing people'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:kabira~har:kabir",
+      "source": "Corpus-attested (machine-checked language, machine gloss)",
+      "source_headword": "ከቢር",
+      "leslau_headword": "kabīr",
+      "source_gloss": "big, great",
+      "leslau_gloss": "religious teacher, native doctor who heals through amulets",
+      "authority_gloss": "religious teacher, native doctor who heals through amulets",
+      "pass1": {
+        "verdict": "partial",
+        "evidence": "Corpus-attested 'big, great' vs Leslau 'religious teacher, native doctor' (elder/great overlap)"
+      },
+      "pass2": {
+        "verdict": "conflict",
+        "evidence": "different referents: source 'big, great' vs Leslau 'religious teacher, native doctor who heals through amulets'"
+      },
+      "consolidated": {
+        "verdict": "conflict",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:kamamona-dd9ee8~har:kammon-18ab9b",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "ከምሞን",
+      "leslau_headword": "kammōn",
+      "source_gloss": "እንሰላል",
+      "leslau_gloss": "caraway seeds",
+      "authority_gloss": "kummōn :: caraway seeds",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Ritma 'እንሰላል' (caraway-like spice) = Leslau 'caraway seeds'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'እንሰላል' vs Leslau 'caraway seeds'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:kibari~har:kibri",
+      "source": "Glosbe English-Harari dictionary (community-contributed)",
+      "source_headword": "ኪብሪ",
+      "leslau_headword": "kibri",
+      "source_gloss": "vanity",
+      "leslau_gloss": "pride",
+      "authority_gloss": "pride",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Glosbe 'vanity' ~ Leslau 'pride'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'vanity' vs Leslau 'pride'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:kima~har:kim",
+      "source": "Glosbe English-Harari dictionary (community-contributed)",
+      "source_headword": "ኪም",
+      "leslau_headword": "kim",
+      "source_gloss": "Noun modifier",
+      "leslau_gloss": "toward, to",
+      "authority_gloss": "toward, to",
+      "pass1": {
+        "verdict": "conflict",
+        "evidence": "Glosbe 'Noun modifier' (meta) vs Leslau 'toward, to'"
+      },
+      "pass2": {
+        "verdict": "insufficient",
+        "evidence": "no comparable meaning: source 'Noun modifier' vs Leslau 'toward, to'"
+      },
+      "consolidated": {
+        "verdict": "conflict",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:mamalaha-642d21~har:mamlah",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "መምለሕ",
+      "leslau_headword": "māmlaḥ",
+      "source_gloss": "መምረጥ",
+      "leslau_gloss": "choice",
+      "authority_gloss": "choice",
+      "pass1": {
+        "verdict": "partial",
+        "evidence": "Ritma 'መምረጥ' (to choose) vs Leslau 'choice' (verb vs noun of same sense)"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'መምረጥ' vs Leslau 'choice'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:mawaluda-07a323~har:mawlud",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "መውሉድ",
+      "leslau_headword": "mawlūd",
+      "source_gloss": "መውሉድ",
+      "leslau_gloss": "a book dealing with the life of the prophet",
+      "authority_gloss": "a book dealing with the life of the prophet",
+      "pass1": {
+        "verdict": "partial",
+        "evidence": "Ritma 'መውሉድ' (Mawlid) vs Leslau 'book dealing with the life of the prophet'"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'መውሉድ' vs Leslau 'a book dealing with the life of the prophet'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:migira-622935~har:migir",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "ሚጊር",
+      "leslau_headword": "migir",
+      "source_gloss": "ስንደዶ ፥ ስንኝ ( የግጥም)",
+      "leslau_gloss": "kind of grass serving to make baskets",
+      "authority_gloss": "kind of grass serving to make baskets",
+      "pass1": {
+        "verdict": "partial",
+        "evidence": "Harari-Amharic 'ስንደዶ, ስንኝ' (plant/poetic meter) vs Leslau 'kind of grass for baskets'"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'ስንደዶ ፥ ስንኝ ( የግጥም)' vs Leslau 'kind of grass serving to make baskets'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:migira~har:migir",
+      "source": "Glosbe English-Harari dictionary (community-contributed)",
+      "source_headword": "ሚጊር",
+      "leslau_headword": "migir",
+      "source_gloss": "wristlet | type of grass from which baskets are made",
+      "leslau_gloss": "kind of grass serving to make baskets",
+      "authority_gloss": "kind of grass serving to make baskets",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Glosbe 'type of grass from which baskets are made' = Leslau 'kind of grass serving to make baskets'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'wristlet | type of grass from which baskets are made' vs Leslau 'kind of grass serving to make baskets'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:natara-fce948-2~har:natar",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "ነተር",
+      "leslau_headword": "nātār",
+      "source_gloss": "ነስር",
+      "leslau_gloss": "bleeding of nose",
+      "authority_gloss": null,
+      "pass1": {
+        "verdict": "insufficient",
+        "evidence": "Harari-Amharic 'ነስር' is ambiguous (eagle/nosebleed) against Leslau 'bleeding of nose'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'ነስር' vs Leslau 'bleeding of nose'"
+      },
+      "consolidated": {
+        "verdict": "insufficient",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:nura-ab1000-2~har:nur",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "ኑር",
+      "leslau_headword": "nūr",
+      "source_gloss": "እናሳይ | ብርሐን (ወዝ)",
+      "leslau_gloss": "pupil of eye",
+      "authority_gloss": "pupil of eye",
+      "pass1": {
+        "verdict": "conflict",
+        "evidence": "Ritma 'እናሳይ | ብርሐን' (show | light) vs Leslau 'pupil of eye'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'እናሳይ | ብርሐን (ወዝ)' vs Leslau 'pupil of eye'"
+      },
+      "consolidated": {
+        "verdict": "conflict",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:qaru-a6a92c~har:qaru",
+      "source": "Glosbe English-Harari dictionary (community-contributed)",
+      "source_headword": "ቀሩ",
+      "leslau_headword": "qaru",
+      "source_gloss": "knuckle-cracking | Absent",
+      "leslau_gloss": "shoulder blade",
+      "authority_gloss": "shoulder blade",
+      "pass1": {
+        "verdict": "conflict",
+        "evidence": "Glosbe 'knuckle-cracking | Absent' vs Leslau 'shoulder blade'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'knuckle-cracking | Absent' vs Leslau 'shoulder blade'"
+      },
+      "consolidated": {
+        "verdict": "conflict",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:qita-24297c~har:qit",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "ቂጥ",
+      "leslau_headword": "qiṭ",
+      "source_gloss": "(Oromo) harraageessa",
+      "leslau_gloss": "kind of hawk",
+      "authority_gloss": "kind of hawk",
+      "pass1": {
+        "verdict": "insufficient",
+        "evidence": "Ritma 'harraageessa' is not confidently interpretable against Leslau 'kind of hawk'"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source '(Oromo) harraageessa' vs Leslau 'kind of hawk'"
+      },
+      "consolidated": {
+        "verdict": "insufficient",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:qiyas-be~har:qiyas-be-b4d242",
+      "source": "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+      "source_headword": "qiyas-be",
+      "leslau_headword": "qiyäs-be",
+      "source_gloss": "approximately; according to",
+      "leslau_gloss": "according to",
+      "authority_gloss": null,
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Gey Sinan 'according to' = Leslau 'according to' (one sense)"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'approximately; according to' vs Leslau 'according to'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:qululalu~har:qulullu",
+      "source": "Glosbe English-Harari dictionary (community-contributed)",
+      "source_headword": "ቁሉልሉ",
+      "leslau_headword": "qulullu",
+      "source_gloss": "Kinky",
+      "leslau_gloss": "shaved (girl's head)",
+      "authority_gloss": "shaved (girl's head)",
+      "pass1": {
+        "verdict": "partial",
+        "evidence": "Glosbe 'Kinky' vs Leslau 'shaved (girl's head)' (both hair-related)"
+      },
+      "pass2": {
+        "verdict": "conflict",
+        "evidence": "different referents: source 'Kinky' vs Leslau \"shaved (girl's head)\""
+      },
+      "consolidated": {
+        "verdict": "conflict",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:qutati-431cb2~har:qutti",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "ቁጥጢ",
+      "leslau_headword": "quṭṭi",
+      "source_gloss": "ቅጠል | የቡና ቅጠል(ቁጢ)",
+      "leslau_gloss": "leaf, the dry leaf of the banana tree",
+      "authority_gloss": "leaf, the dry leaf of the banana tree",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Ritma 'ቅጠል | የቡና ቅጠል' (leaf | coffee leaf) = Leslau 'leaf' (one sense)"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'ቅጠል | የቡና ቅጠል(ቁጢ)' vs Leslau 'leaf, the dry leaf of the banana tree'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:qutati~har:qutti",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "ቁጥጢ",
+      "leslau_headword": "quṭṭi",
+      "source_gloss": "ቅጠል ፥ የቡና ቅጠል(ቁጢ)",
+      "leslau_gloss": "leaf, the dry leaf of the banana tree",
+      "authority_gloss": "leaf, the dry leaf of the banana tree",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Harari-Amharic 'ቅጠል, የቡና ቅጠል' = Leslau 'leaf' (one sense)"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'ቅጠል ፥ የቡና ቅጠል(ቁጢ)' vs Leslau 'leaf, the dry leaf of the banana tree'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:sina-gilagila~har:sin-gilgil",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "ሲን ጊልጊል",
+      "leslau_headword": "sin gilgil",
+      "source_gloss": "ድርብ ጥርስ",
+      "leslau_gloss": "a small tooth irregularly grow-",
+      "authority_gloss": "a small tooth irregularly grow-",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Harari-Amharic 'ድርብ ጥርስ' (double tooth) = Leslau 'small tooth irregularly growing'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'ድርብ ጥርስ' vs Leslau 'a small tooth irregularly grow-'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:sitatina-c92e71~har:sittin",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "ሲትቲን",
+      "leslau_headword": "sittīn",
+      "source_gloss": "ስልሳ",
+      "leslau_gloss": "sixty",
+      "authority_gloss": "sixty",
+      "pass1": {
+        "verdict": "conflict",
+        "evidence": "Ritma 'ስልሳ' (thirty) vs Leslau 'sixty'"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'ስልሳ' vs Leslau 'sixty'"
+      },
+      "consolidated": {
+        "verdict": "conflict",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:suti-4f1c6d-3~har:suti",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "ሱጢ",
+      "leslau_headword": "sūṭi",
+      "source_gloss": "ሹጥ",
+      "leslau_gloss": "tapeworm, anthelmintic",
+      "authority_gloss": "tapeworm, anthelmintic",
+      "pass1": {
+        "verdict": "insufficient",
+        "evidence": "Harari-Amharic 'ሹጥ' is not confidently interpretable against Leslau 'tapeworm, anthelmintic'"
+      },
+      "pass2": {
+        "verdict": "agree",
+        "evidence": "same sense: source 'ሹጥ' vs Leslau 'tapeworm, anthelmintic'"
+      },
+      "consolidated": {
+        "verdict": "insufficient",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:tirasi~har:tirsi",
+      "source": "Glosbe English-Harari dictionary (community-contributed)",
+      "source_headword": "ጢርሲ",
+      "leslau_headword": "ṭirsi",
+      "source_gloss": "Incisor",
+      "leslau_gloss": "molar tooth",
+      "authority_gloss": "molar tooth",
+      "pass1": {
+        "verdict": "conflict",
+        "evidence": "Glosbe 'Incisor' vs Leslau 'molar tooth' (different tooth types)"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'Incisor' vs Leslau 'molar tooth'"
+      },
+      "consolidated": {
+        "verdict": "conflict",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:tufatufa-5fd501~har:tuftuf",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "ጡፍጡፍ",
+      "leslau_headword": "ṭufṭuf",
+      "source_gloss": "በስሱ የሚጋገር ጠፍጣፋ ቂጣ",
+      "leslau_gloss": "flat bread made of any kind of flour",
+      "authority_gloss": "flat bread made of any kind of flour",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Ritma 'slow-baked thin flat bread' = Leslau 'flat bread made of any kind of flour'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'በስሱ የሚጋገር ጠፍጣፋ ቂጣ' vs Leslau 'flat bread made of any kind of flour'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:tufatufa~har:tuftuf",
+      "source": "Harari-Amharic dictionary (Yohannes33/harari-language-stemmer, GitHub)",
+      "source_headword": "ጡፍጡፍ",
+      "leslau_headword": "ṭufṭuf",
+      "source_gloss": "በስሱ የሚጋገር ጠፍጣፋ ቂጣ",
+      "leslau_gloss": "flat bread made of any kind of flour",
+      "authority_gloss": "flat bread made of any kind of flour",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Harari-Amharic 'slow-baked thin flat bread' = Leslau 'flat bread'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'በስሱ የሚጋገር ጠፍጣፋ ቂጣ' vs Leslau 'flat bread made of any kind of flour'"
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:tulalu~har:tullu",
+      "source": "Glosbe English-Harari dictionary (community-contributed)",
+      "source_headword": "ቱልሉ",
+      "leslau_headword": "tullu",
+      "source_gloss": "Back inching",
+      "leslau_gloss": "hill, hunch",
+      "authority_gloss": "hill, hunch",
+      "pass1": {
+        "verdict": "insufficient",
+        "evidence": "Glosbe 'Back inching' is not interpretable against Leslau 'hill, hunch'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'Back inching' vs Leslau 'hill, hunch'"
+      },
+      "consolidated": {
+        "verdict": "insufficient",
+        "stable": false
+      }
+    },
+    {
+      "pair_id": "har:zinago-856826~har:zingo",
+      "source": "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC",
+      "source_headword": "ዚንጎ",
+      "leslau_headword": "zingo",
+      "source_gloss": "ቆርቆሮ",
+      "leslau_gloss": "'zinc'",
+      "authority_gloss": "'zinc'",
+      "pass1": {
+        "verdict": "agree",
+        "evidence": "Ritma 'ቆርቆሮ' (zinc/tin) = Leslau 'zinc'"
+      },
+      "pass2": {
+        "verdict": "partial",
+        "evidence": "overlapping but not equal: source 'ቆርቆሮ' vs Leslau \"'zinc'\""
+      },
+      "consolidated": {
+        "verdict": "partial",
+        "stable": false
+      }
+    }
+  ]
+}
