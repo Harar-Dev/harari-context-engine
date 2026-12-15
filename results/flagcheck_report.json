@@ -1,0 +1,856 @@
+{
+ "generated_by": "harari_ctx.flagcheck",
+ "inputs": {
+  "seeds": "/home/hash/projects/harari/external_sources/seeds",
+  "corpus": "/home/hash/projects/harari/external_sources/corpus/harari_oromo_amharic.jsonl",
+  "dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json",
+  "old_flags": "/home/hash/projects/harari/external_sources/audit/parallels_flags.jsonl",
+  "review": "/home/hash/.local/share/opencode/worktree/c6f6ae/flagcheck/results/pairs_review.json"
+ },
+ "universe": {
+  "seed_rows": 155580,
+  "seed_pair_rows": 80436,
+  "corpus_rows": 9531,
+  "corpus_glosses": 19457,
+  "unique_pairs": 30331,
+  "by_language": {
+   "am": 13320,
+   "en": 6653,
+   "om": 10358
+  },
+  "files": {
+   "all.jsonl": {
+    "rows": 40122,
+    "pair_rows": 11563
+   },
+   "archive_restore.jsonl": {
+    "rows": 8483,
+    "pair_rows": 0
+   },
+   "filtered.jsonl": {
+    "rows": 9455,
+    "pair_rows": 0
+   },
+   "glosbe.jsonl": {
+    "rows": 2033,
+    "pair_rows": 2033
+   },
+   "hararibooks.jsonl": {
+    "rows": 8629,
+    "pair_rows": 0
+   },
+   "machine_flagged_parallels.jsonl": {
+    "rows": 85,
+    "pair_rows": 85
+   },
+   "parallels.jsonl": {
+    "rows": 28612,
+    "pair_rows": 28612
+   },
+   "parallels_gey_sinan.jsonl": {
+    "rows": 4622,
+    "pair_rows": 4622
+   },
+   "parallels_glosbe.jsonl": {
+    "rows": 2017,
+    "pair_rows": 2017
+   },
+   "parallels_stemmer.jsonl": {
+    "rows": 3412,
+    "pair_rows": 3412
+   },
+   "parallels_trilingual.jsonl": {
+    "rows": 18561,
+    "pair_rows": 18561
+   },
+   "scanned_books.jsonl": {
+    "rows": 13175,
+    "pair_rows": 0
+   },
+   "sentences.jsonl": {
+    "rows": 5153,
+    "pair_rows": 0
+   },
+   "short_forms.jsonl": {
+    "rows": 1690,
+    "pair_rows": 0
+   },
+   "trilingual.jsonl": {
+    "rows": 9531,
+    "pair_rows": 9531
+   }
+  }
+ },
+ "flags": {
+  "empty_side": {
+   "description": "The Harari side or the translation is empty.  A pair needs two sides.",
+   "count": 0,
+   "new_since_old": 0,
+   "examples": []
+  },
+  "placeholder_gloss": {
+   "description": "The translation has no letter at all ('?', '...', '-', '75)').  A numeral-only gloss is flagged too: a bare number can translate a numeral, but it cannot translate a word.",
+   "count": 3,
+   "new_since_old": 1,
+   "examples": [
+    {
+     "language_pair": "har-en",
+     "harari": "የዙሪ",
+     "translation": "??????????",
+     "flags": [
+      "placeholder_gloss"
+     ],
+     "old_flag": true,
+     "sources": [
+      "all.jsonl",
+      "glosbe.jsonl",
+      "parallels.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-en",
+     "harari": "የጪሂ",
+     "translation": "????????",
+     "flags": [
+      "placeholder_gloss",
+      "harari_not_attested"
+     ],
+     "old_flag": true,
+     "sources": [
+      "all.jsonl",
+      "glosbe.jsonl",
+      "parallels.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-om",
+     "harari": "ሩብቢያ",
+     "translation": "75)",
+     "flags": [
+      "placeholder_gloss",
+      "unbalanced_parentheses"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl",
+      "harari_oromo_amharic.jsonl"
+     ]
+    }
+   ]
+  },
+  "identical_sides": {
+   "description": "Harari side == translation.  The review found these are genuine shared forms (loans/cognates), but they carry no translation signal and parallel.py already drops identity pairs.",
+   "count": 296,
+   "new_since_old": 12,
+   "examples": [
+    {
+     "language_pair": "har-am",
+     "harari": "ሊስትሮ",
+     "translation": "ሊስትሮ",
+     "flags": [
+      "identical_sides"
+     ],
+     "old_flag": true,
+     "sources": [
+      "all.jsonl",
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-am",
+     "harari": "ላም",
+     "translation": "ላም",
+     "flags": [
+      "identical_sides"
+     ],
+     "old_flag": true,
+     "sources": [
+      "all.jsonl",
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-am",
+     "harari": "ላስቲክ",
+     "translation": "ላስቲክ",
+     "flags": [
+      "identical_sides"
+     ],
+     "old_flag": true,
+     "sources": [
+      "all.jsonl",
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-am",
+     "harari": "ላቲን",
+     "translation": "ላቲን",
+     "flags": [
+      "identical_sides"
+     ],
+     "old_flag": true,
+     "sources": [
+      "all.jsonl",
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-am",
+     "harari": "ሌማት",
+     "translation": "ሌማት",
+     "flags": [
+      "identical_sides"
+     ],
+     "old_flag": true,
+     "sources": [
+      "all.jsonl",
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl"
+     ]
+    }
+   ]
+  },
+  "identity_after_parenthetical": {
+   "description": "After removing parenthetical variants the two sides are the same word, and the translation is the shorter one.  The gloss adds no meaning beyond the headword.",
+   "count": 3,
+   "new_since_old": 3,
+   "examples": [
+    {
+     "language_pair": "har-am",
+     "harari": "ደብተር (ደፍጠር)",
+     "translation": "ደብተር",
+     "flags": [
+      "identity_after_parenthetical"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_stemmer.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-am",
+     "harari": "ጨረቃ (ወሕሪ)",
+     "translation": "ጨረቃ",
+     "flags": [
+      "identity_after_parenthetical"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_stemmer.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-am",
+     "harari": "ፈረስ (ፈረዝ)",
+     "translation": "ፈረስ",
+     "flags": [
+      "identity_after_parenthetical"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_stemmer.jsonl"
+     ]
+    }
+   ]
+  },
+  "translation_fragment": {
+   "description": "The normalized translation is a proper substring of the Harari side (one variant of a multi-word headword, or a truncated gloss).  It may not cover the whole headword.",
+   "count": 10,
+   "new_since_old": 10,
+   "examples": [
+    {
+     "language_pair": "har-am",
+     "harari": "መጥረግ , መማሻ",
+     "translation": "መጥረግ",
+     "flags": [
+      "translation_fragment"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_stemmer.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-am",
+     "harari": "ሸማ ኢራዝ",
+     "translation": "ሸማ",
+     "flags": [
+      "translation_fragment"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_stemmer.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-am",
+     "harari": "በላኣ",
+     "translation": "በላ",
+     "flags": [
+      "translation_fragment"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_stemmer.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-am",
+     "harari": "ቹእ",
+     "translation": "ቹ",
+     "flags": [
+      "translation_fragment"
+     ],
+     "old_flag": false,
+     "sources": [
+      "all.jsonl",
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-am",
+     "harari": "ነጠራ",
+     "translation": "ጠራ",
+     "flags": [
+      "translation_fragment"
+     ],
+     "old_flag": false,
+     "sources": [
+      "all.jsonl",
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl"
+     ]
+    }
+   ]
+  },
+  "harari_not_attested": {
+   "description": "The Harari side is neither a lexicon headword nor >=50% known headword tokens, after trying the ? = ʾ and % = ʿ notation variants.  Could still be a valid inflected form missing from the lexicon.",
+   "count": 3,
+   "new_since_old": 2,
+   "examples": [
+    {
+     "language_pair": "har-en",
+     "harari": "ragaa",
+     "translation": "coagulate",
+     "flags": [
+      "harari_not_attested"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_gey_sinan.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-en",
+     "harari": "téta@wiga",
+     "translation": "be known",
+     "flags": [
+      "harari_not_attested",
+      "harari_garbled"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_gey_sinan.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-en",
+     "harari": "የጪሂ",
+     "translation": "????????",
+     "flags": [
+      "placeholder_gloss",
+      "harari_not_attested"
+     ],
+     "old_flag": true,
+     "sources": [
+      "all.jsonl",
+      "glosbe.jsonl",
+      "parallels.jsonl"
+     ]
+    }
+   ]
+  },
+  "harari_garbled": {
+   "description": "The Harari side contains '@', '¢' or a digit.  These are not part of any Harari orthography or transliteration; they look like OCR or concatenation damage (some also occur in the lexicon, so the damage may be upstream of the pair).",
+   "count": 5,
+   "new_since_old": 5,
+   "examples": [
+    {
+     "language_pair": "har-en",
+     "harari": "aha88i'i",
+     "translation": "something; anything; nothing (with negative verb)",
+     "flags": [
+      "harari_garbled"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_gey_sinan.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-en",
+     "harari": "huluf z@ya amét",
+     "translation": "last year",
+     "flags": [
+      "harari_garbled"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_gey_sinan.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-en",
+     "harari": "in¢igdy",
+     "translation": "eyelash",
+     "flags": [
+      "harari_garbled"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_gey_sinan.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-en",
+     "harari": "téta@wiga",
+     "translation": "be known",
+     "flags": [
+      "harari_not_attested",
+      "harari_garbled"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_gey_sinan.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-en",
+     "harari": "ሄደ@መጣ",
+     "translation": "village",
+     "flags": [
+      "harari_garbled"
+     ],
+     "old_flag": false,
+     "sources": [
+      "all.jsonl",
+      "glosbe.jsonl",
+      "parallels.jsonl"
+     ]
+    }
+   ]
+  },
+  "translation_markup": {
+   "description": "The translation contains '<', '>' or '|'.  These are markup or a separator, not gloss text.",
+   "count": 3,
+   "new_since_old": 3,
+   "examples": [
+    {
+     "language_pair": "har-am",
+     "harari": "ደወሪያ",
+     "translation": "የፖሊስ ስርኣት በጥንቱ |ሐረር",
+     "flags": [
+      "translation_markup"
+     ],
+     "old_flag": false,
+     "sources": [
+      "all.jsonl",
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-en",
+     "harari": "ጫት",
+     "translation": "a plant with mild narcotic quality<< kat>>",
+     "flags": [
+      "translation_markup"
+     ],
+     "old_flag": false,
+     "sources": [
+      "all.jsonl",
+      "glosbe.jsonl",
+      "parallels.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-om",
+     "harari": "ተጥዋወራ",
+     "translation": "wal danda'e (wal ba'ate)|",
+     "flags": [
+      "translation_markup"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl",
+      "harari_oromo_amharic.jsonl"
+     ]
+    }
+   ]
+  },
+  "unbalanced_parentheses": {
+   "description": "A side has an unmatched '(' or ')'.  A dangling parenthesis usually means the gloss was cut off.",
+   "count": 11,
+   "new_since_old": 11,
+   "examples": [
+    {
+     "language_pair": "har-am",
+     "harari": "መቃጠር",
+     "translation": "ቁጠባ ፥ መቋጠር(ማሰር）",
+     "flags": [
+      "unbalanced_parentheses"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_stemmer.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-en",
+     "harari": "ሴለን(",
+     "translation": "Ballast,carpet",
+     "flags": [
+      "unbalanced_parentheses"
+     ],
+     "old_flag": false,
+     "sources": [
+      "all.jsonl",
+      "glosbe.jsonl",
+      "parallels.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-en",
+     "harari": "ጠበሓ",
+     "translation": "cut body-part by part, slaughtered or butchered (animal",
+     "flags": [
+      "unbalanced_parentheses"
+     ],
+     "old_flag": false,
+     "sources": [
+      "all.jsonl",
+      "glosbe.jsonl",
+      "parallels.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-om",
+     "harari": "ማማ",
+     "translation": "mucaalmuciiyoo (mucoollee",
+     "flags": [
+      "unbalanced_parentheses"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl",
+      "harari_oromo_amharic.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-om",
+     "harari": "ሩብቢያ",
+     "translation": "75)",
+     "flags": [
+      "placeholder_gloss",
+      "unbalanced_parentheses"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl",
+      "harari_oromo_amharic.jsonl"
+     ]
+    }
+   ]
+  },
+  "mixed_script_translation": {
+   "description": "An Amharic (Ethiopic) translation contains a Latin run of 3+ letters outside parentheses.  A short parenthetical such as '(even number)' is fine; a bare Latin run is Oromo/English contamination.",
+   "count": 4,
+   "new_since_old": 4,
+   "examples": [
+    {
+     "language_pair": "har-am",
+     "harari": "ነላ",
+     "translation": "haajanuuነ እንበለው",
+     "flags": [
+      "mixed_script_translation"
+     ],
+     "old_flag": false,
+     "sources": [
+      "all.jsonl",
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-am",
+     "harari": "ከነገወዲያ ወዲያ",
+     "translation": "ዘረቢትታ 4ኛ ቀን (ቀናት ወደ ፊት ሲቆጥሩ)guyyaa iftaan dura dura ዚቁርቁርታ  5ኛ ቀን (ቀናት ወደ ፊት ሲቆጥሩ) guyyaa 5faa ዚቡርቡርታ  6ኛ ቀን (ቀናት ወደ ፊት ሲቆጥሩ) guyyaa 6faa",
+     "flags": [
+      "mixed_script_translation"
+     ],
+     "old_flag": false,
+     "sources": [
+      "all.jsonl",
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-am",
+     "harari": "ኸምራዊ",
+     "translation": "hamaraawii/ bifa halluuሐ ሐምራዊ",
+     "flags": [
+      "mixed_script_translation"
+     ],
+     "old_flag": false,
+     "sources": [
+      "all.jsonl",
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-am",
+     "harari": "ደርቢ እንጪ",
+     "translation": "(ስ) muka yaa'aa ወራጅ እንጨት",
+     "flags": [
+      "mixed_script_translation"
+     ],
+     "old_flag": false,
+     "sources": [
+      "all.jsonl",
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl"
+     ]
+    }
+   ]
+  },
+  "translation_language_mismatch": {
+   "description": "The translation is in the wrong script for the declared target: Ethiopic-only for har-en/har-om, or Latin-only for har-am.",
+   "count": 0,
+   "new_since_old": 0,
+   "examples": []
+  },
+  "implausible_length_ratio": {
+   "description": "The alphanumeric length ratio is above 25 (translation far longer) or the Harari side is more than 8x longer (possible truncation).  Long definitions are legitimate, so this is a low-confidence flag.",
+   "count": 4,
+   "new_since_old": 4,
+   "examples": [
+    {
+     "language_pair": "har-en",
+     "harari": "ዴጅ",
+     "translation": "unfamiliar person, alien, stranger, outsider, visitor, guest, new arrival",
+     "flags": [
+      "implausible_length_ratio"
+     ],
+     "old_flag": false,
+     "sources": [
+      "all.jsonl",
+      "glosbe.jsonl",
+      "parallels.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-om",
+     "harari": "ደፍ",
+     "translation": "dibbee harkaa gara tokkoon banaa ta'e naannoo isaatti bilbiilaa qabuu)",
+     "flags": [
+      "unbalanced_parentheses",
+      "implausible_length_ratio"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl",
+      "harari_oromo_amharic.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-om",
+     "harari": "ጀናባ",
+     "translation": "qulqullina dhabuu (walqunnamtii saalaa eega raawat booda hamma qaama hin dhiqamne jidduu haala jiru)",
+     "flags": [
+      "implausible_length_ratio"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl",
+      "harari_oromo_amharic.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-om",
+     "harari": "ጉሉብ",
+     "translation": "uwwisaa/ jaldii; haguuggii; soqolfama (qullina qaamaa mullachuu qilleensaan ykn waan biraatiin)",
+     "flags": [
+      "implausible_length_ratio"
+     ],
+     "old_flag": false,
+     "sources": [
+      "parallels.jsonl",
+      "parallels_trilingual.jsonl"
+     ]
+    }
+   ]
+  },
+  "no_vowel_latin_gloss": {
+   "description": "A purely Latin translation of length > 2 has no a, e, i, o, u or y.  This is the old vowel rule with 'y' counted, so it no longer fires on 'dry', 'fly' or 'myrrh'.",
+   "count": 0,
+   "new_since_old": 0,
+   "examples": []
+  },
+  "single_char_harari": {
+   "description": "The Harari side is one character AND the lexicon does not attest it.  The old rule flagged every one-letter side; 'i' and 'ኢ' are real headwords, so attestation is required now.",
+   "count": 0,
+   "new_since_old": 0,
+   "examples": []
+  },
+  "language_tag_conflict": {
+   "description": "The same Harari+translation content is tagged with two different target languages in the sources.  At least one tag is wrong.",
+   "count": 2,
+   "new_since_old": 2,
+   "examples": [
+    {
+     "language_pair": "har-en",
+     "harari": "አቡራ",
+     "translation": "karoora",
+     "flags": [
+      "language_tag_conflict"
+     ],
+     "old_flag": false,
+     "sources": [
+      "all.jsonl",
+      "glosbe.jsonl",
+      "parallels.jsonl"
+     ]
+    },
+    {
+     "language_pair": "har-om",
+     "harari": "አቡራ",
+     "translation": "karoora",
+     "flags": [
+      "language_tag_conflict"
+     ],
+     "old_flag": false,
+     "sources": [
+      "harari_oromo_amharic.jsonl"
+     ]
+    }
+   ]
+  }
+ },
+ "cross_pair": {
+  "language_tag_conflicts": [
+   {
+    "harari": "አቡራ",
+    "translation": "karoora",
+    "languages": [
+     "en",
+     "om"
+    ]
+   }
+  ]
+ },
+ "comparison": {
+  "old_flag_rows": 604,
+  "old_flagged_pairs": 302,
+  "agreed_pairs": 286,
+  "old_flags_considered_clean": 16,
+  "old_clean_review_verdicts": {
+   "keep": 16
+  },
+  "new_suspicious_pairs": 54,
+  "new_by_flag": {
+   "harari_garbled": 5,
+   "harari_not_attested": 2,
+   "identical_sides": 12,
+   "identity_after_parenthetical": 3,
+   "implausible_length_ratio": 4,
+   "language_tag_conflict": 2,
+   "mixed_script_translation": 4,
+   "placeholder_gloss": 1,
+   "translation_fragment": 10,
+   "translation_markup": 3,
+   "unbalanced_parentheses": 11
+  },
+  "per_old_reason": {
+   "har-en translation has no Latin": {
+    "pairs": 2,
+    "agreed": 2,
+    "considered_clean": 0,
+    "review_verdicts": {
+     "drop": 2
+    },
+    "now_flagged_as": {
+     "harari_not_attested": 1,
+     "placeholder_gloss": 2
+    }
+   },
+   "identical sides": {
+    "pairs": 284,
+    "agreed": 284,
+    "considered_clean": 0,
+    "review_verdicts": {
+     "drop": 284
+    },
+    "now_flagged_as": {
+     "identical_sides": 284
+    }
+   },
+   "placeholder translation": {
+    "pairs": 2,
+    "agreed": 2,
+    "considered_clean": 0,
+    "review_verdicts": {
+     "drop": 2
+    },
+    "now_flagged_as": {
+     "harari_not_attested": 1,
+     "placeholder_gloss": 2
+    }
+   },
+   "single-char Harari side": {
+    "pairs": 1,
+    "agreed": 0,
+    "considered_clean": 1,
+    "review_verdicts": {
+     "keep": 1
+    },
+    "now_flagged_as": {}
+   },
+   "translation has no vowel": {
+    "pairs": 15,
+    "agreed": 0,
+    "considered_clean": 15,
+    "review_verdicts": {
+     "keep": 15
+    },
+    "now_flagged_as": {}
+   }
+  }
+ }
+}
