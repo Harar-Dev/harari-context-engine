@@ -1,0 +1,292 @@
+{
+  "per_source": {
+    "text/HarariDictionary-quraseh.txt": {
+      "kind": "Harari-Oromo-Amharic dictionary (Ritma Academy)",
+      "languages": [
+        "har",
+        "om",
+        "am"
+      ],
+      "aligned_languages": [
+        "am"
+      ],
+      "method": "entry-block line alignment (Harari headword, Oromo line, Amharic gloss)",
+      "confidence": "high",
+      "pair_type": "lexical",
+      "extracted_pairs": {
+        "am": 9525
+      },
+      "dropped": {
+        "no_oromo_signal": 2,
+        "table_fragment": 1,
+        "identity_pair": 261
+      },
+      "pairs": {
+        "am": 9525
+      },
+      "dedup_removed": {
+        "am": 0
+      }
+    },
+    "corpus/harari_oromo_amharic.jsonl": {
+      "kind": "Harari-Oromo-Amharic phrase list",
+      "languages": [
+        "har",
+        "om",
+        "am"
+      ],
+      "aligned_languages": [
+        "am"
+      ],
+      "method": "record-level fields (harari -> amharic[])",
+      "confidence": "high",
+      "pair_type": "lexical",
+      "records_read": 9531,
+      "extracted_pairs": {
+        "am": 9233
+      },
+      "dropped": {
+        "identity_pair": 266
+      },
+      "pairs": {
+        "am": 895
+      },
+      "dedup_removed": {
+        "am": 8338
+      }
+    },
+    "dataset.slim.json": {
+      "kind": "merged Harari dictionary (English and Amharic gloss sources)",
+      "languages": [
+        "har",
+        "en",
+        "am"
+      ],
+      "aligned_languages": [
+        "en",
+        "am"
+      ],
+      "method": "headword -> sense gloss; explicit example text -> translation",
+      "confidence": "medium for headword glosses, high for translated examples",
+      "pair_type": "lexical + example phrases",
+      "extracted_pairs": {
+        "en": 14183,
+        "am": 12637
+      },
+      "headword_pairs": {
+        "en": 12950,
+        "am": 19880
+      },
+      "example_pairs": {
+        "en": 1705
+      },
+      "dropped": {
+        "example_without_translation": 8,
+        "identity_pair": 418
+      },
+      "pairs": {
+        "en": 14183,
+        "am": 2880
+      },
+      "dedup_removed": {
+        "am": 9757,
+        "en": 0
+      }
+    }
+  },
+  "per_language": {
+    "am": 13300,
+    "en": 14183
+  },
+  "unalignable": [
+    {
+      "source": "text/3anmaw.txt",
+      "reason": "English public-health article; not a Harari text."
+    },
+    {
+      "source": "text/BreakdownHarariGrammerEH.txt",
+      "reason": "English grammar of Harari; Harari examples are scattered through the text in Ethiopic and custom-font encodings, with no line-delimited translations."
+    },
+    {
+      "source": "text/DELWANBARAEH.txt",
+      "reason": "English historical article; not parallel."
+    },
+    {
+      "source": "text/ECAwachach.txt",
+      "reason": "Harari-language book; no parallel translation."
+    },
+    {
+      "source": "text/ECBHararisong.txt",
+      "reason": "Amharic biography of a Harari musician with occasional Harari song quotations; no aligned translation."
+    },
+    {
+      "source": "text/ECBMISHIA2.txt",
+      "reason": "Monolingual Harari dictionary; definitions and examples are in Harari, with only occasional English/Amharic terms."
+    },
+    {
+      "source": "text/ECM__.txt",
+      "reason": "Harari book with some Amharic sections; passages are interleaved without a deterministic pair structure."
+    },
+    {
+      "source": "text/ECeleewaleeme.txt",
+      "reason": "Harari-language book; no parallel translation."
+    },
+    {
+      "source": "text/GidirMagala.txt",
+      "reason": "English social-science article; not parallel."
+    },
+    {
+      "source": "text/Gleanings-in-Harari-Grammar-I-Leslau.txt",
+      "reason": "English linguistics article; Harari examples are embedded in running prose with glosses, without a deterministic line structure."
+    },
+    {
+      "source": "text/HIBIRI_WA_GIBERY.txt",
+      "reason": "Harari riddle collection; the Latin lines are transliterations of the Ethiopic riddles, not translations."
+    },
+    {
+      "source": "text/Harari-Sausage-and-Harari-Sweet-Ahmed.txt",
+      "reason": "English ethnographic article with Harari loanwords; no translated Harari text."
+    },
+    {
+      "source": "text/HarariphonologyExecutiveSummary.txt",
+      "reason": "English executive summary with a Harari title; no parallel text."
+    },
+    {
+      "source": "text/Khatchewernonchewer.txt",
+      "reason": "English research article; not parallel."
+    },
+    {
+      "source": "text/MEDEBEL.txt",
+      "reason": "Amharic compilation of Harari historical texts; Harari passages and Amharic editorial matter are interleaved with no deterministic pair structure."
+    },
+    {
+      "source": "text/Mitology-1.txt",
+      "reason": "Amharic book on Harari mythology; Harari words are quoted only, without paired translations."
+    },
+    {
+      "source": "text/QMuday3eh.txt",
+      "reason": "Placeholder text ('Everything Harar' repeated); no Harari content."
+    },
+    {
+      "source": "text/QMuday5eh.txt",
+      "reason": "Placeholder text ('Everything Harar' repeated); no Harari content."
+    },
+    {
+      "source": "text/Shahan-amat-25-hilqee-1-Final-April-23-201011.txt",
+      "reason": "Harari periodical; Amharic and Arabic terms appear as inline glosses only, with no parallel translation blocks."
+    },
+    {
+      "source": "text/Two-Harari-Songs-Mohammed.txt",
+      "reason": "English translations of two Harari songs; the Harari originals are absent, so no pair can be formed."
+    },
+    {
+      "source": "text/dil-Shahan-amat-3-hilqee-1-June-2009-Final-Release-final-080620091.txt",
+      "reason": "Harari periodical; inline terminology glosses only, no parallel translation blocks."
+    },
+    {
+      "source": "text/dil-Shahan-amat2-hilqee-1-Geez-Final-Code-21012008-Part-2.txt",
+      "reason": "Harari periodical; inline terminology glosses only, no parallel translation blocks."
+    },
+    {
+      "source": "text/dil-Shahan-amat2-hilqee-2-Geez-BW-RV-05.txt",
+      "reason": "Harari periodical; inline terminology glosses only, no parallel translation blocks."
+    },
+    {
+      "source": "text/dil_Shahan_amat1_hilqee_1_Geez.txt",
+      "reason": "Harari periodical; inline terminology glosses only, no parallel translation blocks."
+    },
+    {
+      "source": "text/geygarwm.txt",
+      "reason": "Placeholder text ('EVERYTHINGHARAR' repeated); no Harari content."
+    },
+    {
+      "source": "text/masaliq.txt",
+      "reason": "Arabic-only historical text; no Harari side."
+    },
+    {
+      "source": "text/nibarot_mininta_with_Latin.txt",
+      "reason": "Harari proverbs with a Latin transliteration; no English or Amharic translation."
+    },
+    {
+      "source": "text/rose-harari_language.txt",
+      "reason": "English linguistics article; Harari forms appear in prose paradigms with glosses, not as line-aligned sentence pairs, and the file has OCR noise."
+    },
+    {
+      "source": "text/sophomore_harari_Ali_and_Amir_805928391.txt",
+      "reason": "Harari grammar textbook written in Harari; English appears only as isolated terminology."
+    },
+    {
+      "source": "ia/fath_madinat_harar_djvu.txt",
+      "reason": "Duplicate of corpus/fath_madinat_harar_english.txt: English translation of an Arabic chronicle, no Harari side."
+    },
+    {
+      "source": "ia/rosettaproject_har_detail-2_djvu.txt",
+      "reason": "Duplicate of corpus/wagner_harari_texte_detail.txt: German introduction."
+    },
+    {
+      "source": "ia/rosettaproject_har_references-1_djvu.txt",
+      "reason": "German bibliography/reference list; no parallel text."
+    },
+    {
+      "source": "ia/rosettaproject_har_vertxt-1_djvu.txt",
+      "reason": "Duplicate of corpus/wagner_harari_texte.txt: Harari text with German translation."
+    },
+    {
+      "source": "ia/verbinhararisout00lesl_djvu.txt",
+      "reason": "Duplicate of corpus/leslau_verb_in_harari.txt: English monograph, examples embedded in prose."
+    },
+    {
+      "source": "corpus/amharic_fidel_lexicon.json",
+      "reason": "Amharic word list used for language detection, not parallel text."
+    },
+    {
+      "source": "corpus/fath_madinat_harar_english.txt",
+      "reason": "English translation of an Arabic chronicle; the file contains no Harari source text."
+    },
+    {
+      "source": "corpus/harari_fidel_lexicon.json",
+      "reason": "Harari word-frequency lexicon, not parallel text."
+    },
+    {
+      "source": "corpus/harari_latin_lexicon.json",
+      "reason": "Harari word-frequency list, not parallel text."
+    },
+    {
+      "source": "corpus/harari_lexicon_sentences.tsv",
+      "reason": "Harari-only sentences extracted from the lexicon (source, sentence, share); no translations."
+    },
+    {
+      "source": "corpus/harari_sentences.tsv",
+      "reason": "Harari-only sentences extracted from books (source, sentence, ethiopic_ratio); no translations."
+    },
+    {
+      "source": "corpus/harari_sentences_all.tsv",
+      "reason": "Harari-only sentences extracted from books (source, sentence); no translations."
+    },
+    {
+      "source": "corpus/harari_short_forms.jsonl",
+      "reason": "Harari-only short forms; the gloss field is empty."
+    },
+    {
+      "source": "corpus/harari_short_forms_snap.jsonl",
+      "reason": "Harari-only short forms with snap metadata; the gloss field is empty."
+    },
+    {
+      "source": "corpus/hararibooks_lines.json",
+      "reason": "Harari dictionary entries with Harari definitions; no English or Amharic glosses."
+    },
+    {
+      "source": "corpus/leslau_verb_in_harari.txt",
+      "reason": "English monograph on Harari verbs; examples are embedded in prose and the OCR is degraded, with no line-delimited translation structure."
+    },
+    {
+      "source": "corpus/wagner_harari_texte.txt",
+      "reason": "Harari text in Arabic script with a German translation; German is not a target language (en/am)."
+    },
+    {
+      "source": "corpus/wagner_harari_texte_detail.txt",
+      "reason": "German introduction to Wagner's Harari texts; no parallel Harari-English/Amharic pairs."
+    }
+  ],
+  "total_pairs": 27483
+}
