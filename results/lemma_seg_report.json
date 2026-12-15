@@ -1,0 +1,3130 @@
+{
+  "schema_version": 1,
+  "generated_by": "harari_ctx.lemma_seg",
+  "method": {
+    "segmentation": "the same ladder as harari_ctx.segmentation: exact normalized base, prefix* + base + suffix*, longest base first, then fewest parts, then highest affix confidence",
+    "affix_source": "the admitted (high/medium) affixes in results/token_segmentation.json",
+    "base_rule": "the residual must be a lexicon_v1 form; a base that is several lexemes is ambiguous",
+    "ambiguity_rule": "a token with more than one plausible base produces no link",
+    "relation_rule": "relation candidates come from the affix gloss, the documented form hints and composite parts; the link takes the first one in RELATION_PRIORITY and records all",
+    "confidence_rule": "high when every affix is high confidence, the relation is unambiguous and the analysis is unique; medium otherwise",
+    "merge_rule": "existing (surface, base) pairs are never duplicated and an existing surface is never re-pointed at a different base"
+  },
+  "summary": {
+    "existing_links": 933,
+    "new_links": 9093,
+    "merged_links": 10026,
+    "token_types_explained": 9093,
+    "tokens_explained": 24226,
+    "segmented_types": 9556,
+    "segmented_tokens": 25381,
+    "unsegmented_types": 28024,
+    "unsegmented_tokens": 61819,
+    "ambiguous_types": 463,
+    "ambiguous_tokens": 1155,
+    "conflicts_with_existing": 0,
+    "suspicious_links": 5404
+  },
+  "new_links_by_relation": {
+    "converb": 436,
+    "negative": 782,
+    "other": 3943,
+    "plural": 519,
+    "possessive": 3101,
+    "relative": 312
+  },
+  "new_links_by_confidence": {
+    "high": 3502,
+    "medium": 5591
+  },
+  "tokens_explained_by_relation": {
+    "converb": 764,
+    "negative": 1642,
+    "other": 9833,
+    "plural": 2222,
+    "possessive": 9006,
+    "relative": 759
+  },
+  "ambiguous": {
+    "total_types": 463,
+    "total_tokens": 1155,
+    "cap": 100,
+    "examples": [
+      {
+        "surface": "ኡስጡቤ",
+        "count": 202,
+        "reason": "several plausible bases",
+        "bases": [
+          "ስጡቤ",
+          "ኡስጡ"
+        ],
+        "analyses": [
+          {
+            "base": "ኡስጡ",
+            "prefixes": [],
+            "suffixes": [
+              "ቤ"
+            ]
+          },
+          {
+            "base": "ስጡቤ",
+            "prefixes": [
+              "ኡ"
+            ],
+            "suffixes": []
+          }
+        ]
+      },
+      {
+        "surface": "ጉድር",
+        "count": 48,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ጉድ",
+        "bases": [
+          "gud",
+          "ugud"
+        ]
+      },
+      {
+        "surface": "ወልዳች",
+        "count": 41,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ወል",
+        "bases": [
+          "awal",
+          "suwal"
+        ]
+      },
+      {
+        "surface": "ዚናራ",
+        "count": 24,
+        "reason": "several plausible bases",
+        "bases": [
+          "ናራ",
+          "ዚና"
+        ],
+        "analyses": [
+          {
+            "base": "ናራ",
+            "prefixes": [
+              "ዚ"
+            ],
+            "suffixes": []
+          },
+          {
+            "base": "ዚና",
+            "prefixes": [],
+            "suffixes": [
+              "ራ"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ሚንሌንታ",
+        "count": 19,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሚንሌ",
+        "bases": [
+          "minle",
+          "ሚንሌ ሚልሌ"
+        ]
+      },
+      {
+        "surface": "ኡመት",
+        "count": 18,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "መት",
+        "bases": [
+          "-mat",
+          "amat",
+          "maset",
+          "mat"
+        ]
+      },
+      {
+        "surface": "ቄስሲቤ",
+        "count": 14,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቄስሲ",
+        "bases": [
+          "-qessi",
+          "qessi"
+        ]
+      },
+      {
+        "surface": "ዘለም",
+        "count": 11,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ለም",
+        "bases": [
+          "ela-m",
+          "lam"
+        ]
+      },
+      {
+        "surface": "ሞቀሌ",
+        "count": 9,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሞቀ",
+        "bases": [
+          "moqa",
+          "moqac"
+        ]
+      },
+      {
+        "surface": "ዚናራች",
+        "count": 9,
+        "reason": "several plausible bases",
+        "bases": [
+          "ናራ",
+          "ዚና"
+        ],
+        "analyses": [
+          {
+            "base": "ናራ",
+            "prefixes": [
+              "ዚ"
+            ],
+            "suffixes": [
+              "ች"
+            ]
+          },
+          {
+            "base": "ዚና",
+            "prefixes": [],
+            "suffixes": [
+              "ራ",
+              "ች"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ተብታ",
+        "count": 9,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ተብ",
+        "bases": [
+          "taab",
+          "tab"
+        ]
+      },
+      {
+        "surface": "ዘልባድ",
+        "count": 9,
+        "reason": "several plausible bases",
+        "bases": [
+          "ባድ",
+          "ዘል"
+        ],
+        "analyses": [
+          {
+            "base": "ባድ",
+            "prefixes": [
+              "ዘል"
+            ],
+            "suffixes": []
+          },
+          {
+            "base": "ዘል",
+            "prefixes": [],
+            "suffixes": [
+              "ባ",
+              "ድ"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ዚቅቲ",
+        "count": 8,
+        "reason": "several plausible bases",
+        "bases": [
+          "ቅቲ",
+          "ዚቅ"
+        ],
+        "analyses": [
+          {
+            "base": "ቅቲ",
+            "prefixes": [
+              "ዚ"
+            ],
+            "suffixes": []
+          },
+          {
+            "base": "ዚቅ",
+            "prefixes": [],
+            "suffixes": [
+              "ቲ"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "time",
+        "count": 8,
+        "reason": "several plausible bases",
+        "bases": [
+          "im",
+          "me",
+          "ti"
+        ],
+        "analyses": [
+          {
+            "base": "me",
+            "prefixes": [
+              "ti"
+            ],
+            "suffixes": []
+          },
+          {
+            "base": "im",
+            "prefixes": [
+              "t"
+            ],
+            "suffixes": [
+              "e"
+            ]
+          },
+          {
+            "base": "ti",
+            "prefixes": [],
+            "suffixes": [
+              "m",
+              "e"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "መቤሰቤ",
+        "count": 8,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቤሰ",
+        "bases": [
+          "abesa",
+          "besa"
+        ]
+      },
+      {
+        "surface": "ሐርላ",
+        "count": 8,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሐር",
+        "bases": [
+          "hacir",
+          "harasi",
+          "harsi",
+          "hasar"
+        ]
+      },
+      {
+        "surface": "መሐዴ",
+        "count": 7,
+        "reason": "several plausible bases",
+        "bases": [
+          "ሐዴ",
+          "መሐ"
+        ],
+        "analyses": [
+          {
+            "base": "ሐዴ",
+            "prefixes": [
+              "መ"
+            ],
+            "suffixes": []
+          },
+          {
+            "base": "መሐ",
+            "prefixes": [],
+            "suffixes": [
+              "ዴ"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ሞቀማ",
+        "count": 7,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሞቀ",
+        "bases": [
+          "moqa",
+          "moqac"
+        ]
+      },
+      {
+        "surface": "ዘልኩት",
+        "count": 7,
+        "reason": "several plausible bases",
+        "bases": [
+          "ኩት",
+          "ዘል"
+        ],
+        "analyses": [
+          {
+            "base": "ዘል",
+            "prefixes": [],
+            "suffixes": [
+              "ኩት"
+            ]
+          },
+          {
+            "base": "ኩት",
+            "prefixes": [
+              "ዘል"
+            ],
+            "suffixes": []
+          }
+        ]
+      },
+      {
+        "surface": "ዘልኻና",
+        "count": 7,
+        "reason": "several plausible bases",
+        "bases": [
+          "ኻና",
+          "ዘል"
+        ],
+        "analyses": [
+          {
+            "base": "ኻና",
+            "prefixes": [
+              "ዘል"
+            ],
+            "suffixes": []
+          },
+          {
+            "base": "ዘል",
+            "prefixes": [],
+            "suffixes": [
+              "ኻ",
+              "ና"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "በለቅ",
+        "count": 7,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "በለ",
+        "bases": [
+          "abala",
+          "bala"
+        ]
+      },
+      {
+        "surface": "ዘመን",
+        "count": 7,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "መን",
+        "bases": [
+          "aman",
+          "man",
+          "mansi"
+        ]
+      },
+      {
+        "surface": "ሰአው",
+        "count": 6,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሰአ",
+        "bases": [
+          "sa'a",
+          "saa"
+        ]
+      },
+      {
+        "surface": "መብሰሌ",
+        "count": 6,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ብሰ",
+        "bases": [
+          "abasa",
+          "absa"
+        ]
+      },
+      {
+        "surface": "በሀረር",
+        "count": 6,
+        "reason": "several plausible bases",
+        "bases": [
+          "ሀረር",
+          "በሀረ"
+        ],
+        "analyses": [
+          {
+            "base": "ሀረር",
+            "prefixes": [
+              "በ"
+            ],
+            "suffixes": []
+          },
+          {
+            "base": "በሀረ",
+            "prefixes": [],
+            "suffixes": [
+              "ር"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "በተለይም",
+        "count": 6,
+        "reason": "several plausible bases",
+        "bases": [
+          "ለይ",
+          "ተለ"
+        ],
+        "analyses": [
+          {
+            "base": "ለይ",
+            "prefixes": [
+              "በ",
+              "ተ"
+            ],
+            "suffixes": [
+              "ም"
+            ]
+          },
+          {
+            "base": "ተለ",
+            "prefixes": [
+              "በ"
+            ],
+            "suffixes": [
+              "ይ",
+              "ም"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ዪኩትቤ",
+        "count": 6,
+        "reason": "several plausible bases",
+        "bases": [
+          "ኩትቤ",
+          "ዪኩት"
+        ],
+        "analyses": [
+          {
+            "base": "ዪኩት",
+            "prefixes": [],
+            "suffixes": [
+              "ቤ"
+            ]
+          },
+          {
+            "base": "ኩትቤ",
+            "prefixes": [
+              "ዪ"
+            ],
+            "suffixes": []
+          }
+        ]
+      },
+      {
+        "surface": "ሐረማ",
+        "count": 5,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሐረ",
+        "bases": [
+          "hara",
+          "haras"
+        ]
+      },
+      {
+        "surface": "በቅሊ",
+        "count": 5,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቅሊ",
+        "bases": [
+          "aqli",
+          "suqli"
+        ]
+      },
+      {
+        "surface": "ቁረቤ",
+        "count": 5,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቁረ",
+        "bases": [
+          "qura",
+          "qura'"
+        ]
+      },
+      {
+        "surface": "ቄስሲሌ",
+        "count": 5,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቄስሲ",
+        "bases": [
+          "-qessi",
+          "qessi"
+        ]
+      },
+      {
+        "surface": "ዘልኻናቤ",
+        "count": 5,
+        "reason": "several plausible bases",
+        "bases": [
+          "ኻና",
+          "ዘል"
+        ],
+        "analyses": [
+          {
+            "base": "ኻና",
+            "prefixes": [
+              "ዘል"
+            ],
+            "suffixes": [
+              "ቤ"
+            ]
+          },
+          {
+            "base": "ዘል",
+            "prefixes": [],
+            "suffixes": [
+              "ኻ",
+              "ና",
+              "ቤ"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ዚቀረበ",
+        "count": 5,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቀረበ",
+        "bases": [
+          "aqaraba",
+          "qaraba"
+        ]
+      },
+      {
+        "surface": "መረቤ",
+        "count": 5,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "መረ",
+        "bases": [
+          "emara",
+          "maras",
+          "marasa",
+          "marasi"
+        ]
+      },
+      {
+        "surface": "ወልዳቹው",
+        "count": 5,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ወል",
+        "bases": [
+          "awal",
+          "suwal"
+        ]
+      },
+      {
+        "surface": "ቀረማ",
+        "count": 4,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቀረ",
+        "bases": [
+          "aiqara",
+          "qara"
+        ]
+      },
+      {
+        "surface": "በቅሊቤ",
+        "count": 4,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቅሊ",
+        "bases": [
+          "aqli",
+          "suqli"
+        ]
+      },
+      {
+        "surface": "ሰአም",
+        "count": 4,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሰአ",
+        "bases": [
+          "sa'a",
+          "saa"
+        ]
+      },
+      {
+        "surface": "ሰአዋ",
+        "count": 4,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሰአ",
+        "bases": [
+          "sa'a",
+          "saa"
+        ]
+      },
+      {
+        "surface": "በለማ",
+        "count": 4,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "በለ",
+        "bases": [
+          "abala",
+          "bala"
+        ]
+      },
+      {
+        "surface": "አልናራ",
+        "count": 4,
+        "reason": "several plausible bases",
+        "bases": [
+          "ናራ",
+          "አል"
+        ],
+        "analyses": [
+          {
+            "base": "ናራ",
+            "prefixes": [
+              "አል"
+            ],
+            "suffixes": []
+          },
+          {
+            "base": "አል",
+            "prefixes": [],
+            "suffixes": [
+              "ና",
+              "ራ"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ጊርቤ",
+        "count": 4,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ጊር",
+        "bases": [
+          "gir",
+          "igir"
+        ]
+      },
+      {
+        "surface": "ጊርላ",
+        "count": 4,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ጊር",
+        "bases": [
+          "gir",
+          "igir"
+        ]
+      },
+      {
+        "surface": "ለቀም",
+        "count": 4,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ለቀ",
+        "bases": [
+          "alaqa",
+          "laqa"
+        ]
+      },
+      {
+        "surface": "ፈተሕ",
+        "count": 4,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ፈተ",
+        "bases": [
+          "afata",
+          "fata"
+        ]
+      },
+      {
+        "surface": "መሰቲ",
+        "count": 4,
+        "reason": "several plausible bases",
+        "bases": [
+          "መሰ",
+          "ሰቲ"
+        ],
+        "analyses": [
+          {
+            "base": "መሰ",
+            "prefixes": [],
+            "suffixes": [
+              "ቲ"
+            ]
+          },
+          {
+            "base": "ሰቲ",
+            "prefixes": [
+              "መ"
+            ],
+            "suffixes": []
+          }
+        ]
+      },
+      {
+        "surface": "ወለዳ",
+        "count": 4,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ወለ",
+        "bases": [
+          "awala",
+          "ewala",
+          "wala"
+        ]
+      },
+      {
+        "surface": "መሐምመድ",
+        "count": 4,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ምመ",
+        "bases": [
+          "imma",
+          "samma",
+          "umma"
+        ]
+      },
+      {
+        "surface": "ጊርጊር",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ጊር",
+        "bases": [
+          "gir",
+          "igir"
+        ]
+      },
+      {
+        "surface": "ቢሪቅ",
+        "count": 3,
+        "reason": "several plausible bases",
+        "bases": [
+          "ሪቅ",
+          "ቢሪ"
+        ],
+        "analyses": [
+          {
+            "base": "ሪቅ",
+            "prefixes": [
+              "ቢ"
+            ],
+            "suffixes": []
+          },
+          {
+            "base": "ቢሪ",
+            "prefixes": [],
+            "suffixes": [
+              "ቅ"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "በለኝ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "በለ",
+        "bases": [
+          "abala",
+          "bala"
+        ]
+      },
+      {
+        "surface": "አልላም",
+        "count": 3,
+        "reason": "several plausible bases",
+        "bases": [
+          "ላም",
+          "አል"
+        ],
+        "analyses": [
+          {
+            "base": "ላም",
+            "prefixes": [
+              "አል"
+            ],
+            "suffixes": []
+          },
+          {
+            "base": "አል",
+            "prefixes": [],
+            "suffixes": [
+              "ላም"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ዚመሐዴ",
+        "count": 3,
+        "reason": "several plausible bases",
+        "bases": [
+          "ሐዴ",
+          "መሐ"
+        ],
+        "analyses": [
+          {
+            "base": "ሐዴ",
+            "prefixes": [
+              "ዚ",
+              "መ"
+            ],
+            "suffixes": []
+          },
+          {
+            "base": "መሐ",
+            "prefixes": [
+              "ዚ"
+            ],
+            "suffixes": [
+              "ዴ"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ቲነብራኽ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቲነ",
+        "bases": [
+          "atina",
+          "tina"
+        ]
+      },
+      {
+        "surface": "በቅሊች",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቅሊ",
+        "bases": [
+          "aqli",
+          "suqli"
+        ]
+      },
+      {
+        "surface": "የቂኒንታ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቂኒ",
+        "bases": [
+          "qini",
+          "qini'"
+        ]
+      },
+      {
+        "surface": "መሐመዴ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሐመ",
+        "bases": [
+          "hamaci",
+          "hasama"
+        ]
+      },
+      {
+        "surface": "መሰሌ",
+        "count": 3,
+        "reason": "several plausible bases",
+        "bases": [
+          "መሰ",
+          "ሰሌ"
+        ],
+        "analyses": [
+          {
+            "base": "መሰ",
+            "prefixes": [],
+            "suffixes": [
+              "ሌ"
+            ]
+          },
+          {
+            "base": "ሰሌ",
+            "prefixes": [
+              "መ"
+            ],
+            "suffixes": []
+          }
+        ]
+      },
+      {
+        "surface": "ዪዘይዴ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ይዴ",
+        "bases": [
+          "ayde",
+          "yade"
+        ]
+      },
+      {
+        "surface": "ዚኛው",
+        "count": 3,
+        "reason": "several plausible bases",
+        "bases": [
+          "ኛው",
+          "ዚኛ"
+        ],
+        "analyses": [
+          {
+            "base": "ኛው",
+            "prefixes": [
+              "ዚ"
+            ],
+            "suffixes": []
+          },
+          {
+            "base": "ዚኛ",
+            "prefixes": [],
+            "suffixes": [
+              "ው"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ሐያእቤ",
+        "count": 3,
+        "reason": "several plausible bases",
+        "bases": [
+          "ሐያእ",
+          "ያእቤ"
+        ],
+        "analyses": [
+          {
+            "base": "ሐያእ",
+            "prefixes": [],
+            "suffixes": [
+              "ቤ"
+            ]
+          },
+          {
+            "base": "ያእቤ",
+            "prefixes": [
+              "ሐ"
+            ],
+            "suffixes": []
+          }
+        ]
+      },
+      {
+        "surface": "ዚቅቲቤ",
+        "count": 3,
+        "reason": "several plausible bases",
+        "bases": [
+          "ቅቲ",
+          "ዚቅ"
+        ],
+        "analyses": [
+          {
+            "base": "ዚቅ",
+            "prefixes": [],
+            "suffixes": [
+              "ቲቤ"
+            ]
+          },
+          {
+            "base": "ቅቲ",
+            "prefixes": [
+              "ዚ"
+            ],
+            "suffixes": [
+              "ቤ"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ሰአች",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሰአ",
+        "bases": [
+          "sa'a",
+          "saa"
+        ]
+      },
+      {
+        "surface": "ኢስመለሕኹ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "መለ",
+        "bases": [
+          "mala",
+          "masala"
+        ]
+      },
+      {
+        "surface": "ቄስሲው",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቄስሲ",
+        "bases": [
+          "-qessi",
+          "qessi"
+        ]
+      },
+      {
+        "surface": "ኡስጡቤም",
+        "count": 3,
+        "reason": "several plausible bases",
+        "bases": [
+          "ስጡቤ",
+          "ኡስጡ"
+        ],
+        "analyses": [
+          {
+            "base": "ኡስጡ",
+            "prefixes": [],
+            "suffixes": [
+              "ቤም"
+            ]
+          },
+          {
+            "base": "ስጡቤ",
+            "prefixes": [
+              "ኡ"
+            ],
+            "suffixes": [
+              "ም"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ንተዩ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ንተ",
+        "bases": [
+          "anta-",
+          "in-ta"
+        ]
+      },
+      {
+        "surface": "መሐዲናች",
+        "count": 3,
+        "reason": "several plausible bases",
+        "bases": [
+          "መሐ",
+          "ዲና"
+        ],
+        "analyses": [
+          {
+            "base": "መሐ",
+            "prefixes": [],
+            "suffixes": [
+              "ዲ",
+              "ና",
+              "ች"
+            ]
+          },
+          {
+            "base": "ዲና",
+            "prefixes": [
+              "መ",
+              "ሐ"
+            ],
+            "suffixes": [
+              "ች"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "መትረዲእ",
+        "count": 3,
+        "reason": "several plausible bases",
+        "bases": [
+          "መትረ",
+          "ትረዲ"
+        ],
+        "analyses": [
+          {
+            "base": "መትረ",
+            "prefixes": [],
+            "suffixes": [
+              "ዲ",
+              "እ"
+            ]
+          },
+          {
+            "base": "ትረዲ",
+            "prefixes": [
+              "መ"
+            ],
+            "suffixes": [
+              "እ"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ዚቀረቤው",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቀረ",
+        "bases": [
+          "aiqara",
+          "qara"
+        ]
+      },
+      {
+        "surface": "ዲገን",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ዲገ",
+        "bases": [
+          "adiga",
+          "diga"
+        ]
+      },
+      {
+        "surface": "ፈርዱ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ፈር",
+        "bases": [
+          "afar",
+          "far"
+        ]
+      },
+      {
+        "surface": "ዘመንዞቤ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "መን",
+        "bases": [
+          "aman",
+          "man",
+          "mansi"
+        ]
+      },
+      {
+        "surface": "ሰአቲ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሰአ",
+        "bases": [
+          "sa'a",
+          "saa"
+        ]
+      },
+      {
+        "surface": "ወለም",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ወለ",
+        "bases": [
+          "awala",
+          "ewala",
+          "wala"
+        ]
+      },
+      {
+        "surface": "ዚተኽ",
+        "count": 3,
+        "reason": "several plausible bases",
+        "bases": [
+          "ተኽ",
+          "ዚተ"
+        ],
+        "analyses": [
+          {
+            "base": "ተኽ",
+            "prefixes": [
+              "ዚ"
+            ],
+            "suffixes": []
+          },
+          {
+            "base": "ዚተ",
+            "prefixes": [],
+            "suffixes": [
+              "ኽ"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ገመሪቤ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ገመሪ",
+        "bases": [
+          "gamari",
+          "ገመሪ ሐርሺ አተዋቅ"
+        ]
+      },
+      {
+        "surface": "ዘልቀረቤ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ቀረ",
+        "bases": [
+          "aiqara",
+          "qara"
+        ]
+      },
+      {
+        "surface": "ኡስሱ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ስሱ",
+        "bases": [
+          "aissu",
+          "assu"
+        ]
+      },
+      {
+        "surface": "መሰቤ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "መሰ",
+        "bases": [
+          "amasa",
+          "masa"
+        ]
+      },
+      {
+        "surface": "ተረኽ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ተረ",
+        "bases": [
+          "tara",
+          "taraa",
+          "tarau"
+        ]
+      },
+      {
+        "surface": "የብሰል",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ብሰ",
+        "bases": [
+          "abasa",
+          "absa"
+        ]
+      },
+      {
+        "surface": "ሰአትቲቤ",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሰአ",
+        "bases": [
+          "sa'a",
+          "saa"
+        ]
+      },
+      {
+        "surface": "የሚት",
+        "count": 3,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሚት",
+        "bases": [
+          "amit",
+          "mit"
+        ]
+      },
+      {
+        "surface": "አልኻናም",
+        "count": 2,
+        "reason": "several plausible bases",
+        "bases": [
+          "አል",
+          "ኻና"
+        ],
+        "analyses": [
+          {
+            "base": "ኻና",
+            "prefixes": [
+              "አል"
+            ],
+            "suffixes": [
+              "ም"
+            ]
+          },
+          {
+            "base": "አል",
+            "prefixes": [],
+            "suffixes": [
+              "ኻ",
+              "ና",
+              "ም"
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "ጉድርማ",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ጉድ",
+        "bases": [
+          "gud",
+          "ugud"
+        ]
+      },
+      {
+        "surface": "ሐመዴ",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሐመ",
+        "bases": [
+          "hamaci",
+          "hasama"
+        ]
+      },
+      {
+        "surface": "ጉድርንታ",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ጉድ",
+        "bases": [
+          "gud",
+          "ugud"
+        ]
+      },
+      {
+        "surface": "ገዱዴ",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ገዱ",
+        "bases": [
+          "agadu",
+          "gadu"
+        ]
+      },
+      {
+        "surface": "ሉምዱ",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሉም",
+        "bases": [
+          "alum",
+          "elum"
+        ]
+      },
+      {
+        "surface": "በርቤ",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "በር",
+        "bases": [
+          "abar",
+          "gabar"
+        ]
+      },
+      {
+        "surface": "ሉምዱዋ",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሉም",
+        "bases": [
+          "alum",
+          "elum"
+        ]
+      },
+      {
+        "surface": "ዪነፍዛሌ",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ነፍ",
+        "bases": [
+          "nafcac",
+          "nafci"
+        ]
+      },
+      {
+        "surface": "ኡመትዞቤ",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "መት",
+        "bases": [
+          "-mat",
+          "amat",
+          "maset",
+          "mat"
+        ]
+      },
+      {
+        "surface": "ዚሐርቲ",
+        "count": 2,
+        "reason": "several plausible bases",
+        "bases": [
+          "ሐር",
+          "ርቲ"
+        ],
+        "analyses": [
+          {
+            "base": "ሐር",
+            "prefixes": [
+              "ዚ"
+            ],
+            "suffixes": [
+              "ቲ"
+            ]
+          },
+          {
+            "base": "ርቲ",
+            "prefixes": [
+              "ዚ",
+              "ሐ"
+            ],
+            "suffixes": []
+          }
+        ]
+      },
+      {
+        "surface": "ጊርጊርቤ",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ጊር",
+        "bases": [
+          "gir",
+          "igir"
+        ]
+      },
+      {
+        "surface": "የአቹው",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "የአ",
+        "bases": [
+          "ya'a",
+          "ya'ac",
+          "yaa"
+        ]
+      },
+      {
+        "surface": "ሐርኹ",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሐር",
+        "bases": [
+          "hacir",
+          "harasi",
+          "harsi",
+          "hasar"
+        ]
+      },
+      {
+        "surface": "ኡመትዞ",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "መት",
+        "bases": [
+          "-mat",
+          "amat",
+          "maset",
+          "mat"
+        ]
+      },
+      {
+        "surface": "ሚስማር",
+        "count": 2,
+        "reason": "base surface belongs to several lexemes",
+        "base_surface": "ሚስ",
+        "bases": [
+          "amis aa",
+          "mis"
+        ]
+      }
+    ]
+  },
+  "conflicts": {
+    "total": 0,
+    "cap": 100,
+    "examples": []
+  },
+  "suspicious": {
+    "total": 5404,
+    "cap": 100,
+    "examples": [
+      {
+        "surface": "ዱቅቲ",
+        "base_id": "ዱቅ",
+        "count": 124,
+        "relation": "other",
+        "affixes": [
+          "ቲ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሐረጋች",
+        "base_id": "ረጋ",
+        "count": 112,
+        "relation": "plural",
+        "affixes": [
+          "ሐ",
+          "ች"
+        ],
+        "affix_confidence": [
+          "medium",
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ዪዞም",
+        "base_id": "ዞም",
+        "count": 105,
+        "relation": "other",
+        "affixes": [
+          "ዪ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ኹንቲው",
+        "base_id": "ኹንቲ",
+        "count": 87,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ቢሊይ",
+        "base_id": "ቢሊ",
+        "count": 80,
+        "relation": "other",
+        "affixes": [
+          "ይ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ጩቅቲያችቤ",
+        "base_id": "ጩቅቲ",
+        "count": 80,
+        "relation": "plural",
+        "affixes": [
+          "ያችቤ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ለአይሌ",
+        "base_id": "ለአይ",
+        "count": 79,
+        "relation": "other",
+        "affixes": [
+          "ሌ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ጩቅቲው",
+        "base_id": "ጩቅቲ",
+        "count": 74,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ቤሔርዞም",
+        "base_id": "ቤሔር",
+        "count": 56,
+        "relation": "negative",
+        "affixes": [
+          "ዞም"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ገረብ",
+        "base_id": "agara",
+        "count": 56,
+        "relation": "other",
+        "affixes": [
+          "ብ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "base attested rarely (2)",
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "መፋጫ",
+        "base_id": "ፋጫ",
+        "count": 55,
+        "relation": "other",
+        "affixes": [
+          "መ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ዛለዩ",
+        "base_id": "ዛለ",
+        "count": 48,
+        "relation": "other",
+        "affixes": [
+          "ዩ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ተሐይሌ",
+        "base_id": "ተሐይ",
+        "count": 46,
+        "relation": "other",
+        "affixes": [
+          "ሌ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "አልላ",
+        "base_id": "አል",
+        "count": 45,
+        "relation": "other",
+        "affixes": [
+          "ላ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "አዝዞኩትዞም",
+        "base_id": "አዝዞኩት",
+        "count": 44,
+        "relation": "negative",
+        "affixes": [
+          "ዞም"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "አልታን",
+        "base_id": "አልታ",
+        "count": 43,
+        "relation": "other",
+        "affixes": [
+          "ን"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ዚተዩ",
+        "base_id": "zita",
+        "count": 43,
+        "relation": "other",
+        "affixes": [
+          "ዩ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሰበብዞም",
+        "base_id": "ሰበብ",
+        "count": 42,
+        "relation": "negative",
+        "affixes": [
+          "ዞም"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሓጃው",
+        "base_id": "ሓጃ",
+        "count": 40,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "መኽናዞቤም",
+        "base_id": "መኽና",
+        "count": 39,
+        "relation": "negative",
+        "affixes": [
+          "ዞቤም"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "አዱስ",
+        "base_id": "አዱ",
+        "count": 39,
+        "relation": "other",
+        "affixes": [
+          "ስ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "base attested rarely (2)",
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሐለት",
+        "base_id": "lat",
+        "count": 38,
+        "relation": "other",
+        "affixes": [
+          "ሐ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ኡመር",
+        "base_id": "umar",
+        "count": 38,
+        "relation": "other",
+        "affixes": [
+          "ኡ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ቤቀድሌ",
+        "base_id": "ቤቀድ",
+        "count": 37,
+        "relation": "other",
+        "affixes": [
+          "ሌ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ዛሌባ",
+        "base_id": "ዛሌ",
+        "count": 37,
+        "relation": "other",
+        "affixes": [
+          "ባ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሞሻላ",
+        "base_id": "ሞሻ",
+        "count": 33,
+        "relation": "other",
+        "affixes": [
+          "ላ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ኡጋው",
+        "base_id": "ኡጋ",
+        "count": 32,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሞሻሌ",
+        "base_id": "ሞሻ",
+        "count": 31,
+        "relation": "other",
+        "affixes": [
+          "ሌ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ገራድ",
+        "base_id": "ገራ",
+        "count": 29,
+        "relation": "other",
+        "affixes": [
+          "ድ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ዪዘምዱ",
+        "base_id": "guzam",
+        "count": 28,
+        "relation": "other",
+        "affixes": [
+          "ዪ",
+          "ዱ"
+        ],
+        "affix_confidence": [
+          "medium",
+          "medium"
+        ],
+        "reasons": [
+          "base attested rarely (2)",
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ኢስታዞም",
+        "base_id": "ኢስታ",
+        "count": 27,
+        "relation": "negative",
+        "affixes": [
+          "ዞም"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "መሐመድ",
+        "base_id": "ሐመድ",
+        "count": 26,
+        "relation": "other",
+        "affixes": [
+          "መ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ዘሌልባ",
+        "base_id": "ዘሌል",
+        "count": 26,
+        "relation": "other",
+        "affixes": [
+          "ባ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ዲባያቤም",
+        "base_id": "ዲባያ",
+        "count": 26,
+        "relation": "negative",
+        "affixes": [
+          "ቤም"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ገረብቤ",
+        "base_id": "agara",
+        "count": 26,
+        "relation": "possessive",
+        "affixes": [
+          "ብ",
+          "ቤ"
+        ],
+        "affix_confidence": [
+          "medium",
+          "high"
+        ],
+        "reasons": [
+          "base attested rarely (2)",
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሐሌባ",
+        "base_id": "ሐሌ",
+        "count": 25,
+        "relation": "other",
+        "affixes": [
+          "ባ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ጠባው",
+        "base_id": "ጠባ",
+        "count": 25,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ኡሱእሌ",
+        "base_id": "ኡሱእ",
+        "count": 24,
+        "relation": "other",
+        "affixes": [
+          "ሌ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሐሚስቲ",
+        "base_id": "ሚስቲ",
+        "count": 23,
+        "relation": "other",
+        "affixes": [
+          "ሐ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "መክተብላ",
+        "base_id": "መክተብ",
+        "count": 23,
+        "relation": "other",
+        "affixes": [
+          "ላ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሚሽታች",
+        "base_id": "ሚሽ",
+        "count": 23,
+        "relation": "plural",
+        "affixes": [
+          "ታ",
+          "ች"
+        ],
+        "affix_confidence": [
+          "medium",
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሲናናች",
+        "base_id": "ሲና",
+        "count": 23,
+        "relation": "plural",
+        "affixes": [
+          "ና",
+          "ች"
+        ],
+        "affix_confidence": [
+          "high",
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ባይቲሌ",
+        "base_id": "ባይቲ",
+        "count": 23,
+        "relation": "other",
+        "affixes": [
+          "ሌ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሔራው",
+        "base_id": "ሔራ",
+        "count": 22,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "መላቃ",
+        "base_id": "ላቃ , ላቂ ኻና",
+        "count": 22,
+        "relation": "other",
+        "affixes": [
+          "መ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሐረጋቹው",
+        "base_id": "ረጋ",
+        "count": 21,
+        "relation": "other",
+        "affixes": [
+          "ሐ",
+          "ቹው"
+        ],
+        "affix_confidence": [
+          "medium",
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "መስጠቤ",
+        "base_id": "asta",
+        "count": 21,
+        "relation": "possessive",
+        "affixes": [
+          "መ",
+          "ቤ"
+        ],
+        "affix_confidence": [
+          "medium",
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "አይናው",
+        "base_id": "አይና",
+        "count": 21,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ወቅቲው",
+        "base_id": "ወቅቲ",
+        "count": 21,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "የቢርናል",
+        "base_id": "ቢርና",
+        "count": 21,
+        "relation": "other",
+        "affixes": [
+          "የ",
+          "ል"
+        ],
+        "affix_confidence": [
+          "medium",
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "መላቃላ",
+        "base_id": "ላቃ , ላቂ ኻና",
+        "count": 20,
+        "relation": "other",
+        "affixes": [
+          "መ",
+          "ላ"
+        ],
+        "affix_confidence": [
+          "medium",
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ዚትሊያዩ",
+        "base_id": "ሊያዩ",
+        "count": 20,
+        "relation": "other",
+        "affixes": [
+          "ዚት"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "base attested rarely (2)"
+        ]
+      },
+      {
+        "surface": "ዚኻናሰአ",
+        "base_id": "ኻና",
+        "count": 20,
+        "relation": "relative",
+        "affixes": [
+          "ዚ",
+          "ሰአ"
+        ],
+        "affix_confidence": [
+          "high",
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "የሀረሪ",
+        "base_id": "ሀረሪ",
+        "count": 19,
+        "relation": "other",
+        "affixes": [
+          "የ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "አልታዋ",
+        "base_id": "አልታ",
+        "count": 18,
+        "relation": "other",
+        "affixes": [
+          "ዋ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ኦርኩትዞም",
+        "base_id": "ኦር",
+        "count": 18,
+        "relation": "negative",
+        "affixes": [
+          "ኩት",
+          "ዞም"
+        ],
+        "affix_confidence": [
+          "high",
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ወሪቅ",
+        "base_id": "wari",
+        "count": 18,
+        "relation": "other",
+        "affixes": [
+          "ቅ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "የአሚር",
+        "base_id": "አሚር",
+        "count": 18,
+        "relation": "other",
+        "affixes": [
+          "የ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ዚኻኑሰአ",
+        "base_id": "ኻኑ",
+        "count": 17,
+        "relation": "relative",
+        "affixes": [
+          "ዚ",
+          "ሰአ"
+        ],
+        "affix_confidence": [
+          "high",
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሰሚራ",
+        "base_id": "ሰሚ",
+        "count": 16,
+        "relation": "other",
+        "affixes": [
+          "ራ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ወልዲው",
+        "base_id": "ወልዲ",
+        "count": 16,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ጩቅቲያችሌ",
+        "base_id": "ጩቅቲ",
+        "count": 16,
+        "relation": "plural",
+        "affixes": [
+          "ያች",
+          "ሌ"
+        ],
+        "affix_confidence": [
+          "high",
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ugaw",
+        "base_id": "uga",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "w"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "zala",
+        "base_id": "zal",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "a"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሉይቤም",
+        "base_id": "ሉይ",
+        "count": 15,
+        "relation": "negative",
+        "affixes": [
+          "ቤም"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሐልበኝ",
+        "base_id": "halaba",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "ኝ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሐረጋችቤ",
+        "base_id": "ረጋ",
+        "count": 15,
+        "relation": "plural",
+        "affixes": [
+          "ሐ",
+          "ችቤ"
+        ],
+        "affix_confidence": [
+          "medium",
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሒብሪያችሌ",
+        "base_id": "ሒብሪ",
+        "count": 15,
+        "relation": "plural",
+        "affixes": [
+          "ያች",
+          "ሌ"
+        ],
+        "affix_confidence": [
+          "high",
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "መጥለእ",
+        "base_id": "cexala",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "መ",
+          "እ"
+        ],
+        "affix_confidence": [
+          "medium",
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሞቃሌ",
+        "base_id": "ሞቃ",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "ሌ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ቂረን",
+        "base_id": "aqira",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "ን"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "base attested rarely (2)",
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "በሪው",
+        "base_id": "በሪ",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ባይቲው",
+        "base_id": "ባይቲ",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "አሩዝዋ",
+        "base_id": "አሩዝ",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "ዋ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "አበቃራ",
+        "base_id": "አበቃ",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "ራ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "አቦችዋ",
+        "base_id": "አቦች",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "ዋ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ኡሱኡም",
+        "base_id": "su'um",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "ኡ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "base attested rarely (2)",
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ዪማጃል",
+        "base_id": "ማጃ",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "ዪ",
+          "ል"
+        ],
+        "affix_confidence": [
+          "medium",
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ጠባችቤ",
+        "base_id": "ጠባ",
+        "count": 15,
+        "relation": "plural",
+        "affixes": [
+          "ችቤ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ጩቅቲዋ",
+        "base_id": "ጩቅቲ",
+        "count": 15,
+        "relation": "other",
+        "affixes": [
+          "ዋ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሚንታ",
+        "base_id": "ሚን",
+        "count": 14,
+        "relation": "other",
+        "affixes": [
+          "ታ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሰበባች",
+        "base_id": "asaba",
+        "count": 14,
+        "relation": "plural",
+        "affixes": [
+          "ባ",
+          "ች"
+        ],
+        "affix_confidence": [
+          "medium",
+          "high"
+        ],
+        "reasons": [
+          "base attested rarely (2)",
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ተቅዱምቤ",
+        "base_id": "taq",
+        "count": 14,
+        "relation": "negative",
+        "affixes": [
+          "ዱ",
+          "ም",
+          "ቤ"
+        ],
+        "affix_confidence": [
+          "medium",
+          "high",
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ኢስሊም",
+        "base_id": "ሊም",
+        "count": 14,
+        "relation": "other",
+        "affixes": [
+          "ኢስ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "base attested rarely (2)"
+        ]
+      },
+      {
+        "surface": "ዚታዋ",
+        "base_id": "ዚታ",
+        "count": 14,
+        "relation": "other",
+        "affixes": [
+          "ዋ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ጩቅቲያችዋ",
+        "base_id": "ጩቅቲ",
+        "count": 14,
+        "relation": "plural",
+        "affixes": [
+          "ያች",
+          "ዋ"
+        ],
+        "affix_confidence": [
+          "high",
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "waldiw",
+        "base_id": "waldi",
+        "count": 13,
+        "relation": "other",
+        "affixes": [
+          "w"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሀረሪያችሌ",
+        "base_id": "ሀረሪ",
+        "count": 13,
+        "relation": "plural",
+        "affixes": [
+          "ያች",
+          "ሌ"
+        ],
+        "affix_confidence": [
+          "high",
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሐሉው",
+        "base_id": "ሐሉ",
+        "count": 13,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሲናንዞው",
+        "base_id": "ሲናን",
+        "count": 13,
+        "relation": "possessive",
+        "affixes": [
+          "ዞው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ወራባው",
+        "base_id": "ወራባ",
+        "count": 13,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ዚናሬዩ",
+        "base_id": "ናሬ",
+        "count": 13,
+        "relation": "relative",
+        "affixes": [
+          "ዚ",
+          "ዩ"
+        ],
+        "affix_confidence": [
+          "high",
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ዪላሉ",
+        "base_id": "ላሉ",
+        "count": 13,
+        "relation": "other",
+        "affixes": [
+          "ዪ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ጢረሕ",
+        "base_id": "axira",
+        "count": 13,
+        "relation": "other",
+        "affixes": [
+          "ሕ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሐልበዩ",
+        "base_id": "halaba",
+        "count": 12,
+        "relation": "other",
+        "affixes": [
+          "ዩ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ሐርፊው",
+        "base_id": "ሐርፊ",
+        "count": 12,
+        "relation": "other",
+        "affixes": [
+          "ው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "መሰበር",
+        "base_id": "asaba",
+        "count": 12,
+        "relation": "other",
+        "affixes": [
+          "መ",
+          "ር"
+        ],
+        "affix_confidence": [
+          "medium",
+          "medium"
+        ],
+        "reasons": [
+          "base attested rarely (2)",
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "መንበርቲላ",
+        "base_id": "መንበርቲ",
+        "count": 12,
+        "relation": "other",
+        "affixes": [
+          "ላ"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "መኽናዞው",
+        "base_id": "መኽና",
+        "count": 12,
+        "relation": "possessive",
+        "affixes": [
+          "ዞው"
+        ],
+        "affix_confidence": [
+          "high"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      },
+      {
+        "surface": "ተከተባ",
+        "base_id": "ከተባ",
+        "count": 12,
+        "relation": "other",
+        "affixes": [
+          "ተ"
+        ],
+        "affix_confidence": [
+          "medium"
+        ],
+        "reasons": [
+          "affix ambiguous"
+        ]
+      }
+    ]
+  },
+  "existing_links_audit": {
+    "exact_duplicate_pairs": 19,
+    "exact_extra_records": 20,
+    "normalized_duplicate_pairs": 134,
+    "surfaces_with_two_bases": 2,
+    "kept_unchanged": true
+  },
+  "notes": [
+    "Existing lemma_links.jsonl records are copied unchanged; only new links are filtered against them.",
+    "The existing file already contains duplicate pairs under normalization (different raw spellings of one surface); they are reported, not rewritten.",
+    "Every base_id is a key of lexicon_v1.json; no base is invented.",
+    "Affix homography (-w, -m, -ch) and boundary ambiguity are why medium confidence exists; the suspicious list names the affected links."
+  ],
+  "inputs": {
+    "lexicon": "results/lexicon_v1.json",
+    "lemma_links": "results/lemma_links.jsonl",
+    "segmentation": "results/token_segmentation.json",
+    "concordance": "results/concordance.jsonl",
+    "sources": "results/hararibooks_harari.jsonl, results/example_bank.jsonl, results/parallel_corpus.jsonl"
+  }
+}
