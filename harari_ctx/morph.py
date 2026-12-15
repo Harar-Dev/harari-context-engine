@@ -18,7 +18,13 @@ used, each tagged in the ``evidence`` string:
 * ``form_suffix``      - a productive affix on the headword (``-it`` feminine,
   ``-āč`` plural), citing the grammar's own suffix records,
 * ``related_entry``    - a counterpart entry in the dataset (``gidir`` /
-  ``gidirit``, ``dukan`` / ``dukanach``).
+  ``gidirit``, ``dukan`` / ``dukanach``),
+* ``usage_note``       - an editorial usage note that is itself a label
+  (``feminine form``).
+
+Entries the dataset leaves unmarked join a slice only when an explicit
+parenthetical gloss label (``(n.)``, ``(adj.)`` ...) or a ``plural of X``
+statement puts them in it; a bare English gloss is never enough.
 
 A field with conflicting evidence of equal confidence is deliberately left
 ``null`` and the conflict is written into the evidence string, never silently
@@ -66,14 +72,18 @@ _NUMBER_MAP = {
 _REGISTER_MAP = {
     "polite": "polite", "polite/deferential": "polite",
     "deferential": "polite", "honorific": "honorific",
+    # 'respectful' is how the grammar labels address terms for elders and
+    # saints; the annotation vocabulary folds it into 'honorific'.
     "respectful": "honorific",
 }
 
-# Grammar sections only apply to compatible parts of speech.
+# Grammar sections only apply to compatible parts of speech.  The grammar
+# files plural pronoun forms (ənñāč, axāxāč) under 'nouns', so pronouns are
+# allowed to see that section as well.
 _SECTION_POS = {
     "verbs": {"verb", None},
     "pronouns": {"pronoun", None},
-    "nouns": {"noun", "adjective", None},
+    "nouns": {"noun", "adjective", "pronoun", None},
     "honorifics": None,  # any part of speech
 }
 
@@ -237,6 +247,11 @@ def _grammar_candidates(entry: dict, ctx: MorphContext) -> dict[str, list[Candid
         if g:
             out["gender"].append(Candidate(g, conf, ev))
         n = _NUMBER_MAP.get((rec.get("number") or "").lower())
+        if n is None and rec["_section"] == "nouns":
+            # plural-lexical / plural-suffix records often omit the 'number'
+            # key; their category is the grammar's own statement of number.
+            if "plural" in (rec.get("category") or "").lower():
+                n = "pl"
         if n:
             out["number"].append(Candidate(n, conf, ev))
         r = _REGISTER_MAP.get((rec.get("register") or "").lower())
@@ -282,6 +297,11 @@ _SUBJECT_RE = re.compile(r"^(he|she|they|we|you|i)\b", re.IGNORECASE)
 
 def _gloss_subject_candidates(entry: dict, ctx: MorphContext) -> dict[str, list[Candidate]]:
     out: dict[str, list[Candidate]] = defaultdict(list)
+    # Subject agreement in an English gloss only reports morphology for a verb
+    # ("he broke" = 3m sg).  A noun glossed "he is a teacher" says nothing
+    # about the noun's gender, so declared non-verbs are skipped.
+    if _pos_key(entry) and not _pos_key(entry).startswith("verb"):
+        return out
     for definition in _definitions(entry):
         for segment in re.split(r"\s*;\s*", definition):
             seg = _strip_quotes(segment)
@@ -374,11 +394,37 @@ def _form_suffix_candidates(entry: dict, ctx: MorphContext) -> dict[str, list[Ca
     return out
 
 
+# Usage notes only count when the whole note is a label.  A note such as
+# "is used as abuse; for a polite expression, see ..." mentions politeness
+# without describing this entry, so substring matching would be wrong.
+_USAGE_GENDER = {"feminine form": "fem", "feminine": "fem",
+                 "masculine form": "masc", "masculine": "masc"}
+_USAGE_REGISTER = {"polite": "polite", "polite form": "polite",
+                   "honorific": "honorific", "honorific form": "honorific",
+                   "respectful": "honorific"}
+
+
+def _usage_note_candidates(entry: dict, ctx: MorphContext) -> dict[str, list[Candidate]]:
+    """Editorial usage notes are explicit labels, so they count as evidence."""
+    out: dict[str, list[Candidate]] = defaultdict(list)
+    for sense in entry.get("senses") or []:
+        note = (sense.get("usage_notes") or "").strip().lower()
+        if not note:
+            continue
+        ev = f"usage_note: '{note}'"
+        if note in _USAGE_GENDER:
+            out["gender"].append(Candidate(_USAGE_GENDER[note], "medium", ev))
+        if note in _USAGE_REGISTER:
+            out["register"].append(Candidate(_USAGE_REGISTER[note], "medium", ev))
+    return out
+
+
 _RULES = (
     _grammar_candidates,
     _gloss_label_candidates,
     _gloss_subject_candidates,
     _form_suffix_candidates,
+    _usage_note_candidates,
 )
 
 
@@ -467,11 +513,67 @@ def _existing_ids(path: Path) -> set[str]:
     return ids
 
 
-def matches_pos(entry: dict, pos_filter: str | None) -> bool:
+# Explicit class labels a dictionary writes in parentheses.  Only these are
+# trusted for entries the dataset leaves unmarked: the gloss "bird" does not
+# prove a word is a noun (it could be a phrase or an interjection), but "(n.)"
+# is the lexicographer's own statement.
+_POS_LABEL = {
+    "n": "noun", "noun": "noun",
+    "adj": "adjective", "adjective": "adjective",
+    "pron": "pronoun", "pronoun": "pronoun",
+    "num": "numeral", "numeral": "numeral",
+    "v": "verb", "verb": "verb",
+    "adv": "adverb", "adverb": "adverb",
+}
+
+# Long definitions are etymology prose that quotes other words' labels
+# ('bärdi "cold" (n.)' inside a verb entry), so they are never used.
+_LABEL_MAX_DEF = 80
+
+
+def infer_pos(entry: dict, ctx: MorphContext | None = None) -> str | None:
+    """Infer a word class for an unmarked entry from an explicit gloss label.
+
+    Only parenthetical labels ("(n.)", "(adj.)", ...) in a short definition and
+    "plural of X" statements are used.  Returns None when the gloss says
+    nothing explicit, so an unmarked entry is never dragged into a slice on the
+    strength of its English meaning alone.
+    """
+    for definition in _definitions(entry):
+        if len(definition) > _LABEL_MAX_DEF:
+            continue
+        for raw in re.findall(r"(?:(?<=\s)|^)\(([^)]*)\)", definition):
+            label = raw.strip().lower().strip(".")
+            if label in _POS_LABEL:
+                return _POS_LABEL[label]
+        m = re.search(r"\b(?:plural|pl\.) of\s+([^\s;,)]+)", definition,
+                      re.IGNORECASE)
+        if m:
+            if ctx is not None:
+                for other in ctx.variants(m.group(1)):
+                    if _pos(other):
+                        return _pos(other)
+            return "noun"
+    return None
+
+
+def matches_pos(entry: dict, pos_filter: str | None,
+                inferred_pos: str | None = None) -> bool:
+    """Does the entry belong to the requested POS slice?
+
+    ``pos_filter`` may list several classes separated by commas.  The declared
+    part of speech always wins; ``inferred_pos`` is consulted only for entries
+    the dataset leaves unmarked.
+    """
     if not pos_filter:
         return True
-    # Word-boundary match: the slice "verb" must not swallow "adverb".
-    return re.search(rf"\b{re.escape(pos_filter.lower())}\b", _pos_key(entry)) is not None
+    pos = _pos_key(entry) or (inferred_pos or "")
+    # Word-boundary match per token: the slice "verb" must not swallow
+    # "adverb", and "noun" must not swallow "pronoun".
+    return any(
+        re.search(rf"\b{re.escape(token.strip().lower())}\b", pos)
+        for token in pos_filter.split(",") if token.strip()
+    )
 
 
 def run(
@@ -480,11 +582,15 @@ def run(
     out_dir: str | Path = DEFAULT_OUT,
     pos_filter: str | None = "verb",
     max_letters: int | None = None,
+    include_unmarked: bool = False,
 ) -> dict:
     """Annotate the selected slice, resuming from the saved state.
 
     ``max_letters`` stops after that many letter batches (a clean batch
-    boundary) and records the next letter in the state file.
+    boundary) and records the next letter in the state file.  With
+    ``include_unmarked`` entries without a declared part of speech join the
+    slice only when an explicit gloss label puts them in one of the requested
+    classes.
     """
     entries = load_dataset(dataset_path)
     grammar = json.loads(Path(grammar_path).read_text())
@@ -498,8 +604,14 @@ def run(
     state = load_state(state_path)
     done = set(state["processed_ids"]) | _existing_ids(jsonl_path)
 
+    def in_slice(entry: dict) -> bool:
+        inferred = None
+        if include_unmarked and not _pos(entry):
+            inferred = infer_pos(entry, ctx)
+        return matches_pos(entry, pos_filter, inferred)
+
     ordered = sorted(
-        (e for e in entries if matches_pos(e, pos_filter)),
+        (e for e in entries if in_slice(e)),
         key=lambda e: (_initial_letter(e), e.get("id") or ""),
     )
     letters = list(dict.fromkeys(_initial_letter(e) for e in ordered))
@@ -538,6 +650,7 @@ def run(
         "written": written,
         "processed_total": len(done),
         "slice_total": len(ordered),
+        "unmarked_inferred": sum(1 for e in ordered if not _pos(e)),
         "pending_slice": len(remaining),
         "next_letter": state.get("next_letter"),
     }
@@ -635,9 +748,14 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--grammar", default=DEFAULT_GRAMMAR)
     ap.add_argument("--out", default=DEFAULT_OUT)
     ap.add_argument("--pos", default="verb",
-                    help="POS substring to annotate; empty string = whole dataset")
+                    help="POS to annotate, comma-separated for several "
+                         "(e.g. noun,adjective,pronoun,numeral); "
+                         "empty string = whole dataset")
     ap.add_argument("--max-letters", type=int, default=None,
                     help="stop after N letter batches (clean batch boundary)")
+    ap.add_argument("--include-unmarked", action="store_true",
+                    help="also take entries without a declared POS when an "
+                         "explicit gloss label puts them in the slice")
     args = ap.parse_args(argv)
 
     summary = run(
@@ -646,6 +764,7 @@ def main(argv: list[str] | None = None) -> int:
         out_dir=args.out,
         pos_filter=args.pos or None,
         max_letters=args.max_letters,
+        include_unmarked=args.include_unmarked,
     )
 
     out = Path(args.out)
@@ -654,6 +773,8 @@ def main(argv: list[str] | None = None) -> int:
     state = load_state(out / "morph_state.json")
     report = build_report(entries, records, state, {
         "pos_filter": args.pos,
+        "include_unmarked": args.include_unmarked,
+        "unmarked_inferred": summary["unmarked_inferred"],
         "dataset_entries": len(entries),
     })
     (out / "morph_report.json").write_text(
