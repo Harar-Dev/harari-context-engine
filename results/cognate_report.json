@@ -1,0 +1,365 @@
+{
+  "generated_at": "2026-12-15T15:52:33.556287+00:00",
+  "dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json",
+  "sources": {
+    "dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json",
+    "parallel": "results/parallel_corpus.jsonl",
+    "oromo": "/home/hash/projects/harari/external_sources/corpus/harari_oromo_amharic.jsonl"
+  },
+  "entries_total": 31756,
+  "lexemes_total": 18972,
+  "links_total": 14928,
+  "counts": {
+    "by_relation": {
+      "cognate": 2629,
+      "loanword": 1010,
+      "rejected": 6,
+      "translation_equivalent": 11283
+    },
+    "by_lang": {
+      "am": 7591,
+      "ar": 947,
+      "gez": 491,
+      "om": 5209,
+      "ti": 690
+    },
+    "by_lang_relation": {
+      "ar": {
+        "cognate": 158,
+        "loanword": 788,
+        "rejected": 1
+      },
+      "gez": {
+        "cognate": 490,
+        "loanword": 1
+      },
+      "am": {
+        "cognate": 870,
+        "loanword": 38,
+        "translation_equivalent": 6678,
+        "rejected": 5
+      },
+      "ti": {
+        "cognate": 689,
+        "loanword": 1
+      },
+      "om": {
+        "cognate": 422,
+        "loanword": 182,
+        "translation_equivalent": 4605
+      }
+    }
+  },
+  "coverage": {
+    "lexemes_with_any_link": 9353,
+    "lexemes_with_etymology_link": 2010,
+    "lexemes_with_translation_only": 7343,
+    "fraction_any_link": 0.493,
+    "fraction_etymology_link": 0.1059
+  },
+  "examples": {
+    "am:cognate": [
+      {
+        "harari": "abäsa",
+        "parallel": "abäsa",
+        "root": "b-s",
+        "confidence": "high",
+        "evidence": "har abäsa [bs]; ~ Amh. abäsa [bs]; skeleton b-s; gloss match: 'trouble, misfortune'; cited under Ethiopic; source: dataset.slim.json har:abasa p.25"
+      },
+      {
+        "harari": "abba",
+        "parallel": "abbiyye",
+        "root": "b-b",
+        "confidence": "medium",
+        "evidence": "har abba [bb]; ~ Amh. abbiyye [bbyy]; skeleton b-b; gloss match: \"elder brother; form of address to the father or to an older brother or to a male person that is older than the speaker; any young man acting as 'brother' to the bride during the wedding ceremonies\"; cited under Eth"
+      },
+      {
+        "harari": "ạbi",
+        "parallel": "ənba",
+        "root": "b",
+        "confidence": "low",
+        "evidence": "har ạbi [b]; ~ Amh. ənba [nb]; skeleton b; gloss match: 'tear (n.)'; cited under Ethiopic; source: dataset.slim.json har:abi p.25"
+      }
+    ],
+    "am:loanword": [
+      {
+        "harari": "agām",
+        "parallel": "agam",
+        "root": "g-m",
+        "confidence": "high",
+        "evidence": "har agām [gm]; <- Amharic agam [gm] (loan direction am->har, loan source agam); skeleton g-m; gloss match: 'kind of berry'; cited under Ethiopic; source: dataset.slim.json har:agam p.29"
+      },
+      {
+        "harari": "agärä gäži",
+        "parallel": "agärä gäži",
+        "root": "g-r-g-Z",
+        "confidence": "high",
+        "evidence": "har agärä gäži [grgZ]; <- Amh. agärä gäži [grgZ] (loan direction am->har, loan source agärä gäži); skeleton g-r-g-Z; gloss match: 'governor of a province'; source: dataset.slim.json har:agara-gazi p.29"
+      },
+      {
+        "harari": "aḥmāra",
+        "parallel": "ʿAmhara",
+        "root": "m-r",
+        "confidence": "high",
+        "evidence": "har aḥmāra [Hmr]; <- Amh. ʿAmhara [ʕmhr] (loan direction am->har, loan source ʿAmhara); skeleton m-r; gloss differs: 'Amhara'; laryngeals dropped; source: dataset.slim.json har:ahmara p.31"
+      }
+    ],
+    "am:translation_equivalent": [
+      {
+        "harari": "ሁንቃ",
+        "parallel": "ዋኔ",
+        "root": "",
+        "confidence": "medium",
+        "evidence": "har ሁንቃ [ሁንቃ] = Amharic ዋኔ; translation equivalent only (no etymological claim); source: parallel_corpus.jsonl line 3165"
+      },
+      {
+        "harari": "ሂሚሚ",
+        "parallel": "እርግብ",
+        "root": "",
+        "confidence": "medium",
+        "evidence": "har ሂሚሚ [ሂሚሚ] = Amharic እርግብ; translation equivalent only (no etymological claim); source: parallel_corpus.jsonl line 3356"
+      },
+      {
+        "harari": "ለሕሐም",
+        "parallel": "በያጅ",
+        "root": "",
+        "confidence": "medium",
+        "evidence": "har ለሕሐም [ለሕሐም] = Amharic በያጅ; translation equivalent only (no etymological claim); source: parallel_corpus.jsonl entry har:lahahama sense 1"
+      }
+    ],
+    "ar:cognate": [
+      {
+        "harari": "ada",
+        "parallel": "ʿadā (ʿdy)",
+        "root": "d",
+        "confidence": "low",
+        "evidence": "har ada [d]; ~ Arabic ʿadā (ʿdy) [ʕdʕdy]; skeleton d; gloss match: 'pass'; laryngeals dropped; cited under Semitic; source: dataset.slim.json har:ada p.26"
+      },
+      {
+        "harari": "af",
+        "parallel": "fū",
+        "root": "f",
+        "confidence": "low",
+        "evidence": "har af [f]; ~ Ar. fū [f]; skeleton f; gloss: none cited; cited under Semitic; source: dataset.slim.json har:af p.27"
+      },
+      {
+        "harari": "(a)fāṭala",
+        "parallel": "faṭala",
+        "root": "f-T-l",
+        "confidence": "high",
+        "evidence": "har (a)fāṭala [fTl]; ~ Ar. faṭala [fTl]; skeleton f-T-l; gloss match: 'spin'; cited under Semitic; source: dataset.slim.json har:a-fatala p.73"
+      }
+    ],
+    "ar:loanword": [
+      {
+        "harari": "abadan",
+        "parallel": "ʾabadan",
+        "root": "b-d-n",
+        "confidence": "high",
+        "evidence": "har abadan [bdn]; <- Ar. ʾabadan [ʔbdn] (loan direction ar->har, loan source ʾabadan); skeleton b-d-n; gloss match: 'never'; laryngeals dropped; source: dataset.slim.json har:abadan p.25"
+      },
+      {
+        "harari": "(a)batala",
+        "parallel": "ʔabṭala, bāṭil",
+        "root": "b-l",
+        "confidence": "high",
+        "evidence": "har (a)batala [btl]; <- Ar. ʔabṭala, bāṭil [ʔbTlbTl] (loan direction ar->har, loan source ʔabṭala, bāṭil); skeleton b-l; gloss: none cited; t ~ ṭ; laryngeals dropped; source: dataset.slim.json har:a-batala p.56"
+      },
+      {
+        "harari": "abid",
+        "parallel": "ʿābid",
+        "root": "b-d",
+        "confidence": "high",
+        "evidence": "har abid [bd]; <- Ar. ʿābid [ʕbd] (loan direction ar->har, loan source ʿābid); skeleton b-d; gloss match: 'worshipper'; laryngeals dropped; source: dataset.slim.json har:abid p.25"
+      }
+    ],
+    "gez:cognate": [
+      {
+        "harari": "abar",
+        "parallel": "ʾabra",
+        "root": "b-r",
+        "confidence": "medium",
+        "evidence": "har abar [br]; ~ Geez ʾabra [ʔbr]; skeleton b-r; gloss differs: 'be dry'; laryngeals dropped; cited under Ethiopic; source hedges, confidence capped; source: dataset.slim.json har:abar p.25"
+      },
+      {
+        "harari": "(a)batala",
+        "parallel": "bṭl",
+        "root": "b-l",
+        "confidence": "high",
+        "evidence": "har (a)batala [btl]; ~ Geez bṭl [bTl]; skeleton b-l; gloss: none cited; t ~ ṭ; cited under Ethiopic; source: dataset.slim.json har:a-batala p.56"
+      },
+      {
+        "harari": "ạbi",
+        "parallel": "ʾanbaʿ",
+        "root": "b",
+        "confidence": "low",
+        "evidence": "har ạbi [b]; ~ Geez ʾanbaʿ [ʔnbʕ]; skeleton b; gloss match: 'tear (n.)'; laryngeals dropped; cited under Ethiopic; source: dataset.slim.json har:abi p.25"
+      }
+    ],
+    "gez:loanword": [
+      {
+        "harari": "cat",
+        "parallel": "čat",
+        "root": "c-t",
+        "confidence": "medium",
+        "evidence": "har cat [ct]; <- Ethiopic čat [ct] (loan direction gez->har, loan source čat); skeleton c-t; gloss: none cited; generic Ethiopic label, treated as Ge'ez; source: dataset.slim.json har:cat p.60"
+      }
+    ],
+    "om:cognate": [
+      {
+        "harari": "abar",
+        "parallel": "abār",
+        "root": "b-r",
+        "confidence": "medium",
+        "evidence": "har abar [br]; ~ Ga. abār [br]; skeleton b-r; gloss match: 'famine'; cited under Cushitic; source hedges, confidence capped; source: dataset.slim.json har:abar p.25"
+      },
+      {
+        "harari": "abat",
+        "parallel": "abata",
+        "root": "b-t",
+        "confidence": "medium",
+        "evidence": "har abat [bt]; ~ Ga. abata [bt]; skeleton b-t; gloss: none cited; cited under Cushitic; source hedges, confidence capped; source: dataset.slim.json har:abat p.26"
+      },
+      {
+        "harari": "abba",
+        "parallel": "abba",
+        "root": "b-b",
+        "confidence": "high",
+        "evidence": "har abba [bb]; ~ Ga. abba [bb]; skeleton b-b; gloss match: \"elder brother; form of address to the father or to an older brother or to a male person that is older than the speaker; any young man acting as 'brother' to the bride during the wedding ceremonies\"; cited under Cushitic;"
+      }
+    ],
+    "om:loanword": [
+      {
+        "harari": "aboya",
+        "parallel": "wobbuati",
+        "root": "b",
+        "confidence": "medium",
+        "evidence": "har aboya [by]; <- Ga. wobbuati [wbbt] (loan direction om->har, loan source wobbuati); skeleton b; gloss: none cited; b ~ w; source hedges, confidence capped; source: dataset.slim.json har:aboya p.26"
+      },
+      {
+        "harari": "absum",
+        "parallel": "absuma qode",
+        "root": "b-s-m",
+        "confidence": "high",
+        "evidence": "har absum [bsm]; <- Galla absuma qode [bsmqd] (loan direction om->har, loan source absuma qode); skeleton b-s-m; gloss: none cited; source: dataset.slim.json har:absum p.25"
+      },
+      {
+        "harari": "absum zālāśo",
+        "parallel": "absuma qoḍe",
+        "root": "b-s-m",
+        "confidence": "high",
+        "evidence": "har absum zālāśo [bsmzlS]; <- Ga. absuma qoḍe [bsmqD] (loan direction om->har, loan source absuma qoḍe); skeleton b-s-m; gloss: none cited; s ~ š; cited under Cushitic; source: dataset.slim.json har:absum-zalaso p.26"
+      }
+    ],
+    "om:translation_equivalent": [
+      {
+        "harari": "ሁንቃ",
+        "parallel": "waane",
+        "root": "",
+        "confidence": "medium",
+        "evidence": "har ሁንቃ [ሁንቃ] = Oromo waane; translation equivalent only (no etymological claim); source: harari_oromo_amharic.jsonl page 35"
+      },
+      {
+        "harari": "ለሕ ሞሻ",
+        "parallel": "dhidhiisuu",
+        "root": "",
+        "confidence": "medium",
+        "evidence": "har ለሕ ሞሻ [ለሕ ሞሻ] = Oromo dhidhiisuu; translation equivalent only (no etymological claim); source: harari_oromo_amharic.jsonl page 50"
+      },
+      {
+        "harari": "ለሕቤ",
+        "parallel": "laaftuudhan",
+        "root": "",
+        "confidence": "medium",
+        "evidence": "har ለሕቤ [ለሕቤ] = Oromo laaftuudhan; translation equivalent only (no etymological claim); source: harari_oromo_amharic.jsonl page 50"
+      }
+    ],
+    "ti:cognate": [
+      {
+        "harari": "abar",
+        "parallel": "ʾabārä",
+        "root": "b-r",
+        "confidence": "medium",
+        "evidence": "har abar [br]; ~ Tna. ʾabārä [ʔbr]; skeleton b-r; gloss differs: 'be meager'; laryngeals dropped; cited under Ethiopic; source hedges, confidence capped; source: dataset.slim.json har:abar p.25"
+      },
+      {
+        "harari": "abar",
+        "parallel": "ʿabra",
+        "root": "b-r",
+        "confidence": "medium",
+        "evidence": "har abar [br]; ~ Tna. ʿabra [ʕbr]; skeleton b-r; gloss differs: 'be dry'; laryngeals dropped; cited under Ethiopic; source hedges, confidence capped; source: dataset.slim.json har:abar p.25"
+      },
+      {
+        "harari": "ạbi",
+        "parallel": "nəbʿat",
+        "root": "b",
+        "confidence": "low",
+        "evidence": "har ạbi [b]; ~ Tna. nəbʿat [nbʕt]; skeleton b; gloss match: 'tear (n.)'; laryngeals dropped; cited under Ethiopic; source: dataset.slim.json har:abi p.25"
+      }
+    ],
+    "ti:loanword": [
+      {
+        "harari": "agobar",
+        "parallel": "ʾagobär",
+        "root": "g-b-r",
+        "confidence": "high",
+        "evidence": "har agobar [gbr]; <- Tigrinya ʾagobär [ʔgbr] (loan direction ti->har, loan source ʾagobär); skeleton g-b-r; gloss differs: 'catafalque'; laryngeals dropped; cited under Ethiopic; source: dataset.slim.json har:agobar p.29"
+      }
+    ]
+  },
+  "rejected_reasons": {
+    "empty or placeholder citation": 1,
+    "single-syllable gloss": 5
+  },
+  "skipped": {
+    "am:ambiguous_harari": 393,
+    "am:over_cap": 7,
+    "am:phrase_gloss": 6181,
+    "am:unmatched_harari": 36,
+    "duplicate_citation": 327,
+    "om:ambiguous_harari": 254,
+    "om:over_cap": 7,
+    "om:phrase_gloss": 5061
+  },
+  "other_language_citations": {
+    "S.": 459,
+    "W.": 456,
+    "Z.": 430,
+    "Te.": 411,
+    "A.": 366,
+    "Ms.": 362,
+    "M.": 339,
+    "Go.": 329,
+    "Ed.": 326,
+    "En.": 309,
+    "E.": 307,
+    "Gt.": 284,
+    "Č.": 281,
+    "Arg.": 271,
+    "Som.": 210,
+    "Heb.": 155,
+    "Gaf.": 150,
+    "Selti": 114,
+    "Wolane": 111,
+    "Zway": 101
+  },
+  "family_labels": {
+    "Gur.": 86,
+    "Sem.": 33,
+    "Gurage": 23,
+    "Semitic": 5,
+    "South Arabic": 2,
+    "Cushitic": 2,
+    "Semitic and Ethiopic": 1,
+    "Cush.": 1
+  },
+  "uncertainties": [
+    "Consonant skeletons ignore vowels: a skeleton match is necessary but not sufficient for cognacy.",
+    "Harari laryngeals (ʔ, ʕ, h, ḥ) are often lost, so they are dropped before comparison; short words can then look alike.",
+    "Heuristic correspondences applied during comparison: k~x, s~š, t~ṭ, d~ḍ, z~ẓ, g~ġ, l~r, b~w, p~f.",
+    "Language labels follow Leslau's abbreviations; Tigre (Te.) is not Tigrinya and is excluded.",
+    "Translation equivalents come only from single-token glosses and make no etymological claim.",
+    "Forms are reproduced as printed; OCR damage in the source is not repaired.",
+    "The loanword direction is the source language into Harari, as stated by loanword_source."
+  ]
+}
