@@ -7,9 +7,8 @@ each task is self-contained, verified on completion, and merged by AX.
 
 | worker | runs on | task | output | status |
 |---|---|---|---|---|
-| subagent A | SubQ API (hermes subagent) | verification layer `harari_ctx/verify.py` | `results/verification_report.json` | running |
-| subagent B | SubQ API (hermes subagent) | cross-script maps `harari_ctx/scripts.py` | `results/script_alignment.json` | running |
-| subagent C | SubQ API (hermes subagent) | sense clustering `harari_ctx/lexicon.py` | `results/sense_clusters.json` | running |
+| subagent D | SubQ API (hermes subagent) | sense adjudication of ambiguous clusters | `results/sense_adjudication.json` | running |
+| subagent E | SubQ API (hermes subagent) | cross-script repair: complete Arabic map + field canonicalization | `results/script_alignment_v2.json` | running |
 | opencode:parallel | OpenCode free Savant, 4.2M ctx, #high | master parallel-text alignment | `results/parallel_corpus.jsonl`, `results/parallel_report.json` | running (worktree `parallel`) |
 | opencode:morph | OpenCode free Savant, 4.2M ctx, #high | resumable morphology annotation pass | `results/morph_annotations.jsonl`, `results/morph_report.json` | running (worktree `morph`) |
 
@@ -18,6 +17,9 @@ each task is self-contained, verified on completion, and merged by AX.
 | worker | deliverable | merged |
 |---|---|---|
 | opencode:grammar | `docs/grammar_reference.md`, `results/grammar_reference.json` (150 attested cells, 91 high / 46 med / 13 low) | yes (39bf27a) |
+| subagent A | `harari_ctx/verify.py`, `results/verification_report.json` (129 claims, overall precision 0.69) | yes (8665149) |
+| subagent B | `harari_ctx/scripts.py`, `results/script_alignment.json` (1,417 Latin keys; Ge'ez agree 43.2% of comparable) | yes (8665149) |
+| subagent C | `harari_ctx/lexicon.py`, `results/sense_clusters.json` (19,130 lexemes, 25 clusters need adjudication) | yes (8665149) |
 
 Logs: `/home/hash/.hermes/cache/scratch/oc-grammar.log`, `oc-parallel.log`.
 Worktrees: `git worktree list`.
