@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-15T20:35Z",
+  "updated": "2026-12-15T22:30Z",
   "mode": "handoff sessions + parallel worker pool (AX is the PM)",
-  "running": {},
-  "merged_state": "all deliverables merged up to 817003c; 630 unit tests green; see QUEUE.md and docs/report.md",
-  "next": "awaiting Ash's decisions (see QUEUE.md 'Waiting on Ash'); no worker dispatched without a direction",
+  "running": {
+    "opencode:indexgap": "worktree indexgap - classify the ~240 index headwords missing from the dataset (proposal only)"
+  },
+  "long_running_jobs": {
+    "scanned_books_language_check": "harari project, external_sources/language_check.py --batch 10 --workers 1, persisted, ~3 rows/min, 5,545 rows to go, appends to external_sources/check/scanned_books.jsonl"
+  },
+  "merged_state": "all deliverables merged up to 2758aec; 640 unit tests green; see QUEUE.md and docs/report.md",
+  "next": "review indexgap when it returns; the rest of the backlog needs Ash's decisions",
   "blocked_on_ash": [
     "which lexicon is canonical for corpus.harar.dev (23,293-cluster seed vs 19,131 export) + 7 more integration questions",
-    "whether to work the 1,035-item script review queue",
+    "whether to work the 1,035-item script review queue (tool ready: docs/script_review.html)",
     "a 200-entry human gold sample",
-    "Contextmaxxing submission (X post + form) or drop it",
+    "archive restore in the harari project (8,483 archived rows judged Harari/mixed - owner's call)",
     "ingesting the friends' teaching chat into the harari project"
+  ],
+  "done_recently": [
+    "Contextmaxxing entry submitted by Ash (repo public, X post, form) - recorded in SUBMISSION.md",
+    "corpus.harar.dev: Amharic/English rows archived - 3,026 in the seed files, 1,502 in the live DB (nothing deleted)",
+    "review tool for script conflicts (docs/script_review.html + harari_ctx/review_apply.py)"
   ],
   "notes": [
     "PRIORITY (Ash, 2026-12-15): the main goal is digitizing Harari. The Contextmaxxing contest is optional and must not steer engineering decisions; the yardstick is 'does this make the Harari lexicon more correct, more complete, more usable'.",
@@ -18,6 +28,7 @@
     "subagents write into the main tree uncommitted - never judge the suite from a half-written child's files; commit only after the completion message",
     "opencode workers commit in their own worktree (detached HEAD) - merge by sha",
     "run 1-3 opencode workers + 1-2 subagents; more thrashes the laptop and the free model",
-    "single model passes are unreliable on script choices (45.5% agreement between passes): prefer deterministic evidence, send the rest to review"
+    "single model passes are unreliable on script choices (45.5% agreement between passes): prefer deterministic evidence, send the rest to review",
+    "pkill self-matches: kill background jobs by explicit PID (process listing first), never pkill -f with a pattern that appears in your own command line"
   ]
 }
