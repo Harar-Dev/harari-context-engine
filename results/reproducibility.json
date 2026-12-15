@@ -1,0 +1,1995 @@
+{
+  "audited_commit": "988fcb944dd3ae901ce810ea3d4d5b1ec5c09604",
+  "method": "Copy the repo to .tmp/repro, run each offline generator there with --out into .tmp/repro/out, compare sha256. Artifacts needing external data or the SubQ API are classified without running.",
+  "counts": {
+    "identical": 209,
+    "no_generator": 4,
+    "not_reproducible_offline": 35
+  },
+  "artifacts": [
+    {
+      "artifact": "data/derived/dataset_v2.json",
+      "generator": "harari_ctx.writeback:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "8f2cf4018c27575cd09c66e509cb0ada58a4b4efb881fe72ba9bb42c60660be3",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "exports/api/a.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "960978a3442306c9615928b45a8fc1bf065d99564e629630128311d995434cef",
+      "regenerated_sha256": "960978a3442306c9615928b45a8fc1bf065d99564e629630128311d995434cef",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/b.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "799974f972a4b643d8f067c6b10ded8474405d01f03f6f281544e7b4fa0dbe52",
+      "regenerated_sha256": "799974f972a4b643d8f067c6b10ded8474405d01f03f6f281544e7b4fa0dbe52",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/c.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "9637326feaecd118194fafa87f54746e5887e21c72772576c8b2917dc5b100cc",
+      "regenerated_sha256": "9637326feaecd118194fafa87f54746e5887e21c72772576c8b2917dc5b100cc",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/d.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "ff1127af10b90fec1adb72875129cfeeb238331f4ba54c1b092e7e0a7594ebf3",
+      "regenerated_sha256": "ff1127af10b90fec1adb72875129cfeeb238331f4ba54c1b092e7e0a7594ebf3",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/e.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "e39d474ce267fa76bb70db4b7137cc11e75459f400deb401a0041bc54a714292",
+      "regenerated_sha256": "e39d474ce267fa76bb70db4b7137cc11e75459f400deb401a0041bc54a714292",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/f.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "7dca62b50f30a37291232753972f9f4b785b5d2fb3ba15c4e3f753f7511ff453",
+      "regenerated_sha256": "7dca62b50f30a37291232753972f9f4b785b5d2fb3ba15c4e3f753f7511ff453",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/g.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "1817dac5aa60a7a956a7f4ef3d0456f95d6f10815a06fe127d9758c7d75549aa",
+      "regenerated_sha256": "1817dac5aa60a7a956a7f4ef3d0456f95d6f10815a06fe127d9758c7d75549aa",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/h.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "bffde21b6a9030cf3fdcf3e552b0f77116d2950827533d7cd70cb5648d24a231",
+      "regenerated_sha256": "bffde21b6a9030cf3fdcf3e552b0f77116d2950827533d7cd70cb5648d24a231",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/i.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "1a4aed464361da2011acc8f7a04c3dadfc927b04785937c61aeb79bebab869bb",
+      "regenerated_sha256": "1a4aed464361da2011acc8f7a04c3dadfc927b04785937c61aeb79bebab869bb",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/index.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "972539b73cd22c39642bde71935b29d11604e86994d87eb8874bb3772ba94fab",
+      "regenerated_sha256": "972539b73cd22c39642bde71935b29d11604e86994d87eb8874bb3772ba94fab",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/k.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "b4be0a6a9aa251ec6eaa83546b8d77633d63a6135e22f2682eb3ffda91596fbf",
+      "regenerated_sha256": "b4be0a6a9aa251ec6eaa83546b8d77633d63a6135e22f2682eb3ffda91596fbf",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/l.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "16a226f685d8cf57be766a67d65de5c95e2c5590ffb4634282425b11ed7d4e7e",
+      "regenerated_sha256": "16a226f685d8cf57be766a67d65de5c95e2c5590ffb4634282425b11ed7d4e7e",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/m.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "3b82f47066d1ebf7bf56db766594c568f6c7f565331565c47651fac124d25812",
+      "regenerated_sha256": "3b82f47066d1ebf7bf56db766594c568f6c7f565331565c47651fac124d25812",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/n.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "00dc497e7ab2f0fe08c815b8b16945480aaf69365a6fe13c7fb576efde08958e",
+      "regenerated_sha256": "00dc497e7ab2f0fe08c815b8b16945480aaf69365a6fe13c7fb576efde08958e",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/o.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "769a9f0c4dc0c5a51f22487bee2410fd1be2dfe45021c9597465b3e167af4db3",
+      "regenerated_sha256": "769a9f0c4dc0c5a51f22487bee2410fd1be2dfe45021c9597465b3e167af4db3",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/p.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "66a6435dcb2b8c568cb3409a5d1fb02a552dfed610716bb4ccf4a8b5b292b75d",
+      "regenerated_sha256": "66a6435dcb2b8c568cb3409a5d1fb02a552dfed610716bb4ccf4a8b5b292b75d",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/q.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "5785d17184b47cac354d32bc3418dcbe93745503ae90f87ea0f4233c9bcf5e4b",
+      "regenerated_sha256": "5785d17184b47cac354d32bc3418dcbe93745503ae90f87ea0f4233c9bcf5e4b",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/r.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "88a62dcb2928109e5facc5493de042f4f6d7a3479797aa17217885ae0f9853ef",
+      "regenerated_sha256": "88a62dcb2928109e5facc5493de042f4f6d7a3479797aa17217885ae0f9853ef",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/s.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "55a9b12e05aad608acd5a8da6194e2f59c8abb44c3ffaacbf5560ce800243a9e",
+      "regenerated_sha256": "55a9b12e05aad608acd5a8da6194e2f59c8abb44c3ffaacbf5560ce800243a9e",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/serve.py",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "8f3b98f18888c328e4eb056dad5f08c6568f529e3839e3f69915350981e8a6cc",
+      "regenerated_sha256": "8f3b98f18888c328e4eb056dad5f08c6568f529e3839e3f69915350981e8a6cc",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/t.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "7a7273c8d27867522821b0e6da16e19943e342eb04433b202c51ff7951721c11",
+      "regenerated_sha256": "7a7273c8d27867522821b0e6da16e19943e342eb04433b202c51ff7951721c11",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "1fb84d58defcecbaec1e4f6260b997d24cc0b53f365be45ccf2da310be7f10b2",
+      "regenerated_sha256": "1fb84d58defcecbaec1e4f6260b997d24cc0b53f365be45ccf2da310be7f10b2",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u0027.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "6bb6617a7de86d0e8ae9ef35a5ac73b905f5fd47e068b68dd7f51cc345025e1b",
+      "regenerated_sha256": "6bb6617a7de86d0e8ae9ef35a5ac73b905f5fd47e068b68dd7f51cc345025e1b",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u002a.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "361584b5503b3aa028d5929e3ba19a39fcbc28344562bb6b21a229e1ac499d43",
+      "regenerated_sha256": "361584b5503b3aa028d5929e3ba19a39fcbc28344562bb6b21a229e1ac499d43",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u002d.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "56c4fd159c87e39b75dbba46cd58a36f0f229adf21eaec58fcf0cfa4f3cd33dd",
+      "regenerated_sha256": "56c4fd159c87e39b75dbba46cd58a36f0f229adf21eaec58fcf0cfa4f3cd33dd",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u0259.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "80b5f5793a1eda34293034df3947c9005e70d0c05e33cc306857aa6bb8bd9f29",
+      "regenerated_sha256": "80b5f5793a1eda34293034df3947c9005e70d0c05e33cc306857aa6bb8bd9f29",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1200.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "b4162de9b22fbe8397428a7741d01e8a5b759bb80d3dbaf8ed58f640472d6a27",
+      "regenerated_sha256": "b4162de9b22fbe8397428a7741d01e8a5b759bb80d3dbaf8ed58f640472d6a27",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1201.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "a29701a9f2e5d514bff454ab515a00af88999d53525a4f72caf4cb1b84c8d56c",
+      "regenerated_sha256": "a29701a9f2e5d514bff454ab515a00af88999d53525a4f72caf4cb1b84c8d56c",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1202.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "37a3b5de1ce68d10e1900578fbd21688cf2caa4fa13b5dfb55174c7de3deb823",
+      "regenerated_sha256": "37a3b5de1ce68d10e1900578fbd21688cf2caa4fa13b5dfb55174c7de3deb823",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1204.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "5d2af2cb5a10d375d6808918f70bd5a3707d4959bc446f5b048b584bede4fc4d",
+      "regenerated_sha256": "5d2af2cb5a10d375d6808918f70bd5a3707d4959bc446f5b048b584bede4fc4d",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1208.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "cf52aef2d779f54fef4f799bad32274a52a310f2930914aedae5d60e489d2f2a",
+      "regenerated_sha256": "cf52aef2d779f54fef4f799bad32274a52a310f2930914aedae5d60e489d2f2a",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1209.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "a70b7899f7033ec09958ef364cded9f8323e23d95aabf04edc92cb2238bb3931",
+      "regenerated_sha256": "a70b7899f7033ec09958ef364cded9f8323e23d95aabf04edc92cb2238bb3931",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u120a.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "b1b46822e960300f433d3b175c1a982782b5710bf34eb2cf185c9f43b016361d",
+      "regenerated_sha256": "b1b46822e960300f433d3b175c1a982782b5710bf34eb2cf185c9f43b016361d",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u120b.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "86a7c23d6c7dacf1e107e7e6f999a1a99ad75e1c207886d39e75edf55d51ca53",
+      "regenerated_sha256": "86a7c23d6c7dacf1e107e7e6f999a1a99ad75e1c207886d39e75edf55d51ca53",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u120c.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "9f5ef14eb1c35fdc52a297df68a9fff41551335929c6114d8399d5b51373a0ad",
+      "regenerated_sha256": "9f5ef14eb1c35fdc52a297df68a9fff41551335929c6114d8399d5b51373a0ad",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u120e.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "297e2a8e4c4cc3cb409e6eea84910c6f035397fc6ebf651e616a0813cf588f3c",
+      "regenerated_sha256": "297e2a8e4c4cc3cb409e6eea84910c6f035397fc6ebf651e616a0813cf588f3c",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1210.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "dbf7dad05f2497c13817d62e947f12ccf0784b1abe6040dc4a088244b427e3bb",
+      "regenerated_sha256": "dbf7dad05f2497c13817d62e947f12ccf0784b1abe6040dc4a088244b427e3bb",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1211.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "fbf9ec915aa780a151f23a9c7da97288a9f97c639685bb19dd6bdc47e6cd754d",
+      "regenerated_sha256": "fbf9ec915aa780a151f23a9c7da97288a9f97c639685bb19dd6bdc47e6cd754d",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1212.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "d19866ee64029e48655eb9fec81c39aa127e98d880b06390ac20e621077baa6b",
+      "regenerated_sha256": "d19866ee64029e48655eb9fec81c39aa127e98d880b06390ac20e621077baa6b",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1213.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "ea5db6f317388042a2354f5fe6c17b1ec75542c9a29b00e2a1fb9068f2e13315",
+      "regenerated_sha256": "ea5db6f317388042a2354f5fe6c17b1ec75542c9a29b00e2a1fb9068f2e13315",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1214.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "077d3f84f3ca335a5e84aa4ce417e162733f1d156b25e189f037a57ae1d350f1",
+      "regenerated_sha256": "077d3f84f3ca335a5e84aa4ce417e162733f1d156b25e189f037a57ae1d350f1",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1216.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "19488816b8b3107fb754707934002be028be2e1bce0c846fbbb08df8106f6d5e",
+      "regenerated_sha256": "19488816b8b3107fb754707934002be028be2e1bce0c846fbbb08df8106f6d5e",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1218.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "3d84eedcd12783fb053735e4c2bbb1a6938cc85a4e8c79a6fec0aa6feb857bfb",
+      "regenerated_sha256": "3d84eedcd12783fb053735e4c2bbb1a6938cc85a4e8c79a6fec0aa6feb857bfb",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1219.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "084a45ec896eb07375f320a9e060c85f83ad2ecc7f8859393f2cd6e3e96f55a6",
+      "regenerated_sha256": "084a45ec896eb07375f320a9e060c85f83ad2ecc7f8859393f2cd6e3e96f55a6",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u121a.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "1011ba0ce7832fd44e85f23f917038411b459cd1151f9fcbb8725e1f3e8d7378",
+      "regenerated_sha256": "1011ba0ce7832fd44e85f23f917038411b459cd1151f9fcbb8725e1f3e8d7378",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u121b.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "00cfa809d2c111a1443c2e1d5b08e844b2187636c82fbfd9e7ba1683cfee8ce9",
+      "regenerated_sha256": "00cfa809d2c111a1443c2e1d5b08e844b2187636c82fbfd9e7ba1683cfee8ce9",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u121c.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "2c119e664b3805826ebf4782e82c0f602832119d1079838586cf540936f8bd7c",
+      "regenerated_sha256": "2c119e664b3805826ebf4782e82c0f602832119d1079838586cf540936f8bd7c",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u121d.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "e3bac57ed67b53e308d8015307ee0cf9222b6cebb3409ad87814a53421a697f0",
+      "regenerated_sha256": "e3bac57ed67b53e308d8015307ee0cf9222b6cebb3409ad87814a53421a697f0",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u121e.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "69f39c57157755798f40dc5b4dfef0bfea7465d7f423f53f8b40a8d2b28d47b8",
+      "regenerated_sha256": "69f39c57157755798f40dc5b4dfef0bfea7465d7f423f53f8b40a8d2b28d47b8",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1228.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "bdc8e364857f97123a1a6af3d3a8737db7439c05f397da67ef415b0d3d95a97f",
+      "regenerated_sha256": "bdc8e364857f97123a1a6af3d3a8737db7439c05f397da67ef415b0d3d95a97f",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1229.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "b69a3375b3580aaf754cff2379392b47bfbdb6dace1aca5915ef1c3d901aedf1",
+      "regenerated_sha256": "b69a3375b3580aaf754cff2379392b47bfbdb6dace1aca5915ef1c3d901aedf1",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u122a.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "7182d5875f26f77d5920f9566ef70076208e757d7a61728bd3dde35abd18cf44",
+      "regenerated_sha256": "7182d5875f26f77d5920f9566ef70076208e757d7a61728bd3dde35abd18cf44",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u122b.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "826f93556844277aa4cd6934ea5da1abb80b3caed65ff35a5d3222011a823ef2",
+      "regenerated_sha256": "826f93556844277aa4cd6934ea5da1abb80b3caed65ff35a5d3222011a823ef2",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u122c.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "75f256db1f408cff20fb333a032718fa3f2d496899bec00df365168d9edd84bb",
+      "regenerated_sha256": "75f256db1f408cff20fb333a032718fa3f2d496899bec00df365168d9edd84bb",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u122e.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "991ce5b4526218083e337014235aa9ceeb2180471497984e4122a08e267190cb",
+      "regenerated_sha256": "991ce5b4526218083e337014235aa9ceeb2180471497984e4122a08e267190cb",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1230.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "27d1cfbb3f564b1f860784cae3ae32fab99a3d6e17006d4158c83d9a7053ecbc",
+      "regenerated_sha256": "27d1cfbb3f564b1f860784cae3ae32fab99a3d6e17006d4158c83d9a7053ecbc",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1231.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "46cfb6d031840c708c489530a3a17cf790e64839e4def4cdb6dbcf6b5e032651",
+      "regenerated_sha256": "46cfb6d031840c708c489530a3a17cf790e64839e4def4cdb6dbcf6b5e032651",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1232.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "3ffc44833814d204b3c614fcc2786389be135f619a538067d26a135c3812b626",
+      "regenerated_sha256": "3ffc44833814d204b3c614fcc2786389be135f619a538067d26a135c3812b626",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1233.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "441313d23817ddc4e294e2ace8d178ad6b29553455993cd4e63377f9fbe0d564",
+      "regenerated_sha256": "441313d23817ddc4e294e2ace8d178ad6b29553455993cd4e63377f9fbe0d564",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1234.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "31f56509c67fa4080f35411c96c506edbf0efafef95c0e46fd5f89eb4059b6ec",
+      "regenerated_sha256": "31f56509c67fa4080f35411c96c506edbf0efafef95c0e46fd5f89eb4059b6ec",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1235.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "45faf70b0c8b70abfc1fa0714abe24d851450f9bdfb6aa9d1f336b87e43feb46",
+      "regenerated_sha256": "45faf70b0c8b70abfc1fa0714abe24d851450f9bdfb6aa9d1f336b87e43feb46",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1236.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "0aa1432909ea45bf6a1148e3470828a5de919052e9e97eaeeb2f7f0650a9bba3",
+      "regenerated_sha256": "0aa1432909ea45bf6a1148e3470828a5de919052e9e97eaeeb2f7f0650a9bba3",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1238.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "b42fced9cf2405a223228c466f7c8866753f9c53ecca849dd62456dd21969c8e",
+      "regenerated_sha256": "b42fced9cf2405a223228c466f7c8866753f9c53ecca849dd62456dd21969c8e",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1239.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "fe1a4fcd61305769b0deaa34e921729fb30a6ac395e8b42701648373b1aa73db",
+      "regenerated_sha256": "fe1a4fcd61305769b0deaa34e921729fb30a6ac395e8b42701648373b1aa73db",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u123a.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "fe1057796358f26ec00297a751daeec930552da6c831513c1408c4032d2dfa8e",
+      "regenerated_sha256": "fe1057796358f26ec00297a751daeec930552da6c831513c1408c4032d2dfa8e",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u123b.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "69f911209da577eaa6710da473ed0417ad6092c155d8d384d8b3fe61ee6deb49",
+      "regenerated_sha256": "69f911209da577eaa6710da473ed0417ad6092c155d8d384d8b3fe61ee6deb49",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u123c.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "5c908ab5ea35731ce0e365f5e52b4855d1ac9c5183b368ad7cab45f4ef924e47",
+      "regenerated_sha256": "5c908ab5ea35731ce0e365f5e52b4855d1ac9c5183b368ad7cab45f4ef924e47",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u123d.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "16c19b9aa29c66b048eed23d2e7784290381b69932a62aed19358f70776d9dd1",
+      "regenerated_sha256": "16c19b9aa29c66b048eed23d2e7784290381b69932a62aed19358f70776d9dd1",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u123e.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "41ebcd34291d483abe48eca4a6a2ff6466a1fcc7311d7784de68d509d4353d1b",
+      "regenerated_sha256": "41ebcd34291d483abe48eca4a6a2ff6466a1fcc7311d7784de68d509d4353d1b",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1240.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "200901f43bbc8d35da36a52f2f85532680641d4a9adebda2eeede970ec31b054",
+      "regenerated_sha256": "200901f43bbc8d35da36a52f2f85532680641d4a9adebda2eeede970ec31b054",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1241.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "d685d030e9ce9b2c3bd658f9708f30cda66cf465fdca9aaf3bc2be492b020055",
+      "regenerated_sha256": "d685d030e9ce9b2c3bd658f9708f30cda66cf465fdca9aaf3bc2be492b020055",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1242.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "8b22e3d2c3951ba8e624d7e58634d5394e60902c11136610d7756184def28834",
+      "regenerated_sha256": "8b22e3d2c3951ba8e624d7e58634d5394e60902c11136610d7756184def28834",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1243.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "e3519b14018918689be5d7a4ca43b05d00eab7d096c5f53321b927d6b1184ef0",
+      "regenerated_sha256": "e3519b14018918689be5d7a4ca43b05d00eab7d096c5f53321b927d6b1184ef0",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1244.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "f0699b3094d00213bef53a04ea6415aa2bc750f2f0b8339c5531f9b30995cb51",
+      "regenerated_sha256": "f0699b3094d00213bef53a04ea6415aa2bc750f2f0b8339c5531f9b30995cb51",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1245.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "592cdf85ab1ccaae50fba7e88f5fdb84ed2f5f1d295fbafb8df90a35759fb4aa",
+      "regenerated_sha256": "592cdf85ab1ccaae50fba7e88f5fdb84ed2f5f1d295fbafb8df90a35759fb4aa",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1246.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "308b32614a66529cf05ed46a878af2de6d9fa828b1a36740e4eb324432af73e8",
+      "regenerated_sha256": "308b32614a66529cf05ed46a878af2de6d9fa828b1a36740e4eb324432af73e8",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1260.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "a779d21fdb298119c6c622fb3f79c549b86ef94cb371fa41d2f15179c2d56ae3",
+      "regenerated_sha256": "a779d21fdb298119c6c622fb3f79c549b86ef94cb371fa41d2f15179c2d56ae3",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1261.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "6600eb7253243d134c3b3105cd7991539436e4a3e57b2c60cea6ba1910a6b1d9",
+      "regenerated_sha256": "6600eb7253243d134c3b3105cd7991539436e4a3e57b2c60cea6ba1910a6b1d9",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1262.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "11b5b5b1f288411c8a64ba66b427d8ec12029e218a1987ef4913d6d829b8b6fa",
+      "regenerated_sha256": "11b5b5b1f288411c8a64ba66b427d8ec12029e218a1987ef4913d6d829b8b6fa",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1263.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "a13e6bf12511086d3c055b2e74703b102e0d8e497f3489cb163d32bccad1b77c",
+      "regenerated_sha256": "a13e6bf12511086d3c055b2e74703b102e0d8e497f3489cb163d32bccad1b77c",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1264.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "a264a41b9395d772510e6687097289284a33ed1b5cdd6f74e7ed9f4466abf18d",
+      "regenerated_sha256": "a264a41b9395d772510e6687097289284a33ed1b5cdd6f74e7ed9f4466abf18d",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1265.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "8f7763b2723adffac9ebb60cf0fef2c639fcae9613675aeb6c0d7dcb923612a3",
+      "regenerated_sha256": "8f7763b2723adffac9ebb60cf0fef2c639fcae9613675aeb6c0d7dcb923612a3",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1266.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "f261b1e8181fdee6915ae37cc3a77847c82482b06929d4bb75d0fd499648dcca",
+      "regenerated_sha256": "f261b1e8181fdee6915ae37cc3a77847c82482b06929d4bb75d0fd499648dcca",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1268.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "cca7a29f1f3e4160f1f528a6b0e432c7d7fc78c0a4872372145b7a863ffa91e6",
+      "regenerated_sha256": "cca7a29f1f3e4160f1f528a6b0e432c7d7fc78c0a4872372145b7a863ffa91e6",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u126a.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "cff93f188bd0127f31f717bf56cd1e97cae1bb7438b7e64238d6d60b7bc5d764",
+      "regenerated_sha256": "cff93f188bd0127f31f717bf56cd1e97cae1bb7438b7e64238d6d60b7bc5d764",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u126b.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "8ae04bdd11a04fefaf91cb2dfad6009f07996b3b1235dd253e2dc71ab231946f",
+      "regenerated_sha256": "8ae04bdd11a04fefaf91cb2dfad6009f07996b3b1235dd253e2dc71ab231946f",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u126c.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "f498b46720059ec020be077511ab026baba7556b591a55b05b1e7d1d30b9081d",
+      "regenerated_sha256": "f498b46720059ec020be077511ab026baba7556b591a55b05b1e7d1d30b9081d",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u126e.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "b32e5ebd586d925e3a24862f5c624af1003189fbc89f69458fa66a43527c8bec",
+      "regenerated_sha256": "b32e5ebd586d925e3a24862f5c624af1003189fbc89f69458fa66a43527c8bec",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1270.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "212fabcc9363f65f11df92aa32a24999e94a0d92821739427e3c8011b32cae21",
+      "regenerated_sha256": "212fabcc9363f65f11df92aa32a24999e94a0d92821739427e3c8011b32cae21",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1271.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "76dc5eb3328d34a64b5d4097d37ae21be62bf04fdff9ee484032a82c8951c786",
+      "regenerated_sha256": "76dc5eb3328d34a64b5d4097d37ae21be62bf04fdff9ee484032a82c8951c786",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1272.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "51173a124f9cdf60082681a6dda9dcc20ef02f300c78b733f0cc180a9a5b704f",
+      "regenerated_sha256": "51173a124f9cdf60082681a6dda9dcc20ef02f300c78b733f0cc180a9a5b704f",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1273.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "e83a8ef60034f93e4a1b2f9c7c4f1339f80fb7dfec53860aae8b192fe94c01c9",
+      "regenerated_sha256": "e83a8ef60034f93e4a1b2f9c7c4f1339f80fb7dfec53860aae8b192fe94c01c9",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1274.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "dabe523a7fd8ba6c5a60f1f821c2489ceddb69ecbdbe74253c75c0f79ecad94e",
+      "regenerated_sha256": "dabe523a7fd8ba6c5a60f1f821c2489ceddb69ecbdbe74253c75c0f79ecad94e",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1276.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "eda3c369576085b034fff7028cfad2029d4816d2478440a078277d634dac1758",
+      "regenerated_sha256": "eda3c369576085b034fff7028cfad2029d4816d2478440a078277d634dac1758",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1278.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "3702c413dd1db5a9fd5c75089a92f52b9f2a034f9f1afe5adf0746195d57326b",
+      "regenerated_sha256": "3702c413dd1db5a9fd5c75089a92f52b9f2a034f9f1afe5adf0746195d57326b",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1279.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "3019a92ae8b4864a0bce57717a29b06e3a0e5ce96a268f09988246fa1116bdb6",
+      "regenerated_sha256": "3019a92ae8b4864a0bce57717a29b06e3a0e5ce96a268f09988246fa1116bdb6",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u127a.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "7792409cc544066561f71fc2206a52eb586c3c6eff518686e6e91388e31f5e1f",
+      "regenerated_sha256": "7792409cc544066561f71fc2206a52eb586c3c6eff518686e6e91388e31f5e1f",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u127b.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "9590b5e45913448056fd9ddfad4280b63d394c95f13ee09795abc49f2704734f",
+      "regenerated_sha256": "9590b5e45913448056fd9ddfad4280b63d394c95f13ee09795abc49f2704734f",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u127c.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "419ac6bfe264bdbe6049f8762e9b05f6f4c8847b3bd7c51d5272e447dc8f50b3",
+      "regenerated_sha256": "419ac6bfe264bdbe6049f8762e9b05f6f4c8847b3bd7c51d5272e447dc8f50b3",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1290.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "283720bd875dcd0d1aa7e2199880529e9d7289091487d419a1d3c46dd0cab133",
+      "regenerated_sha256": "283720bd875dcd0d1aa7e2199880529e9d7289091487d419a1d3c46dd0cab133",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1291.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "eeff7732812d60a62f9ab5d68f71099cbe86a8ae4accffb82375acc3fe06ac9c",
+      "regenerated_sha256": "eeff7732812d60a62f9ab5d68f71099cbe86a8ae4accffb82375acc3fe06ac9c",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1292.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "9c567d6ac68d8300acb938731486798cf3444f59762022b82bb0368279fb36c2",
+      "regenerated_sha256": "9c567d6ac68d8300acb938731486798cf3444f59762022b82bb0368279fb36c2",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1293.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "99ad01ab255d9c94df2fdcb5cb3018719be8b4dc12dd33daf4d3d393e5542d8d",
+      "regenerated_sha256": "99ad01ab255d9c94df2fdcb5cb3018719be8b4dc12dd33daf4d3d393e5542d8d",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1294.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "0e7dc1ffed76b1060453905466f9f0b6b01c6af7f9a52a9319bd9d25f46171c9",
+      "regenerated_sha256": "0e7dc1ffed76b1060453905466f9f0b6b01c6af7f9a52a9319bd9d25f46171c9",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1296.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "e08540512fc864b9b6902cd3824753f172091a19dff5876ca200d52ba39643fb",
+      "regenerated_sha256": "e08540512fc864b9b6902cd3824753f172091a19dff5876ca200d52ba39643fb",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1298.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "a7ebbed5155cd4518e278d76be64fec3e941ba1029fbc29adab7e06202e9ef0d",
+      "regenerated_sha256": "a7ebbed5155cd4518e278d76be64fec3e941ba1029fbc29adab7e06202e9ef0d",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1299.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "a7828af3c3b7176193397d366eeaee01bb67921dcd12c3cfd294b388b7512659",
+      "regenerated_sha256": "a7828af3c3b7176193397d366eeaee01bb67921dcd12c3cfd294b388b7512659",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u129a.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "a237a4222de0a76b7ee0304ab685554928c80a252e5f47a17362a6773152cf73",
+      "regenerated_sha256": "a237a4222de0a76b7ee0304ab685554928c80a252e5f47a17362a6773152cf73",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u129b.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "6ff18b8478fd0409f0a1aec0ba6890894e252102d5113633dc5d4e1b54df1db3",
+      "regenerated_sha256": "6ff18b8478fd0409f0a1aec0ba6890894e252102d5113633dc5d4e1b54df1db3",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u129c.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "988649ce8d475c80dfe6b64380675f5889b11db1ed978c20891801e95b8eed65",
+      "regenerated_sha256": "988649ce8d475c80dfe6b64380675f5889b11db1ed978c20891801e95b8eed65",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12a0.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "4d60696e5f6cd1127a31caf83531e75a11ac57398bdb2e7b55ebd2246dfa60b7",
+      "regenerated_sha256": "4d60696e5f6cd1127a31caf83531e75a11ac57398bdb2e7b55ebd2246dfa60b7",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12a1.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "4667a472d23f851c384bb4a6464834198d87c7b78815a1ef0ea4db4e2cae7b69",
+      "regenerated_sha256": "4667a472d23f851c384bb4a6464834198d87c7b78815a1ef0ea4db4e2cae7b69",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12a2.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "a5cd44345f9367daa2af9c984b22cfd12ac44ce798c20e4bd321302c31695f19",
+      "regenerated_sha256": "a5cd44345f9367daa2af9c984b22cfd12ac44ce798c20e4bd321302c31695f19",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12a3.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "6c2d79c371dea71804702e595119018a7834f311670f82184ec4c03efac2102a",
+      "regenerated_sha256": "6c2d79c371dea71804702e595119018a7834f311670f82184ec4c03efac2102a",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12a4.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "c5b54aae53ec1cbc58c8dfc660057e2abc2ace6fb876796b777b0265c8d08506",
+      "regenerated_sha256": "c5b54aae53ec1cbc58c8dfc660057e2abc2ace6fb876796b777b0265c8d08506",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12a5.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "c38f6bb8f4fb6999580b8536092ac0f391bf9caef6450a2997237945df73b393",
+      "regenerated_sha256": "c38f6bb8f4fb6999580b8536092ac0f391bf9caef6450a2997237945df73b393",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12a6.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "29cabd66acf3df67a77ad47070b8d16f932872bd04e6575c5a2c31017763720d",
+      "regenerated_sha256": "29cabd66acf3df67a77ad47070b8d16f932872bd04e6575c5a2c31017763720d",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12a8.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "5cea67646604d7ad7acefe36aa1b04ca0eb5dec909964bdae2a973cb87194458",
+      "regenerated_sha256": "5cea67646604d7ad7acefe36aa1b04ca0eb5dec909964bdae2a973cb87194458",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12a9.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "d906c5e01e1818524974fdcf7d38994c652b871ba44b9ae9cf5bddd1645c4e45",
+      "regenerated_sha256": "d906c5e01e1818524974fdcf7d38994c652b871ba44b9ae9cf5bddd1645c4e45",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12aa.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "2337c0ff8cdb64b1b65b4b841171bc3b567eb6585360f9ab841401bd6ab20baf",
+      "regenerated_sha256": "2337c0ff8cdb64b1b65b4b841171bc3b567eb6585360f9ab841401bd6ab20baf",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12ab.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "f0e681f58efbad6a5b99bb81591179da00cca2866ac81250b053d5924f425425",
+      "regenerated_sha256": "f0e681f58efbad6a5b99bb81591179da00cca2866ac81250b053d5924f425425",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12ac.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "4840d501114260dd1945151bfad83894846b23f84572cc35fab806633eb7c134",
+      "regenerated_sha256": "4840d501114260dd1945151bfad83894846b23f84572cc35fab806633eb7c134",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12ae.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "0c3e6f8ccc3df7b87967bb57d7e7da511af356971c0720077dec433096629f09",
+      "regenerated_sha256": "0c3e6f8ccc3df7b87967bb57d7e7da511af356971c0720077dec433096629f09",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12b8.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "31c434c4bcf95fa2f124ca73b0e71b6e4f82ce49fcbe41e2ddbadcc709603935",
+      "regenerated_sha256": "31c434c4bcf95fa2f124ca73b0e71b6e4f82ce49fcbe41e2ddbadcc709603935",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12b9.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "b4f78fc280efa4c80ce95bdbecf1b099497ac1515b81fc277b45d84e1515b5d7",
+      "regenerated_sha256": "b4f78fc280efa4c80ce95bdbecf1b099497ac1515b81fc277b45d84e1515b5d7",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12ba.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "1f7e568a177684eeace8c9fe71a7b79536426c6f970f50407b4414f01c65b8cf",
+      "regenerated_sha256": "1f7e568a177684eeace8c9fe71a7b79536426c6f970f50407b4414f01c65b8cf",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12bb.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "6af897b2a855c29b5c994fcaa4a9f996094c13aee5c1da5a423c88d94d0a961b",
+      "regenerated_sha256": "6af897b2a855c29b5c994fcaa4a9f996094c13aee5c1da5a423c88d94d0a961b",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12bc.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "ed3f7c37af49a6f1dfbbcbdb84931f7491da8deafef8439de60b38779fc1d91b",
+      "regenerated_sha256": "ed3f7c37af49a6f1dfbbcbdb84931f7491da8deafef8439de60b38779fc1d91b",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12bd.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "a2d4eb0e255e9d0adeb6add2056e07edf1e90e9dee75186f5e082aa7c938eb20",
+      "regenerated_sha256": "a2d4eb0e255e9d0adeb6add2056e07edf1e90e9dee75186f5e082aa7c938eb20",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12be.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "b7fa6bfe6454cb6bb804ee2c8dc6b27f1ad5abc8b963ffff6af215ca4f473977",
+      "regenerated_sha256": "b7fa6bfe6454cb6bb804ee2c8dc6b27f1ad5abc8b963ffff6af215ca4f473977",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12c8.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "e6776824f2f00e4040efb4329ea39aaed6ab8aa6590a2fcb08c53b1308efea69",
+      "regenerated_sha256": "e6776824f2f00e4040efb4329ea39aaed6ab8aa6590a2fcb08c53b1308efea69",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12c9.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "342809166aa7ce1d35b0b837c38c443fe48eab37246ff9596f605f7d5f1de412",
+      "regenerated_sha256": "342809166aa7ce1d35b0b837c38c443fe48eab37246ff9596f605f7d5f1de412",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12ca.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "d2f8c002019e01557709b4611571bde9288eb2084fd63fb263c82e6bdc3b22f0",
+      "regenerated_sha256": "d2f8c002019e01557709b4611571bde9288eb2084fd63fb263c82e6bdc3b22f0",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12cb.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "87085d9d14a49d671c282d19e6ed76ce1ad51718cd8e75e705d85491f93545a3",
+      "regenerated_sha256": "87085d9d14a49d671c282d19e6ed76ce1ad51718cd8e75e705d85491f93545a3",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12cc.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "4643a6e81f6d273a8484c8a460684bcb80388ed548cd0230ffea8485f8330828",
+      "regenerated_sha256": "4643a6e81f6d273a8484c8a460684bcb80388ed548cd0230ffea8485f8330828",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12d3.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "fcb418bc523f348626c6cd26070f965213dfe314f5585f6c9e88e635dc2180d7",
+      "regenerated_sha256": "fcb418bc523f348626c6cd26070f965213dfe314f5585f6c9e88e635dc2180d7",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12d8.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "b302f8dde54863b60550b1f40d413f1a239bf74328f3e066b20984affe5763c3",
+      "regenerated_sha256": "b302f8dde54863b60550b1f40d413f1a239bf74328f3e066b20984affe5763c3",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12d9.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "099906f3de596a07f7895252c91540023516c3e5c1ba7910f9b4225a61910825",
+      "regenerated_sha256": "099906f3de596a07f7895252c91540023516c3e5c1ba7910f9b4225a61910825",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12da.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "2e82834cb592a92dc1ed970f74f1635496830f5909276ba090f2101bf99139e8",
+      "regenerated_sha256": "2e82834cb592a92dc1ed970f74f1635496830f5909276ba090f2101bf99139e8",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12db.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "cd46d2ff9f97b6252e7b6507633bbba01388bc5b21317dd9f4b2ceba4ef965dc",
+      "regenerated_sha256": "cd46d2ff9f97b6252e7b6507633bbba01388bc5b21317dd9f4b2ceba4ef965dc",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12dc.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "ef7cb2c72fd39cb86fbf4326ae3672b1c696029ce615c16d34f0b3cf8308c327",
+      "regenerated_sha256": "ef7cb2c72fd39cb86fbf4326ae3672b1c696029ce615c16d34f0b3cf8308c327",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12de.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "7c1bc8ca6dfb28ae7f3505dac8f784738ac07346752bf51d8aaf5279d3aebe99",
+      "regenerated_sha256": "7c1bc8ca6dfb28ae7f3505dac8f784738ac07346752bf51d8aaf5279d3aebe99",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12e8.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "b1712d6956cf9e28acdbb463141f51af941ee07f90c7b8446ed903a880bc8ef8",
+      "regenerated_sha256": "b1712d6956cf9e28acdbb463141f51af941ee07f90c7b8446ed903a880bc8ef8",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12e9.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "d901cb933001ecc3389df56732bbef3b8011d8b059d9218732b4c4af0e95d817",
+      "regenerated_sha256": "d901cb933001ecc3389df56732bbef3b8011d8b059d9218732b4c4af0e95d817",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12ea.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "c9d26788562d92cd9959fd7beab3ac84a0bb3abff9c9fa70e5d4710dac682ea4",
+      "regenerated_sha256": "c9d26788562d92cd9959fd7beab3ac84a0bb3abff9c9fa70e5d4710dac682ea4",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12eb.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "11931c80600e61a232ecd5a275eb3cc334932ee99d1c1791c2a879b8920a1a02",
+      "regenerated_sha256": "11931c80600e61a232ecd5a275eb3cc334932ee99d1c1791c2a879b8920a1a02",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12ec.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "bdd37745404b4d4b2851a7a4911405e22c609352a5a74e7ca9511ea32997c7f0",
+      "regenerated_sha256": "bdd37745404b4d4b2851a7a4911405e22c609352a5a74e7ca9511ea32997c7f0",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12ee.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "e13f161144b81fc28bac28fae5f281e74c139273f4a60e4b88825172e4b24e0a",
+      "regenerated_sha256": "e13f161144b81fc28bac28fae5f281e74c139273f4a60e4b88825172e4b24e0a",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12f0.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "357518ca1c4fb1649a74ce9d6d1444c77545b0f6072a48032bbef0e340044c00",
+      "regenerated_sha256": "357518ca1c4fb1649a74ce9d6d1444c77545b0f6072a48032bbef0e340044c00",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12f1.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "3b41da9b5bb37989b061b4a051a15151f1709c076d0b253ac9eb5e05f2eb1395",
+      "regenerated_sha256": "3b41da9b5bb37989b061b4a051a15151f1709c076d0b253ac9eb5e05f2eb1395",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12f2.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "9cc18bc21fe89f7080d292f6f64a3b9f93d561308916f6ee75469a5ed73f104e",
+      "regenerated_sha256": "9cc18bc21fe89f7080d292f6f64a3b9f93d561308916f6ee75469a5ed73f104e",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12f3.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "d83cbf2bb134da80ba3c82057a511f71b71d85ff26f7209524d81d2f27bbfe6a",
+      "regenerated_sha256": "d83cbf2bb134da80ba3c82057a511f71b71d85ff26f7209524d81d2f27bbfe6a",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12f4.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "cd73ac5f18d54e3cae72dfb87fc3e5f6d8db0767054ab4e134b51c8b89f5acaa",
+      "regenerated_sha256": "cd73ac5f18d54e3cae72dfb87fc3e5f6d8db0767054ab4e134b51c8b89f5acaa",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12f5.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "c478cbfee0622b32af3aab262f042ba5a2f4e7943af88d6e646ca60f5ceb39ca",
+      "regenerated_sha256": "c478cbfee0622b32af3aab262f042ba5a2f4e7943af88d6e646ca60f5ceb39ca",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u12f6.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "7f52eeaf58dc566c983cbc287eb1e95f6e1cfbb1d3789d01fa8e115699488f03",
+      "regenerated_sha256": "7f52eeaf58dc566c983cbc287eb1e95f6e1cfbb1d3789d01fa8e115699488f03",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1300.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "f71b7bee6410f8c82a8ea6a3f19b63593f12507c67cc52987b847ae374207ea8",
+      "regenerated_sha256": "f71b7bee6410f8c82a8ea6a3f19b63593f12507c67cc52987b847ae374207ea8",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1301.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "5d83d20c7a02d21f02d3087337482d4632f2e273b661bab361a2106e4b7eb3ba",
+      "regenerated_sha256": "5d83d20c7a02d21f02d3087337482d4632f2e273b661bab361a2106e4b7eb3ba",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1302.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "236c25dd496bf850bcfa3b939d611ba229ab28738236049a632f0b0a985296d8",
+      "regenerated_sha256": "236c25dd496bf850bcfa3b939d611ba229ab28738236049a632f0b0a985296d8",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1303.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "70799ee8dcc019ee744c94b27573f9ef512b653332c92d5742cbb54396ab5b48",
+      "regenerated_sha256": "70799ee8dcc019ee744c94b27573f9ef512b653332c92d5742cbb54396ab5b48",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1304.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "d54a728fa172eef6f0f42aaa60bcefb155f04a24f6b28f9753c9f54b5d3e2b61",
+      "regenerated_sha256": "d54a728fa172eef6f0f42aaa60bcefb155f04a24f6b28f9753c9f54b5d3e2b61",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1306.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "818623d04765e8d3b44096d12ee6b20a2ae8cf990ced4e8e3c5a148b61e0bc88",
+      "regenerated_sha256": "818623d04765e8d3b44096d12ee6b20a2ae8cf990ced4e8e3c5a148b61e0bc88",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1308.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "4145cd169573f4a845e3b2e560d4a3fa659a1bb123eab4fb0efd92a509a71bc5",
+      "regenerated_sha256": "4145cd169573f4a845e3b2e560d4a3fa659a1bb123eab4fb0efd92a509a71bc5",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1309.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "14ee75d50b30022b29fc03fb6da5114cb864fbceed6ffd5911e5d219e58bae18",
+      "regenerated_sha256": "14ee75d50b30022b29fc03fb6da5114cb864fbceed6ffd5911e5d219e58bae18",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u130a.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "e7c0d5bb724f59595d9fa6714aea858fe8d69c896f285f1a78588ce00a114d63",
+      "regenerated_sha256": "e7c0d5bb724f59595d9fa6714aea858fe8d69c896f285f1a78588ce00a114d63",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u130b.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "cde2834d1d6d0a7f451a4357e794d10574b6af52198d49f9fde47b6ecf969c1a",
+      "regenerated_sha256": "cde2834d1d6d0a7f451a4357e794d10574b6af52198d49f9fde47b6ecf969c1a",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u130c.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "17caa1a612bbc51db83dee284a4106308e070c64cdba517d64b8c2ff5e9c9996",
+      "regenerated_sha256": "17caa1a612bbc51db83dee284a4106308e070c64cdba517d64b8c2ff5e9c9996",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u130d.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "affe5d52ffa2b851dce228c09768a49cc7c53a604b8116afa8ae5b34267ea8c9",
+      "regenerated_sha256": "affe5d52ffa2b851dce228c09768a49cc7c53a604b8116afa8ae5b34267ea8c9",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u130e.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "b03a971b3556c439848b617262eec6a1f1997e5ba0557563d14655eb7aa1902d",
+      "regenerated_sha256": "b03a971b3556c439848b617262eec6a1f1997e5ba0557563d14655eb7aa1902d",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1310.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "ac21bfe00cef6023f795af59e936edf16bd4492d4cb79438f94175bc465c9701",
+      "regenerated_sha256": "ac21bfe00cef6023f795af59e936edf16bd4492d4cb79438f94175bc465c9701",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1320.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "13a9dfdd53e77c5b0947dc597ebdc0a41a4c8456c6f6a777ea610736a20652e9",
+      "regenerated_sha256": "13a9dfdd53e77c5b0947dc597ebdc0a41a4c8456c6f6a777ea610736a20652e9",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1321.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "8cc1b850f034debd6ca7a6c9e7bfb9f93bfb45d770f1b8ded69b7585551f7c2a",
+      "regenerated_sha256": "8cc1b850f034debd6ca7a6c9e7bfb9f93bfb45d770f1b8ded69b7585551f7c2a",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1322.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "0d20b30dfc43a479a78e5f282af737abd38b0ecd247a40fda513ab0cb6b1c5d7",
+      "regenerated_sha256": "0d20b30dfc43a479a78e5f282af737abd38b0ecd247a40fda513ab0cb6b1c5d7",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1323.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "bd5f8f1f46c5aa10375059c50c68ff04306e9f4ca1f96665b4797d30c69731ef",
+      "regenerated_sha256": "bd5f8f1f46c5aa10375059c50c68ff04306e9f4ca1f96665b4797d30c69731ef",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1324.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "2688679c03a9403152fb1e1f8b03828d68128cb75a031fe40cffa9da18ddd215",
+      "regenerated_sha256": "2688679c03a9403152fb1e1f8b03828d68128cb75a031fe40cffa9da18ddd215",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1326.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "43a26fe57a77ca292eac712ad8912f64d968ece3fb2f36b61a17dfc2d217f979",
+      "regenerated_sha256": "43a26fe57a77ca292eac712ad8912f64d968ece3fb2f36b61a17dfc2d217f979",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1328.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "e83cf04692f0d745b1f1fb38648771d4602d5669ebb62f4047ecd248215d0e32",
+      "regenerated_sha256": "e83cf04692f0d745b1f1fb38648771d4602d5669ebb62f4047ecd248215d0e32",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1329.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "e95e89da2945c65f6f49b08763f9f70b1ececf1df110d7ce9b5a5227c3009429",
+      "regenerated_sha256": "e95e89da2945c65f6f49b08763f9f70b1ececf1df110d7ce9b5a5227c3009429",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u132a.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "600ae4e8d84fb6a9d58619f65433788f6c4c7d7f9c5be428d4a049694881c04f",
+      "regenerated_sha256": "600ae4e8d84fb6a9d58619f65433788f6c4c7d7f9c5be428d4a049694881c04f",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u132b.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "1ba3dc574eb6ac3b559af178bc53fb456182cbc8d941119baab485a408ff14de",
+      "regenerated_sha256": "1ba3dc574eb6ac3b559af178bc53fb456182cbc8d941119baab485a408ff14de",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u132c.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "5a7d0fe115e16633eb657f3ad0119875bc5270383d14785c6a7db7ab7743b0e2",
+      "regenerated_sha256": "5a7d0fe115e16633eb657f3ad0119875bc5270383d14785c6a7db7ab7743b0e2",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u132e.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "aff4254eafecc66f597343363bedd20ec7a16d16ed3bddeae70a3150972fbf85",
+      "regenerated_sha256": "aff4254eafecc66f597343363bedd20ec7a16d16ed3bddeae70a3150972fbf85",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1348.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "5f6368e98726c8f8f7a0eff0f35a8cd40bd3bf501d3c0e94edac1484013b4e6f",
+      "regenerated_sha256": "5f6368e98726c8f8f7a0eff0f35a8cd40bd3bf501d3c0e94edac1484013b4e6f",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1349.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "c6ed331d514d650ca5cecd612c1351094034ac38c0df7d41243eec1db7206787",
+      "regenerated_sha256": "c6ed331d514d650ca5cecd612c1351094034ac38c0df7d41243eec1db7206787",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u134a.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "85f664c15b8763369ad6245190b0985b87b0d98d1d5f9820622fcf0b5a6e6f8c",
+      "regenerated_sha256": "85f664c15b8763369ad6245190b0985b87b0d98d1d5f9820622fcf0b5a6e6f8c",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u134b.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "f10bbc8413f5538c186196e5d0c5753d450ffddef92941375a94d2d757c6f5d7",
+      "regenerated_sha256": "f10bbc8413f5538c186196e5d0c5753d450ffddef92941375a94d2d757c6f5d7",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u134c.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "aee09fbec92633e809d76465932c520fd533626bfef24093bc0f5fd97f0dc2c6",
+      "regenerated_sha256": "aee09fbec92633e809d76465932c520fd533626bfef24093bc0f5fd97f0dc2c6",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u134e.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "88f50bd4d9cb1897709e876b0963e9cf9701e1ccab872d440ce6716d2fbdeb37",
+      "regenerated_sha256": "88f50bd4d9cb1897709e876b0963e9cf9701e1ccab872d440ce6716d2fbdeb37",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1351.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "e21e4eb8ac9daea27915d25d37372012da1d5ab5551aabd2654d4e51551bb01e",
+      "regenerated_sha256": "e21e4eb8ac9daea27915d25d37372012da1d5ab5551aabd2654d4e51551bb01e",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1352.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "e13afb4a0049a64665bd842376111ee602067afd23bea4de1a825527db02b7dc",
+      "regenerated_sha256": "e13afb4a0049a64665bd842376111ee602067afd23bea4de1a825527db02b7dc",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1353.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "7fb854bf992f9104c944d9594ac12c8fe61872bc493da30f6369fdf492b9e718",
+      "regenerated_sha256": "7fb854bf992f9104c944d9594ac12c8fe61872bc493da30f6369fdf492b9e718",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1355.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "700a8b798a34ab9fad1649e26006a551ce2f28ecc00514f952cc8ef3945956fd",
+      "regenerated_sha256": "700a8b798a34ab9fad1649e26006a551ce2f28ecc00514f952cc8ef3945956fd",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u1356.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "30d23126f87b5524779ce96ae0c01bdb259aa0326432a52bd5fcdfa926a66809",
+      "regenerated_sha256": "30d23126f87b5524779ce96ae0c01bdb259aa0326432a52bd5fcdfa926a66809",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/u2014.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "70d80c6c74ff65544c3ee0ba58bee28073cf9a0050bf960aa6745fa65d765834",
+      "regenerated_sha256": "70d80c6c74ff65544c3ee0ba58bee28073cf9a0050bf960aa6745fa65d765834",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/v.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "452edf77d9b92d11210f669bf5af0f3ca252580866887439f64ae18d6fd40d15",
+      "regenerated_sha256": "452edf77d9b92d11210f669bf5af0f3ca252580866887439f64ae18d6fd40d15",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/w.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "b5cfe1da921d3cd161b65c024ada3b064ed6292a96b55e2fafef1556e8332dc8",
+      "regenerated_sha256": "b5cfe1da921d3cd161b65c024ada3b064ed6292a96b55e2fafef1556e8332dc8",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/x.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "8495ea13305a28510de20f954e44108d5fd653e53ee86ba208555fece3d429d1",
+      "regenerated_sha256": "8495ea13305a28510de20f954e44108d5fd653e53ee86ba208555fece3d429d1",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/y.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "5530f21303b7c456864a0e313e4ef7732446c50765c47e9f9b190d60d1d1bd31",
+      "regenerated_sha256": "5530f21303b7c456864a0e313e4ef7732446c50765c47e9f9b190d60d1d1bd31",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/api/z.json",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "2f2b06a164e9ed05f9ab0b6755b745c2022f28173a47cd183d72f35a1c445181",
+      "regenerated_sha256": "2f2b06a164e9ed05f9ab0b6755b745c2022f28173a47cd183d72f35a1c445181",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/dataset_card.md",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "bf439b5d906ef14f9af44e7c2b2868ffc94dc9187b5715658fc6f24acb629688",
+      "regenerated_sha256": "bf439b5d906ef14f9af44e7c2b2868ffc94dc9187b5715658fc6f24acb629688",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/lexicon.jsonl",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "f65f6a4cfb71394541835511e1918556169113617195cba4dfe2b273cfa77077",
+      "regenerated_sha256": "f65f6a4cfb71394541835511e1918556169113617195cba4dfe2b273cfa77077",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/lexicon.jsonld",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "a36556e36aa4872cd363d9d76ec3d1e33bd4762a0eab6ed15f80f2d32ae1ac9f",
+      "regenerated_sha256": "a36556e36aa4872cd363d9d76ec3d1e33bd4762a0eab6ed15f80f2d32ae1ac9f",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/splits/dev.jsonl",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "8cd88be70758031b1a80bd7909fd20231cb74ba0cb3ded35674c6491d799b312",
+      "regenerated_sha256": "8cd88be70758031b1a80bd7909fd20231cb74ba0cb3ded35674c6491d799b312",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "exports/splits/eval.jsonl",
+      "generator": "harari_ctx.exports:write_exports",
+      "status": "identical",
+      "committed_sha256": "19f1e22072aa640426609c9474599010fd4354623d6081fcaff9fd14e82dcb96",
+      "regenerated_sha256": "19f1e22072aa640426609c9474599010fd4354623d6081fcaff9fd14e82dcb96",
+      "note": "Byte-identical export (JSONL, JSON-LD, splits, dataset card or API chunk)."
+    },
+    {
+      "artifact": "results/arabic_derivation.json",
+      "generator": "harari_ctx.arabic:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "c4d658826c2c2ce628d52eab7b94f7e05f34336b0bb80340b12cb3bf762fcbfe",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/cognate_links.jsonl",
+      "generator": "harari_ctx.cognates:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "b83c3e91c9b5a174742a09f49c77b014c165ba5dd27e78ea1f9f181b212cfb65",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo); also the Oromo parallels at external_sources/corpus/harari_oromo_amharic.jsonl"
+    },
+    {
+      "artifact": "results/cognate_report.json",
+      "generator": "harari_ctx.cognates:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "cb6446f96238c216f436fad18129d7721fbd821092552ac3ceac1031876ef4cb",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo); also the Oromo parallels at external_sources/corpus/harari_oromo_amharic.jsonl"
+    },
+    {
+      "artifact": "results/community_forms.json",
+      "generator": "harari_ctx.community:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "8db31a5fab8ebc770bce861dc02dfcd54f2011a39fd6bb50bbfc862614cffc85",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo); also the teaching chat at /home/hash/projects/contextmaxxing/inbox/gemini-harari-chat-2026-12-15.txt"
+    },
+    {
+      "artifact": "results/community_forms_report.json",
+      "generator": "harari_ctx.community:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "43ffd5353ec111cad6e8d7441017e5446f02f4fbe056f27bce95d163c2906478",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo); also the teaching chat at /home/hash/projects/contextmaxxing/inbox/gemini-harari-chat-2026-12-15.txt"
+    },
+    {
+      "artifact": "results/concordance.jsonl",
+      "generator": "harari_ctx.concordance:main",
+      "status": "identical",
+      "committed_sha256": "38197998ccc2a6a362a60d8e638fccbae92c98afeace03cfbc6fbd8f505e8337",
+      "regenerated_sha256": "38197998ccc2a6a362a60d8e638fccbae92c98afeace03cfbc6fbd8f505e8337",
+      "note": "Reproduced in .tmp/repro from committed inputs."
+    },
+    {
+      "artifact": "results/concordance_report.json",
+      "generator": "harari_ctx.concordance:main",
+      "status": "identical",
+      "committed_sha256": "086a598b0d9f6b93e4661eb8225d7ff1a0a99d5da3f4f5c2cfd46b3a5ed7ac62",
+      "regenerated_sha256": "086a598b0d9f6b93e4661eb8225d7ff1a0a99d5da3f4f5c2cfd46b3a5ed7ac62",
+      "note": "Reproduced in .tmp/repro from committed inputs."
+    },
+    {
+      "artifact": "results/cross_source_eval.json",
+      "generator": "harari_ctx.evaluate:record",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "f9f4c254b4e989a87627a6376d4905e1f38a9e2aee5f87d56d808f728c59f84e",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo); needs the page extractions at /home/hash/projects/harari/extracted/dictionary (outside the repo); and the authored verdicts file (not committed)"
+    },
+    {
+      "artifact": "results/cross_source_eval.jsonl",
+      "generator": "harari_ctx.evaluate:record",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "5d24b8caf5991d9fc6f8010b1b9a09d00dac6af5b717750c53eec90257dd4dc5",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo); needs the page extractions at /home/hash/projects/harari/extracted/dictionary (outside the repo); and the authored verdicts file (not committed)"
+    },
+    {
+      "artifact": "results/dangling_resolution.json",
+      "generator": "harari_ctx.refs:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "e4b7c4a4be6b0235a3bd6fd0565265690174e2c976450d5ff86998195198175e",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/dataset_reconcile.json",
+      "generator": "harari_ctx.cli:reconcile",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "82e842988ea782177125a9c5a5edc050e613ee1ad9ce6b7ae1a36d019a9b6ab9",
+      "regenerated_sha256": null,
+      "note": "needs the SubQ API (SUBQ_API_KEY); the output is a model response; the input dataset.slim.json is also outside the repo"
+    },
+    {
+      "artifact": "results/etymology_graph.json",
+      "generator": "harari_ctx.graph:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "7abe00fe7acc8732f77931332db855e8d26d184badb506d32eedb19b1cbf9c2f",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo); needs the page extractions at /home/hash/projects/harari/extracted/dictionary (outside the repo)"
+    },
+    {
+      "artifact": "results/example_bank.jsonl",
+      "generator": "harari_ctx.examples:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "d868b91694afc9d8e72429fb9ecd8d3815cd8607b873755c3bd1eeb790471700",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/example_report.json",
+      "generator": "harari_ctx.examples:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "c6cc797631af3f2ad74dc3293672f5f866a0eb5dee2da662a589ff74541d00f0",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/gey_sinan_script_eval.json",
+      "generator": "harari_ctx.geysinan:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "37b8d2963137e267548010326d233fcdec5382cdbcb04526b847e72033f44032",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo) (the Gey Sinan CSVs, phrases and script maps are in the repo)"
+    },
+    {
+      "artifact": "results/global_audit.json",
+      "generator": "harari_ctx.cli:audit",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "60ad4e07f5be176cc8513f553322d6c737fe869c4c9314f2579f703c9929c22b",
+      "regenerated_sha256": null,
+      "note": "needs the SubQ API (SUBQ_API_KEY); the output is a model response; the page extractions are also outside the repo"
+    },
+    {
+      "artifact": "results/grammar_reference.json",
+      "generator": null,
+      "status": "no_generator",
+      "committed_sha256": "547c3fdd0660d60df26cdb7f46f1aa62a067723781b7b992f98579350b1f7259",
+      "regenerated_sha256": null,
+      "note": "Committed in 39bf27a; no module in the repo writes it. It is consumed as input by lemma, morph, segmentation, community and script_adjudicate."
+    },
+    {
+      "artifact": "results/hararibooks_harari.jsonl",
+      "generator": "harari_ctx.hararibooks:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "36b02c676aa69c4d0caf607fc28a8c97043825b13f2298ccc83b1f240536a184",
+      "regenerated_sha256": null,
+      "note": "needs the 438 MB text archive and corpus lexicons at needs /home/hash/projects/harari/external_sources (outside the repo)"
+    },
+    {
+      "artifact": "results/hararibooks_report.json",
+      "generator": "harari_ctx.hararibooks:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "9c35bd570318a27ac9aa224206556de9b36d7051cc9370ca1fd51e35d8e3ad47",
+      "regenerated_sha256": null,
+      "note": "needs the 438 MB text archive and corpus lexicons at needs /home/hash/projects/harari/external_sources (outside the repo)"
+    },
+    {
+      "artifact": "results/lemma_links.jsonl",
+      "generator": "harari_ctx.lemma:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "3afe4b3d41c3e16f4f908d4b256cb0c044bb1bb7cd3c5f15d96b7d92f222df98",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/lemma_links_v2.jsonl",
+      "generator": "harari_ctx.lemma_seg:main",
+      "status": "identical",
+      "committed_sha256": "73bd7e0fd2733e12607aa70b5baace14ed4b1262825462a86c90ba29f6d8bb2b",
+      "regenerated_sha256": "73bd7e0fd2733e12607aa70b5baace14ed4b1262825462a86c90ba29f6d8bb2b",
+      "note": "Reproduced in .tmp/repro from committed inputs."
+    },
+    {
+      "artifact": "results/lemma_report.json",
+      "generator": "harari_ctx.lemma:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "0710a96a83955e639657095323b2f5da6c624e6b798c8db977282b28674a5778",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/lemma_seg_report.json",
+      "generator": "harari_ctx.lemma_seg:main",
+      "status": "identical",
+      "committed_sha256": "84c26fc1e795aaaee09f6772a2673f9eef543e5ec16a5ea6e94fd0ab242bc0dd",
+      "regenerated_sha256": "84c26fc1e795aaaee09f6772a2673f9eef543e5ec16a5ea6e94fd0ab242bc0dd",
+      "note": "Reproduced in .tmp/repro from committed inputs."
+    },
+    {
+      "artifact": "results/lexicon_v1.json",
+      "generator": "harari_ctx.unified:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "57fd38776f605983f19d526654653e251550239ef8c004f2c748655abc8064d0",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/morph_annotations.jsonl",
+      "generator": "harari_ctx.morph:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "217629a8a4f887cb74e936192f72733530acd1eb3517dfe226c30cb89c5f95d8",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/morph_report.json",
+      "generator": "harari_ctx.morph:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "408b692728fd7c9a28c43a06f3f6c1390d65d22d9570fc96acc04e9a5e840c84",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/morph_state.json",
+      "generator": "harari_ctx.morph:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "a364a1a6e0335452cac3f4b785d8875c5c87987837dd85f2d10ff6707bfd32b8",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/parallel_corpus.jsonl",
+      "generator": "harari_ctx.cli:parallel",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "36177cfe6f2e243765bb7bb2e2f9a259065d093724e90267c11027b46cd158b0",
+      "regenerated_sha256": null,
+      "note": "needs /home/hash/projects/harari/external_sources (outside the repo); needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/parallel_report.json",
+      "generator": "harari_ctx.cli:parallel",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "035f2522c0c4949bb331c9afac0e2f865a06133282954b48731f86b78154f8d4",
+      "regenerated_sha256": null,
+      "note": "needs /home/hash/projects/harari/external_sources (outside the repo); needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/phonology.json",
+      "generator": "harari_ctx.phonology:main",
+      "status": "identical",
+      "committed_sha256": "acb7bdbbf8cec1eb7eeea611f3f618f0ea404d815b2f26bebd2b2f2214d3bd87",
+      "regenerated_sha256": "acb7bdbbf8cec1eb7eeea611f3f618f0ea404d815b2f26bebd2b2f2214d3bd87",
+      "note": "Reproduced with --no-check; the external dataset only feeds a console example check, not the report."
+    },
+    {
+      "artifact": "results/pos_normalization.json",
+      "generator": "harari_ctx.pos:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "68c823e0027957dfe8840fd6269f792aa1a87bb6674638929b17ebc3b9060923",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/reconcile_metadata.json",
+      "generator": "harari_ctx.cli:reconcile",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "e9a73853bb890234d56fa75b5c8d5f53745e0fdf93e4b0fd9dff1296d513b4c9",
+      "regenerated_sha256": null,
+      "note": "needs the SubQ API (SUBQ_API_KEY); the output is a model response"
+    },
+    {
+      "artifact": "results/run_metadata.json",
+      "generator": "harari_ctx.cli:audit",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "2458639cf0bdb980efbf249629d0351b9561cd54439e0101b7bdc926c2179e81",
+      "regenerated_sha256": null,
+      "note": "needs the SubQ API (SUBQ_API_KEY); the output is a model response"
+    },
+    {
+      "artifact": "results/script_adjudication_choices.jsonl",
+      "generator": null,
+      "status": "no_generator",
+      "committed_sha256": "e2f1c2d1b1e6a546e91eccc350f64434c1babb8ae7ce886ea29bc86ae22718ff",
+      "regenerated_sha256": null,
+      "note": "Worker-authored choices imported by harari_ctx.script_choices_import; no code in the repo generates it."
+    },
+    {
+      "artifact": "results/script_alignment.json",
+      "generator": "harari_ctx.scripts:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "750e49cccc229f09d4310be26329dfb21409b2ce1cfdad56f83e29dadb40694e",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo); needs /home/hash/projects/harari/external_sources (outside the repo)"
+    },
+    {
+      "artifact": "results/script_alignment_v2.json",
+      "generator": null,
+      "status": "no_generator",
+      "committed_sha256": "c7e18a6a1bcc96f244f8a667940246904b52409389202d49ec39b7319d0f91d8",
+      "regenerated_sha256": null,
+      "note": "Produced during the cross-script repair sessions (8665149, 27f83a4); no current module writes it."
+    },
+    {
+      "artifact": "results/script_conflict_adjudication.json",
+      "generator": "harari_ctx.script_adjudicate:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "377822b361c55cce8d038c428d5b5d52b9d36e6e25966b3d79e6cdd7f968cbc3",
+      "regenerated_sha256": null,
+      "note": "needs the SubQ API (SUBQ_API_KEY); the output is a model response (script_adjudicate); the offline importer path also needs dataset.slim.json"
+    },
+    {
+      "artifact": "results/script_items.json",
+      "generator": null,
+      "status": "no_generator",
+      "committed_sha256": "2195a37aa92cc0b6419932939cbc02295d8c7a70fe1ab77c661773310bbc489e",
+      "regenerated_sha256": null,
+      "note": "Committed in d18356e as the item dump for the script-choice worker; no code references it."
+    },
+    {
+      "artifact": "results/sense_adjudication.json",
+      "generator": "harari_ctx.adjudicate:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "2fb3c168e0336be7b8c601be1b4af17646488f840352bc0e808ecd348937dab6",
+      "regenerated_sha256": null,
+      "note": "needs the SubQ API (SUBQ_API_KEY); the output is a model response"
+    },
+    {
+      "artifact": "results/sense_clusters.json",
+      "generator": "harari_ctx.lexicon:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "d9346a71328085389417be6f09372db1d8778278990852d72e79e06efea96ce2",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/token_segmentation.json",
+      "generator": "harari_ctx.segmentation:main",
+      "status": "identical",
+      "committed_sha256": "69eaed00873899304dfe1346ed384fcec01452b03a8ea7b88edd7ee71a4d09ef",
+      "regenerated_sha256": "69eaed00873899304dfe1346ed384fcec01452b03a8ea7b88edd7ee71a4d09ef",
+      "note": "Reproduced in .tmp/repro from committed inputs."
+    },
+    {
+      "artifact": "results/translit_collapse.json",
+      "generator": "harari_ctx.translit:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "c0c7eeb7ec0b82a2cb6eeb0903a1e4cef16f3ca20fb6e8ae0689246fe26e581d",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/verification_report.json",
+      "generator": "harari_ctx.verify:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "4a9d4b6267857ca7d86c90ccbfcb2e3c5950783ed56e1c53a197a68d133b0e5d",
+      "regenerated_sha256": null,
+      "note": "needs the page extractions at /home/hash/projects/harari/extracted/dictionary (outside the repo); needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    },
+    {
+      "artifact": "results/writeback_diff.json",
+      "generator": "harari_ctx.writeback:main",
+      "status": "not_reproducible_offline",
+      "committed_sha256": "bc36a63e73ea339de9c18c38a6458f84d640daa4a06661a8148158bb34d26bd4",
+      "regenerated_sha256": null,
+      "note": "needs dataset.slim.json at /home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json (outside the repo)"
+    }
+  ]
+}
