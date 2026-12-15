@@ -1,0 +1,1710 @@
+{
+  "sources": {
+    "global_audit": "results/global_audit.json",
+    "dataset_reconcile": "results/dataset_reconcile.json",
+    "pages": "/home/hash/projects/harari/extracted/dictionary",
+    "dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json"
+  },
+  "counts": {
+    "dangling_refs": {
+      "verified": 23,
+      "rejected": 7,
+      "unverified": 0,
+      "total": 30,
+      "precision": 0.7667
+    },
+    "inconsistent_headwords": {
+      "verified": 10,
+      "rejected": 1,
+      "unverified": 19,
+      "total": 30,
+      "precision": 0.9091
+    },
+    "cognate_mismatches": {
+      "verified": 5,
+      "rejected": 2,
+      "unverified": 13,
+      "total": 20,
+      "precision": 0.7143
+    },
+    "cross_script_conflicts": {
+      "verified": 4,
+      "rejected": 12,
+      "unverified": 7,
+      "total": 23,
+      "precision": 0.25
+    },
+    "duplicate_or_split_entries": {
+      "verified": 7,
+      "rejected": 0,
+      "unverified": 17,
+      "total": 24,
+      "precision": 1.0
+    },
+    "morphology": {
+      "verified": 0,
+      "rejected": 0,
+      "unverified": 1,
+      "total": 1,
+      "precision": null
+    },
+    "data_quality": {
+      "verified": 0,
+      "rejected": 0,
+      "unverified": 1,
+      "total": 1,
+      "precision": null
+    }
+  },
+  "overall": {
+    "verified": 49,
+    "rejected": 22,
+    "unverified": 58,
+    "total": 129,
+    "precision": 0.6901
+  },
+  "records": [
+    {
+      "claim": {
+        "target": "ab\u0101\u1e6d",
+        "from_page": 25
+      },
+      "kind": "dangling_refs",
+      "verified": false,
+      "evidence": "target 'ab\u0101\u1e6d' normalizes to 'abat' and matches 1 headword(s): 'ab\u0101t' (p.26)"
+    },
+    {
+      "claim": {
+        "target": "qalil",
+        "from_page": 26
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'qalil'"
+    },
+    {
+      "claim": {
+        "target": "tuf\u1e6di",
+        "from_page": 28
+      },
+      "kind": "dangling_refs",
+      "verified": false,
+      "evidence": "target 'tuf\u1e6di' normalizes to 'tufti' and matches 1 headword(s): 'tufti' (p.156)"
+    },
+    {
+      "claim": {
+        "target": "q\u0101bq\u0101b \u0101\u015ba",
+        "from_page": 28
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'qabqab asa'"
+    },
+    {
+      "claim": {
+        "target": "la\u02beay",
+        "from_page": 36
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'laay'"
+    },
+    {
+      "claim": {
+        "target": "i\u1e93i",
+        "from_page": 40
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'izi'"
+    },
+    {
+      "claim": {
+        "target": "f\u00e4l\u00e4\u1e6da",
+        "from_page": 40
+      },
+      "kind": "dangling_refs",
+      "verified": false,
+      "evidence": "target 'f\u00e4l\u00e4\u1e6da' normalizes to 'falata' and matches 1 headword(s): 'falata' (p.71)"
+    },
+    {
+      "claim": {
+        "target": "y\u016bqz\u0101l",
+        "from_page": 38
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'yuqzal'"
+    },
+    {
+      "claim": {
+        "target": "t\u0259n\u015b\u00e4\u015b",
+        "from_page": 41
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 't\u0259nsas'"
+    },
+    {
+      "claim": {
+        "target": "sox",
+        "from_page": 41
+      },
+      "kind": "dangling_refs",
+      "verified": false,
+      "evidence": "target 'sox' normalizes to 'sox' and matches 1 headword(s): '\u0161ox' (p.153)"
+    },
+    {
+      "claim": {
+        "target": "gala",
+        "from_page": 41
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'gala'"
+    },
+    {
+      "claim": {
+        "target": "fazd\u00e9za",
+        "from_page": 57
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'fazdeza'"
+    },
+    {
+      "claim": {
+        "target": "v\u014dqqe",
+        "from_page": 58
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'voqqe'"
+    },
+    {
+      "claim": {
+        "target": "t\u0259y",
+        "from_page": 59
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 't\u0259y'"
+    },
+    {
+      "claim": {
+        "target": "deb\u0101beh",
+        "from_page": 62
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'debabeh'"
+    },
+    {
+      "claim": {
+        "target": "m\u0101d\u014d\u0161\u00e4",
+        "from_page": 65
+      },
+      "kind": "dangling_refs",
+      "verified": false,
+      "evidence": "target 'm\u0101d\u014d\u0161\u00e4' normalizes to 'madosa' and matches 1 headword(s): 'm\u00e4\u02bcdos\u00e4' (p.111)"
+    },
+    {
+      "claim": {
+        "target": "agolalla",
+        "from_page": 73
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'agolalla'"
+    },
+    {
+      "claim": {
+        "target": "asxora",
+        "from_page": 73
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'asxora'"
+    },
+    {
+      "claim": {
+        "target": "u\u0161n",
+        "from_page": 73
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'usn'"
+    },
+    {
+      "claim": {
+        "target": "a\u1e6d\u1e6dir",
+        "from_page": 74
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'attir'"
+    },
+    {
+      "claim": {
+        "target": "\u0259n\u01e7\u00e4ra",
+        "from_page": 78
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches '\u0259ngara'"
+    },
+    {
+      "claim": {
+        "target": "ga\u014b\u01e7ir",
+        "from_page": 78
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'ga\u014bgir'"
+    },
+    {
+      "claim": {
+        "target": "b\u0101r\u0101va",
+        "from_page": 52
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'barava'"
+    },
+    {
+      "claim": {
+        "target": "m\u014dqa",
+        "from_page": 35
+      },
+      "kind": "dangling_refs",
+      "verified": false,
+      "evidence": "target 'm\u014dqa' normalizes to 'moqa' and matches 1 headword(s): 'm\u014dqa' (p.117)"
+    },
+    {
+      "claim": {
+        "target": "\u1e6dari",
+        "from_page": 35
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'tari'"
+    },
+    {
+      "claim": {
+        "target": "f\u0101q\u00e4r",
+        "from_page": 162
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'faqar'"
+    },
+    {
+      "claim": {
+        "target": "am\u00e4sti",
+        "from_page": 73
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'amasti'"
+    },
+    {
+      "claim": {
+        "target": "d\u00e4l\u00e4ga",
+        "from_page": 32
+      },
+      "kind": "dangling_refs",
+      "verified": false,
+      "evidence": "target 'd\u00e4l\u00e4ga' normalizes to 'dalaga' and matches 1 headword(s): 'd\u00e4l\u00e4ga' (p.63)"
+    },
+    {
+      "claim": {
+        "target": "-be",
+        "from_page": 48
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches '-be'"
+    },
+    {
+      "claim": {
+        "target": "\u1e25at\u0101\u1e25a",
+        "from_page": 127
+      },
+      "kind": "dangling_refs",
+      "verified": true,
+      "evidence": "no headword among 3267 normalized forms matches 'hataha'"
+    },
+    {
+      "claim": {
+        "variants": [
+          "absum z\u0101l\u0101\u015bo",
+          "absum z\u00e4l\u0101\u0161o",
+          "absum \u017e\u0101l\u0101\u0161o"
+        ],
+        "pages": [
+          26
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": true,
+      "evidence": "all 3 variants normalize to 'absum zalaso' and appear on pages [26]"
+    },
+    {
+      "claim": {
+        "variants": [
+          "\u010d\u00e4le",
+          "\u010d\u00e4lle"
+        ],
+        "pages": [
+          59
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['cale', 'calle']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "dil",
+          "dal",
+          "del"
+        ],
+        "pages": [
+          63
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['dal', 'del', 'dil']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "dil\u00e4d\u00e4la",
+          "dilladala"
+        ],
+        "pages": [
+          63
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['diladala', 'dilladala']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "dildila",
+          "dillila"
+        ],
+        "pages": [
+          63
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['dildila', 'dillila']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "d\u00e4l\u00e4ga",
+          "dil\u0101ga"
+        ],
+        "pages": [
+          63,
+          64
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['dalaga', 'dilaga']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "dufun",
+          "duffun"
+        ],
+        "pages": [
+          62
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['duffun', 'dufun']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "g\u00e4ba'a",
+          "g\u0259ba\u02bca"
+        ],
+        "pages": [
+          75
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: [\"gaba'a\", 'g\u0259baa']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "g\u00e4n\u00e4n",
+          "g\u00e4nn\u0101n"
+        ],
+        "pages": [
+          81
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['ganan', 'gannan']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "gudor",
+          "gud\u014dr"
+        ],
+        "pages": [
+          77
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": false,
+      "evidence": "variant(s) ['gudor', 'gud\u014dr'] not found as headword on claimed pages [77]"
+    },
+    {
+      "claim": {
+        "variants": [
+          "\u1e25ad\u0101ra",
+          "\u1e25ad\u00e4ra"
+        ],
+        "pages": [
+          88
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": true,
+      "evidence": "all 2 variants normalize to 'hadara' and appear on pages [88]"
+    },
+    {
+      "claim": {
+        "variants": [
+          "\u1e25al\u00e4b",
+          "\u1e25al\u0101b"
+        ],
+        "pages": [
+          90,
+          91
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": true,
+      "evidence": "all 2 variants normalize to 'halab' and appear on pages [90, 91]"
+    },
+    {
+      "claim": {
+        "variants": [
+          "\u1e25ar\u00e4q",
+          "\u1e25araq"
+        ],
+        "pages": [
+          94
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": true,
+      "evidence": "all 2 variants normalize to 'haraq' and appear on pages [94]"
+    },
+    {
+      "claim": {
+        "variants": [
+          "\u1e25a\u010di",
+          "\u1e25a\u1e6di"
+        ],
+        "pages": [
+          87,
+          93
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['haci', 'hati']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "ko'ot",
+          "k\u014d\u02beot",
+          "ko\u0294ot"
+        ],
+        "pages": [
+          98,
+          104,
+          112
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: [\"ko'ot\", 'koot']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "la\u02beay",
+          "l\u0101y"
+        ],
+        "pages": [
+          106
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['laay', 'lay']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "l\u0113li",
+          "l\u0101yli"
+        ],
+        "pages": [
+          108
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['layli', 'leli']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "m\u00e4xa\u1e6da",
+          "m\u00e4\u1e25a\u1e6da",
+          "m\u0101ha\u1e6da"
+        ],
+        "pages": [
+          92,
+          113,
+          114
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['mahata', 'maxata']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "m\u014dt",
+          "mo\u02beot"
+        ],
+        "pages": [
+          110,
+          122
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['moot', 'mot']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "m\u014dy",
+          "mo\u02bcoy"
+        ],
+        "pages": [
+          111,
+          124
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['mooy', 'moy']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "mu\u1e6d\u1e6d\u00ef",
+          "mutti"
+        ],
+        "pages": [
+          41,
+          123
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": true,
+      "evidence": "all 2 variants normalize to 'mutti' and appear on pages [41, 123]"
+    },
+    {
+      "claim": {
+        "variants": [
+          "n\u00e4d\u00e4ba",
+          "n\u0101\u1e0d\u00e4ba"
+        ],
+        "pages": [
+          76,
+          125
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": true,
+      "evidence": "all 2 variants normalize to 'nadaba' and appear on pages [76, 125]"
+    },
+    {
+      "claim": {
+        "variants": [
+          "n\u00e4\u010d\u010dih",
+          "n\u0101\u010d\u012bh"
+        ],
+        "pages": [
+          125
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['naccih', 'nacih']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "n\u0259sfi",
+          "ni\u0161fi",
+          "nisfi"
+        ],
+        "pages": [
+          40,
+          127
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['nisfi', 'n\u0259sfi']"
+    },
+    {
+      "claim": {
+        "variants": [
+          "q\u00e4lbi",
+          "qalbi"
+        ],
+        "pages": [
+          132,
+          142
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": true,
+      "evidence": "all 2 variants normalize to 'qalbi' and appear on pages [132, 142]"
+    },
+    {
+      "claim": {
+        "variants": [
+          "qulu'",
+          "qulu\u02be"
+        ],
+        "pages": [
+          132,
+          139
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['qulu', \"qulu'\"]"
+    },
+    {
+      "claim": {
+        "variants": [
+          "\u0161el\u0101da",
+          "\u0161\u0113l\u00e4da"
+        ],
+        "pages": [
+          60,
+          153
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": true,
+      "evidence": "all 2 variants normalize to 'selada' and appear on pages [60, 153]"
+    },
+    {
+      "claim": {
+        "variants": [
+          "\u1e6d\u00e4b\u00e4q\u00e4",
+          "\u1e6d\u00e4b\u00e4qa"
+        ],
+        "pages": [
+          98,
+          160
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": true,
+      "evidence": "all 2 variants normalize to 'tabaqa' and appear on pages [98, 160]"
+    },
+    {
+      "claim": {
+        "variants": [
+          "\u1e6d\u00e4l\u00e4q\u00e4",
+          "\u1e6d\u00e4l\u00e4qa"
+        ],
+        "pages": [
+          162
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": true,
+      "evidence": "all 2 variants normalize to 'talaqa' and appear on pages [162]"
+    },
+    {
+      "claim": {
+        "variants": [
+          "w\u00e4ldi",
+          "w\u0259ldi",
+          "w\u00e4ld\u00ef"
+        ],
+        "pages": [
+          55,
+          167
+        ]
+      },
+      "kind": "inconsistent_headwords",
+      "verified": "unverified",
+      "evidence": "variants do not normalize equal: ['waldi', 'w\u0259ldi']"
+    },
+    {
+      "claim": {
+        "cognate": "ind\u014d\u010d",
+        "headword": "id\u014d\u010d"
+      },
+      "kind": "cognate_mismatches",
+      "verified": "unverified",
+      "evidence": "headword exists but cognate normalizes to 'indoc' != 'idoc': cannot confirm they are one word"
+    },
+    {
+      "claim": {
+        "cognate": "ba\u1e93\u0101\u1e25a",
+        "headword": "b\u00e4z\u00e4ha"
+      },
+      "kind": "cognate_mismatches",
+      "verified": true,
+      "evidence": "headword exists and both forms normalize to 'bazaha': the mismatch is orthographic only"
+    },
+    {
+      "claim": {
+        "cognate": "ab\u00e4\u017eah",
+        "headword": "abza\u1e25"
+      },
+      "kind": "cognate_mismatches",
+      "verified": "unverified",
+      "evidence": "headword exists but cognate normalizes to 'abazah' != 'abzah': cannot confirm they are one word"
+    },
+    {
+      "claim": {
+        "cognate": "yib\u00e4\u017eih",
+        "headword": "yib\u00e4zhi"
+      },
+      "kind": "cognate_mismatches",
+      "verified": "unverified",
+      "evidence": "headword exists but cognate normalizes to 'yibazih' != 'yibazhi': cannot confirm they are one word"
+    },
+    {
+      "claim": {
+        "cognate": "w\u0259\u1e6da\u02bba",
+        "headword": "w\u0101\u1e6da\u0294a"
+      },
+      "kind": "cognate_mismatches",
+      "verified": "unverified",
+      "evidence": "headword exists but cognate normalizes to 'w\u0259taa' != 'wataa': cannot confirm they are one word"
+    },
+    {
+      "claim": {
+        "cognate": "w\u00e4\u1e6da'a",
+        "headword": "w\u0101\u1e6da\u0294a"
+      },
+      "kind": "cognate_mismatches",
+      "verified": "unverified",
+      "evidence": "headword exists but cognate normalizes to \"wata'a\" != 'wataa': cannot confirm they are one word"
+    },
+    {
+      "claim": {
+        "cognate": "mihd\u0101r",
+        "headword": "mi\u1e25d\u0101r"
+      },
+      "kind": "cognate_mismatches",
+      "verified": true,
+      "evidence": "headword exists and both forms normalize to 'mihdar': the mismatch is orthographic only"
+    },
+    {
+      "claim": {
+        "cognate": "m\u00e4t-n\u0101sa'",
+        "headword": "m\u00e4tn\u0101sa'"
+      },
+      "kind": "cognate_mismatches",
+      "verified": "unverified",
+      "evidence": "headword exists but cognate normalizes to \"mat-nasa'\" != \"matnasa'\": cannot confirm they are one word"
+    },
+    {
+      "claim": {
+        "cognate": "q\u0101bri",
+        "headword": "q\u00e4bri"
+      },
+      "kind": "cognate_mismatches",
+      "verified": false,
+      "evidence": "headword 'q\u00e4bri' not found among 3267 normalized headwords"
+    },
+    {
+      "claim": {
+        "cognate": "igi",
+        "headword": "i\u0121i"
+      },
+      "kind": "cognate_mismatches",
+      "verified": true,
+      "evidence": "headword exists and both forms normalize to 'igi': the mismatch is orthographic only"
+    },
+    {
+      "claim": {
+        "cognate": "zamb\u012b",
+        "headword": "z\u0259mbi"
+      },
+      "kind": "cognate_mismatches",
+      "verified": "unverified",
+      "evidence": "headword exists but cognate normalizes to 'zambi' != 'z\u0259mbi': cannot confirm they are one word"
+    },
+    {
+      "claim": {
+        "cognate": "g\u00e4ba'\u00e4",
+        "headword": "g\u0259ba\u02bca"
+      },
+      "kind": "cognate_mismatches",
+      "verified": "unverified",
+      "evidence": "headword exists but cognate normalizes to \"gaba'a\" != 'g\u0259baa': cannot confirm they are one word"
+    },
+    {
+      "claim": {
+        "cognate": "g\u00e4ba\u02bca",
+        "headword": "g\u0259ba\u02bca"
+      },
+      "kind": "cognate_mismatches",
+      "verified": "unverified",
+      "evidence": "headword exists but cognate normalizes to 'gabaa' != 'g\u0259baa': cannot confirm they are one word"
+    },
+    {
+      "claim": {
+        "cognate": "g\u0101f",
+        "headword": "g\u00e4f"
+      },
+      "kind": "cognate_mismatches",
+      "verified": true,
+      "evidence": "headword exists and both forms normalize to 'gaf': the mismatch is orthographic only"
+    },
+    {
+      "claim": {
+        "cognate": "d\u016bs\u00e4r",
+        "headword": "d\u016bss\u00e4r"
+      },
+      "kind": "cognate_mismatches",
+      "verified": "unverified",
+      "evidence": "headword exists but cognate normalizes to 'dusar' != 'dussar': cannot confirm they are one word"
+    },
+    {
+      "claim": {
+        "cognate": "ar\u0101b",
+        "headword": "ar\u00e4b"
+      },
+      "kind": "cognate_mismatches",
+      "verified": true,
+      "evidence": "headword exists and both forms normalize to 'arab': the mismatch is orthographic only"
+    },
+    {
+      "claim": {
+        "cognate": "n\u00e4\u010dih",
+        "headword": "n\u00e4\u010d\u010dih"
+      },
+      "kind": "cognate_mismatches",
+      "verified": "unverified",
+      "evidence": "headword exists but cognate normalizes to 'nacih' != 'naccih': cannot confirm they are one word"
+    },
+    {
+      "claim": {
+        "cognate": "d\u00e4l\u00e4ga",
+        "headword": "dil\u0101ga"
+      },
+      "kind": "cognate_mismatches",
+      "verified": "unverified",
+      "evidence": "headword exists but cognate normalizes to 'dalaga' != 'dilaga': cannot confirm they are one word"
+    },
+    {
+      "claim": {
+        "cognate": "gudor",
+        "headword": "gud\u014dr"
+      },
+      "kind": "cognate_mismatches",
+      "verified": false,
+      "evidence": "headword 'gud\u014dr' not found among 3267 normalized headwords"
+    },
+    {
+      "claim": {
+        "cognate": "\u1e25am\u0101\u010di",
+        "headword": "\u1e25am\u0101\u1e6d"
+      },
+      "kind": "cognate_mismatches",
+      "verified": "unverified",
+      "evidence": "headword exists but cognate normalizes to 'hamaci' != 'hamat': cannot confirm they are one word"
+    },
+    {
+      "claim": {
+        "forms": [
+          "g\u0101r",
+          "\u1308\u135e\u122d",
+          "\u062c\u0627\u0631"
+        ],
+        "problem": "same 'house' lexeme is written \u1308\u122d/\u1308\u135e\u122d with different vowel marks and Arabic \u062c\u0627\u0631; other entries use the shorter gar"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": false,
+      "evidence": "2 dataset entry(ies) already carry all three listed script forms: no cross-script conflict"
+    },
+    {
+      "claim": {
+        "forms": [
+          "mi",
+          "\u121a",
+          "\u0645"
+        ],
+        "problem": "water appears as mi/\u121a/\u0645, miy/\u121a\u12ed/\u0645\u064a and m\u012b/\u121a\u135e/\u0645\u064a"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": false,
+      "evidence": "1 dataset entry(ies) already carry all three listed script forms: no cross-script conflict"
+    },
+    {
+      "claim": {
+        "forms": [
+          "in\u010di",
+          "i\u1295\u010di",
+          "\u0646\u010d"
+        ],
+        "problem": "wood is in\u010di/i\u1295\u010di/\u0646\u010d, but also ingi/i\u1295\u130a/\u0646\u062c and inete/i\u1294\u1275/\u0646\u062a"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": "unverified",
+      "evidence": "could not attest all three scripts (latin=1, geez=0, arabic=2)"
+    },
+    {
+      "claim": {
+        "forms": [
+          "a\u1e6d\u0101n \u1e25\u016bl",
+          "a\u1320\u135e\u1295 \u1211\u135e\u120d",
+          "\u0627\u0637\u0627\u0646 \u062d\u0648\u0644"
+        ],
+        "problem": "plant used as medicine also appears as atan hil/a\u1270\u1295 \u1202\u120d/\u0627\u062a\u0627\u0646 \u0647\u0644"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": "unverified",
+      "evidence": "could not attest all three scripts (latin=3, geez=0, arabic=0)"
+    },
+    {
+      "claim": {
+        "forms": [
+          "ha\u010di",
+          "\u1200\u010di",
+          "\u0647\u0627\u010d"
+        ],
+        "problem": "back of body is ha\u010di/\u1200\u010di/\u0647\u0627\u010d in one entry but \u1e25a\u010di/\u1210\u010di/\u062d\u0627\u010d in another"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": true,
+      "evidence": "scripts attested but split across entries (latin=3, geez=1, arabic=1, shared=0)"
+    },
+    {
+      "claim": {
+        "forms": [
+          "subax",
+          "\u1231\u1260\u1325",
+          "\u0633\u0628\u0627\u0643"
+        ],
+        "problem": "dye is written \u1231\u1260\u1325 in one entry and \u1231\u1260\u135e\u1325 in sub\u0101x"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": false,
+      "evidence": "2 dataset entry(ies) already carry all three listed script forms: no cross-script conflict"
+    },
+    {
+      "claim": {
+        "forms": [
+          "guma",
+          "\u1309\u1218",
+          "\u062c\u0645\u0627"
+        ],
+        "problem": "guma is glossed 'blood-money | Friday' while gum'a/\u1309\u121d\u12a0 is separately glossed 'Friday'"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": false,
+      "evidence": "2 dataset entry(ies) already carry all three listed script forms: no cross-script conflict"
+    },
+    {
+      "claim": {
+        "forms": [
+          "\u0121um'a",
+          "\u0121u\u121d\u12a0",
+          "\u0121\u0645\u0627"
+        ],
+        "problem": "Friday is entered both with \u0121 and with g (gum'a/\u1309\u121d\u12a0/\u062c\u0645\u0627)"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": "unverified",
+      "evidence": "could not attest all three scripts (latin=3, geez=0, arabic=3)"
+    },
+    {
+      "claim": {
+        "forms": [
+          "ab\u014d\u010d",
+          "a\u1266\u135e\u010d",
+          "\u0627\u0628\u0648\u010d"
+        ],
+        "problem": "husband/hero appears as ab\u014d\u010d, ab\u00f6\u010d and abde/\u12a0\u1263\u12cd"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": "unverified",
+      "evidence": "could not attest all three scripts (latin=2, geez=0, arabic=1)"
+    },
+    {
+      "claim": {
+        "forms": [
+          "adurru",
+          "a\u12f1\u122d\u1229",
+          "\u0627\u062f\u0631\u0631"
+        ],
+        "problem": "cat occurs as adurru, aden/\u12a0\u12f4\u1295 and ad\u0101n/\u12a0\u12f0\u135e\u1295 with different Arabic spellings"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": "unverified",
+      "evidence": "could not attest all three scripts (latin=3, geez=0, arabic=2)"
+    },
+    {
+      "claim": {
+        "forms": [
+          "ax",
+          "a\u1325",
+          "\u0627\u0643"
+        ],
+        "problem": "you (sg. fem.) is ax/a\u1325/\u0627\u0643, while axax is 'you sg. masc.' and ax\u0101x 'you (sing.)'"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": true,
+      "evidence": "scripts attested but split across entries (latin=2, geez=2, arabic=2, shared=0)"
+    },
+    {
+      "claim": {
+        "forms": [
+          "hogi",
+          "\u1206\u130a",
+          "\u0647\u062c"
+        ],
+        "problem": "today is hogi/\u1206\u130a/\u0647\u062c and \u1e25\u014d\u0121i/\u1216\u135e\u0121i/\u062d\u0648\u0121"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": false,
+      "evidence": "1 dataset entry(ies) already carry all three listed script forms: no cross-script conflict"
+    },
+    {
+      "claim": {
+        "forms": [
+          "huluf baya",
+          "\u1201\u1209\u134d \u1260\u12e8",
+          "\u0647\u0644\u0641 \u0628\u0627\u064a\u0627"
+        ],
+        "problem": "pass/exceed is written with h in one entry and \u1e25 (\u1e25uluf b\u0101ya/\u1211\u1209\u134d/\u062d\u0644\u0641) in another"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": "unverified",
+      "evidence": "could not attest all three scripts (latin=2, geez=0, arabic=0)"
+    },
+    {
+      "claim": {
+        "forms": [
+          "isat",
+          "i\u1230\u1275",
+          "\u0633\u0627\u062a"
+        ],
+        "problem": "fire appears as isat/i\u1230\u1275, is\u0101t/i\u1230\u135e\u1275 and \u0259s\u0101t/\u12a5\u1230\u135e\u1275"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": true,
+      "evidence": "scripts attested but split across entries (latin=5, geez=1, arabic=5, shared=0)"
+    },
+    {
+      "claim": {
+        "forms": [
+          "azar",
+          "i\u12d8\u122d",
+          "\u0632\u0627\u0631"
+        ],
+        "problem": "paternal uncle is azar/i\u12d8\u122d/\u0632\u0627\u0631 but also iz\u0113r/i\u12dc\u135e\u122d/\u0632\u064a\u0631"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": true,
+      "evidence": "scripts attested but split across entries (latin=3, geez=2, arabic=1, shared=0)"
+    },
+    {
+      "claim": {
+        "forms": [
+          "qarsi",
+          "\u1240\u122d\u1232",
+          "\u0643\u0627\u0631\u0633"
+        ],
+        "problem": "Maria Theresa thaler is qarsi/\u1240\u122d\u1232 but also q\u00e4r\u0161i/\u1245\u122d\u0161i/\u0643\u0631\u0161"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": false,
+      "evidence": "1 dataset entry(ies) already carry all three listed script forms: no cross-script conflict"
+    },
+    {
+      "claim": {
+        "forms": [
+          "qahwa",
+          "\u1240\u1205\u12c8",
+          "\u0643\u0627\u0647\u0648\u0627"
+        ],
+        "problem": "coffee drink appears as qahwa/\u1240\u1205\u12c8/\u0643\u0627\u0647\u0648\u0627 and qa\u1e25wa/\u1240\u1215\u12c8/\u0643\u0627\u062d\u0648\u0627"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": false,
+      "evidence": "1 dataset entry(ies) already carry all three listed script forms: no cross-script conflict"
+    },
+    {
+      "claim": {
+        "forms": [
+          "sam",
+          "\u1230\u121d",
+          "\u0633\u0627\u0645"
+        ],
+        "problem": "sam means both 'share, portion' and 'owner of a butcher's shop'"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": false,
+      "evidence": "2 dataset entry(ies) already carry all three listed script forms: no cross-script conflict"
+    },
+    {
+      "claim": {
+        "forms": [
+          "\u0161ama",
+          "\u0161a\u1218",
+          "\u0161\u0627\u0645\u0627"
+        ],
+        "problem": "candle is \u0161ama/\u0161a\u1218/\u0161\u0627\u0645\u0627 but also sama/\u1230\u1218/\u0633\u0627\u0645\u0627"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": "unverified",
+      "evidence": "could not attest all three scripts (latin=4, geez=3, arabic=0)"
+    },
+    {
+      "claim": {
+        "forms": [
+          "tay",
+          "\u1270\u12ed",
+          "\u062a\u0627\u064a"
+        ],
+        "problem": "tay is 'black', while \u1e6d\u00e4y is 'black | sheep' and the entries differ in script"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": false,
+      "evidence": "1 dataset entry(ies) already carry all three listed script forms: no cross-script conflict"
+    },
+    {
+      "claim": {
+        "forms": [
+          "hurdi",
+          "\u1201\u122d\u12f2",
+          "\u0647\u0631\u062f"
+        ],
+        "problem": "yellow is hurdi/\u1201\u122d\u12f2/\u0647\u0631\u062f and \u1e25urdi/\u1211\u122d\u12f2/\u062d\u0631\u062f"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": false,
+      "evidence": "1 dataset entry(ies) already carry all three listed script forms: no cross-script conflict"
+    },
+    {
+      "claim": {
+        "forms": "gidir",
+        "geez": "\u130a\u12f2\u122d",
+        "arabic": "\u062c\u062f\u0631",
+        "problem": "gidir 'big' is separate from gidra 'rank' though both share Arabic \u062c\u062f\u0631"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": false,
+      "evidence": "1 dataset entry(ies) already carry all three listed script forms: no cross-script conflict"
+    },
+    {
+      "claim": {
+        "forms": [
+          "xamis",
+          "\u1320\u121a\u1235",
+          "\u0643\u0627\u0645\u0633"
+        ],
+        "problem": "Thursday is xamis/\u1320\u121a\u1235/\u0643\u0627\u0645\u0633 and yawm al-xamis/\u12e8\u12cd\u121d a\u120d-\u1320\u121a\u1235/\u064a\u0627\u0648\u0645 \u0627\u0644-\u0643\u0627\u0645\u0633"
+      },
+      "kind": "cross_script_conflicts",
+      "verified": false,
+      "evidence": "3 dataset entry(ies) already carry all three listed script forms: no cross-script conflict"
+    },
+    {
+      "claim": {
+        "canonical": "dukk\u0101n",
+        "variants": [
+          "dukkan",
+          "dukk\u0101n",
+          "dukan"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "form(s) not attested in the dataset: ['dukan']"
+    },
+    {
+      "claim": {
+        "canonical": "g\u0101r",
+        "variants": [
+          "gar",
+          "g\u0101r"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": true,
+      "evidence": "all 3 forms normalize to 'gar' and are carried by 2 dataset entries"
+    },
+    {
+      "claim": {
+        "canonical": "hammisti",
+        "variants": [
+          "\u1e25ammisti",
+          "hammisti"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": true,
+      "evidence": "all 3 forms normalize to 'hammisti' and are carried by 3 dataset entries"
+    },
+    {
+      "claim": {
+        "canonical": "mi",
+        "variants": [
+          "miy",
+          "m\u012b",
+          "mii"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "form(s) not attested in the dataset: ['mii']"
+    },
+    {
+      "claim": {
+        "canonical": "adurru",
+        "variants": [
+          "aden",
+          "ad\u0101n",
+          "adurru"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "forms normalize to multiple values: ['adan', 'aden', 'adurru']"
+    },
+    {
+      "claim": {
+        "canonical": "isat",
+        "variants": [
+          "is\u0101t",
+          "\u0259s\u0101t",
+          "osat"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "forms normalize to multiple values: ['isat', 'osat', '\u0259sat']"
+    },
+    {
+      "claim": {
+        "canonical": "guma",
+        "variants": [
+          "gum'a",
+          "guma",
+          "guma may"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963"
+        ],
+        "verdict": "homograph"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "forms normalize to multiple values: [\"gum'a\", 'guma', 'guma may']"
+    },
+    {
+      "claim": {
+        "canonical": "sam",
+        "variants": [
+          "s\u0101m",
+          "sam"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary",
+          "vision"
+        ],
+        "verdict": "homograph"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": true,
+      "evidence": "all 3 forms normalize to 'sam' and are carried by 2 dataset entries"
+    },
+    {
+      "claim": {
+        "canonical": "tay",
+        "variants": [
+          "\u1e6d\u00e4y",
+          "tay",
+          "\u1e6d\u0101y"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "different sense"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": true,
+      "evidence": "all 4 forms normalize to 'tay' and are carried by 2 dataset entries"
+    },
+    {
+      "claim": {
+        "canonical": "b\u0101ri",
+        "variants": [
+          "biri",
+          "beri",
+          "b\u0101ri"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "form(s) not attested in the dataset: ['beri']"
+    },
+    {
+      "claim": {
+        "canonical": "hogi",
+        "variants": [
+          "\u1e25\u014dgi",
+          "hogi"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": true,
+      "evidence": "all 3 forms normalize to 'hogi' and are carried by 2 dataset entries"
+    },
+    {
+      "claim": {
+        "canonical": "w\u00e4rhi",
+        "variants": [
+          "w\u0101rhi",
+          "wa\u1e25ri",
+          "w\u00e4\u1e25ri"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "forms normalize to multiple values: ['wahri', 'warhi']"
+    },
+    {
+      "claim": {
+        "canonical": "gidir",
+        "variants": [
+          "gidra",
+          "gidir"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary",
+          "vision"
+        ],
+        "verdict": "homograph"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "forms normalize to multiple values: ['gidir', 'gidra']"
+    },
+    {
+      "claim": {
+        "canonical": "qarsi",
+        "variants": [
+          "q\u00e4r\u0161i",
+          "qarsi"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": true,
+      "evidence": "all 3 forms normalize to 'qarsi' and are carried by 2 dataset entries"
+    },
+    {
+      "claim": {
+        "canonical": "m\u0113t",
+        "variants": [
+          "mit",
+          "m\u0113t"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "forms normalize to multiple values: ['met', 'mit']"
+    },
+    {
+      "claim": {
+        "canonical": "miz",
+        "variants": [
+          "m\u016bz",
+          "miz"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963"
+        ],
+        "verdict": "homograph"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "forms normalize to multiple values: ['miz', 'muz']"
+    },
+    {
+      "claim": {
+        "canonical": "subax",
+        "variants": [
+          "sib\u0101x",
+          "sub\u0101x",
+          "subx"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "form(s) not attested in the dataset: ['subx']"
+    },
+    {
+      "claim": {
+        "canonical": "hay",
+        "variants": [
+          "\u1e25ay",
+          "hay"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": true,
+      "evidence": "all 3 forms normalize to 'hay' and are carried by 2 dataset entries"
+    },
+    {
+      "claim": {
+        "canonical": "\u0101n",
+        "variants": [
+          "an",
+          "\u0101nn"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "form(s) not attested in the dataset: ['\u0101nn']"
+    },
+    {
+      "claim": {
+        "canonical": "axax",
+        "variants": [
+          "a\u1e2b\u0101\u1e2b",
+          "ax\u0101x"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "form(s) not attested in the dataset: ['a\u1e2b\u0101\u1e2b']"
+    },
+    {
+      "claim": {
+        "canonical": "faraz",
+        "variants": [
+          "f\u00e4r\u00e4z",
+          "feres",
+          "faraz"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "form(s) not attested in the dataset: ['feres']"
+    },
+    {
+      "claim": {
+        "canonical": "galib",
+        "variants": [
+          "g\u00e4l\u00e4b",
+          "galib",
+          "gilib"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "form(s) not attested in the dataset: ['gilib']"
+    },
+    {
+      "claim": {
+        "canonical": "hamburti",
+        "variants": [
+          "hambirti",
+          "hamb\u016brti",
+          "hamburti"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "forms normalize to multiple values: ['hambirti', 'hamburti']"
+    },
+    {
+      "claim": {
+        "canonical": "qitte",
+        "variants": [
+          "qitti",
+          "qitte",
+          "qitfe"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      "kind": "duplicate_or_split_entries",
+      "verified": "unverified",
+      "evidence": "form(s) not attested in the dataset: ['qitti', 'qitfe']"
+    },
+    {
+      "claim": {
+        "section": "morphology"
+      },
+      "kind": "morphology",
+      "verified": "unverified",
+      "evidence": "narrative section, not a mechanically checkable claim"
+    },
+    {
+      "claim": {
+        "section": "data_quality"
+      },
+      "kind": "data_quality",
+      "verified": "unverified",
+      "evidence": "narrative section, not a mechanically checkable claim"
+    }
+  ]
+}

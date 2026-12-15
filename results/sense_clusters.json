@@ -1,0 +1,445 @@
+{
+  "generated_by": "harari_ctx.lexicon",
+  "stats": {
+    "entries": 31756,
+    "entries_with_usable_senses": 31754,
+    "sense_records": 32828,
+    "skipped_sense_records": 2,
+    "distinct_lexemes": 19130,
+    "distinct_senses": 18531,
+    "clusters": 23350,
+    "singleton_clusters": 13983,
+    "multi_source_clusters": 9309,
+    "needs_adjudication": 25,
+    "distinct_source_labels": 189
+  },
+  "stat_definitions": {
+    "entries": "entry records loaded from the merged dataset",
+    "entries_with_usable_senses": "entries with at least one sense whose gloss survives normalization",
+    "sense_records": "non-empty sense definitions after gloss normalization (one per sense)",
+    "skipped_sense_records": "sense definitions dropped because nothing survives gloss normalization (empty, punctuation-only, or only articles)",
+    "distinct_lexemes": "distinct normalized headwords (harari_ctx.normalize)",
+    "distinct_senses": "distinct normalized gloss strings across all lexemes (global gloss vocabulary)",
+    "clusters": "distinct (lexeme, normalized gloss) pairs",
+    "singleton_clusters": "clusters with exactly one member sense",
+    "multi_source_clusters": "clusters whose members come from more than one source label",
+    "needs_adjudication": "multi-source clusters whose sources worded the definition differently after light cleanup; exact normalized equality alone is not proof the merge is right, so Savant should confirm",
+    "distinct_source_labels": "distinct source labels (source.label, else source.method)"
+  },
+  "gloss_normalization": [
+    "strip diacritics (combining marks)",
+    "casefold",
+    "replace punctuation with spaces",
+    "collapse whitespace",
+    "drop article tokens: the, a, an"
+  ],
+  "top_clusters": [
+    {
+      "lexeme": "abadan",
+      "headword": "abadan",
+      "normalized_gloss": "never",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "never"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "adim",
+      "headword": "adim",
+      "normalized_gloss": "tanned hide mostly red",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "tanned hide (mostly red)"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "agal",
+      "headword": "agal",
+      "normalized_gloss": "fate",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "fate"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "ahli",
+      "headword": "ahli",
+      "normalized_gloss": "relatives",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "relatives"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "alhad",
+      "headword": "alhad",
+      "normalized_gloss": "sunday",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "Sunday"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "alla",
+      "headword": "alla",
+      "normalized_gloss": "god",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "God"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "amin",
+      "headword": "Amin",
+      "normalized_gloss": "honest",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "honest"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "amir",
+      "headword": "amir",
+      "normalized_gloss": "sovereign king",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "sovereign, king",
+        "sovereign; king"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "amri",
+      "headword": "amri",
+      "normalized_gloss": "matter thing order",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "matter, thing, order",
+        "matter; thing; order"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "asara",
+      "headword": "asara",
+      "normalized_gloss": "effect",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "effect"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "asas",
+      "headword": "asas",
+      "normalized_gloss": "foundation",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "foundation"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "asita",
+      "headword": "asita",
+      "normalized_gloss": "young grain",
+      "size": 3,
+      "source_count": 2,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "'young grain'",
+        "young grain"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "askar",
+      "headword": "askar",
+      "normalized_gloss": "servant",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "askär 'soldier'; from Ar. ʻaskar.",
+        "vision"
+      ],
+      "raw_definitions": [
+        "servant"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "atir",
+      "headword": "atir",
+      "normalized_gloss": "scent perfume",
+      "size": 3,
+      "source_count": 2,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "scent, perfume",
+        "scent; perfume"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "awwalani",
+      "headword": "awwalani",
+      "normalized_gloss": "ancient",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "ancient"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "axir",
+      "headword": "axir",
+      "normalized_gloss": "last",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "last"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "axira",
+      "headword": "Axira",
+      "normalized_gloss": "future life future world",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "future life, future world",
+        "future life; future world"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "aya",
+      "headword": "aya",
+      "normalized_gloss": "koranic verse",
+      "size": 3,
+      "source_count": 3,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "Koranic verse"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "balabat",
+      "headword": "balabat",
+      "normalized_gloss": "noble",
+      "size": 3,
+      "source_count": 2,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "ocr+vision"
+      ],
+      "raw_definitions": [
+        "noble",
+        "noble'"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "balaga",
+      "headword": "balaga",
+      "normalized_gloss": "be adolescent be of age of puberty",
+      "size": 3,
+      "source_count": 2,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "ocr+vision"
+      ],
+      "raw_definitions": [
+        "be adolescent, be of age of puberty",
+        "be adolescent, be of age of puberty'",
+        "be adolescent; be of age of puberty"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "balagara",
+      "headword": "balagara",
+      "normalized_gloss": "adversary",
+      "size": 3,
+      "source_count": 2,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "ocr+vision"
+      ],
+      "raw_definitions": [
+        "adversary",
+        "adversary'"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "balage",
+      "headword": "balage",
+      "normalized_gloss": "rude ill mannered",
+      "size": 3,
+      "source_count": 2,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "ocr+vision"
+      ],
+      "raw_definitions": [
+        "rude, ill-mannered",
+        "rude, ill-mannered'",
+        "rude; ill-mannered"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "balaha",
+      "headword": "balaha",
+      "normalized_gloss": "be sharp",
+      "size": 3,
+      "source_count": 2,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "ocr+vision"
+      ],
+      "raw_definitions": [
+        "be sharp",
+        "be sharp'"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "balaxa",
+      "headword": "balaxa",
+      "normalized_gloss": "be of age of puberty be adolescent",
+      "size": 3,
+      "source_count": 2,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "ocr+vision"
+      ],
+      "raw_definitions": [
+        "be of age of puberty, be adolescent",
+        "be of age of puberty, be adolescent'",
+        "be of age of puberty; be adolescent"
+      ],
+      "needs_adjudication": false
+    },
+    {
+      "lexeme": "baqla",
+      "headword": "baqla",
+      "normalized_gloss": "hundred",
+      "size": 3,
+      "source_count": 2,
+      "sources": [
+        "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+        "vision"
+      ],
+      "raw_definitions": [
+        "'hundred'",
+        "hundred"
+      ],
+      "needs_adjudication": false
+    }
+  ],
+  "dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json"
+}
