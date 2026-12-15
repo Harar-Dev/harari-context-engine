@@ -4,10 +4,10 @@ Deadline: Dec 15, 11:59 PM PT. Entry needs: public repo + X post + form.
 
 ## Checklist
 
-- [ ] Repo public: github.com/axialhash/harari-context-engine
-- [ ] Screenshots attached to the post (corpus.harar.dev + run stats)
-- [ ] X post published from Ash's public account
-- [ ] Form submitted with repo link + post link
+- [x] Repo public: github.com/axialhash/harari-context-engine
+- [x] Screenshots attached to the post (docs/demo.png)
+- [x] X post published from Ash's public account (2026-12-15)
+- [x] Form submitted with repo link + post link (2026-12-15)
 
 ## X post (draft)
 
