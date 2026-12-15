@@ -1,0 +1,1530 @@
+{
+  "generated_by": "harari_ctx.hararibooks",
+  "archive": "/home/hash/projects/harari/external_sources/hararibooks",
+  "max_records": 50000,
+  "inventory": {
+    "files_inventoried": 101,
+    "text_dumps": 35,
+    "documents": 66,
+    "text_sources": 44,
+    "by_origin": {
+      "pdftotext": 9,
+      "text_dump": 35
+    },
+    "files": [
+      {
+        "path": "files/1tljkK.pdf",
+        "kind": "pdf",
+        "bytes": 1554324,
+        "text_source": "files/1tljkK.pdf",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/3JFCAn",
+        "kind": "pdf",
+        "bytes": 15171307,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (619 chars)"
+      },
+      {
+        "path": "files/4M9j5n",
+        "kind": "pdf",
+        "bytes": 2467267,
+        "text_source": "text/4M9j5n.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/4ZAVH4.pdf",
+        "kind": "pdf",
+        "bytes": 1357405,
+        "text_source": "files/4ZAVH4.pdf",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/AInDWJ",
+        "kind": "pdf",
+        "bytes": 5167128,
+        "text_source": "text/AInDWJ.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/Cfcand",
+        "kind": "pdf",
+        "bytes": 1633844,
+        "text_source": "text/Cfcand.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/Du8kEu.pdf",
+        "kind": "pdf",
+        "bytes": 13950020,
+        "text_source": "text/Du8kEu.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/Jv7msq",
+        "kind": "pdf",
+        "bytes": 3028478,
+        "text_source": "text/Jv7msq.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/LX26V9.pdf",
+        "kind": "pdf",
+        "bytes": 1965072,
+        "text_source": null,
+        "extractable": false,
+        "reason": "pdftotext failed: Syntax Error: Couldn't find trailer dictionary"
+      },
+      {
+        "path": "files/QE7us0",
+        "kind": "pdf",
+        "bytes": 1186350,
+        "text_source": "text/QE7us0.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/RffbYX.pdf",
+        "kind": "pdf",
+        "bytes": 675439,
+        "text_source": "text/RffbYX.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/XIrxRe",
+        "kind": "pdf",
+        "bytes": 2038014,
+        "text_source": "text/XIrxRe.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/Y6iMBU",
+        "kind": "pdf",
+        "bytes": 1451424,
+        "text_source": "text/Y6iMBU.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/YVr241",
+        "kind": "pdf",
+        "bytes": 985995,
+        "text_source": "text/YVr241.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/aadaa-oromoo-hundanee-h7j.pdf",
+        "kind": "pdf",
+        "bytes": 407430,
+        "text_source": "text/aadaa-oromoo-hundanee-h7j.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/articles-of-harar-cultur-history-and-harari-aja",
+        "kind": "pdf",
+        "bytes": 2896193,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/beleaguered-muslim-fortresses-and-ethiopian-imperial-expansion-fwr.pdf",
+        "kind": "pdf",
+        "bytes": 601137,
+        "text_source": "text/beleaguered-muslim-fortresses-and-ethiopian-imperial-expansion-fwr.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/biti-tinir-mjr.pdf",
+        "kind": "pdf",
+        "bytes": 696547,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/cB82IE.pdf",
+        "kind": "pdf",
+        "bytes": 242347,
+        "text_source": "text/cB82IE.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/case-study-the-walled-city-of-harar-jugol-fuf.pdf",
+        "kind": "pdf",
+        "bytes": 5413855,
+        "text_source": "text/case-study-the-walled-city-of-harar-jugol-fuf.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/chelenqo-by-ustaz-kibo-xej",
+        "kind": "pdf",
+        "bytes": 1329190,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/dil-shahan-qc0.pdf",
+        "kind": "pdf",
+        "bytes": 375923,
+        "text_source": "text/dil-shahan-qc0.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/etymological-dictionary-of-harari-hqq.pdf",
+        "kind": "pdf",
+        "bytes": 15959059,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (59 chars)"
+      },
+      {
+        "path": "files/etymological-dictionary-of-harari-ntd.pdf",
+        "kind": "pdf",
+        "bytes": 14154670,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/experience-harar-lau.part",
+        "kind": "pdf",
+        "bytes": 41267200,
+        "text_source": null,
+        "extractable": false,
+        "reason": "pdftotext failed: Syntax Error: Couldn't find trailer dictionary"
+      },
+      {
+        "path": "files/fEWH3z.pdf",
+        "kind": "pdf",
+        "bytes": 296431,
+        "text_source": "text/fEWH3z.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/fathimainaharar-f3x",
+        "kind": "pdf",
+        "bytes": 10825593,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (254 chars)"
+      },
+      {
+        "path": "files/fathlul-rahman-z9d.part",
+        "kind": "pdf",
+        "bytes": 14520320,
+        "text_source": null,
+        "extractable": false,
+        "reason": "pdftotext failed: Syntax Error: Couldn't find trailer dictionary"
+      },
+      {
+        "path": "files/gey-sinan-dadwa-hifot-lpk.pdf",
+        "kind": "pdf",
+        "bytes": 5433625,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/gey-sinanwa-hifot-zmh",
+        "kind": "pdf",
+        "bytes": 5433625,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/gpGaGX.pdf",
+        "kind": "pdf",
+        "bytes": 5250467,
+        "text_source": "files/gpGaGX.pdf",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/haq-abeala-where-is-justice-truth-edv",
+        "kind": "pdf",
+        "bytes": 1753704,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/harar-jugal-historical-quality-to-treasure-uqo.pdf",
+        "kind": "pdf",
+        "bytes": 8597405,
+        "text_source": "files/harar-jugal-historical-quality-to-treasure-uqo.pdf",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/harar-town-and-its-neighbours-in-the-nineteenth-century1-ayd.pdf",
+        "kind": "pdf",
+        "bytes": 1188535,
+        "text_source": "text/harar-town-and-its-neighbours-in-the-nineteenth-century1-ayd.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/harari-basketry-an-art-and-its-function-in-harari-society-fmj.pdf",
+        "kind": "pdf",
+        "bytes": 839615,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/harari-basketry-through-the-eyes-of-amina-ismael-sherif-dhe.pdf",
+        "kind": "pdf",
+        "bytes": 940010,
+        "text_source": "text/harari-basketry-through-the-eyes-of-amina-ismael-sherif-dhe.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/harari-gey-fekerach-065",
+        "kind": "pdf",
+        "bytes": 6550673,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/harari-idioms-aau.pdf",
+        "kind": "pdf",
+        "bytes": 9216647,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/harari-khadnat-bbz",
+        "kind": "pdf",
+        "bytes": 10306970,
+        "text_source": "text/harari-khadnat-bbz.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/harari-makhmakha-proverbs-td6",
+        "kind": "pdf",
+        "bytes": 6798220,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/harari-wij-metfeqer-pk6",
+        "kind": "pdf",
+        "bytes": 7504645,
+        "text_source": "text/harari-wij-metfeqer-pk6.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/history-of-harar-and-the-hararis-msn.pdf",
+        "kind": "pdf",
+        "bytes": 6142164,
+        "text_source": "files/history-of-harar-and-the-hararis-msn.pdf",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/in-the-city-of-saints-uxg.pdf",
+        "kind": "pdf",
+        "bytes": 1471716,
+        "text_source": "text/in-the-city-of-saints-uxg.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/islam-of-yesterday-and-of-today-gen",
+        "kind": "pdf",
+        "bytes": 3759794,
+        "text_source": "text/islam-of-yesterday-and-of-today-gen.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/islam-of-yesterday-and-of-today-vd4.pdf",
+        "kind": "pdf",
+        "bytes": 3759794,
+        "text_source": "text/islam-of-yesterday-and-of-today-vd4.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/keetab-al-fraeed-8zf",
+        "kind": "pdf",
+        "bytes": 12008281,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/ktab-shrf-alaaalmyn-0lu",
+        "kind": "pdf",
+        "bytes": 13956525,
+        "text_source": "text/ktab-shrf-alaaalmyn-0lu.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/meshiya-dictionary-ml7",
+        "kind": "pdf",
+        "bytes": 1650379,
+        "text_source": "text/meshiya-dictionary-ml7.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/mkhtsr-ktab-alfth-alrhmany-cbl.pdf",
+        "kind": "pdf",
+        "bytes": 3853805,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/nGlvuL",
+        "kind": "pdf",
+        "bytes": 1357405,
+        "text_source": "text/nGlvuL.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/nv8wl7",
+        "kind": "pdf",
+        "bytes": 14518541,
+        "text_source": "text/nv8wl7.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/quran-karim-harari-sinanbe-tarjamazo-bih.pdf",
+        "kind": "pdf",
+        "bytes": 2251582,
+        "text_source": "text/quran-karim-harari-sinanbe-tarjamazo-bih.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/rFnlRi",
+        "kind": "pdf",
+        "bytes": 18706365,
+        "text_source": "text/rFnlRi.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/recasting-gragn-pte.pdf",
+        "kind": "pdf",
+        "bytes": 412586,
+        "text_source": "text/recasting-gragn-pte.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/seenaa-hararii-fi-harar-0yz",
+        "kind": "pdf",
+        "bytes": 22804875,
+        "text_source": "text/seenaa-hararii-fi-harar-0yz.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/spoken-harari-in-conversation-uzv.pdf",
+        "kind": "pdf",
+        "bytes": 1842735,
+        "text_source": "files/spoken-harari-in-conversation-uzv.pdf",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/sqprxN.pdf",
+        "kind": "pdf",
+        "bytes": 1018696,
+        "text_source": "files/sqprxN.pdf",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/tarikh-mamalak-al-harar-jjx.pdf",
+        "kind": "pdf",
+        "bytes": 6301272,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/the-geography-of-the-ancient-walled-city-of-harar-v69.pdf",
+        "kind": "pdf",
+        "bytes": 16431293,
+        "text_source": "text/the-geography-of-the-ancient-walled-city-of-harar-v69.pdf.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/uVm7Jw",
+        "kind": "pdf",
+        "bytes": 955532,
+        "text_source": "text/uVm7Jw.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/wareg-zaman-dlc",
+        "kind": "pdf",
+        "bytes": 45055158,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/wlxWui",
+        "kind": "pdf",
+        "bytes": 13242318,
+        "text_source": "text/wlxWui.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/xPAqwY",
+        "kind": "pdf",
+        "bytes": 14687400,
+        "text_source": null,
+        "extractable": false,
+        "reason": "no usable text layer (0 chars)"
+      },
+      {
+        "path": "files/xWNcIZ",
+        "kind": "pdf",
+        "bytes": 5710966,
+        "text_source": "text/xWNcIZ.txt",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/xkF2jP.pdf",
+        "kind": "pdf",
+        "bytes": 1798677,
+        "text_source": "files/xkF2jP.pdf",
+        "extractable": true,
+        "reason": null
+      },
+      {
+        "path": "files/zEBcY2.pdf",
+        "kind": "pdf",
+        "bytes": 2534548,
+        "text_source": "files/zEBcY2.pdf",
+        "extractable": true,
+        "reason": null
+      }
+    ]
+  },
+  "totals": {
+    "lines_read": 346297,
+    "languages": {
+      "har": 33926,
+      "none": 114048,
+      "eth_uncertain": 52746,
+      "lat_other": 65823,
+      "eng": 48711,
+      "amh": 21000,
+      "oro": 4158,
+      "ara": 5885
+    },
+    "harari_lines": 33926,
+    "harari_by_confidence": {
+      "high": 6857,
+      "medium": 27069,
+      "low": 0
+    },
+    "harari_records_before_dedupe": 33926,
+    "harari_records_after_dedupe": 25251,
+    "records_written": 25251,
+    "pairs": 433,
+    "duplicates": 8675,
+    "cap_dropped": 0
+  },
+  "not_text_extractable": [
+    {
+      "path": "files/3JFCAn",
+      "bytes": 15171307,
+      "reason": "no usable text layer (619 chars)"
+    },
+    {
+      "path": "files/LX26V9.pdf",
+      "bytes": 1965072,
+      "reason": "pdftotext failed: Syntax Error: Couldn't find trailer dictionary"
+    },
+    {
+      "path": "files/articles-of-harar-cultur-history-and-harari-aja",
+      "bytes": 2896193,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/biti-tinir-mjr.pdf",
+      "bytes": 696547,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/chelenqo-by-ustaz-kibo-xej",
+      "bytes": 1329190,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/etymological-dictionary-of-harari-hqq.pdf",
+      "bytes": 15959059,
+      "reason": "no usable text layer (59 chars)"
+    },
+    {
+      "path": "files/etymological-dictionary-of-harari-ntd.pdf",
+      "bytes": 14154670,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/experience-harar-lau.part",
+      "bytes": 41267200,
+      "reason": "pdftotext failed: Syntax Error: Couldn't find trailer dictionary"
+    },
+    {
+      "path": "files/fathimainaharar-f3x",
+      "bytes": 10825593,
+      "reason": "no usable text layer (254 chars)"
+    },
+    {
+      "path": "files/fathlul-rahman-z9d.part",
+      "bytes": 14520320,
+      "reason": "pdftotext failed: Syntax Error: Couldn't find trailer dictionary"
+    },
+    {
+      "path": "files/gey-sinan-dadwa-hifot-lpk.pdf",
+      "bytes": 5433625,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/gey-sinanwa-hifot-zmh",
+      "bytes": 5433625,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/haq-abeala-where-is-justice-truth-edv",
+      "bytes": 1753704,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/harari-basketry-an-art-and-its-function-in-harari-society-fmj.pdf",
+      "bytes": 839615,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/harari-gey-fekerach-065",
+      "bytes": 6550673,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/harari-idioms-aau.pdf",
+      "bytes": 9216647,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/harari-makhmakha-proverbs-td6",
+      "bytes": 6798220,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/keetab-al-fraeed-8zf",
+      "bytes": 12008281,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/mkhtsr-ktab-alfth-alrhmany-cbl.pdf",
+      "bytes": 3853805,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/tarikh-mamalak-al-harar-jjx.pdf",
+      "bytes": 6301272,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/wareg-zaman-dlc",
+      "bytes": 45055158,
+      "reason": "no usable text layer (0 chars)"
+    },
+    {
+      "path": "files/xPAqwY",
+      "bytes": 14687400,
+      "reason": "no usable text layer (0 chars)"
+    }
+  ],
+  "per_file": [
+    {
+      "path": "files/1tljkK.pdf",
+      "origin": "pdftotext",
+      "chars": 46308,
+      "lines": 2320,
+      "languages": {
+        "har": 1090,
+        "none": 987,
+        "eth_uncertain": 242,
+        "lat_other": 1
+      },
+      "harari": 1090,
+      "harari_by_confidence": {
+        "medium": 1030,
+        "high": 60
+      },
+      "pairs": 0,
+      "prior": "har"
+    },
+    {
+      "path": "text/4M9j5n.txt",
+      "origin": "text_dump",
+      "chars": 181901,
+      "lines": 7686,
+      "languages": {
+        "har": 3943,
+        "none": 2667,
+        "eth_uncertain": 1012,
+        "lat_other": 55,
+        "eng": 7,
+        "amh": 2
+      },
+      "harari": 3943,
+      "harari_by_confidence": {
+        "medium": 2598,
+        "high": 1345
+      },
+      "pairs": 7,
+      "prior": "har"
+    },
+    {
+      "path": "files/4ZAVH4.pdf",
+      "origin": "pdftotext",
+      "chars": 175316,
+      "lines": 4632,
+      "languages": {
+        "har": 2628,
+        "none": 1428,
+        "eth_uncertain": 323,
+        "amh": 139,
+        "lat_other": 106,
+        "eng": 8
+      },
+      "harari": 2628,
+      "harari_by_confidence": {
+        "high": 1209,
+        "medium": 1419
+      },
+      "pairs": 149,
+      "prior": "har"
+    },
+    {
+      "path": "text/AInDWJ.txt",
+      "origin": "text_dump",
+      "chars": 230745,
+      "lines": 7799,
+      "languages": {
+        "eth_uncertain": 3858,
+        "none": 1326,
+        "amh": 2033,
+        "lat_other": 161,
+        "eng": 125,
+        "har": 296
+      },
+      "harari": 296,
+      "harari_by_confidence": {
+        "high": 257,
+        "medium": 39
+      },
+      "pairs": 23,
+      "prior": "amh"
+    },
+    {
+      "path": "text/Cfcand.txt",
+      "origin": "text_dump",
+      "chars": 23804,
+      "lines": 2589,
+      "languages": {
+        "har": 1016,
+        "none": 1162,
+        "eth_uncertain": 407,
+        "lat_other": 4
+      },
+      "harari": 1016,
+      "harari_by_confidence": {
+        "medium": 916,
+        "high": 100
+      },
+      "pairs": 0,
+      "prior": "har"
+    },
+    {
+      "path": "text/Du8kEu.pdf.txt",
+      "origin": "text_dump",
+      "chars": 374983,
+      "lines": 13834,
+      "languages": {
+        "eth_uncertain": 6562,
+        "amh": 4535,
+        "none": 2680,
+        "lat_other": 18,
+        "har": 35,
+        "eng": 4
+      },
+      "harari": 35,
+      "harari_by_confidence": {
+        "medium": 7,
+        "high": 28
+      },
+      "pairs": 10,
+      "prior": "amh"
+    },
+    {
+      "path": "text/Jv7msq.txt",
+      "origin": "text_dump",
+      "chars": 448529,
+      "lines": 52559,
+      "languages": {
+        "har": 3086,
+        "none": 19019,
+        "eth_uncertain": 14902,
+        "lat_other": 11622,
+        "oro": 411,
+        "amh": 3518,
+        "eng": 1
+      },
+      "harari": 3086,
+      "harari_by_confidence": {
+        "high": 676,
+        "medium": 2410
+      },
+      "pairs": 13,
+      "prior": null
+    },
+    {
+      "path": "text/QE7us0.txt",
+      "origin": "text_dump",
+      "chars": 13760,
+      "lines": 458,
+      "languages": {
+        "har": 250,
+        "none": 102,
+        "eth_uncertain": 68,
+        "lat_other": 26,
+        "eng": 12
+      },
+      "harari": 250,
+      "harari_by_confidence": {
+        "medium": 135,
+        "high": 115
+      },
+      "pairs": 0,
+      "prior": "har"
+    },
+    {
+      "path": "text/RffbYX.pdf.txt",
+      "origin": "text_dump",
+      "chars": 97102,
+      "lines": 6548,
+      "languages": {
+        "lat_other": 3746,
+        "none": 2786,
+        "har": 13,
+        "eng": 3
+      },
+      "harari": 13,
+      "harari_by_confidence": {
+        "medium": 13
+      },
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "text/XIrxRe.txt",
+      "origin": "text_dump",
+      "chars": 31222,
+      "lines": 1854,
+      "languages": {
+        "har": 1034,
+        "none": 635,
+        "eth_uncertain": 185
+      },
+      "harari": 1034,
+      "harari_by_confidence": {
+        "medium": 983,
+        "high": 51
+      },
+      "pairs": 0,
+      "prior": "har"
+    },
+    {
+      "path": "text/Y6iMBU.txt",
+      "origin": "text_dump",
+      "chars": 91480,
+      "lines": 7200,
+      "languages": {
+        "har": 5438,
+        "none": 1209,
+        "eth_uncertain": 553
+      },
+      "harari": 5438,
+      "harari_by_confidence": {
+        "medium": 5295,
+        "high": 143
+      },
+      "pairs": 0,
+      "prior": "har"
+    },
+    {
+      "path": "text/YVr241.txt",
+      "origin": "text_dump",
+      "chars": 141823,
+      "lines": 27486,
+      "languages": {
+        "har": 2651,
+        "none": 16838,
+        "eth_uncertain": 6642,
+        "lat_other": 28,
+        "amh": 1327
+      },
+      "harari": 2651,
+      "harari_by_confidence": {
+        "medium": 2594,
+        "high": 57
+      },
+      "pairs": 1,
+      "prior": null
+    },
+    {
+      "path": "text/aadaa-oromoo-hundanee-h7j.pdf.txt",
+      "origin": "text_dump",
+      "chars": 88688,
+      "lines": 3145,
+      "languages": {
+        "lat_other": 2582,
+        "none": 322,
+        "oro": 240,
+        "har": 1
+      },
+      "harari": 1,
+      "harari_by_confidence": {
+        "medium": 1
+      },
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "text/beleaguered-muslim-fortresses-and-ethiopian-imperial-expansion-fwr.pdf.txt",
+      "origin": "text_dump",
+      "chars": 103487,
+      "lines": 1802,
+      "languages": {
+        "lat_other": 383,
+        "none": 442,
+        "eng": 977
+      },
+      "harari": 0,
+      "harari_by_confidence": {},
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "text/cB82IE.pdf.txt",
+      "origin": "text_dump",
+      "chars": 4294,
+      "lines": 352,
+      "languages": {
+        "har": 110,
+        "eth_uncertain": 47,
+        "none": 186,
+        "lat_other": 8,
+        "amh": 1
+      },
+      "harari": 110,
+      "harari_by_confidence": {
+        "medium": 94,
+        "high": 16
+      },
+      "pairs": 0,
+      "prior": "har"
+    },
+    {
+      "path": "text/case-study-the-walled-city-of-harar-jugol-fuf.pdf.txt",
+      "origin": "text_dump",
+      "chars": 222398,
+      "lines": 4836,
+      "languages": {
+        "eng": 2132,
+        "lat_other": 969,
+        "none": 1735
+      },
+      "harari": 0,
+      "harari_by_confidence": {},
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "text/dil-shahan-qc0.pdf.txt",
+      "origin": "text_dump",
+      "chars": 21272,
+      "lines": 1232,
+      "languages": {
+        "eth_uncertain": 526,
+        "none": 137,
+        "har": 547,
+        "lat_other": 15,
+        "eng": 7
+      },
+      "harari": 547,
+      "harari_by_confidence": {
+        "medium": 508,
+        "high": 39
+      },
+      "pairs": 0,
+      "prior": "har"
+    },
+    {
+      "path": "text/fEWH3z.pdf.txt",
+      "origin": "text_dump",
+      "chars": 25935,
+      "lines": 445,
+      "languages": {
+        "lat_other": 109,
+        "eng": 287,
+        "none": 49
+      },
+      "harari": 0,
+      "harari_by_confidence": {},
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "files/gpGaGX.pdf",
+      "origin": "pdftotext",
+      "chars": 71862,
+      "lines": 2404,
+      "languages": {
+        "eth_uncertain": 720,
+        "amh": 753,
+        "none": 924,
+        "lat_other": 6,
+        "har": 1
+      },
+      "harari": 1,
+      "harari_by_confidence": {
+        "high": 1
+      },
+      "pairs": 1,
+      "prior": "amh"
+    },
+    {
+      "path": "files/harar-jugal-historical-quality-to-treasure-uqo.pdf",
+      "origin": "pdftotext",
+      "chars": 157578,
+      "lines": 5017,
+      "languages": {
+        "lat_other": 1829,
+        "none": 1767,
+        "eng": 1421
+      },
+      "harari": 0,
+      "harari_by_confidence": {},
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "text/harar-town-and-its-neighbours-in-the-nineteenth-century1-ayd.pdf.txt",
+      "origin": "text_dump",
+      "chars": 55711,
+      "lines": 926,
+      "languages": {
+        "lat_other": 132,
+        "none": 202,
+        "eng": 592
+      },
+      "harari": 0,
+      "harari_by_confidence": {},
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "text/harari-basketry-through-the-eyes-of-amina-ismael-sherif-dhe.pdf.txt",
+      "origin": "text_dump",
+      "chars": 32997,
+      "lines": 467,
+      "languages": {
+        "lat_other": 73,
+        "none": 51,
+        "eng": 343
+      },
+      "harari": 0,
+      "harari_by_confidence": {},
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "text/harari-khadnat-bbz.txt",
+      "origin": "text_dump",
+      "chars": 2940,
+      "lines": 1261,
+      "languages": {
+        "lat_other": 630,
+        "none": 631
+      },
+      "harari": 0,
+      "harari_by_confidence": {},
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "text/harari-wij-metfeqer-pk6.txt",
+      "origin": "text_dump",
+      "chars": 2132,
+      "lines": 821,
+      "languages": {
+        "lat_other": 410,
+        "none": 411
+      },
+      "harari": 0,
+      "harari_by_confidence": {},
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "files/history-of-harar-and-the-hararis-msn.pdf",
+      "origin": "pdftotext",
+      "chars": 676920,
+      "lines": 15279,
+      "languages": {
+        "lat_other": 3580,
+        "eng": 8842,
+        "none": 2856,
+        "har": 1
+      },
+      "harari": 1,
+      "harari_by_confidence": {
+        "medium": 1
+      },
+      "pairs": 1,
+      "prior": null
+    },
+    {
+      "path": "text/in-the-city-of-saints-uxg.pdf.txt",
+      "origin": "text_dump",
+      "chars": 699735,
+      "lines": 12581,
+      "languages": {
+        "eng": 7346,
+        "lat_other": 2966,
+        "none": 2269
+      },
+      "harari": 0,
+      "harari_by_confidence": {},
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "text/islam-of-yesterday-and-of-today-gen.txt",
+      "origin": "text_dump",
+      "chars": 1007369,
+      "lines": 19954,
+      "languages": {
+        "lat_other": 2223,
+        "eng": 11804,
+        "none": 5081,
+        "eth_uncertain": 81,
+        "amh": 22,
+        "ara": 733,
+        "har": 10
+      },
+      "harari": 10,
+      "harari_by_confidence": {
+        "medium": 10
+      },
+      "pairs": 5,
+      "prior": null
+    },
+    {
+      "path": "text/islam-of-yesterday-and-of-today-vd4.pdf.txt",
+      "origin": "text_dump",
+      "chars": 1007369,
+      "lines": 19954,
+      "languages": {
+        "lat_other": 2223,
+        "eng": 11804,
+        "none": 5081,
+        "eth_uncertain": 81,
+        "amh": 22,
+        "ara": 733,
+        "har": 10
+      },
+      "harari": 10,
+      "harari_by_confidence": {
+        "medium": 10
+      },
+      "pairs": 5,
+      "prior": null
+    },
+    {
+      "path": "text/ktab-shrf-alaaalmyn-0lu.txt",
+      "origin": "text_dump",
+      "chars": 233339,
+      "lines": 4540,
+      "languages": {
+        "none": 767,
+        "ara": 3769,
+        "lat_other": 4
+      },
+      "harari": 0,
+      "harari_by_confidence": {},
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "text/meshiya-dictionary-ml7.txt",
+      "origin": "text_dump",
+      "chars": 292453,
+      "lines": 41837,
+      "languages": {
+        "amh": 16,
+        "har": 739,
+        "lat_other": 23176,
+        "none": 17459,
+        "eth_uncertain": 43,
+        "oro": 93,
+        "eng": 311
+      },
+      "harari": 739,
+      "harari_by_confidence": {
+        "medium": 678,
+        "high": 61
+      },
+      "pairs": 0,
+      "prior": "har"
+    },
+    {
+      "path": "text/nGlvuL.txt",
+      "origin": "text_dump",
+      "chars": 157562,
+      "lines": 6700,
+      "languages": {
+        "har": 3097,
+        "none": 2329,
+        "eth_uncertain": 840,
+        "amh": 138,
+        "lat_other": 288,
+        "eng": 8
+      },
+      "harari": 3097,
+      "harari_by_confidence": {
+        "high": 1137,
+        "medium": 1960
+      },
+      "pairs": 55,
+      "prior": "har"
+    },
+    {
+      "path": "text/nv8wl7.txt",
+      "origin": "text_dump",
+      "chars": 373856,
+      "lines": 12244,
+      "languages": {
+        "eth_uncertain": 5192,
+        "none": 3949,
+        "amh": 2636,
+        "lat_other": 278,
+        "har": 65,
+        "eng": 124
+      },
+      "harari": 65,
+      "harari_by_confidence": {
+        "high": 53,
+        "medium": 12
+      },
+      "pairs": 25,
+      "prior": "amh"
+    },
+    {
+      "path": "text/quran-karim-harari-sinanbe-tarjamazo-bih.pdf.txt",
+      "origin": "text_dump",
+      "chars": 85394,
+      "lines": 4664,
+      "languages": {
+        "lat_other": 887,
+        "none": 2457,
+        "ara": 650,
+        "har": 662,
+        "eth_uncertain": 8
+      },
+      "harari": 662,
+      "harari_by_confidence": {
+        "medium": 649,
+        "high": 13
+      },
+      "pairs": 0,
+      "prior": "har"
+    },
+    {
+      "path": "text/rFnlRi.txt",
+      "origin": "text_dump",
+      "chars": 58817,
+      "lines": 4886,
+      "languages": {
+        "har": 2048,
+        "none": 2405,
+        "eth_uncertain": 402,
+        "lat_other": 30,
+        "eng": 1
+      },
+      "harari": 2048,
+      "harari_by_confidence": {
+        "medium": 1744,
+        "high": 304
+      },
+      "pairs": 0,
+      "prior": "har"
+    },
+    {
+      "path": "text/recasting-gragn-pte.pdf.txt",
+      "origin": "text_dump",
+      "chars": 103935,
+      "lines": 1900,
+      "languages": {
+        "lat_other": 274,
+        "eng": 1465,
+        "none": 161
+      },
+      "harari": 0,
+      "harari_by_confidence": {},
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "text/seenaa-hararii-fi-harar-0yz.txt",
+      "origin": "text_dump",
+      "chars": 585367,
+      "lines": 12253,
+      "languages": {
+        "lat_other": 5593,
+        "none": 3082,
+        "oro": 3414,
+        "eng": 125,
+        "har": 7,
+        "eth_uncertain": 27,
+        "amh": 5
+      },
+      "harari": 7,
+      "harari_by_confidence": {
+        "high": 3,
+        "medium": 4
+      },
+      "pairs": 1,
+      "prior": null
+    },
+    {
+      "path": "files/spoken-harari-in-conversation-uzv.pdf",
+      "origin": "pdftotext",
+      "chars": 189728,
+      "lines": 4457,
+      "languages": {
+        "none": 1107,
+        "lat_other": 1101,
+        "har": 1328,
+        "eth_uncertain": 144,
+        "eng": 777
+      },
+      "harari": 1328,
+      "harari_by_confidence": {
+        "high": 482,
+        "medium": 846
+      },
+      "pairs": 268,
+      "prior": "har"
+    },
+    {
+      "path": "files/sqprxN.pdf",
+      "origin": "pdftotext",
+      "chars": 250917,
+      "lines": 7385,
+      "languages": {
+        "eth_uncertain": 3356,
+        "amh": 2510,
+        "none": 1502,
+        "har": 15,
+        "lat_other": 2
+      },
+      "harari": 15,
+      "harari_by_confidence": {
+        "high": 13,
+        "medium": 2
+      },
+      "pairs": 13,
+      "prior": "amh"
+    },
+    {
+      "path": "text/the-geography-of-the-ancient-walled-city-of-harar-v69.pdf.txt",
+      "origin": "text_dump",
+      "chars": 11920,
+      "lines": 203,
+      "languages": {
+        "eng": 123,
+        "lat_other": 47,
+        "none": 33
+      },
+      "harari": 0,
+      "harari_by_confidence": {},
+      "pairs": 0,
+      "prior": null
+    },
+    {
+      "path": "text/uVm7Jw.txt",
+      "origin": "text_dump",
+      "chars": 113746,
+      "lines": 3581,
+      "languages": {
+        "eth_uncertain": 1772,
+        "amh": 1115,
+        "none": 645,
+        "lat_other": 17,
+        "har": 24,
+        "eng": 8
+      },
+      "harari": 24,
+      "harari_by_confidence": {
+        "high": 21,
+        "medium": 3
+      },
+      "pairs": 8,
+      "prior": "amh"
+    },
+    {
+      "path": "text/wlxWui.txt",
+      "origin": "text_dump",
+      "chars": 75826,
+      "lines": 3685,
+      "languages": {
+        "har": 444,
+        "eth_uncertain": 1788,
+        "none": 902,
+        "amh": 472,
+        "lat_other": 62,
+        "eng": 17
+      },
+      "harari": 444,
+      "harari_by_confidence": {
+        "medium": 417,
+        "high": 27
+      },
+      "pairs": 38,
+      "prior": null
+    },
+    {
+      "path": "text/xWNcIZ.txt",
+      "origin": "text_dump",
+      "chars": 145116,
+      "lines": 5789,
+      "languages": {
+        "eth_uncertain": 2229,
+        "none": 1641,
+        "amh": 1750,
+        "lat_other": 128,
+        "eng": 32,
+        "har": 9
+      },
+      "harari": 9,
+      "harari_by_confidence": {
+        "high": 6,
+        "medium": 3
+      },
+      "pairs": 3,
+      "prior": "amh"
+    },
+    {
+      "path": "files/xkF2jP.pdf",
+      "origin": "pdftotext",
+      "chars": 47235,
+      "lines": 2850,
+      "languages": {
+        "har": 1066,
+        "none": 1590,
+        "lat_other": 14,
+        "eth_uncertain": 178,
+        "amh": 2
+      },
+      "harari": 1066,
+      "harari_by_confidence": {
+        "medium": 791,
+        "high": 275
+      },
+      "pairs": 0,
+      "prior": "har"
+    },
+    {
+      "path": "files/zEBcY2.pdf",
+      "origin": "pdftotext",
+      "chars": 137837,
+      "lines": 3882,
+      "languages": {
+        "eth_uncertain": 558,
+        "none": 1036,
+        "har": 2262,
+        "lat_other": 17,
+        "eng": 5,
+        "amh": 4
+      },
+      "harari": 2262,
+      "harari_by_confidence": {
+        "medium": 1897,
+        "high": 365
+      },
+      "pairs": 6,
+      "prior": "har"
+    }
+  ],
+  "lexicons": {
+    "harari_fidel": 11996,
+    "amharic_fidel": 8362,
+    "harari_latin": 1630,
+    "previous_headwords_added": 2626
+  },
+  "heuristics": {
+    "script": "dominant letter count; ties go Ethiopic, then Arabic, then Latin",
+    "layout_noise": "dot leaders, page numbers and lines where digits outnumber letters are labelled none, not a language",
+    "ethiopic": "Harari-only lexicon words vote Harari, Amharic-only words vote Amharic, shared words vote neither, morphology and marker words add a bonus; >=2 lexical/morphological votes and a 70/30 margin decide, otherwise low-confidence eth_uncertain",
+    "latin": "English function words vs Oromo markers vs Harari orthography (circumflex long vowels, apostrophe, -zâl words); >=2 votes and a 60% share decide, otherwise lat_other",
+    "arabic": "Arabic script is labelled Arabic",
+    "prior": "a document promotes uncertain lines and demotes weak contrary lines only when it has >=50 decided lines and a 2x margin; in an Amharic-prior document an isolated Harari-looking line is dropped unless it has >=4 lexical votes or a Harari neighbour within 2 lines",
+    "pairing": "immediately adjacent line on the same page, next before previous; neighbour must be amh/eng/oro/ara/lat_other with medium/high confidence, real prose (not a verse/page number) and a word-count ratio >= 0.2",
+    "confidence": "high = >=4 votes; medium = >=2 votes (or a document prior); low = uncertain, never written to the JSONL",
+    "dedupe": "harari_ctx.normalize for Ethiopic/Arabic, casefold only for Latin Harari (diacritics are phonemic)"
+  },
+  "notes": [
+    "Heuristics are noisy: Harari and Amharic share the Ethiopic script and many roots, so some lines are misclassified in both directions.",
+    "Arabic script is labelled Arabic by rule; Harari in Arabic script would be lost to that bucket.",
+    "Scanned PDFs are reported, never rendered or OCRed with vision.",
+    "Only the capped Harari records are written; the archive text itself is not copied into the repo."
+  ]
+}
