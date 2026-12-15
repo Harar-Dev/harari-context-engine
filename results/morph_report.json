@@ -1,27 +1,29 @@
 {
-  "entries_processed": 5533,
-  "records": 5533,
-  "fields_annotated": 33,
+  "entries_processed": 16108,
+  "records": 16108,
+  "fields_annotated": 167,
   "slice": {
-    "pos_filter": "verb",
+    "pos_filter": "noun,adjective,pronoun,numeral",
+    "include_unmarked": true,
+    "unmarked_inferred": 60,
     "dataset_entries": 31756
   },
   "field_counts": {
     "gender": {
-      "masc": 12,
-      "fem": 1,
-      "null": 5520
+      "masc": 37,
+      "fem": 72,
+      "null": 15999
     },
     "number": {
-      "sg": 12,
-      "pl": 1,
-      "null": 5520
+      "sg": 24,
+      "pl": 17,
+      "null": 16067
     },
     "register": {
       "plain": 0,
-      "polite": 1,
-      "honorific": 2,
-      "null": 5530
+      "polite": 5,
+      "honorific": 8,
+      "null": 16095
     },
     "tam": {
       "perfect": 4,
@@ -29,18 +31,21 @@
       "jussive": 0,
       "imperative": 0,
       "converb": 0,
-      "null": 5529
+      "null": 16104
     }
   },
   "confidence": {
-    "high": 6,
-    "medium": 9,
-    "low": 5518
+    "high": 23,
+    "medium": 116,
+    "low": 15969
   },
   "evidence_rules": {
+    "form_suffix": 62,
+    "grammar_reference": 49,
+    "related_entry": 21,
+    "gloss_label": 17,
     "gloss_subject": 16,
-    "grammar_reference": 16,
-    "gloss_label": 1
+    "usage_note": 2
   },
   "examples": {
     "gender": {
@@ -66,6 +71,16 @@
           "id": "har:askakahti-7756e5",
           "headword": "askakahti",
           "evidence": "gender: gloss_label: '(fem.)' in definition 'cackle (fem.)'"
+        },
+        {
+          "id": "har:absumit",
+          "headword": "absumit",
+          "evidence": "gender: grammar_reference[nouns] 'absumit' = 'grandchild (female)' (dataset.slim.json (Leslau 1963), entry 'absumit') / gloss_label: '(female)' in definition 'grandchild (female)' / form_suffix: headword ends in -it; grammar_reference[nouns] '-it / -t' = 'feminine marker on nouns (e.g. gidirit; Harari fem. nouns in -it)' (BreakdownHarariGrammerEH.pdf (Ali Naji, 2012), p. 4; text lines 391-392 ('gidirit (t) ... gender')) / related_entry: base 'absum' is a separate entry"
+        },
+        {
+          "id": "har:adet",
+          "headword": "adet",
+          "evidence": "gender: grammar_reference[nouns] 'adet (also idēt, indet)' = 'woman' (dataset.slim.json (Leslau 1963), entries 'adet', 'idēt', 'indet')"
         }
       ]
     },
@@ -92,6 +107,16 @@
           "id": "har:tena",
           "headword": "tena",
           "evidence": "number: grammar_reference[verbs] 'tena' = 'we are' (BreakdownHarariGrammerEH.pdf (Ali Naji, 2012), p. 61; text lines 3267-3269)"
+        },
+        {
+          "id": "har:awac",
+          "headword": "āwāč",
+          "evidence": "number: form_suffix: headword ends in āč; grammar_reference[nouns] '-āč (-ach)' = 'plural suffix on nouns and pronouns' (BreakdownHarariGrammerEH.pdf (Ali Naji, 2012), p. 4; text line 391 ('-ach ... number, afochach'); p. 17 line 1187); singular 'aw' exists | register: grammar_reference[honorifics] 'āwāč' = 'elderly people, saint, holy shrine' (dataset.slim.json; extracted/dictionary/page_045.json (Leslau 1963), entry 'āwāč', p. 45)"
+        },
+        {
+          "id": "har:axaxac",
+          "headword": "axāxāč",
+          "evidence": "number: grammar_reference[nouns] 'axāxāč (also axaxié)' = 'you (plural)' (dataset.slim.json (Leslau 1963), entry 'axāxāč') / gloss_label: '(plural)' in definition 'you (plural)' / form_suffix: headword ends in āč; grammar_reference[nouns] '-āč (-ach)' = 'plural suffix on nouns and pronouns' (BreakdownHarariGrammerEH.pdf (Ali Naji, 2012), p. 4; text line 391 ('-ach ... number, afochach'); p. 17 line 1187); singular 'axāx' exists"
         }
       ]
     },
@@ -102,6 +127,16 @@
           "id": "har:axaxu-baya",
           "headword": "axaxu baya",
           "evidence": "register: grammar_reference[honorifics] 'axaxu baya' = 'use the form of politeness' (dataset.slim.json (Gey Sinan Harari dictionary, rmzi/gey-sinan), entry 'axaxu baya')"
+        },
+        {
+          "id": "har:axaxu",
+          "headword": "axāxu",
+          "evidence": "register: grammar_reference[pronouns] 'axāxu' = 'you (polite, speaking to someone)' (dataset.slim.json; extracted/dictionary/page_031.json (Leslau 1963), entry 'axāxu', p. 31) / grammar_reference[honorifics] 'axāxu' = 'you (polite, speaking to someone)' (dataset.slim.json; extracted/dictionary/page_031.json (Leslau 1963), entry 'axāxu', p. 31) / gloss_label: '(polite, speaking to someone)' in definition 'you (polite, speaking to someone)'"
+        },
+        {
+          "id": "har:axaxu-013340",
+          "headword": "axaxu",
+          "evidence": "register: grammar_reference[pronouns] 'axāxu' = 'you (polite, speaking to someone)' (dataset.slim.json; extracted/dictionary/page_031.json (Leslau 1963), entry 'axāxu', p. 31) / grammar_reference[honorifics] 'axāxu' = 'you (polite, speaking to someone)' (dataset.slim.json; extracted/dictionary/page_031.json (Leslau 1963), entry 'axāxu', p. 31) / gloss_label: '(polite; speaking to someone)' in definition 'you (polite; speaking to someone)'"
         }
       ],
       "honorific": [
@@ -114,6 +149,11 @@
           "id": "har:gesa-5d15a9",
           "headword": "gesa",
           "evidence": "register: grammar_reference[honorifics] 'gēsa' = 'show respect to a saint' (dataset.slim.json; extracted/dictionary/page_084.json (Leslau 1963), entry 'gēsa', p. 84)"
+        },
+        {
+          "id": "har:abba",
+          "headword": "abba",
+          "evidence": "register: grammar_reference[honorifics] 'abba' = 'elder brother; form of address to the father or to an older brother or to a male person older than the speaker' (dataset.slim.json; extracted/dictionary/page_025.json (Leslau 1963), entry 'abba', p. 25)"
         }
       ]
     },
@@ -142,23 +182,19 @@
     }
   },
   "state": {
-    "processed": 5533,
+    "processed": 16108,
     "next_letter": null
   },
   "pending": {
-    "entries": 26223,
+    "entries": 15648,
     "verb_entries": 0,
     "by_pos": {
-      "none": 14798,
-      "noun": 8783,
-      "adjective": 1616,
+      "none": 14738,
       "phrase": 524,
       "adverb": 198,
-      "pronoun": 83,
       "preposition": 54,
       "conjunction": 53,
       "interjection": 50,
-      "numeral": 33,
       "particle": 12,
       "suffix": 7,
       "expression": 5,
