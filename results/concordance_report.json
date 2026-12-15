@@ -1,0 +1,1443 @@
+{
+  "schema_version": 1,
+  "generated_by": "harari_ctx.concordance",
+  "inputs": {
+    "lexicon": "results/lexicon_v1.json",
+    "lemma_links": "results/lemma_links.jsonl",
+    "sources": {
+      "hararibooks_harari": "results/hararibooks_harari.jsonl",
+      "example_bank": "results/example_bank.jsonl",
+      "parallel_corpus": "results/parallel_corpus.jsonl"
+    }
+  },
+  "method": {
+    "tokenization": "Ethiopic syllable runs and Latin letter runs; punctuation and digits are separators; apostrophes stay inside a token, hyphens only between word characters",
+    "matching_ladder": [
+      "exact: normalize(token) equals a lexeme key or a Latin/Ge'ez script form",
+      "canonical: to_canonical(token) equals to_canonical(a Latin form)",
+      "lemma: token is an inflected form in lemma_links.jsonl and its base is a lexeme (only when exact and canonical fail)"
+    ],
+    "span": "greedy longest match, at most 6 tokens",
+    "ambiguity": "a span matching several lexemes is counted as ambiguous and not assigned to any"
+  },
+  "lexicon_lexemes": 19131,
+  "attested_lexemes": 18725,
+  "unattested_lexemes": 406,
+  "hapax_legomena": 52,
+  "tokens": {
+    "total": 211849,
+    "matched": 121123,
+    "unmatched": 87200,
+    "ambiguous": 3526,
+    "token_coverage": 0.5717,
+    "by_source": {
+      "example_bank": {
+        "lines": 22248,
+        "tokens": 30060,
+        "matches": 22451,
+        "matched_tokens": 29226,
+        "unmatched_tokens": 822,
+        "ambiguous_tokens": 12,
+        "attested_lexemes": 18604,
+        "token_coverage": 0.9723
+      },
+      "hararibooks_harari": {
+        "lines": 25251,
+        "tokens": 145369,
+        "matches": 51698,
+        "matched_tokens": 56292,
+        "unmatched_tokens": 85575,
+        "ambiguous_tokens": 3502,
+        "attested_lexemes": 5783,
+        "token_coverage": 0.3872
+      },
+      "parallel_corpus": {
+        "lines": 27483,
+        "tokens": 36420,
+        "matches": 27690,
+        "matched_tokens": 35605,
+        "unmatched_tokens": 803,
+        "ambiguous_tokens": 12,
+        "attested_lexemes": 18630,
+        "token_coverage": 0.9776
+      }
+    }
+  },
+  "matches_by_level": {
+    "exact": 101621,
+    "canonical": 73,
+    "lemma": 145
+  },
+  "count_distribution": {
+    "1": 52,
+    "2": 9096,
+    "3-5": 6797,
+    "6-10": 1654,
+    "11-50": 942,
+    "51-100": 106,
+    ">100": 78
+  },
+  "top_100": [
+    {
+      "lexeme": "ዋ",
+      "count": 2369,
+      "lines": 2079,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ag",
+      "count": 1315,
+      "lines": 1315,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ዪ",
+      "count": 696,
+      "lines": 667,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሲናን",
+      "count": 662,
+      "lines": 612,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሀረሪ",
+      "count": 635,
+      "lines": 603,
+      "match": "exact"
+    },
+    {
+      "lexeme": "a",
+      "count": 560,
+      "lines": 395,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ጌይ",
+      "count": 516,
+      "lines": 482,
+      "match": "exact"
+    },
+    {
+      "lexeme": "አው",
+      "count": 475,
+      "lines": 454,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ጩቅቲ",
+      "count": 461,
+      "lines": 406,
+      "match": "exact"
+    },
+    {
+      "lexeme": "አሐድ",
+      "count": 415,
+      "lines": 379,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሞሻ",
+      "count": 403,
+      "lines": 393,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ባይቲ",
+      "count": 369,
+      "lines": 355,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ጋር",
+      "count": 350,
+      "lines": 336,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኮኦት",
+      "count": 324,
+      "lines": 306,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሱም",
+      "count": 300,
+      "lines": 243,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኡሱእ",
+      "count": 299,
+      "lines": 286,
+      "match": "exact"
+    },
+    {
+      "lexeme": "መኽና",
+      "count": 284,
+      "lines": 276,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሚን",
+      "count": 283,
+      "lines": 261,
+      "match": "exact"
+    },
+    {
+      "lexeme": "በጂሕ",
+      "count": 258,
+      "lines": 248,
+      "match": "exact"
+    },
+    {
+      "lexeme": "wa",
+      "count": 256,
+      "lines": 227,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሀረር",
+      "count": 256,
+      "lines": 247,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኢሾት",
+      "count": 253,
+      "lines": 213,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኢ",
+      "count": 240,
+      "lines": 211,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ta",
+      "count": 237,
+      "lines": 227,
+      "match": "exact"
+    },
+    {
+      "lexeme": "አላይ",
+      "count": 225,
+      "lines": 220,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኻና",
+      "count": 225,
+      "lines": 210,
+      "match": "exact"
+    },
+    {
+      "lexeme": "አሳስ",
+      "count": 221,
+      "lines": 219,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ዪቤ",
+      "count": 221,
+      "lines": 220,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሐል",
+      "count": 212,
+      "lines": 206,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኦር",
+      "count": 206,
+      "lines": 196,
+      "match": "exact"
+    },
+    {
+      "lexeme": "አትታይ",
+      "count": 205,
+      "lines": 199,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ወቅቲ",
+      "count": 197,
+      "lines": 187,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሲናን ሚጊር",
+      "count": 195,
+      "lines": 186,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ጠባ",
+      "count": 185,
+      "lines": 146,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኪም",
+      "count": 183,
+      "lines": 164,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሚጋጅ",
+      "count": 176,
+      "lines": 155,
+      "match": "exact"
+    },
+    {
+      "lexeme": "መክተብ",
+      "count": 174,
+      "lines": 164,
+      "match": "exact"
+    },
+    {
+      "lexeme": "በሪ",
+      "count": 165,
+      "lines": 149,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኣው",
+      "count": 162,
+      "lines": 153,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ዚታ",
+      "count": 155,
+      "lines": 146,
+      "match": "exact"
+    },
+    {
+      "lexeme": "-be",
+      "count": 152,
+      "lines": 139,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሺኢሽቲ",
+      "count": 147,
+      "lines": 145,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኩቱብ",
+      "count": 147,
+      "lines": 138,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሐረግ",
+      "count": 146,
+      "lines": 137,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ጠብ",
+      "count": 146,
+      "lines": 137,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ፊዝቤ",
+      "count": 144,
+      "lines": 141,
+      "match": "exact"
+    },
+    {
+      "lexeme": "alla",
+      "count": 142,
+      "lines": 132,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሲናንቤ",
+      "count": 141,
+      "lines": 132,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኪታብ",
+      "count": 140,
+      "lines": 132,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ቢላይ",
+      "count": 136,
+      "lines": 136,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ዛል",
+      "count": 136,
+      "lines": 129,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ዛላ",
+      "count": 135,
+      "lines": 126,
+      "match": "exact"
+    },
+    {
+      "lexeme": "አይና",
+      "count": 133,
+      "lines": 128,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ዘሌላ",
+      "count": 132,
+      "lines": 120,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሐፍ",
+      "count": 131,
+      "lines": 120,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኡምመት",
+      "count": 130,
+      "lines": 126,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ወልዲ",
+      "count": 128,
+      "lines": 124,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ቁራስ",
+      "count": 127,
+      "lines": 124,
+      "match": "exact"
+    },
+    {
+      "lexeme": "አሚር",
+      "count": 126,
+      "lines": 114,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኹንቲ",
+      "count": 126,
+      "lines": 124,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ዲላጋ",
+      "count": 126,
+      "lines": 109,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሐርፊ",
+      "count": 125,
+      "lines": 119,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ጊዲር",
+      "count": 123,
+      "lines": 118,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ገልጌብ",
+      "count": 121,
+      "lines": 116,
+      "match": "exact"
+    },
+    {
+      "lexeme": "አን",
+      "count": 120,
+      "lines": 115,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ባያ",
+      "count": 119,
+      "lines": 119,
+      "match": "exact"
+    },
+    {
+      "lexeme": "i",
+      "count": 115,
+      "lines": 92,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ቃጪ",
+      "count": 115,
+      "lines": 112,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ጁገል",
+      "count": 115,
+      "lines": 110,
+      "match": "exact"
+    },
+    {
+      "lexeme": "አመት",
+      "count": 113,
+      "lines": 108,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ጢት",
+      "count": 110,
+      "lines": 108,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሐሉ",
+      "count": 109,
+      "lines": 103,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሚይ",
+      "count": 109,
+      "lines": 106,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ደባት",
+      "count": 108,
+      "lines": 93,
+      "match": "exact"
+    },
+    {
+      "lexeme": "yi",
+      "count": 107,
+      "lines": 101,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ባድ",
+      "count": 106,
+      "lines": 102,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ባሕ",
+      "count": 105,
+      "lines": 104,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሐፍቲ",
+      "count": 103,
+      "lines": 99,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ዛሌ",
+      "count": 100,
+      "lines": 97,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ቤሔር",
+      "count": 98,
+      "lines": 97,
+      "match": "exact"
+    },
+    {
+      "lexeme": "መሌጣ",
+      "count": 97,
+      "lines": 94,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኩፎኝ",
+      "count": 97,
+      "lines": 93,
+      "match": "exact"
+    },
+    {
+      "lexeme": "አፍ",
+      "count": 96,
+      "lines": 93,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ቀሐት",
+      "count": 95,
+      "lines": 93,
+      "match": "exact"
+    },
+    {
+      "lexeme": "አዳ",
+      "count": 95,
+      "lines": 92,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኢንታ",
+      "count": 95,
+      "lines": 94,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ያሪ",
+      "count": 95,
+      "lines": 83,
+      "match": "exact"
+    },
+    {
+      "lexeme": "kil",
+      "count": 93,
+      "lines": 83,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሰኣ",
+      "count": 93,
+      "lines": 89,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኡጋ",
+      "count": 93,
+      "lines": 91,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ጌይ ጋር",
+      "count": 93,
+      "lines": 91,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሚሽቲ",
+      "count": 92,
+      "lines": 92,
+      "match": "exact"
+    },
+    {
+      "lexeme": "አቦች",
+      "count": 92,
+      "lines": 85,
+      "match": "exact"
+    },
+    {
+      "lexeme": "የኽኒማም",
+      "count": 91,
+      "lines": 89,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሜገል",
+      "count": 90,
+      "lines": 87,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ዘማን",
+      "count": 90,
+      "lines": 84,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ኡስጡ",
+      "count": 89,
+      "lines": 89,
+      "match": "exact"
+    },
+    {
+      "lexeme": "asa",
+      "count": 88,
+      "lines": 82,
+      "match": "exact"
+    },
+    {
+      "lexeme": "አሩዝ",
+      "count": 88,
+      "lines": 84,
+      "match": "exact"
+    },
+    {
+      "lexeme": "ሞቃ",
+      "count": 87,
+      "lines": 82,
+      "match": "exact"
+    }
+  ],
+  "unmatched_top": [
+    {
+      "token": "ጩቅቲያች",
+      "count": 361
+    },
+    {
+      "token": "ኢሙኽ",
+      "count": 281
+    },
+    {
+      "token": "አሐዴ",
+      "count": 252
+    },
+    {
+      "token": "ሙሌለእ",
+      "count": 249
+    },
+    {
+      "token": "ቅ",
+      "count": 239
+    },
+    {
+      "token": "ኡስጡቤ",
+      "count": 202
+    },
+    {
+      "token": "ማእናእ",
+      "count": 192
+    },
+    {
+      "token": "ጠባች",
+      "count": 189
+    },
+    {
+      "token": "ሞሻቤ",
+      "count": 181
+    },
+    {
+      "token": "ባይቲቤ",
+      "count": 179
+    },
+    {
+      "token": "አዋች",
+      "count": 168
+    },
+    {
+      "token": "ጊርጋራ",
+      "count": 150
+    },
+    {
+      "token": "ጋርቤ",
+      "count": 143
+    },
+    {
+      "token": "ወሌዲች",
+      "count": 141
+    },
+    {
+      "token": "ዪልዛል",
+      "count": 140
+    },
+    {
+      "token": "ሼኽ",
+      "count": 139
+    },
+    {
+      "token": "ናር",
+      "count": 134
+    },
+    {
+      "token": "አሊይ",
+      "count": 129
+    },
+    {
+      "token": "አትታይቤ",
+      "count": 128
+    },
+    {
+      "token": "ዱቅቲ",
+      "count": 124
+    },
+    {
+      "token": "ጋርሏዋዝ",
+      "count": 119
+    },
+    {
+      "token": "አይ",
+      "count": 118
+    },
+    {
+      "token": "አሊ",
+      "count": 114
+    },
+    {
+      "token": "ሐረጋች",
+      "count": 112
+    },
+    {
+      "token": "ተዩ",
+      "count": 109
+    },
+    {
+      "token": "ወቅቲቤ",
+      "count": 108
+    },
+    {
+      "token": "አሏዴ",
+      "count": 108
+    },
+    {
+      "token": "በሔ",
+      "count": 106
+    },
+    {
+      "token": "ጊዱር",
+      "count": 105
+    },
+    {
+      "token": "ዪዞም",
+      "count": 105
+    },
+    {
+      "token": "ባዴ",
+      "count": 103
+    },
+    {
+      "token": "ዛሉ",
+      "count": 101
+    },
+    {
+      "token": "ባይቲም",
+      "count": 100
+    },
+    {
+      "token": "ጩቅቲያቹው",
+      "count": 100
+    },
+    {
+      "token": "አሻ",
+      "count": 93
+    },
+    {
+      "token": "ሚሳሌ",
+      "count": 92
+    },
+    {
+      "token": "ሺኢ",
+      "count": 91
+    },
+    {
+      "token": "ዚኻነሰአ",
+      "count": 90
+    },
+    {
+      "token": "አህመድ",
+      "count": 90
+    },
+    {
+      "token": "ሜገሌ",
+      "count": 89
+    },
+    {
+      "token": "ኢሊ",
+      "count": 87
+    },
+    {
+      "token": "ኹንቲው",
+      "count": 87
+    },
+    {
+      "token": "ወሌዱ",
+      "count": 87
+    },
+    {
+      "token": "ኢላ",
+      "count": 86
+    },
+    {
+      "token": "ሸሪፍ",
+      "count": 86
+    },
+    {
+      "token": "ጩቅቲያችቤ",
+      "count": 80
+    },
+    {
+      "token": "ቢሊይ",
+      "count": 80
+    },
+    {
+      "token": "ለአይሌ",
+      "count": 79
+    },
+    {
+      "token": "e",
+      "count": 77
+    },
+    {
+      "token": "ዱሊጋ",
+      "count": 76
+    },
+    {
+      "token": "ማቤይነቤ",
+      "count": 75
+    },
+    {
+      "token": "ታሪኽ",
+      "count": 74
+    },
+    {
+      "token": "ጩቅቲው",
+      "count": 74
+    },
+    {
+      "token": "መኽነዞቤም",
+      "count": 71
+    },
+    {
+      "token": "መትኼተልቤ",
+      "count": 71
+    },
+    {
+      "token": "u",
+      "count": 71
+    },
+    {
+      "token": "አቦቻ",
+      "count": 71
+    },
+    {
+      "token": "ጩቅቲቤ",
+      "count": 70
+    },
+    {
+      "token": "አባን",
+      "count": 70
+    },
+    {
+      "token": "ዚቀረቡ",
+      "count": 68
+    },
+    {
+      "token": "መቦአ",
+      "count": 67
+    },
+    {
+      "token": "ሚጊርቤ",
+      "count": 67
+    },
+    {
+      "token": "ቁርአን",
+      "count": 66
+    },
+    {
+      "token": "ማቤይናቤ",
+      "count": 66
+    },
+    {
+      "token": "ሉሚ",
+      "count": 65
+    },
+    {
+      "token": "አመትቤ",
+      "count": 65
+    },
+    {
+      "token": "ኪሌ",
+      "count": 64
+    },
+    {
+      "token": "ፋይዳ",
+      "count": 64
+    },
+    {
+      "token": "ለአይቤ",
+      "count": 63
+    },
+    {
+      "token": "ጋራች",
+      "count": 63
+    },
+    {
+      "token": "ዚቀረባ",
+      "count": 62
+    },
+    {
+      "token": "ሰበብቤ",
+      "count": 62
+    },
+    {
+      "token": "በርኸድሌ",
+      "count": 62
+    },
+    {
+      "token": "ባይቲንታ",
+      "count": 60
+    },
+    {
+      "token": "አባዲር",
+      "count": 59
+    },
+    {
+      "token": "ሲናኑው",
+      "count": 58
+    },
+    {
+      "token": "ሚጊራች",
+      "count": 58
+    },
+    {
+      "token": "አዲ",
+      "count": 57
+    },
+    {
+      "token": "ዛሊ",
+      "count": 57
+    },
+    {
+      "token": "ሇ",
+      "count": 57
+    },
+    {
+      "token": "ታኝ",
+      "count": 57
+    },
+    {
+      "token": "አብዱላሂ",
+      "count": 57
+    },
+    {
+      "token": "ቤሔርዞም",
+      "count": 56
+    },
+    {
+      "token": "ዪላል",
+      "count": 56
+    },
+    {
+      "token": "ዚኻና",
+      "count": 56
+    },
+    {
+      "token": "ገረብ",
+      "count": 56
+    },
+    {
+      "token": "ሀረሪያች",
+      "count": 55
+    },
+    {
+      "token": "መኽነዞው",
+      "count": 55
+    },
+    {
+      "token": "ዪሌዛሌ",
+      "count": 55
+    },
+    {
+      "token": "ዘማንቤ",
+      "count": 55
+    },
+    {
+      "token": "የትኺሻሌ",
+      "count": 55
+    },
+    {
+      "token": "መፋጫ",
+      "count": 55
+    },
+    {
+      "token": "የትኺሻል",
+      "count": 55
+    },
+    {
+      "token": "ዩሱፍ",
+      "count": 54
+    },
+    {
+      "token": "ዯርሲ",
+      "count": 54
+    },
+    {
+      "token": "ለኃ",
+      "count": 54
+    },
+    {
+      "token": "መትኼተሌቤ",
+      "count": 54
+    },
+    {
+      "token": "አኻእ",
+      "count": 53
+    },
+    {
+      "token": "ጌይቤ",
+      "count": 53
+    },
+    {
+      "token": "አዝዞኩትዞ",
+      "count": 53
+    }
+  ],
+  "ambiguous_top": [
+    {
+      "token": "ስ",
+      "count": 1544
+    },
+    {
+      "token": "ሀ",
+      "count": 239
+    },
+    {
+      "token": "ሰ",
+      "count": 179
+    },
+    {
+      "token": "ሰአ",
+      "count": 162
+    },
+    {
+      "token": "ተ",
+      "count": 155
+    },
+    {
+      "token": "ጊር",
+      "count": 139
+    },
+    {
+      "token": "ሐ",
+      "count": 139
+    },
+    {
+      "token": "ት",
+      "count": 129
+    },
+    {
+      "token": "መ",
+      "count": 123
+    },
+    {
+      "token": "ለ",
+      "count": 115
+    },
+    {
+      "token": "ሚንሌ",
+      "count": 67
+    },
+    {
+      "token": "ቄስሲ",
+      "count": 62
+    },
+    {
+      "token": "ረ",
+      "count": 46
+    },
+    {
+      "token": "ር",
+      "count": 24
+    },
+    {
+      "token": "ቲ",
+      "count": 24
+    },
+    {
+      "token": "ለይ",
+      "count": 22
+    },
+    {
+      "token": "ወ",
+      "count": 22
+    },
+    {
+      "token": "ተን",
+      "count": 18
+    },
+    {
+      "token": "ሚር",
+      "count": 18
+    },
+    {
+      "token": "ይ",
+      "count": 16
+    },
+    {
+      "token": "ቀ",
+      "count": 16
+    },
+    {
+      "token": "ቢ",
+      "count": 15
+    },
+    {
+      "token": "khana",
+      "count": 15
+    },
+    {
+      "token": "ም",
+      "count": 14
+    },
+    {
+      "token": "የ",
+      "count": 13
+    },
+    {
+      "token": "ን",
+      "count": 12
+    },
+    {
+      "token": "መት",
+      "count": 12
+    },
+    {
+      "token": "ሌ",
+      "count": 10
+    },
+    {
+      "token": "ገዱ",
+      "count": 10
+    },
+    {
+      "token": "ደ",
+      "count": 9
+    },
+    {
+      "token": "ረብ",
+      "count": 9
+    },
+    {
+      "token": "ወይ",
+      "count": 8
+    },
+    {
+      "token": "ሚ",
+      "count": 8
+    },
+    {
+      "token": "ዪኩት",
+      "count": 8
+    },
+    {
+      "token": "ዘ",
+      "count": 8
+    },
+    {
+      "token": "ው",
+      "count": 7
+    },
+    {
+      "token": "ሪ",
+      "count": 7
+    },
+    {
+      "token": "ድ",
+      "count": 6
+    },
+    {
+      "token": "ጠ",
+      "count": 6
+    },
+    {
+      "token": "ሲ",
+      "count": 5
+    },
+    {
+      "token": "ነ",
+      "count": 5
+    },
+    {
+      "token": "ገመሪ",
+      "count": 5
+    },
+    {
+      "token": "ሚት",
+      "count": 5
+    },
+    {
+      "token": "ጎሖይ",
+      "count": 4
+    },
+    {
+      "token": "ቦ",
+      "count": 4
+    },
+    {
+      "token": "ከ",
+      "count": 3
+    },
+    {
+      "token": "ወል",
+      "count": 3
+    },
+    {
+      "token": "ል",
+      "count": 3
+    },
+    {
+      "token": "ፍ",
+      "count": 3
+    },
+    {
+      "token": "ገል",
+      "count": 2
+    },
+    {
+      "token": "በር",
+      "count": 2
+    },
+    {
+      "token": "ቀጥ",
+      "count": 2
+    },
+    {
+      "token": "ገ",
+      "count": 2
+    },
+    {
+      "token": "ተነ",
+      "count": 2
+    },
+    {
+      "token": "ሞቀ",
+      "count": 2
+    },
+    {
+      "token": "በድ",
+      "count": 2
+    },
+    {
+      "token": "መስሰ",
+      "count": 2
+    },
+    {
+      "token": "koot",
+      "count": 2
+    },
+    {
+      "token": "la'axa",
+      "count": 2
+    },
+    {
+      "token": "ፎልለ",
+      "count": 2
+    },
+    {
+      "token": "ሐረ",
+      "count": 1
+    },
+    {
+      "token": "መሰ",
+      "count": 1
+    },
+    {
+      "token": "ፊ",
+      "count": 1
+    },
+    {
+      "token": "ቱብ",
+      "count": 1
+    },
+    {
+      "token": "በለ",
+      "count": 1
+    },
+    {
+      "token": "ዚየረ",
+      "count": 1
+    },
+    {
+      "token": "ሀረረ",
+      "count": 1
+    },
+    {
+      "token": "ቁ",
+      "count": 1
+    },
+    {
+      "token": "በአው",
+      "count": 1
+    },
+    {
+      "token": "ሴነ",
+      "count": 1
+    },
+    {
+      "token": "ቆሰ",
+      "count": 1
+    },
+    {
+      "token": "ፍቲ",
+      "count": 1
+    },
+    {
+      "token": "መረ",
+      "count": 1
+    },
+    {
+      "token": "ቅቲ",
+      "count": 1
+    },
+    {
+      "token": "ብ",
+      "count": 1
+    },
+    {
+      "token": "መለ",
+      "count": 1
+    },
+    {
+      "token": "ጉድ",
+      "count": 1
+    },
+    {
+      "token": "ገረቤደሌ",
+      "count": 1
+    },
+    {
+      "token": "ቅሊ",
+      "count": 1
+    },
+    {
+      "token": "ቀነ",
+      "count": 1
+    },
+    {
+      "token": "ልለ",
+      "count": 1
+    },
+    {
+      "token": "ትተ",
+      "count": 1
+    },
+    {
+      "token": "bakhti",
+      "count": 1
+    },
+    {
+      "token": "ንተ",
+      "count": 1
+    },
+    {
+      "token": "ሀል",
+      "count": 1
+    },
+    {
+      "token": "ህ",
+      "count": 1
+    },
+    {
+      "token": "መን",
+      "count": 1
+    },
+    {
+      "token": "ቀረ",
+      "count": 1
+    }
+  ],
+  "notes": [
+    "Only attested lexemes get a concordance record; unattested ones are counted here, not written as empty lines.",
+    "A token that matches several lexemes is ambiguous rather than being assigned to all of them.",
+    "Spelling noise and missing inflection links mean some real occurrences stay unmatched; no fuzzy match is attempted."
+  ]
+}
