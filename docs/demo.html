@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0b0d10; color: #e6e8eb;
+         font: 15px/1.5 "SF Mono", "JetBrains Mono", ui-monospace, Menlo, monospace; }
+  .card { width: 1080px; padding: 56px 64px; box-sizing: border-box; }
+  h1 { font-size: 34px; margin: 0 0 6px; letter-spacing: -0.5px; }
+  .sub { color: #8a94a6; margin-bottom: 36px; font-size: 16px; }
+  .runs { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 32px; }
+  .run { border: 1px solid #232833; border-radius: 10px; padding: 20px 22px; background: #10141a; }
+  .run h2 { font-size: 15px; margin: 0 0 12px; color: #9fb0c9; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+  .big { font-size: 32px; font-weight: 700; color: #fff; }
+  .unit { color: #8a94a6; font-size: 14px; }
+  .row { display: flex; justify-content: space-between; margin-top: 10px; color: #c3cad6; }
+  .row span:last-child { color: #fff; }
+  ul { margin: 0; padding-left: 20px; color: #c3cad6; }
+  li { margin: 6px 0; }
+  .tag { display: inline-block; padding: 2px 8px; border-radius: 4px; background: #1b2230; color: #9fb0c9; font-size: 12px; margin-right: 8px; }
+  .foot { margin-top: 34px; color: #6d7787; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Harari Context Engine</h1>
+  <div class="sub">whole-corpus lexicographic curation with SubQ Savant &mdash; every question is global, so the whole corpus goes in</div>
+
+  <div class="runs">
+    <div class="run">
+      <h2>Leslau 1963 &mdash; whole book</h2>
+      <div class="big">834,647 <span class="unit">prompt tokens</span></div>
+      <div class="row"><span>pages in context</span><span>152</span></div>
+      <div class="row"><span>wall time</span><span>203.6 s</span></div>
+      <div class="row"><span>dangling cross-refs</span><span>30+</span></div>
+      <div class="row"><span>spelling variant groups</span><span>30+</span></div>
+      <div class="row"><span>cognate mismatches</span><span>20+</span></div>
+    </div>
+    <div class="run">
+      <h2>All sources &mdash; whole dataset</h2>
+      <div class="big">1,536,188 <span class="unit">prompt tokens</span></div>
+      <div class="row"><span>entries in context</span><span>31,756</span></div>
+      <div class="row"><span>sources merged</span><span>8</span></div>
+      <div class="row"><span>with Ge'ez script</span><span>30,688</span></div>
+      <div class="row"><span>with Arabic script</span><span>8,863</span></div>
+      <div class="row"><span>wall time</span><span>185.6 s</span></div>
+    </div>
+  </div>
+
+  <div class="run">
+    <h2>What one request returns</h2>
+    <ul>
+      <li><span class="tag">cross-script</span> ko'ot / k&#333;&#660;ot / ko&#660;ot &mdash; one word, three spellings</li>
+      <li><span class="tag">gender</span> absuma 'grandchild (m)' &rarr; absumit '(f)'</li>
+      <li><span class="tag">plural</span> -&#257;&#269; marks plural in pronouns and demonstratives</li>
+      <li><span class="tag">honorific</span> a&#7725;&#257;&#7725;u 'you (polite)', abba for an older man</li>
+      <li><span class="tag">TAM</span> perfect / imperfect / jussive / imperative / converb</li>
+      <li><span class="tag">QA</span> worst sources, recommended fixes, duplicate clusters with verdicts</li>
+    </ul>
+  </div>
+
+  <div class="foot">No chunking. No RAG. One request per pass. Repo: github.com/axialhash/harari-context-engine</div>
+</div>
+</body>
+</html>
