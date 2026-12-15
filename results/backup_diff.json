@@ -1,0 +1,5080 @@
+{
+ "source": {
+  "backups": "/home/hash/projects/harari/backup_before_missing",
+  "pages": "/home/hash/projects/harari/extracted/dictionary",
+  "dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json"
+ },
+ "method": "multiset diff of (normalize(headword), normalize(sense text)) between each backup page and its current extraction; every entry is then looked up in the dataset by exact key and by headword",
+ "summary": {
+  "pages": 89,
+  "backup_entries": 1953,
+  "current_entries": 2108,
+  "presence_counts": {
+   "in_both": 1953,
+   "in_current_only": 155
+  },
+  "classification_counts": {
+   "in_both_and_dataset": 1776,
+   "in_both_headword_in_dataset": 165,
+   "in_both_not_in_dataset": 12,
+   "in_current_only_and_dataset": 114,
+   "in_current_only_headword_in_dataset": 36,
+   "in_current_only_not_in_dataset": 5
+  },
+  "dataset_status_counts": {
+   "headword_absent": 17,
+   "headword_in_dataset": 201,
+   "in_dataset_other_page": 60,
+   "in_dataset_same_page": 1830
+  },
+  "in_backup_only": 0,
+  "in_backup_only_absent_from_dataset": 0,
+  "in_backup_only_examples": [],
+  "in_backup_only_absent_examples": []
+ },
+ "pages": [
+  {
+   "page": 25,
+   "backup_entries": 21,
+   "current_entries": 22,
+   "presence_counts": {
+    "in_both": 21,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 17,
+    "in_both_headword_in_dataset": 4,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 5,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 16
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 25,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "-ā",
+     "headword_normalized": "-a",
+     "senses_normalized": "‘and’; is used only if the two terms are in a common semantic sphere, such as gar-a abat ‘compound’, lit. ‘house and courtyard’ see rse 16 [1960]. 26 ; perhaps also in amharic expressions such as wanz-a-wanz ‘following the bed of the river’, lit. ‘river-and-river’; see cohen, nouv. et. 97; see also -wa, below.",
+     "quote": {
+      "headword": "-ā",
+      "part_of_speech": null,
+      "senses": [
+       "‘and’; is used only if the two terms are in a common semantic sphere, such as gār-ā abāt ‘compound’, lit. ‘house and courtyard’ (see RSE 16 [1960]. 26); perhaps also in Amharic expressions such as wänz-a-wänz ‘following the bed of the river’, lit. ‘river-and-river’; see Cohen, Nouv. ét. 97; see also -wa, below."
+      ],
+      "source": {
+       "page": 25,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 26,
+   "backup_entries": 23,
+   "current_entries": 25,
+   "presence_counts": {
+    "in_both": 23,
+    "in_current_only": 2
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 16,
+    "in_both_headword_in_dataset": 7,
+    "in_current_only_headword_in_dataset": 2
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 9,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 15
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 26,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "absum zälāšo",
+     "headword_normalized": "absum zalaso",
+     "senses_normalized": "uncircumcised', lit. 'he",
+     "quote": {
+      "headword": "absum zälāšo",
+      "part_of_speech": null,
+      "senses": [
+       "uncircumcised', lit. 'he"
+      ],
+      "source": {
+       "page": 26,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 26,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "qurān āča",
+     "headword_normalized": "quran aca",
+     "senses_normalized": "recite well the koran or the",
+     "quote": {
+      "headword": "qurān āča",
+      "part_of_speech": null,
+      "senses": [
+       "recite well the Koran or the"
+      ],
+      "source": {
+       "page": 26,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 29,
+   "backup_entries": 19,
+   "current_entries": 20,
+   "presence_counts": {
+    "in_both": 19,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 17,
+    "in_both_headword_in_dataset": 2,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 3,
+    "in_dataset_same_page": 17
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 29,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "ufti būq",
+     "headword_normalized": "ufti buq",
+     "senses_normalized": "bamboo serving to revive fire by a person’s blowing through it’;",
+     "quote": {
+      "headword": "ufti būq",
+      "part_of_speech": null,
+      "senses": [
+       "bamboo serving to revive fire by a person’s blowing through it’;"
+      ],
+      "source": {
+       "page": 29,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 30,
+   "backup_entries": 17,
+   "current_entries": 18,
+   "presence_counts": {
+    "in_both": 17,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 14,
+    "in_both_headword_in_dataset": 3,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 3,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 14
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 30,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "oḫo baya",
+     "headword_normalized": "oho baya",
+     "senses_normalized": "cough' v. ;",
+     "quote": {
+      "headword": "oḫo baya",
+      "part_of_speech": null,
+      "senses": [
+       "cough' (v.);"
+      ],
+      "source": {
+       "page": 30,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 32,
+   "backup_entries": 19,
+   "current_entries": 20,
+   "presence_counts": {
+    "in_both": 19,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 19,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 1,
+    "in_dataset_same_page": 19
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 32,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "axxazzo",
+     "headword_normalized": "axxazzo",
+     "senses_normalized": "axxa'zo :: 'right now'; see axxa', above.",
+     "quote": {
+      "headword": "axxazzo",
+      "part_of_speech": null,
+      "senses": [
+       "axxa'zo :: 'right now'; see axxa', above."
+      ],
+      "source": {
+       "page": 32,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 33,
+   "backup_entries": 28,
+   "current_entries": 29,
+   "presence_counts": {
+    "in_both": 28,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 26,
+    "in_both_headword_in_dataset": 2,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 2,
+    "in_dataset_other_page": 26,
+    "in_dataset_same_page": 1
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 33,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "ələl bāya",
+     "headword_normalized": "ələl baya",
+     "senses_normalized": "utter the ələl-shout of joy’;",
+     "quote": {
+      "headword": "ələl bāya",
+      "part_of_speech": null,
+      "senses": [
+       "utter the ələl-shout of joy’;"
+      ],
+      "source": {
+       "page": 33,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 35,
+   "backup_entries": 14,
+   "current_entries": 15,
+   "presence_counts": {
+    "in_both": 14,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 13,
+    "in_both_headword_in_dataset": 1,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 1,
+    "in_dataset_other_page": 12,
+    "in_dataset_same_page": 2
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 35,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "annē bāya",
+     "headword_normalized": "anne baya",
+     "senses_normalized": "refuse';",
+     "quote": {
+      "headword": "annē bāya",
+      "part_of_speech": null,
+      "senses": [
+       "refuse';"
+      ],
+      "source": {
+       "page": 35,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 37,
+   "backup_entries": 23,
+   "current_entries": 24,
+   "presence_counts": {
+    "in_both": 23,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 21,
+    "in_both_headword_in_dataset": 2,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 3,
+    "in_dataset_same_page": 21
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 37,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "innāwa . . . be",
+     "headword_normalized": "innawa . . . be",
+     "senses_normalized": "as a result of, because of';",
+     "quote": {
+      "headword": "innāwa . . . be",
+      "part_of_speech": null,
+      "senses": [
+       "as a result of, because of';"
+      ],
+      "source": {
+       "page": 37,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 39,
+   "backup_entries": 23,
+   "current_entries": 24,
+   "presence_counts": {
+    "in_both": 23,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 21,
+    "in_both_headword_in_dataset": 2,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 2,
+    "in_dataset_same_page": 22
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 39,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "arbaʿīn",
+     "headword_normalized": "arbain",
+     "senses_normalized": "arbin 'forty';",
+     "quote": {
+      "headword": "arbaʿīn",
+      "part_of_speech": null,
+      "senses": [
+       "arbīn 'forty';"
+      ],
+      "source": {
+       "page": 39,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 40,
+   "backup_entries": 13,
+   "current_entries": 14,
+   "presence_counts": {
+    "in_both": 13,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 11,
+    "in_both_headword_in_dataset": 2,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 2,
+    "in_dataset_same_page": 12
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 40,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "ōrti ūf",
+     "headword_normalized": "orti uf",
+     "senses_normalized": "bat’, lit. ‘bird of night’ see uf ;",
+     "quote": {
+      "headword": "ōrti ūf",
+      "part_of_speech": null,
+      "senses": [
+       "bat’, lit. ‘bird of night’ (see ūf);"
+      ],
+      "source": {
+       "page": 40,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 41,
+   "backup_entries": 13,
+   "current_entries": 14,
+   "presence_counts": {
+    "in_both": 13,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 12,
+    "in_both_headword_in_dataset": 1,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 2,
+    "in_dataset_other_page": 2,
+    "in_dataset_same_page": 10
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 41,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "usu’",
+     "headword_normalized": "usu’",
+     "senses_normalized": "‘man, mankind, somebody’; usu’ waldi ‘highborn, freeborn’ see waldi ; ahad usu’u-m ‘none’, with negative verb see ahad ; zixasew usu’um ‘anyone’, lit. ‘the man who wants it’ see xasa ; bad-zo usu’ ‘native’, lit. ‘man of the country’ see bad ; ge usu’ ‘an inhabitant of harar, people in general ’, lit. ‘a man of the city’ see ge ; ge usu ‘a harari’ not a galla nor an amhara ; the meaning of the last two expressions is differentiated by the stress: ge in the first expression, usu in the second expression; darga usu’ ‘country man’, lit. ‘the man of the outside of the city’ see darga ; alla usu ‘pious man’, lit. ‘man of allah’ see alla ; ethiopic: g. ሰብእ sabə’ ‘man’, te. tna. gur. sab, amh. saw, gaf. sawwa, arg. su; see also su’u m .",
+     "quote": {
+      "headword": "usu’",
+      "part_of_speech": null,
+      "senses": [
+       "‘man, mankind, somebody’; usu’ wäldi ‘highborn, freeborn’ (see wäldi); ahad usu’u-m ‘none’, with negative verb (see ahad); zixäšew usu’um ‘anyone’, lit. ‘the man who wants it’ (see xaša); bäd-zo usu’ ‘native’, lit. ‘man of the country’ (see bäd); gē usu’ ‘an inhabitant of Harar, people (in general)’, lit. ‘a man of the city’ (see gē); gē usú ‘a Harari’ (not a Galla nor an Amhara); the meaning of the last two expressions is differentiated by the stress: gē in the first expression, usú in the second expression; därga usu’ ‘country man’, lit. ‘the man of the outside of the city’ (see därga); alla usú ‘pious man’, lit. ‘man of Allah’ (see alla); Ethiopic: G. ሰብእ säbə’ ‘man’, Te. Tna. Gur. säb, Amh. säw, Gaf. säwwä, Arg. su; see also su’u(m)."
+      ],
+      "source": {
+       "page": 41,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 42,
+   "backup_entries": 22,
+   "current_entries": 23,
+   "presence_counts": {
+    "in_both": 22,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 18,
+    "in_both_headword_in_dataset": 4,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 5,
+    "in_dataset_same_page": 18
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 42,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "äšē äšē",
+     "headword_normalized": "ase ase",
+     "senses_normalized": "kind of bird that has different",
+     "quote": {
+      "headword": "äšē äšē",
+      "part_of_speech": null,
+      "senses": [
+       "kind of bird that has different"
+      ],
+      "source": {
+       "page": 42,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 44,
+   "backup_entries": 15,
+   "current_entries": 16,
+   "presence_counts": {
+    "in_both": 15,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 14,
+    "in_both_headword_in_dataset": 1,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 2,
+    "in_dataset_same_page": 14
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 44,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "atēwāqa",
+     "headword_normalized": "atewaqa",
+     "senses_normalized": "attewaqa :: ‘inform’; tatawaqa ‘be known’; see aqa ‘know’, above.",
+     "quote": {
+      "headword": "atēwāqa",
+      "part_of_speech": null,
+      "senses": [
+       "attēwāqa :: ‘inform’; tǟtāwāqa ‘be known’; see āqa ‘know’, above."
+      ],
+      "source": {
+       "page": 44,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 46,
+   "backup_entries": 23,
+   "current_entries": 26,
+   "presence_counts": {
+    "in_both": 23,
+    "in_current_only": 3
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 22,
+    "in_both_headword_in_dataset": 1,
+    "in_current_only_and_dataset": 1,
+    "in_current_only_headword_in_dataset": 2
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 3,
+    "in_dataset_same_page": 23
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 46,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "(at)ēwāqa, (att)ēwāqa",
+     "headword_normalized": "at ewaqa, att ewaqa",
+     "senses_normalized": "inform';",
+     "quote": {
+      "headword": "(at)ēwāqa, (att)ēwāqa",
+      "part_of_speech": null,
+      "senses": [
+       "inform';"
+      ],
+      "source": {
+       "page": 46,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 46,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "alḥad yām",
+     "headword_normalized": "alhad yam",
+     "senses_normalized": "sunday' see *alhad* ;",
+     "quote": {
+      "headword": "alḥad yām",
+      "part_of_speech": null,
+      "senses": [
+       "Sunday' (see *alḥad*);"
+      ],
+      "source": {
+       "page": 46,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 46,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "azā' āša",
+     "headword_normalized": "aza' asa",
+     "senses_normalized": "annoy';",
+     "quote": {
+      "headword": "azā' āša",
+      "part_of_speech": null,
+      "senses": [
+       "annoy';"
+      ],
+      "source": {
+       "page": 46,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 47,
+   "backup_entries": 21,
+   "current_entries": 22,
+   "presence_counts": {
+    "in_both": 21,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 21,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 1,
+    "in_dataset_same_page": 21
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 47,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "bō’a",
+     "headword_normalized": "bo’a",
+     "senses_normalized": "‘enter, go in, interfere, mediate, set sun ’; bo’a leu ‘he understands’, lit. ‘it enters to him’; ir mabo’a ‘sunset’ see ir ; ir kiltabu, ir kiltabu ‘west’, lit. ‘where the sun sets’ see ir ; sem. heb. ba ’ ‘come, set’, ar. ba’a ‘return’; ethiopic: g. ቦአ bo’a ‘enter’, tna. bo’e, te. ba’a; perhaps also in m. baya ‘go down’, c. gt. waya-m, e. wayya-m, en. we’a, m. go. banna- with n for y .",
+     "quote": {
+      "headword": "bō’a",
+      "part_of_speech": null,
+      "senses": [
+       "‘enter, go in, interfere, mediate, set (sun)’; bō’a leu ‘he understands’, lit. ‘it enters to him’; īr mäbō’a ‘sunset’ (see īr); īr kiltabū, īr kiltabū ‘west’, lit. ‘where the sun sets’ (see īr); Sem. Heb. bā(’) ‘come, set’, Ar. bā’a ‘return’; Ethiopic: G. ቦአ bo’a ‘enter’, Tna. bo’e, Te. bä’a; perhaps also in M. bʷäyä ‘go down’, Č. Gt. wäyä-m, E. wäyyä-m, En. we’a, M. Go. bʷännä- (with n for y)."
+      ],
+      "source": {
+       "page": 47,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 48,
+   "backup_entries": 25,
+   "current_entries": 26,
+   "presence_counts": {
+    "in_both": 25,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 21,
+    "in_both_headword_in_dataset": 4,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 5,
+    "in_dataset_same_page": 21
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 48,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "bug bāya",
+     "headword_normalized": "bug baya",
+     "senses_normalized": "ferment';",
+     "quote": {
+      "headword": "bug bāya",
+      "part_of_speech": null,
+      "senses": [
+       "ferment';"
+      ],
+      "source": {
+       "page": 48,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 49,
+   "backup_entries": 33,
+   "current_entries": 33,
+   "presence_counts": {
+    "in_both": 33
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 17,
+    "in_both_headword_in_dataset": 16
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 16,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 16
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": []
+  },
+  {
+   "page": 51,
+   "backup_entries": 19,
+   "current_entries": 20,
+   "presence_counts": {
+    "in_both": 19,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 16,
+    "in_both_headword_in_dataset": 3,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 4,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 15
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 51,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "bärrä-",
+     "headword_normalized": "barra-",
+     "senses_normalized": "form of greeting 'how are you?' for any time of the day; the suffixed pronouns express the person to whom the greeting is addressed, thus masc. sg. barra-x, fem. sg. barra-s, pl. barra-xu.",
+     "quote": {
+      "headword": "bärrä-",
+      "part_of_speech": null,
+      "senses": [
+       "form of greeting ('how are you?') for any time of the day; the suffixed pronouns express the person to whom the greeting is addressed, thus masc. sg. bärrä-x, fem. sg. bärrä-š, pl. bärrä-xu."
+      ],
+      "source": {
+       "page": 51,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 52,
+   "backup_entries": 25,
+   "current_entries": 26,
+   "presence_counts": {
+    "in_both": 25,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 25,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 26
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 52,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "bāre",
+     "headword_normalized": "bare",
+     "senses_normalized": "arg. w. bara, c. e. m. ms. go. a. bora, en. bawəra, ed. bawra, gt. bawra, z. bara; see also ba'ara.",
+     "quote": {
+      "headword": "bāre",
+      "part_of_speech": null,
+      "senses": [
+       "Arg. W. bara, Č. E. M. Ms. Go. A. bora, En. bawəra, Ed. bawrā, Gt. bawra, Z. bārā; see also ba'ara."
+      ],
+      "source": {
+       "page": 52,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 53,
+   "backup_entries": 23,
+   "current_entries": 24,
+   "presence_counts": {
+    "in_both": 23,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 20,
+    "in_both_headword_in_dataset": 3,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 4,
+    "in_dataset_same_page": 20
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 53,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "birdig bäya b-ew",
+     "headword_normalized": "birdig baya b-ew",
+     "senses_normalized": "he is confused because",
+     "quote": {
+      "headword": "birdig bäya b-ew",
+      "part_of_speech": null,
+      "senses": [
+       "he is confused because"
+      ],
+      "source": {
+       "page": 53,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 55,
+   "backup_entries": 26,
+   "current_entries": 27,
+   "presence_counts": {
+    "in_both": 26,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 22,
+    "in_both_headword_in_dataset": 4,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 4,
+    "in_dataset_same_page": 23
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 55,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "busul hurdi",
+     "headword_normalized": "busul hurdi",
+     "senses_normalized": "dark yellow', lit. 'cooked or",
+     "quote": {
+      "headword": "busul hurdi",
+      "part_of_speech": null,
+      "senses": [
+       "dark yellow', lit. 'cooked or"
+      ],
+      "source": {
+       "page": 55,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 57,
+   "backup_entries": 19,
+   "current_entries": 20,
+   "presence_counts": {
+    "in_both": 19,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 18,
+    "in_both_headword_in_dataset": 1,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 1,
+    "in_dataset_same_page": 19
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 57,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "čahčah ʾäša",
+     "headword_normalized": "cahcah asa",
+     "senses_normalized": "do something by producing",
+     "quote": {
+      "headword": "čahčah ʾäša",
+      "part_of_speech": null,
+      "senses": [
+       "do something by producing"
+      ],
+      "source": {
+       "page": 57,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 59,
+   "backup_entries": 19,
+   "current_entries": 20,
+   "presence_counts": {
+    "in_both": 19,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 19,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 20
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 59,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "č̣əlləm bāya",
+     "headword_normalized": "cəlləm baya",
+     "senses_normalized": "sink'; cooking ', lit. 'the bad odor hit her'",
+     "quote": {
+      "headword": "č̣əlləm bāya",
+      "part_of_speech": null,
+      "senses": [
+       "sink';                                 cooking)', lit. 'the bad odor hit her'"
+      ],
+      "source": {
+       "page": 59,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 61,
+   "backup_entries": 16,
+   "current_entries": 17,
+   "presence_counts": {
+    "in_both": 16,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 15,
+    "in_both_headword_in_dataset": 1,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 2,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 14
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 61,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "dābāla",
+     "headword_normalized": "dabala",
+     "senses_normalized": "‘unite, connect, bring together two persons or things’",
+     "quote": {
+      "headword": "dābāla",
+      "part_of_speech": null,
+      "senses": [
+       "‘unite, connect, bring together two persons or things’"
+      ],
+      "source": {
+       "page": 61,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "backup_entries": 19,
+   "current_entries": 21,
+   "presence_counts": {
+    "in_both": 19,
+    "in_current_only": 2
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 19,
+    "in_current_only_and_dataset": 2
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 21
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 62,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "dūg xāna",
+     "headword_normalized": "dug xana",
+     "senses_normalized": "have blisters, become numb’.",
+     "quote": {
+      "headword": "dūg xāna",
+      "part_of_speech": null,
+      "senses": [
+       "have blisters, become numb’."
+      ],
+      "source": {
+       "page": 62,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 62,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "dugdug äša",
+     "headword_normalized": "dugdug asa",
+     "senses_normalized": "push someone repeatedly with the fingers so as to provoke him’;",
+     "quote": {
+      "headword": "dugdug äša",
+      "part_of_speech": null,
+      "senses": [
+       "push someone repeatedly with the fingers so as to provoke him’;"
+      ],
+      "source": {
+       "page": 62,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 63,
+   "backup_entries": 29,
+   "current_entries": 30,
+   "presence_counts": {
+    "in_both": 29,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 29,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 30
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 63,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "däl äša",
+     "headword_normalized": "dal asa",
+     "senses_normalized": "be victorious';",
+     "quote": {
+      "headword": "däl äša",
+      "part_of_speech": null,
+      "senses": [
+       "be victorious';"
+      ],
+      "source": {
+       "page": 63,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "backup_entries": 15,
+   "current_entries": 16,
+   "presence_counts": {
+    "in_both": 15,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 15,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 16
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 65,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "dinābāṭa",
+     "headword_normalized": "dinabata",
+     "senses_normalized": "'be frightened, be startled'; dinbat 'fright'",
+     "quote": {
+      "headword": "dinābāṭa",
+      "part_of_speech": null,
+      "senses": [
+       "'be frightened, be startled'; dinbāṭ 'fright'"
+      ],
+      "source": {
+       "page": 65,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 67,
+   "backup_entries": 19,
+   "current_entries": 24,
+   "presence_counts": {
+    "in_both": 19,
+    "in_current_only": 5
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 16,
+    "in_both_headword_in_dataset": 2,
+    "in_both_not_in_dataset": 1,
+    "in_current_only_and_dataset": 5
+   },
+   "dataset_status_counts": {
+    "headword_absent": 1,
+    "headword_in_dataset": 2,
+    "in_dataset_same_page": 21
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 67,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "dārār",
+     "headword_normalized": "darar",
+     "senses_normalized": "‘harm, injury’ n. ; darar asa ‘harm’ v. ; from ar. darar.",
+     "quote": {
+      "headword": "dārār",
+      "part_of_speech": null,
+      "senses": [
+       "‘harm, injury’ (n.); dārār āša ‘harm’ (v.); from Ar. ḍarar."
+      ],
+      "source": {
+       "page": 67,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 67,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "dārāra",
+     "headword_normalized": "darara",
+     "senses_normalized": "‘grain boiled in water made especially for gatherings ’; perhaps te. dariro ‘kind of grain’.",
+     "quote": {
+      "headword": "dārāra",
+      "part_of_speech": null,
+      "senses": [
+       "‘grain boiled in water (made especially for gatherings)’; perhaps Te. dāriro ‘kind of grain’."
+      ],
+      "source": {
+       "page": 67,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 67,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "dirārāba",
+     "headword_normalized": "diraraba",
+     "senses_normalized": "‘pile up, put one thing on top of another’; see darrəb asa ‘double’.",
+     "quote": {
+      "headword": "dirārāba",
+      "part_of_speech": null,
+      "senses": [
+       "‘pile up, put one thing on top of another’; see darrəb āša ‘double’."
+      ],
+      "source": {
+       "page": 67,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 68,
+   "backup_entries": 19,
+   "current_entries": 21,
+   "presence_counts": {
+    "in_both": 19,
+    "in_current_only": 2
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 19,
+    "in_current_only_and_dataset": 2
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 21
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 68,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "duwā",
+     "headword_normalized": "duwa",
+     "senses_normalized": "duwa 'blessing';",
+     "quote": {
+      "headword": "duwā",
+      "part_of_speech": null,
+      "senses": [
+       "duwā 'blessing';"
+      ],
+      "source": {
+       "page": 68,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 68,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "dāwānābi",
+     "headword_normalized": "dawanabi",
+     "senses_normalized": "kind of musical instrument'.",
+     "quote": {
+      "headword": "dāwānābi",
+      "part_of_speech": null,
+      "senses": [
+       "kind of musical instrument'."
+      ],
+      "source": {
+       "page": 68,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 69,
+   "backup_entries": 20,
+   "current_entries": 22,
+   "presence_counts": {
+    "in_both": 20,
+    "in_current_only": 2
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 20,
+    "in_current_only_and_dataset": 2
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 22
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 69,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "fēdāga",
+     "headword_normalized": "fedaga",
+     "senses_normalized": "grind coarsely';",
+     "quote": {
+      "headword": "fēdāga",
+      "part_of_speech": null,
+      "senses": [
+       "grind coarsely';"
+      ],
+      "source": {
+       "page": 69,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 69,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "fifi",
+     "headword_normalized": "fifi",
+     "senses_normalized": "mole';",
+     "quote": {
+      "headword": "fifi",
+      "part_of_speech": null,
+      "senses": [
+       "mole';"
+      ],
+      "source": {
+       "page": 69,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 71,
+   "backup_entries": 21,
+   "current_entries": 22,
+   "presence_counts": {
+    "in_both": 21,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 18,
+    "in_both_headword_in_dataset": 3,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 4,
+    "in_dataset_same_page": 18
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 71,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "fənčəq äša",
+     "headword_normalized": "fəncəq asa",
+     "senses_normalized": "splash water';",
+     "quote": {
+      "headword": "fənčəq äša",
+      "part_of_speech": null,
+      "senses": [
+       "splash water';"
+      ],
+      "source": {
+       "page": 71,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 72,
+   "backup_entries": 22,
+   "current_entries": 25,
+   "presence_counts": {
+    "in_both": 22,
+    "in_current_only": 3
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 21,
+    "in_both_headword_in_dataset": 1,
+    "in_current_only_and_dataset": 3
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 1,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 23
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 72,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "färäka",
+     "headword_normalized": "faraka",
+     "senses_normalized": "‘can, be able’; tafaraka- ‘can, be able, be possible for someone’; altifarakam ‘be impossible’; gaf. faraka; in the various gurage dialects the root frk means ‘endure, be patient’: g. en. fanaxa m , e. fannaxa-m, ed. fanaha, gt. fannaha, m. farraxa-m, ms. go. farraha m , s. w. z. faraka; also in cushitic: qab. farrakko, had. farrakko.",
+     "quote": {
+      "headword": "färäka",
+      "part_of_speech": null,
+      "senses": [
+       "‘can, be able’; täfäräka- ‘can, be able, be possible for someone’; altifäräkam ‘be impossible’; Gaf. färäkä; in the various Gurage dialects the root frk means ‘endure, be patient’: Ğ. En. fänäxä(m), E. fännäxä-m, Ed. fänähä, Gt. fännähä, M. färräxä-m, Ms. Go. färrähä(m), S. W. Z. färäkä; also in Cushitic: Qab. farrákko, Had. farrakko."
+      ],
+      "source": {
+       "page": 72,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 72,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "färängi",
+     "headword_normalized": "farangi",
+     "senses_normalized": "‘european’; amh. farang, ar. ifrengi. for ‘frank’ = ‘ferengi’, see e. littmann, “frankisch”, in aufsatze zur kultur und sprachgeschichte vornehmlich des orients, ernst kuhn zum 70. geburtstage, 1916, pp. 236-243; “weiteres uber frankisch”, zs 4 1926 , 262-265.",
+     "quote": {
+      "headword": "färängi",
+      "part_of_speech": null,
+      "senses": [
+       "‘European’; Amh. färäng, Ar. ifrengi. For ‘Frank’ = ‘Ferenği’, see E. Littmann, “Frankisch”, in Aufsätze zur Kultur und Sprachgeschichte vornehmlich des Orients, Ernst Kuhn zum 70. Geburtstage, 1916, pp. 236-243; “Weiteres über Fränkisch”, ZS 4 (1926), 262-265."
+      ],
+      "source": {
+       "page": 72,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 72,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "färäqa",
+     "headword_normalized": "faraqa",
+     "senses_normalized": "‘turn’ n. ; faraqa faraqa-le ‘in turns’; amh. faraqa ‘turn, interval’; perhaps in connection with the ethiopic root frq ‘divide’; also in cushitic: ga. faraqa ‘turn’.",
+     "quote": {
+      "headword": "färäqa",
+      "part_of_speech": null,
+      "senses": [
+       "‘turn’ (n.); färäqa färäqa-le ‘in turns’; Amh. färäqa ‘turn, interval’; perhaps in connection with the Ethiopic root frq ‘divide’; also in Cushitic: Ga. färäqa ‘turn’."
+      ],
+      "source": {
+       "page": 72,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 73,
+   "backup_entries": 20,
+   "current_entries": 25,
+   "presence_counts": {
+    "in_both": 20,
+    "in_current_only": 5
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 20,
+    "in_current_only_and_dataset": 5
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 25
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 73,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "fitān fit",
+     "headword_normalized": "fitan fit",
+     "senses_normalized": "face to face';",
+     "quote": {
+      "headword": "fitān fit",
+      "part_of_speech": null,
+      "senses": [
+       "face to face';"
+      ],
+      "source": {
+       "page": 73,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 73,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "alla fit-le yil",
+     "headword_normalized": "alla fit-le yil",
+     "senses_normalized": "he does it for the sake of allah', lit. 'he says: for the face of allah' see alla ;",
+     "quote": {
+      "headword": "alla fit-le yil",
+      "part_of_speech": null,
+      "senses": [
+       "he does it for the sake of Allah', lit. 'he says: for the face of Allah' (see alla);"
+      ],
+      "source": {
+       "page": 73,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 73,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "fit aqōfāla",
+     "headword_normalized": "fit aqofala",
+     "senses_normalized": "veil', lit. 'close the face' see a-qofala ;",
+     "quote": {
+      "headword": "fit aqōfāla",
+      "part_of_speech": null,
+      "senses": [
+       "veil', lit. 'close the face' (see a-qōfāla);"
+      ],
+      "source": {
+       "page": 73,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 74,
+   "backup_entries": 27,
+   "current_entries": 28,
+   "presence_counts": {
+    "in_both": 27,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 27,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 28
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 74,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "gē kalōyta",
+     "headword_normalized": "ge kaloyta",
+     "senses_normalized": "cap of harari style sewn on",
+     "quote": {
+      "headword": "gē kalōyta",
+      "part_of_speech": null,
+      "senses": [
+       "cap of Harari style sewn on"
+      ],
+      "source": {
+       "page": 74,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 75,
+   "backup_entries": 17,
+   "current_entries": 18,
+   "presence_counts": {
+    "in_both": 17,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 8,
+    "in_both_headword_in_dataset": 7,
+    "in_both_not_in_dataset": 2,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_absent": 2,
+    "headword_in_dataset": 8,
+    "in_dataset_other_page": 2,
+    "in_dataset_same_page": 6
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 75,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "gāba' bāya",
+     "headword_normalized": "gaba' baya",
+     "senses_normalized": "give cat or incense to the sex or to the head of the holy shrine to ask for his blessing';",
+     "quote": {
+      "headword": "gāba' bāya",
+      "part_of_speech": null,
+      "senses": [
+       "give čāt or incense to the šēx or to the head of the holy shrine to ask for his blessing';"
+      ],
+      "source": {
+       "page": 75,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 79,
+   "backup_entries": 23,
+   "current_entries": 27,
+   "presence_counts": {
+    "in_both": 23,
+    "in_current_only": 4
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 18,
+    "in_both_headword_in_dataset": 5,
+    "in_current_only_headword_in_dataset": 4
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 9,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 17
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 79,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "galib",
+     "headword_normalized": "galib",
+     "senses_normalized": "'knee'",
+     "quote": {
+      "headword": "galib",
+      "part_of_speech": null,
+      "senses": [
+       "'knee'"
+      ],
+      "source": {
+       "page": 79,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 79,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "göläba",
+     "headword_normalized": "golaba",
+     "senses_normalized": "'cover the basket with leather or the like, cover the rims of a gourd with leather, bind a book'",
+     "quote": {
+      "headword": "göläba",
+      "part_of_speech": null,
+      "senses": [
+       "'cover the basket with leather or the like, cover the rims of a gourd with leather, bind a book'"
+      ],
+      "source": {
+       "page": 79,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 79,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "giläbäta",
+     "headword_normalized": "gilabata",
+     "senses_normalized": "'invert, turn upside down'",
+     "quote": {
+      "headword": "giläbäta",
+      "part_of_speech": null,
+      "senses": [
+       "'invert, turn upside down'"
+      ],
+      "source": {
+       "page": 79,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 81,
+   "backup_entries": 12,
+   "current_entries": 14,
+   "presence_counts": {
+    "in_both": 12,
+    "in_current_only": 2
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 10,
+    "in_both_headword_in_dataset": 2,
+    "in_current_only_headword_in_dataset": 2
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 4,
+    "in_dataset_same_page": 10
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 81,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "gānga",
+     "headword_normalized": "ganga",
+     "senses_normalized": "‘tendon, by extension obstinate, tough in cooking’",
+     "quote": {
+      "headword": "gānga",
+      "part_of_speech": null,
+      "senses": [
+       "‘tendon, (by extension) obstinate, tough in cooking’"
+      ],
+      "source": {
+       "page": 81,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 81,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "gānān",
+     "headword_normalized": "ganan",
+     "senses_normalized": "‘cooked dough, spoiled child’",
+     "quote": {
+      "headword": "gānān",
+      "part_of_speech": null,
+      "senses": [
+       "‘cooked dough, spoiled child’"
+      ],
+      "source": {
+       "page": 81,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 85,
+   "backup_entries": 40,
+   "current_entries": 44,
+   "presence_counts": {
+    "in_both": 40,
+    "in_current_only": 4
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 25,
+    "in_both_headword_in_dataset": 14,
+    "in_both_not_in_dataset": 1,
+    "in_current_only_headword_in_dataset": 4
+   },
+   "dataset_status_counts": {
+    "headword_absent": 1,
+    "headword_in_dataset": 18,
+    "in_dataset_same_page": 25
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 85,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "ġābri āśa",
+     "headword_normalized": "gabri asa",
+     "senses_normalized": "compensate';",
+     "quote": {
+      "headword": "ġābri āśa",
+      "part_of_speech": null,
+      "senses": [
+       "compensate';"
+      ],
+      "source": {
+       "page": 85,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 85,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "ğäggäbi",
+     "headword_normalized": "gaggabi",
+     "senses_normalized": "kind of yellow earth for the roof to prevent water from seeping through';",
+     "quote": {
+      "headword": "ğäggäbi",
+      "part_of_speech": null,
+      "senses": [
+       "kind of yellow earth for the roof to prevent water from seeping through';"
+      ],
+      "source": {
+       "page": 85,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 85,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "ğahgah bäya",
+     "headword_normalized": "gahgah baya",
+     "senses_normalized": "become lively place because of abundance of people';",
+     "quote": {
+      "headword": "ğahgah bäya",
+      "part_of_speech": null,
+      "senses": [
+       "become lively (place) because of abundance of people';"
+      ],
+      "source": {
+       "page": 85,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 86,
+   "backup_entries": 30,
+   "current_entries": 31,
+   "presence_counts": {
+    "in_both": 30,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 22,
+    "in_both_headword_in_dataset": 8,
+    "in_current_only_not_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_absent": 1,
+    "headword_in_dataset": 8,
+    "in_dataset_other_page": 2,
+    "in_dataset_same_page": 20
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 86,
+     "presence": "in_current_only",
+     "dataset_status": "headword_absent",
+     "classification": "in_current_only_not_in_dataset",
+     "headword": "hi",
+     "headword_normalized": "hi",
+     "senses_normalized": "‘what ?’ asking to repeat something .",
+     "quote": {
+      "headword": "hi",
+      "part_of_speech": null,
+      "senses": [
+       "‘what ?’ (asking to repeat something)."
+      ],
+      "source": {
+       "page": 86,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 87,
+   "backup_entries": 22,
+   "current_entries": 24,
+   "presence_counts": {
+    "in_both": 22,
+    "in_current_only": 2
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 22,
+    "in_current_only_and_dataset": 2
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 24
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 87,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "ḥabāb bāya",
+     "headword_normalized": "habab baya",
+     "senses_normalized": "blow wind ';",
+     "quote": {
+      "headword": "ḥabāb bāya",
+      "part_of_speech": null,
+      "senses": [
+       "blow (wind)';"
+      ],
+      "source": {
+       "page": 87,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 87,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "hubuq āša",
+     "headword_normalized": "hubuq asa",
+     "senses_normalized": "give a strong smell'.",
+     "quote": {
+      "headword": "hubuq āša",
+      "part_of_speech": null,
+      "senses": [
+       "give a strong smell'."
+      ],
+      "source": {
+       "page": 87,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 91,
+   "backup_entries": 25,
+   "current_entries": 26,
+   "presence_counts": {
+    "in_both": 25,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 23,
+    "in_both_headword_in_dataset": 2,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 2,
+    "in_dataset_same_page": 24
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 91,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "ḥēma",
+     "headword_normalized": "hema",
+     "senses_normalized": "hema'a :: 'calumniate, slander'; g. ሐምያ hamaya, tna. hamaya, te. hama, arg. hamma, amh. e. m. go. a. amma m , c. gt. ama m , en. am'a, ed. a'ma, ms. emma, s. h ema, w. ema, z. ima. this root also passed into cushitic: had. hama-kko, kam. haˤme, som. ham, ga. hammu; it is not to be considered a common root with ethiopic as proposed by cerulli 418.",
+     "quote": {
+      "headword": "ḥēma",
+      "part_of_speech": null,
+      "senses": [
+       "ḥēma'a :: 'calumniate, slander'; G. ሐምያ ḥamäyä, Tna. ḥamäyä, Te. hama, Arg. hamma, Amh. E. M. Go. A. amma(m), Č. Gt. ama(m), En. am'ā, Ed. a'ma, Ms. emma, S. (ḥ)ēma, W. emā, Z. īmā. This root also passed into Cushitic: Had. hamā-kko, Kam. hāˤme, Som. ham, Ga. hammu; it is not to be considered a common root with Ethiopic as proposed by Cerulli 418."
+      ],
+      "source": {
+       "page": 91,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 94,
+   "backup_entries": 22,
+   "current_entries": 23,
+   "presence_counts": {
+    "in_both": 22,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 20,
+    "in_both_headword_in_dataset": 2,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 2,
+    "in_dataset_same_page": 21
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 94,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "horofa",
+     "headword_normalized": "horofa",
+     "senses_normalized": "mud’.",
+     "quote": {
+      "headword": "horofa",
+      "part_of_speech": null,
+      "senses": [
+       "mud’."
+      ],
+      "source": {
+       "page": 94,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 95,
+   "backup_entries": 20,
+   "current_entries": 21,
+   "presence_counts": {
+    "in_both": 20,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 20,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 21
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 95,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "ḥartu ḥadāra",
+     "headword_normalized": "hartu hadara",
+     "senses_normalized": "spend the night without",
+     "quote": {
+      "headword": "ḥartu ḥadāra",
+      "part_of_speech": null,
+      "senses": [
+       "spend the night without"
+      ],
+      "source": {
+       "page": 95,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 97,
+   "backup_entries": 31,
+   "current_entries": 32,
+   "presence_counts": {
+    "in_both": 31,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 27,
+    "in_both_headword_in_dataset": 4,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 4,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 27
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 97,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "ḥayyē bāya",
+     "headword_normalized": "hayye baya",
+     "senses_normalized": "approve by saying hayye';",
+     "quote": {
+      "headword": "ḥayyē bāya",
+      "part_of_speech": null,
+      "senses": [
+       "approve by saying ḥayye';"
+      ],
+      "source": {
+       "page": 97,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 100,
+   "backup_entries": 22,
+   "current_entries": 23,
+   "presence_counts": {
+    "in_both": 22,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 22,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 23
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 100,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "kākaḥ bāya",
+     "headword_normalized": "kakah baya",
+     "senses_normalized": "produce noise mainly metal ';",
+     "quote": {
+      "headword": "kākaḥ bāya",
+      "part_of_speech": null,
+      "senses": [
+       "produce noise (mainly metal)';"
+      ],
+      "source": {
+       "page": 100,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 101,
+   "backup_entries": 28,
+   "current_entries": 29,
+   "presence_counts": {
+    "in_both": 28,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 27,
+    "in_both_not_in_dataset": 1,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_absent": 1,
+    "in_dataset_same_page": 28
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 101,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "kinčič",
+     "headword_normalized": "kincic",
+     "senses_normalized": "kind of small thorn'.",
+     "quote": {
+      "headword": "kinčič",
+      "part_of_speech": null,
+      "senses": [
+       "kind of small thorn'."
+      ],
+      "source": {
+       "page": 101,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 102,
+   "backup_entries": 20,
+   "current_entries": 22,
+   "presence_counts": {
+    "in_both": 20,
+    "in_current_only": 2
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 19,
+    "in_both_headword_in_dataset": 1,
+    "in_current_only_and_dataset": 2
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 1,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 20
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 102,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "kärät",
+     "headword_normalized": "karat",
+     "senses_normalized": "steep ascent, uphill n. , by extension difficulty'.",
+     "quote": {
+      "headword": "kärät",
+      "part_of_speech": null,
+      "senses": [
+       "steep ascent, uphill (n.), (by extension) difficulty'."
+      ],
+      "source": {
+       "page": 102,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 102,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "käräzāni",
+     "headword_normalized": "karazani",
+     "senses_normalized": "walking stick of bamboo';",
+     "quote": {
+      "headword": "käräzāni",
+      "part_of_speech": null,
+      "senses": [
+       "walking stick of bamboo';"
+      ],
+      "source": {
+       "page": 102,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 103,
+   "backup_entries": 21,
+   "current_entries": 21,
+   "presence_counts": {
+    "in_both": 21
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 20,
+    "in_both_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 1,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 19
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": []
+  },
+  {
+   "page": 105,
+   "backup_entries": 23,
+   "current_entries": 24,
+   "presence_counts": {
+    "in_both": 23,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 23,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 24
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 105,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "xānā-m",
+     "headword_normalized": "xana-m",
+     "senses_normalized": "e. xanna-m, en. gt. xuna, ed. henna, ms. hanna, ancient har. axxarara.",
+     "quote": {
+      "headword": "xānā-m",
+      "part_of_speech": null,
+      "senses": [
+       "E. xännā-m, En. Gt. xūñā, Ed. heññā, Ms. hāññā, Ancient Har. axxarara."
+      ],
+      "source": {
+       "page": 105,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 106,
+   "backup_entries": 23,
+   "current_entries": 24,
+   "presence_counts": {
+    "in_both": 23,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 22,
+    "in_both_headword_in_dataset": 1,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 1,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 22
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 106,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "lāʿay-ān lāy āša",
+     "headword_normalized": "laay-an lay asa",
+     "senses_normalized": "heap up’;",
+     "quote": {
+      "headword": "lāʿay-ān lāy āša",
+      "part_of_speech": null,
+      "senses": [
+       "heap up’;"
+      ],
+      "source": {
+       "page": 106,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 107,
+   "backup_entries": 27,
+   "current_entries": 28,
+   "presence_counts": {
+    "in_both": 27,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 25,
+    "in_both_headword_in_dataset": 2,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 3,
+    "in_dataset_same_page": 25
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 107,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "lägläğ bāya-",
+     "headword_normalized": "laglag baya-",
+     "senses_normalized": "feel shaky in the legs due to fatigue';",
+     "quote": {
+      "headword": "lägläğ bāya-",
+      "part_of_speech": null,
+      "senses": [
+       "feel shaky in the legs due to fatigue';"
+      ],
+      "source": {
+       "page": 107,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 108,
+   "backup_entries": 21,
+   "current_entries": 22,
+   "presence_counts": {
+    "in_both": 21,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 21,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 22
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 108,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "lēli",
+     "headword_normalized": "leli",
+     "senses_normalized": "layli :: 'night'",
+     "quote": {
+      "headword": "lēli",
+      "part_of_speech": null,
+      "senses": [
+       "lāyli :: 'night'"
+      ],
+      "source": {
+       "page": 108,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 110,
+   "backup_entries": 18,
+   "current_entries": 19,
+   "presence_counts": {
+    "in_both": 18,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 18,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 19
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 110,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "miy zäťägu bo",
+     "headword_normalized": "miy zatagu bo",
+     "senses_normalized": "dirty', lit. 'a person on",
+     "quote": {
+      "headword": "miy zäťägu bo",
+      "part_of_speech": null,
+      "senses": [
+       "dirty', lit. 'a person on"
+      ],
+      "source": {
+       "page": 110,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 111,
+   "backup_entries": 34,
+   "current_entries": 38,
+   "presence_counts": {
+    "in_both": 34,
+    "in_current_only": 4
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 31,
+    "in_both_headword_in_dataset": 2,
+    "in_both_not_in_dataset": 1,
+    "in_current_only_and_dataset": 3,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_absent": 1,
+    "headword_in_dataset": 3,
+    "in_dataset_same_page": 34
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 111,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "(a)mbābāra",
+     "headword_normalized": "a mbabara",
+     "senses_normalized": "heap up'; for *anbabara*; see *nabara*, below.",
+     "quote": {
+      "headword": "(a)mbābāra",
+      "part_of_speech": null,
+      "senses": [
+       "heap up'; for *anbābāra*; see *nābāra*, below."
+      ],
+      "source": {
+       "page": 111,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 111,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "(tā)mēča",
+     "headword_normalized": "ta meca",
+     "senses_normalized": "suit, be suitable, be convenient'; amh. *tameca*, arg. *ammecca*, gaf. *tamica*, go. ms. *tamecca m *, c. *tamaca*, e. ed. *tamacca*, a. *tamicca-m*, s. w. *tamece*, z. *tamic*; in cushitic: ag. *amecu*, kam. *macca'o*.",
+     "quote": {
+      "headword": "(tā)mēča",
+      "part_of_speech": null,
+      "senses": [
+       "suit, be suitable, be convenient'; Amh. *tāmēč̄ā*, Arg. *ammečča*, Gaf. *tāmič̄ā*, Go. Ms. *tāmēččā(m)*, Č. *tāmāčā*, E. Ed. *tāmāččā*, A. *tāmiččā-m*, S. W. *tāmēče*, Z. *tāmič̄*; in Cushitic: Ag. *amēču*, Kam. *maččā'o*."
+      ],
+      "source": {
+       "page": 111,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 111,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "(bāsār) mōča",
+     "headword_normalized": "basar moca",
+     "senses_normalized": "spatula for meat'; lit. 'instrument serving to take out meat'; see *aca*, *basar*.",
+     "quote": {
+      "headword": "(bāsār) mōča",
+      "part_of_speech": null,
+      "senses": [
+       "spatula for meat'; lit. 'instrument serving to take out meat'; see *āča*, *bāsār*."
+      ],
+      "source": {
+       "page": 111,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 114,
+   "backup_entries": 27,
+   "current_entries": 28,
+   "presence_counts": {
+    "in_both": 27,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 27,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 28
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 114,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "maḫaz mālāq",
+     "headword_normalized": "mahaz malaq",
+     "senses_normalized": "best man'; g. ምሕዝ mahaza 'young man, lover', tna. mahaza 'of the same age', te. mazay 'best friend', arg. mahinzed, amh. gur. mize; also in cushitic: ga. minze, kham. maza, bil. mada. for malaq, see below.",
+     "quote": {
+      "headword": "maḫaz mālāq",
+      "part_of_speech": null,
+      "senses": [
+       "best man'; G. ምሕዝ māḫaza 'young man, lover', Tna. māḫaza 'of the same age', Te. mazāy 'best friend', Arg. māḫinzēd, Amh. Gur. mize; also in Cushitic: Ga. minze, Kham. maza, Bil. mada. For mālāq, see below."
+      ],
+      "source": {
+       "page": 114,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 115,
+   "backup_entries": 21,
+   "current_entries": 22,
+   "presence_counts": {
+    "in_both": 21,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 20,
+    "in_both_not_in_dataset": 1,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_absent": 1,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 20
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 115,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "mälhäġ",
+     "headword_normalized": "malhag",
+     "senses_normalized": "milhag :: 'pledge, security, handle'; from lahada 'seize' see above ; for the development of meaning, cf. tna. mahza 'guarantee, pledge', from 'ahaza 'seize'.",
+     "quote": {
+      "headword": "mälhäġ",
+      "part_of_speech": null,
+      "senses": [
+       "milhäġ :: 'pledge, security, handle'; from lāhada 'seize' (see above); for the development of meaning, cf. Tna. mahza 'guarantee, pledge', from 'ahazä 'seize'."
+      ],
+      "source": {
+       "page": 115,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 117,
+   "backup_entries": 26,
+   "current_entries": 27,
+   "presence_counts": {
+    "in_both": 26,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 26,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 27
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 117,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "minkut",
+     "headword_normalized": "minkut",
+     "senses_normalized": "minkut-be :: 'how?, how!'; lit. 'like what?', composed of m… 'what?' and kut 'as, like'.",
+     "quote": {
+      "headword": "minkut",
+      "part_of_speech": null,
+      "senses": [
+       "minkut-be :: 'how?, how!'; lit. 'like what?', composed of m… 'what?' and kūt 'as, like'."
+      ],
+      "source": {
+       "page": 117,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 119,
+   "backup_entries": 11,
+   "current_entries": 28,
+   "presence_counts": {
+    "in_both": 11,
+    "in_current_only": 17
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 11,
+    "in_current_only_and_dataset": 17
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 28
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 119,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "murkakka’",
+     "headword_normalized": "murkakka’",
+     "senses_normalized": "‘reground or rebaked bread that was dried out’",
+     "quote": {
+      "headword": "murkakka’",
+      "part_of_speech": null,
+      "senses": [
+       "‘reground or rebaked bread that was dried out’"
+      ],
+      "source": {
+       "page": 119,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 119,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "märäx",
+     "headword_normalized": "marax",
+     "senses_normalized": "‘sauce’",
+     "quote": {
+      "headword": "märäx",
+      "part_of_speech": null,
+      "senses": [
+       "‘sauce’"
+      ],
+      "source": {
+       "page": 119,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 119,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "märäxa",
+     "headword_normalized": "maraxa",
+     "senses_normalized": "‘take booty, capture, captivate figuratively ’",
+     "quote": {
+      "headword": "märäxa",
+      "part_of_speech": null,
+      "senses": [
+       "‘take booty, capture, captivate (figuratively)’"
+      ],
+      "source": {
+       "page": 119,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 120,
+   "backup_entries": 24,
+   "current_entries": 25,
+   "presence_counts": {
+    "in_both": 24,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 24,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 25
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 120,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "māšēna",
+     "headword_normalized": "masena",
+     "senses_normalized": "masina 'barren'; amh. c. en. masina, e. ms. go. gt. m. a. w. masena, s. masena; also in cushitic: ga. masena, qab. masena-ta; see also masena, below.",
+     "quote": {
+      "headword": "māšēna",
+      "part_of_speech": null,
+      "senses": [
+       "māsīna 'barren'; Amh. Č. En. māšina, E. Ms. Go. Gt. M. A. W. māsena, S. māsēna; also in Cushitic: Ga. masena, Qab. māsēnā-ta; see also māsena, below."
+      ],
+      "source": {
+       "page": 120,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 122,
+   "backup_entries": 16,
+   "current_entries": 19,
+   "presence_counts": {
+    "in_both": 16,
+    "in_current_only": 3
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 16,
+    "in_current_only_and_dataset": 2,
+    "in_current_only_headword_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 1,
+    "in_dataset_same_page": 18
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 122,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "mōta",
+     "headword_normalized": "mota",
+     "senses_normalized": "'die'; zimota-bew 'bereived', lit. 'he to whom someone died'; mut 'death, dead'; mut-wa huy-bem 'in time of distress and happiness', lit. 'in the situation of being dead and alive' see huy ; semitic and ethiopic mota mwt 'die'.",
+     "quote": {
+      "headword": "mōta",
+      "part_of_speech": null,
+      "senses": [
+       "'die'; zimōta-bew 'bereived', lit. 'he to whom someone died'; mut 'death, dead'; mut-wa ḫuy-bēm 'in time of distress and happiness', lit. 'in the situation of being dead and alive' (see ḫuy); Semitic and Ethiopic motā (mwt) 'die'."
+      ],
+      "source": {
+       "page": 122,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 122,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "mātbōrād",
+     "headword_normalized": "matborad",
+     "senses_normalized": "'end' n. ; matborad-be 'finally'; see borada, above.",
+     "quote": {
+      "headword": "mātbōrād",
+      "part_of_speech": null,
+      "senses": [
+       "'end' (n.); mātbōrād-be 'finally'; see bōrāda, above."
+      ],
+      "source": {
+       "page": 122,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 122,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "mattāča",
+     "headword_normalized": "mattaca",
+     "senses_normalized": "'contribution in money to celebrate the festivities, party organized with contributed money'; see aca, above.",
+     "quote": {
+      "headword": "mattāča",
+      "part_of_speech": null,
+      "senses": [
+       "'contribution in money to celebrate the festivities, party organized with contributed money'; see āča, above."
+      ],
+      "source": {
+       "page": 122,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 125,
+   "backup_entries": 20,
+   "current_entries": 21,
+   "presence_counts": {
+    "in_both": 20,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 20,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 21
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 125,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "nādi",
+     "headword_normalized": "nadi",
+     "senses_normalized": "nadi-be :: 'at the beginning, first' adv. ; nadi n nadi 'first, the very first'",
+     "quote": {
+      "headword": "nādi",
+      "part_of_speech": null,
+      "senses": [
+       "nādi-be :: 'at the beginning, first' (adv.); nādi(n) nādi 'first, the very first'"
+      ],
+      "source": {
+       "page": 125,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 126,
+   "backup_entries": 21,
+   "current_entries": 24,
+   "presence_counts": {
+    "in_both": 21,
+    "in_current_only": 3
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 21,
+    "in_current_only_and_dataset": 3
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 24
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 126,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "nāħbi āša",
+     "headword_normalized": "nabi asa",
+     "senses_normalized": "pillage, plunder';",
+     "quote": {
+      "headword": "nāħbi āša",
+      "part_of_speech": null,
+      "senses": [
+       "pillage, plunder';"
+      ],
+      "source": {
+       "page": 126,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 126,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "nāħas",
+     "headword_normalized": "naas",
+     "senses_normalized": "brass';",
+     "quote": {
+      "headword": "nāħas",
+      "part_of_speech": null,
+      "senses": [
+       "brass';"
+      ],
+      "source": {
+       "page": 126,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 126,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "nāħata",
+     "headword_normalized": "naata",
+     "senses_normalized": "churn';",
+     "quote": {
+      "headword": "nāħata",
+      "part_of_speech": null,
+      "senses": [
+       "churn';"
+      ],
+      "source": {
+       "page": 126,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 127,
+   "backup_entries": 20,
+   "current_entries": 21,
+   "presence_counts": {
+    "in_both": 20,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 20,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 21
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 127,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "nushi",
+     "headword_normalized": "nushi",
+     "senses_normalized": "advice",
+     "quote": {
+      "headword": "nushi",
+      "part_of_speech": null,
+      "senses": [
+       "advice"
+      ],
+      "source": {
+       "page": 127,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 128,
+   "backup_entries": 17,
+   "current_entries": 18,
+   "presence_counts": {
+    "in_both": 17,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 16,
+    "in_both_headword_in_dataset": 1,
+    "in_current_only_not_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_absent": 1,
+    "headword_in_dataset": 1,
+    "in_dataset_same_page": 16
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 128,
+     "presence": "in_current_only",
+     "dataset_status": "headword_absent",
+     "classification": "in_current_only_not_in_dataset",
+     "headword": "ňē'a",
+     "headword_normalized": "ne'a",
+     "senses_normalized": "'sleep'; ane'a 'lay'; haci-le haci ne'a 'lie on the back' see haci ; karsi-le karsi ne'a 'lie on the stomach' see karsi ; manit 'sleeping'; c. gt. naya-m 'sleep', e. nayya-m, en. ne'a, ed. na'a, a. anna-m, s. ane, w. ine, z. ini, amh. tanna, arg. tenna; for the derivation of this root from g. *tanahaya 'sich erholen', see praetorius 136 following rodiger.",
+     "quote": {
+      "headword": "ňē'a",
+      "part_of_speech": null,
+      "senses": [
+       "'sleep'; anē'a 'lay'; hači-le hači ňē'a 'lie on the back' (see hači); kārsi-le kārsi ňē'a 'lie on the stomach' (see kārsi); mānīt 'sleeping'; Č. Gt. nayā-m 'sleep', E. nayyā-m, En. ne'ā, Ed. ňā'ā, A. aňňā-m, S. aňe, W. iňe, Z. īnī, Amh. täňňa, Arg. teňňa; for the derivation of this root from G. *tänāḥaya 'sich erholen', see Praetorius 136 following Rödiger."
+      ],
+      "source": {
+       "page": 128,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 129,
+   "backup_entries": 19,
+   "current_entries": 20,
+   "presence_counts": {
+    "in_both": 19,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 19,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 20
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 129,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "qāba’a",
+     "headword_normalized": "qaba’a",
+     "senses_normalized": "‘anoint, smear, paint’; atir qaba’a ‘put on scent’ see atir ; g. ቅብአ qib’a ‘anoint’, te. qab’a, tn. qab’e, arg. qebba, amh. e. m. ms. go. a. qabba m , z. qaba, s. w. qaba, c. g. qapa m , en. ’apa, ed. ’appa’a.",
+     "quote": {
+      "headword": "qāba’a",
+      "part_of_speech": null,
+      "senses": [
+       "‘anoint, smear, paint’; aṭir qāba’a ‘put on scent’ (see aṭir); G. ቅብአ qīb’a ‘anoint’, Te. qāb’a, Tn. qāb’e, Arg. qebba, Amh. E. M. Ms. Go. A. qābba(m), Z. qābā, S. W. qāba, Č. G. qāpa(m), En. ’āpā, Ed. ’āppa’a."
+      ],
+      "source": {
+       "page": 129,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 130,
+   "backup_entries": 20,
+   "current_entries": 21,
+   "presence_counts": {
+    "in_both": 20,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 20,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 21
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 130,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "qädäha",
+     "headword_normalized": "qadaha",
+     "senses_normalized": "‘pour liquid from one container to another’; ethiopic: g. ጭድሓ qadha ‘draw water’, te. qadha, tna. qadhe, amh. a. qadda m , gaf. qadda, arg. qaddaha, s. qada, w. z. qada, e. m. ms. go. gadda m , c. gt. gata m , en. gata, ed. gatta’a.",
+     "quote": {
+      "headword": "qädäha",
+      "part_of_speech": null,
+      "senses": [
+       "‘pour liquid from one container to another’; Ethiopic: G. ጭድሓ qädha ‘draw water’, Te. qädha, Tna. qädhe, Amh. A. qädda(m), Gaf. qädda, Arg. qäddäha, S. qäda, W. Z. qädä, E. M. Ms. Go. gädda(m), Č. Gt. gäta(m), En. gätä, Ed. gätta’a."
+      ],
+      "source": {
+       "page": 130,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 132,
+   "backup_entries": 25,
+   "current_entries": 28,
+   "presence_counts": {
+    "in_both": 25,
+    "in_current_only": 3
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 20,
+    "in_both_headword_in_dataset": 4,
+    "in_both_not_in_dataset": 1,
+    "in_current_only_headword_in_dataset": 3
+   },
+   "dataset_status_counts": {
+    "headword_absent": 1,
+    "headword_in_dataset": 7,
+    "in_dataset_same_page": 20
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 132,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "ḥayā qalil",
+     "headword_normalized": "haya qalil",
+     "senses_normalized": "disrespectful’ see haya ;",
+     "quote": {
+      "headword": "ḥayā qalil",
+      "part_of_speech": null,
+      "senses": [
+       "disrespectful’ (see ḥayā);"
+      ],
+      "source": {
+       "page": 132,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 132,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "nāfi qalil",
+     "headword_normalized": "nafi qalil",
+     "senses_normalized": "useless’ see nafaˀa ;",
+     "quote": {
+      "headword": "nāfi qalil",
+      "part_of_speech": null,
+      "senses": [
+       "useless’ (see nāfaˀa);"
+      ],
+      "source": {
+       "page": 132,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 132,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "ṭäläs qalil",
+     "headword_normalized": "talas qalil",
+     "senses_normalized": "ill-mannered’ see talas ;",
+     "quote": {
+      "headword": "ṭäläs qalil",
+      "part_of_speech": null,
+      "senses": [
+       "ill-mannered’ (see ṭäläs);"
+      ],
+      "source": {
+       "page": 132,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 135,
+   "backup_entries": 20,
+   "current_entries": 22,
+   "presence_counts": {
+    "in_both": 20,
+    "in_current_only": 2
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 19,
+    "in_both_headword_in_dataset": 1,
+    "in_current_only_and_dataset": 1,
+    "in_current_only_not_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_absent": 1,
+    "headword_in_dataset": 1,
+    "in_dataset_same_page": 20
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 135,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "qāñ",
+     "headword_normalized": "qan",
+     "senses_normalized": "'right'",
+     "quote": {
+      "headword": "qāñ",
+      "part_of_speech": null,
+      "senses": [
+       "'right'"
+      ],
+      "source": {
+       "page": 135,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 135,
+     "presence": "in_current_only",
+     "dataset_status": "headword_absent",
+     "classification": "in_current_only_not_in_dataset",
+     "headword": "qañhūr",
+     "headword_normalized": "qanhur",
+     "senses_normalized": "'kind of red ant'",
+     "quote": {
+      "headword": "qañhūr",
+      "part_of_speech": null,
+      "senses": [
+       "'kind of red ant'"
+      ],
+      "source": {
+       "page": 135,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 139,
+   "backup_entries": 16,
+   "current_entries": 18,
+   "presence_counts": {
+    "in_both": 16,
+    "in_current_only": 2
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 15,
+    "in_both_not_in_dataset": 1,
+    "in_current_only_and_dataset": 2
+   },
+   "dataset_status_counts": {
+    "headword_absent": 1,
+    "in_dataset_other_page": 1,
+    "in_dataset_same_page": 16
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 139,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "qəṭṭin",
+     "headword_normalized": "qəttin",
+     "senses_normalized": "syphilis",
+     "quote": {
+      "headword": "qəṭṭin",
+      "part_of_speech": null,
+      "senses": [
+       "syphilis"
+      ],
+      "source": {
+       "page": 139,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 139,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "qātār",
+     "headword_normalized": "qatar",
+     "senses_normalized": "budding plant, young man",
+     "quote": {
+      "headword": "qātār",
+      "part_of_speech": null,
+      "senses": [
+       "budding plant, young man"
+      ],
+      "source": {
+       "page": 139,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 143,
+   "backup_entries": 28,
+   "current_entries": 29,
+   "presence_counts": {
+    "in_both": 28,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 28,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 29
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 143,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "rēzäna",
+     "headword_normalized": "rezana",
+     "senses_normalized": "'be heavy, be serious'",
+     "quote": {
+      "headword": "rēzäna",
+      "part_of_speech": null,
+      "senses": [
+       "'be heavy, be serious'"
+      ],
+      "source": {
+       "page": 143,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 144,
+   "backup_entries": 27,
+   "current_entries": 27,
+   "presence_counts": {
+    "in_both": 27
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 23,
+    "in_both_headword_in_dataset": 3,
+    "in_both_not_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_absent": 1,
+    "headword_in_dataset": 3,
+    "in_dataset_same_page": 23
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": []
+  },
+  {
+   "page": 145,
+   "backup_entries": 16,
+   "current_entries": 17,
+   "presence_counts": {
+    "in_both": 16,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 16,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 17
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 145,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "sädäqa",
+     "headword_normalized": "sadaqa",
+     "senses_normalized": "'alms'; from ar. sadaqa.",
+     "quote": {
+      "headword": "sädäqa",
+      "part_of_speech": null,
+      "senses": [
+       "'alms'; from Ar. ṣadaqa."
+      ],
+      "source": {
+       "page": 145,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 146,
+   "backup_entries": 27,
+   "current_entries": 30,
+   "presence_counts": {
+    "in_both": 27,
+    "in_current_only": 3
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 21,
+    "in_both_headword_in_dataset": 6,
+    "in_current_only_and_dataset": 3
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 6,
+    "in_dataset_other_page": 2,
+    "in_dataset_same_page": 22
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 146,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "sāfārgēn",
+     "headword_normalized": "safargen",
+     "senses_normalized": "'citrus fruit'",
+     "quote": {
+      "headword": "sāfārgēn",
+      "part_of_speech": null,
+      "senses": [
+       "'citrus fruit'"
+      ],
+      "source": {
+       "page": 146,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 146,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "saǧǧā",
+     "headword_normalized": "sagga",
+     "senses_normalized": "brave, bold, courageous",
+     "quote": {
+      "headword": "saǧǧā",
+      "part_of_speech": null,
+      "senses": [
+       "brave, bold, courageous"
+      ],
+      "source": {
+       "page": 146,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 146,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "siǧāǧa",
+     "headword_normalized": "sigaga",
+     "senses_normalized": "prayer mat made of skin",
+     "quote": {
+      "headword": "siǧāǧa",
+      "part_of_speech": null,
+      "senses": [
+       "prayer mat made of skin"
+      ],
+      "source": {
+       "page": 146,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 147,
+   "backup_entries": 25,
+   "current_entries": 26,
+   "presence_counts": {
+    "in_both": 25,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 25,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 26
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 147,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "sälfi",
+     "headword_normalized": "salfi",
+     "senses_normalized": "'row, line of people, parade'; harbi salfi 'order of battle' see harbi ; anh. salf; perhaps from ar. salafa 'go in front', sulfa 'in single line'.",
+     "quote": {
+      "headword": "sälfi",
+      "part_of_speech": null,
+      "senses": [
+       "'row, line of people, parade'; ḥarbi sälfi 'order of battle' (see ḥarbi); Anh. sälf; perhaps from Ar. ṣalafa 'go in front', ṣulfa 'in single line'."
+      ],
+      "source": {
+       "page": 147,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 148,
+   "backup_entries": 22,
+   "current_entries": 23,
+   "presence_counts": {
+    "in_both": 22,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 22,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 23
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 148,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "sin gəlgəl",
+     "headword_normalized": "sin gəlgəl",
+     "senses_normalized": "a small tooth irregularly grow-",
+     "quote": {
+      "headword": "sin gəlgəl",
+      "part_of_speech": null,
+      "senses": [
+       "a small tooth irregularly grow-"
+      ],
+      "source": {
+       "page": 148,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 150,
+   "backup_entries": 24,
+   "current_entries": 27,
+   "presence_counts": {
+    "in_both": 24,
+    "in_current_only": 3
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 16,
+    "in_both_headword_in_dataset": 7,
+    "in_both_not_in_dataset": 1,
+    "in_current_only_and_dataset": 2,
+    "in_current_only_not_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_absent": 2,
+    "headword_in_dataset": 7,
+    "in_dataset_same_page": 18
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 150,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "(a)sqāsāqa",
+     "headword_normalized": "a sqasaqa",
+     "senses_normalized": "extract the substance of",
+     "quote": {
+      "headword": "(a)sqāsāqa",
+      "part_of_speech": null,
+      "senses": [
+       "extract the substance of"
+      ],
+      "source": {
+       "page": 150,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 150,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "sārkam hay",
+     "headword_normalized": "sarkam hay",
+     "senses_normalized": "freshly milked milk';",
+     "quote": {
+      "headword": "sārkam hay",
+      "part_of_speech": null,
+      "senses": [
+       "freshly milked milk';"
+      ],
+      "source": {
+       "page": 150,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 150,
+     "presence": "in_current_only",
+     "dataset_status": "headword_absent",
+     "classification": "in_current_only_not_in_dataset",
+     "headword": "(as)sārāra",
+     "headword_normalized": "as sarara",
+     "senses_normalized": "graft, mate animals';",
+     "quote": {
+      "headword": "(as)sārāra",
+      "part_of_speech": null,
+      "senses": [
+       "graft, mate animals';"
+      ],
+      "source": {
+       "page": 150,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 158,
+   "backup_entries": 29,
+   "current_entries": 30,
+   "presence_counts": {
+    "in_both": 29,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 29,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 30
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 158,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "tini",
+     "headword_normalized": "tini",
+     "senses_normalized": "som. tin.",
+     "quote": {
+      "headword": "tini",
+      "part_of_speech": null,
+      "senses": [
+       "Som. tin."
+      ],
+      "source": {
+       "page": 158,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 160,
+   "backup_entries": 18,
+   "current_entries": 19,
+   "presence_counts": {
+    "in_both": 18,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 18,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 19
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 160,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "ṭēhana",
+     "headword_normalized": "tehana",
+     "senses_normalized": "'be fine flour , be clever'",
+     "quote": {
+      "headword": "ṭēhana",
+      "part_of_speech": null,
+      "senses": [
+       "'be fine (flour), be clever'"
+      ],
+      "source": {
+       "page": 160,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 161,
+   "backup_entries": 16,
+   "current_entries": 18,
+   "presence_counts": {
+    "in_both": 16,
+    "in_current_only": 2
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 12,
+    "in_both_headword_in_dataset": 4,
+    "in_current_only_headword_in_dataset": 2
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 6,
+    "in_dataset_same_page": 12
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 161,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "ṭālaʾa",
+     "headword_normalized": "talaa",
+     "senses_normalized": "'hate, dislike'",
+     "quote": {
+      "headword": "ṭālaʾa",
+      "part_of_speech": null,
+      "senses": [
+       "'hate, dislike'"
+      ],
+      "source": {
+       "page": 161,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 161,
+     "presence": "in_current_only",
+     "dataset_status": "headword_in_dataset",
+     "classification": "in_current_only_headword_in_dataset",
+     "headword": "ṭuluʾ",
+     "headword_normalized": "tulu",
+     "senses_normalized": "'wound' n.",
+     "quote": {
+      "headword": "ṭuluʾ",
+      "part_of_speech": null,
+      "senses": [
+       "'wound' (n.)"
+      ],
+      "source": {
+       "page": 161,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 162,
+   "backup_entries": 11,
+   "current_entries": 15,
+   "presence_counts": {
+    "in_both": 11,
+    "in_current_only": 4
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 9,
+    "in_both_headword_in_dataset": 2,
+    "in_current_only_and_dataset": 4
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 2,
+    "in_dataset_same_page": 13
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 162,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "ṭāmāsa",
+     "headword_normalized": "tamasa",
+     "senses_normalized": "lose';",
+     "quote": {
+      "headword": "ṭāmāsa",
+      "part_of_speech": null,
+      "senses": [
+       "lose';"
+      ],
+      "source": {
+       "page": 162,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 162,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "ṭmt",
+     "headword_normalized": "tmt",
+     "senses_normalized": "a tmamata 'provide livelihood'; see also a tramata.",
+     "quote": {
+      "headword": "ṭmt",
+      "part_of_speech": null,
+      "senses": [
+       "(a)ṭmāmāta 'provide livelihood'; see also (a)ṭramata."
+      ],
+      "source": {
+       "page": 162,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 162,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "ṭumṭum",
+     "headword_normalized": "tumtum",
+     "senses_normalized": "armband on the upper part of arm';",
+     "quote": {
+      "headword": "ṭumṭum",
+      "part_of_speech": null,
+      "senses": [
+       "armband on the upper part of arm';"
+      ],
+      "source": {
+       "page": 162,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 164,
+   "backup_entries": 21,
+   "current_entries": 22,
+   "presence_counts": {
+    "in_both": 21,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 21,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 22
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 164,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "ṭōr",
+     "headword_normalized": "tor",
+     "senses_normalized": "'he who carries'; asay tor-ti 'mourn', lit. 'she carried the mourning' see asay ; barti tor 'who carries a stick' see barti ; tawwaro 'burden'",
+     "quote": {
+      "headword": "ṭōr",
+      "part_of_speech": null,
+      "senses": [
+       "'he who carries'; asāy ṭōr-ti 'mourn', lit. 'she carried the mourning' (see asāy); bārti tōr 'who carries a stick' (see bārti); ṭawwāro 'burden'"
+      ],
+      "source": {
+       "page": 164,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 168,
+   "backup_entries": 22,
+   "current_entries": 23,
+   "presence_counts": {
+    "in_both": 22,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 20,
+    "in_both_headword_in_dataset": 2,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 2,
+    "in_dataset_same_page": 21
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 168,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "wändäqñät",
+     "headword_normalized": "wandaqnat",
+     "senses_normalized": "'salaried employment'",
+     "quote": {
+      "headword": "wändäqñät",
+      "part_of_speech": null,
+      "senses": [
+       "'salaried employment'"
+      ],
+      "source": {
+       "page": 168,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 169,
+   "backup_entries": 24,
+   "current_entries": 25,
+   "presence_counts": {
+    "in_both": 24,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 24,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 25
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 169,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "wārrāq wārrāqo",
+     "headword_normalized": "warraq warraqo",
+     "senses_normalized": "a religious book read in the house of the newly married during the ramadan';",
+     "quote": {
+      "headword": "wārrāq wārrāqo",
+      "part_of_speech": null,
+      "senses": [
+       "a religious book read in the house of the newly married during the Ramadan';"
+      ],
+      "source": {
+       "page": 169,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 170,
+   "backup_entries": 22,
+   "current_entries": 24,
+   "presence_counts": {
+    "in_both": 22,
+    "in_current_only": 2
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 19,
+    "in_both_headword_in_dataset": 2,
+    "in_both_not_in_dataset": 1,
+    "in_current_only_and_dataset": 1,
+    "in_current_only_not_in_dataset": 1
+   },
+   "dataset_status_counts": {
+    "headword_absent": 2,
+    "headword_in_dataset": 2,
+    "in_dataset_same_page": 20
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 170,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "wētāfā",
+     "headword_normalized": "wetafa",
+     "senses_normalized": "‘block up’",
+     "quote": {
+      "headword": "wētāfā",
+      "part_of_speech": null,
+      "senses": [
+       "‘block up’"
+      ],
+      "source": {
+       "page": 170,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 170,
+     "presence": "in_current_only",
+     "dataset_status": "headword_absent",
+     "classification": "in_current_only_not_in_dataset",
+     "headword": "wāṭa’a",
+     "headword_normalized": "wata’a",
+     "senses_normalized": "‘go out, rise sun ’",
+     "quote": {
+      "headword": "wāṭa’a",
+      "part_of_speech": null,
+      "senses": [
+       "‘go out, rise (sun)’"
+      ],
+      "source": {
+       "page": 170,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 171,
+   "backup_entries": 25,
+   "current_entries": 33,
+   "presence_counts": {
+    "in_both": 25,
+    "in_current_only": 8
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 23,
+    "in_both_headword_in_dataset": 2,
+    "in_current_only_and_dataset": 8
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 2,
+    "in_dataset_same_page": 31
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 171,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "wäyyēl",
+     "headword_normalized": "wayyel",
+     "senses_normalized": "'married young man in his prime'; from som. wayyul.",
+     "quote": {
+      "headword": "wäyyēl",
+      "part_of_speech": null,
+      "senses": [
+       "'married young man in his prime'; from Som. wayyül."
+      ],
+      "source": {
+       "page": 171,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 171,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "ya'a",
+     "headword_normalized": "ya'a",
+     "senses_normalized": "'that thing'; general term for an object the name of which is not given; to be connected with ya' 'that'.",
+     "quote": {
+      "headword": "ya'a",
+      "part_of_speech": null,
+      "senses": [
+       "'that thing'; general term for an object the name of which is not given; to be connected with ya' 'that'."
+      ],
+      "source": {
+       "page": 171,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 171,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "ya'āč",
+     "headword_normalized": "ya'ac",
+     "senses_normalized": "'those'; pl. of ya', see above.",
+     "quote": {
+      "headword": "ya'āč",
+      "part_of_speech": null,
+      "senses": [
+       "'those'; pl. of ya', see above."
+      ],
+      "source": {
+       "page": 171,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 172,
+   "backup_entries": 27,
+   "current_entries": 28,
+   "presence_counts": {
+    "in_both": 27,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 27,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 28
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 172,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "yōm",
+     "headword_normalized": "yom",
+     "senses_normalized": "yawm :: 'day'; nasfi yom 'noon', lit. 'half of the day' see nasfi ; kulli yom 'daily' see kullu ; see also yam, above; from ar. yawm 'day'.",
+     "quote": {
+      "headword": "yōm",
+      "part_of_speech": null,
+      "senses": [
+       "yāwm :: 'day'; nāṣfi yōm 'noon', lit. 'half of the day' (see nāṣfi); kulli yōm 'daily' (see kullu); see also yām, above; from Ar. yawm 'day'."
+      ],
+      "source": {
+       "page": 172,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 173,
+   "backup_entries": 28,
+   "current_entries": 29,
+   "presence_counts": {
+    "in_both": 28,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 28,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 29
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 173,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "zuhri šalāt",
+     "headword_normalized": "zuhri salat",
+     "senses_normalized": "midday prayer’;",
+     "quote": {
+      "headword": "zuhri šalāt",
+      "part_of_speech": null,
+      "senses": [
+       "midday prayer’;"
+      ],
+      "source": {
+       "page": 173,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 174,
+   "backup_entries": 21,
+   "current_entries": 22,
+   "presence_counts": {
+    "in_both": 21,
+    "in_current_only": 1
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 21,
+    "in_current_only_and_dataset": 1
+   },
+   "dataset_status_counts": {
+    "in_dataset_same_page": 22
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 174,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "zəmbi ṭāhir",
+     "headword_normalized": "zəmbi tahir",
+     "senses_normalized": "a person who tries to be",
+     "quote": {
+      "headword": "zəmbi ṭāhir",
+      "part_of_speech": null,
+      "senses": [
+       "a person who tries to be"
+      ],
+      "source": {
+       "page": 174,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "page": 175,
+   "backup_entries": 28,
+   "current_entries": 30,
+   "presence_counts": {
+    "in_both": 28,
+    "in_current_only": 2
+   },
+   "classification_counts": {
+    "in_both_and_dataset": 18,
+    "in_both_headword_in_dataset": 10,
+    "in_current_only_and_dataset": 2
+   },
+   "dataset_status_counts": {
+    "headword_in_dataset": 10,
+    "in_dataset_same_page": 20
+   },
+   "in_backup_only": 0,
+   "in_backup_only_absent_from_dataset": 0,
+   "in_backup_only_examples": [],
+   "in_backup_only_absent_examples": [],
+   "in_current_only_examples": [
+    {
+     "page": 175,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "zirri",
+     "headword_normalized": "zirri",
+     "senses_normalized": "'bet' n.",
+     "quote": {
+      "headword": "zirri",
+      "part_of_speech": null,
+      "senses": [
+       "'bet' (n.)"
+      ],
+      "source": {
+       "page": 175,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    },
+    {
+     "page": 175,
+     "presence": "in_current_only",
+     "dataset_status": "in_dataset_same_page",
+     "classification": "in_current_only_and_dataset",
+     "headword": "zärgāf",
+     "headword_normalized": "zargaf",
+     "senses_normalized": "'ornament of the forehead used by the girls'",
+     "quote": {
+      "headword": "zärgāf",
+      "part_of_speech": null,
+      "senses": [
+       "'ornament of the forehead used by the girls'"
+      ],
+      "source": {
+       "page": 175,
+       "column": null,
+       "raw_text": null,
+       "confidence": 0.7,
+       "method": "ocr+vision"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
