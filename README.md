@@ -1,107 +1,70 @@
 # Harari Context Engine
 
-> Curating a machine-readable lexicon for an endangered language by putting the **whole corpus in one request** to [SubQ Savant](https://subq.ai/).
+> Curating a machine-readable lexicon for Harari, an endangered Semitic language of Harar, Ethiopia, with **whole-corpus long-context passes**: every question that needs the whole corpus gets the whole corpus.
 
-The pipeline does lexicographic data curation: transcription, normalization, cross-source entity resolution, sense alignment, morphological annotation and verification - each stage a *global* question over the entire corpus, answered in a single long-context request instead of per-chunk heuristics.
+The pipeline covers transcription, normalization, cross-source entity resolution, sense alignment, script canonicalization, morphological annotation, lemmatization and verification. The rule everywhere: the model proposes, deterministic code disposes, and nothing enters the data without evidence and provenance.
 
-## The problem
+## Why long context
 
-Wolf Leslau's *Etymological Dictionary of Harari* (1963) is the foundational record of Harari, a Semitic language spoken in Harar, Ethiopia. It is a dense reference book where **every entry cites other entries**: etymological cross-references, root clusters spread across hundreds of pages, and cognates in Arabic, Ge'ez, Amharic and Tigrinya.
+The sources are many and each is locally right but globally wrong: the same headword spelled three ways on three pages, cross-references pointing at entries that exist nowhere, a cognate citing `wəṭaʻa` while the entry is `wāṭaʔa`. No chunk contains the information needed to fix that - *"no entry exists anywhere"* requires having seen every entry. The constraint is global, so the context is too.
 
-Per-page extraction (OCR + LLM) gets you entries, but it produces a book that is *locally* right and *globally* wrong:
+Two headline runs on `subq-savant-1.4` (SubQ API), each **one request**:
 
-- the same headword is spelled three different ways on three different pages
-- cross-references point at headwords that don't exist anywhere in the book
-- a cognate cites "wəṭaʻa" while the actual entry is "wāṭaʔa"
+| run | input | prompt tokens | time |
+|---|---|---|---|
+| Leslau 1963 whole-book audit | 152 page extractions, 2,655,357 chars | **834,647** | 203.6 s |
+| Whole-dataset reconciliation | 31,756 entries from 8 sources | **1,536,188** | 185.6 s |
 
-No chunk of the book contains the information needed to fix that. **The constraint is global, so the context has to be too.**
+The dictionary itself is not redistributed here (copyright); `data/sample_pages/` has two pages so the pipeline runs end to end.
 
-## What this does
+## What it produced
+
+The full story with every number is in [docs/report.md](docs/report.md); artifact-to-number mapping in its appendix, and [REPRODUCIBILITY.md](REPRODUCIBILITY.md) says which artifacts regenerate byte-identically (209 of 248 identical, 0 different).
+
+- **Lexicon**: 31,756 entries -> 19,131 lexemes, 23,350 unified senses (9,367 cross-source clusters merged), 161 POS conflicts and 1,288 script conflicts surfaced rather than hidden.
+- **Scripts**: Latin->Ge'ez agreement 43.2% -> 66.8% after canonicalization; Arabic learned from attestations (holdout 86.0% consonant skeleton) since the upstream Arabic map is truncated; 1,288 script conflicts adjudicated, 0 unresolved.
+- **Phonology**: 34 consonants, 6 vowel qualities, gemination proven phonemic (79 minimal pairs).
+- **Forms**: 146 evidenced affixes learned from running text (token coverage 57.2% -> 69.2%), 10,026 form->base links, 933 gloss-based links kept separate.
+- **Text**: 27,483 parallel pairs, 22,248 unique examples, 25,251 Harari lines mined from the 438MB text archive, 18,725 lexemes attested in running text.
+- **Cross-language**: 14,928 cognate/loan/translation links across Arabic, Ge'ez, Amharic, Tigrinya, Oromo; 150 attested grammar paradigm cells.
+- **Verification**: 129 model claims checked mechanically (overall precision 0.69); cross-source agreement against Leslau measured per source (e.g. Harari-Amharic 93% compatible, Glosbe 81%, n=400).
+- **Write-back**: `data/derived/dataset_v2.json` - every source entry id accounted for exactly once, 8 invariants checked.
+
+## Data products
+
+- `exports/lexicon.jsonl`, `exports/lexicon.jsonld` - the unified lexicon
+- `exports/splits/{dev,eval}.jsonl` - deterministic split (17,193 / 1,937)
+- `exports/api/` - per-letter chunks plus a stdlib `serve.py` (`/lookup?word=...`, `/lexeme/<id>`)
+- `exports/dataset_card.md` - provenance, what is attested vs derived, limitations
+- `proposals/corpus-integration/` - design-only proposal to plug this into corpus.harar.dev
+
+## Layout
 
 ```
-152 page extractions (JSON)
-        │
-        ▼
-one context string  ──►  SubQ Savant  ──►  global audit
-(~2.7 MB of text)         (one request)      dangling refs / spelling
-                                            variants / cognate mismatches
+harari_ctx/
+  context.py dataset.py      whole-corpus views
+  tasks.py                   whole-book audit + whole-dataset reconcile
+  adjudicate.py              sense verdicts over the full corpus
+  script_adjudicate.py       script-conflict resolution (map first, model for the rest)
+  scripts.py arabic.py       Latin<->Ge'ez<->Arabic mapping from evidence
+  phonology.py translit.py   phoneme inventory, canonical transliteration
+  lexicon.py unified.py      sense clustering, unified lexicon
+  writeback.py exports.py    derived dataset v2, data products
+  morph.py lemma.py lemma_seg.py segmentation.py
+  parallel.py examples.py hararibooks.py concordance.py
+  cognates.py graph.py refs.py
+  verify.py evaluate.py pos.py community.py geysinan.py
+docs/                        one document per component (+ report.md)
+results/                     every artifact with its real numbers
+tests/                       595 unit tests
 ```
 
-- `harari_ctx/context.py` assembles every page into a single context
-- `harari_ctx/tasks.py` runs the global audit in **one** Savant request
-- `harari_ctx/normalize.py` diacritic-aware matching used to verify findings
-- results land in `results/`
+Run anything as `python3 -m harari_ctx.<module>`; `SUBQ_API_KEY` comes from the environment (`exports/.env.example` shows the rest).
 
-## Real run
+## Status and handoff
 
-| | |
-|---|---|
-| Model | `subq-savant-1.4` via the SubQ API |
-| Input | 152 page extractions, 2,655,357 chars |
-| **Prompt tokens** | **834,647** (834,560 served from cache on the rerun) |
-| Output tokens | 14,835 (incl. 13,441 reasoning) |
-| Wall time | 203.6 s |
-| Findings | 30 dangling cross-references, 30 inconsistent headword groups, 20 cognate mismatches (all capped at 30/30/20) |
-
-Output: `results/global_audit.json`. Metadata: `results/run_metadata.json`.
-
-Example findings:
-
-- `abāṭ` (page 25) is referenced but no entry `abāṭ` exists anywhere in the book
-- `ko'ot` / `kōʾot` / `koʔot` used as spellings of the same word on pages 98, 104 and 112
-- cognate `wəṭaʻa` (pointing at `wāṭaʔa`), `igi` (pointing at `iġi`)
-
-## Whole-dataset reconciliation (all sources)
-
-The merged multi-source dataset - 31,756 entries from Leslau 1963, Glosbe, the Harari-Amharic dictionary, the Ritma Academy trilingual dictionary, Gey Sinan, corpus-attested entries - fits in **one** context as a compact line view (`H:` headword, `G:` Ge'ez, `A:` Arabic, `P:` POS, `D:` glosses, `S:` source):
-
-| | |
-|---|---|
-| Entries | 31,756 (30,688 with Ge'ez, 8,863 with Arabic) |
-| Compact view | 2,332,271 chars |
-| **Prompt tokens** | **1,536,188** |
-| Wall time | 185.6 s |
-
-One request returned a cross-source report (`results/dataset_reconcile.json`):
-
-- **cross-script conflicts**: the same lexeme spelled differently across Latin / Ge'ez / Arabic, e.g. `ko'ot / kōʾot / koʔot`, `ḥači` vs `hači`
-- **duplicate or split entries** with a verdict per cluster (duplicate / different sense / homograph)
-- **morphology inventory**: gender marking (`absuma` -> `absumit`), plural patterns (`-āč`), honorific register (`aḫāḫu` polite, `abba` for elders), verb forms (perfect / imperfect / jussive / imperative / converb)
-- **data-quality report**: which sources are worst and what to fix first
-
-This is the birds-eye pass: no chunk of the corpus knows that `ሚ` and `miy` are the same word, but the whole corpus does.
-
-## Why a short-context model + RAG can't do this
-
-Every finding above is a statement about the **whole book at once**:
-
-- *"no entry exists anywhere"* requires having seen **every** entry to say *anywhere*
-- *"these three spellings are the same word"* requires comparing pages that share no local overlap
-- *"this cognate points at that headword but misspells it"* requires resolving a reference against the full headword inventory
-
-Chunked extraction with retrieval can re-read a page; it cannot decide a global question. This is the definition of a task that needs the book in one context.
-
-## Run it
-
-```bash
-pip install -r requirements.txt   # nothing but the stdlib, actually
-export SUBQ_API_KEY=...
-python -m harari_ctx audit --pages data/sample_pages --out results/
-```
-
-The full run needs the complete page extraction set (the dictionary itself is not redistributed here for copyright reasons; `data/sample_pages/` contains a couple of pages so the pipeline runs end to end).
-
-## Part of a bigger pipeline
-
-This audit is one stage of the harar.dev digitization project:
-
-- **per-page extraction** (vision OCR of Leslau's pages) - deliberately local and short-context: each page is read on its own
-- **global stages** - reconciliation, headword arbitration, cross-reference repair - where the whole book has to be in view. *This repo is that layer.*
-- **dictionary engine** - modular JSON edition: 3,007 entries, Ge'ez / Arabic / IPA adapters, plugin system, search
-- **corpus platform** - community submissions with peer review, provenance and points, at [corpus.harar.dev](https://corpus.harar.dev)
-
-The split is the point: extraction is a map over pages, reconciliation is a fold over the book. A short-context model can do the first; only a long-context model can do the second.
+This project spans sessions: [STATE.json](STATE.json) is the ledger, [QUEUE.md](QUEUE.md) the worker roster, [GRANDPLAN.md](GRANDPLAN.md) the plan. A new session reads those three and continues.
 
 ## License
 
-MIT
+MIT for the code. The underlying dictionary data keeps the licenses of its sources (see the dataset card).
