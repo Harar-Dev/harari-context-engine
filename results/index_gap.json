@@ -1,0 +1,7288 @@
+{
+ "source": {
+  "index": "/home/hash/projects/harari/headwords/headwords_index.txt",
+  "geez_index": "/home/hash/projects/harari/extracted/index/pages",
+  "dataset": "/home/hash/projects/harari/dictionary-engine/data/processed/dataset.slim.json",
+  "book_pages": "/home/hash/projects/harari/extracted/dictionary"
+ },
+ "method": "normalize() diff of the printed index against the dataset; whole-book attestation by headword and by phrase in entry text; squash/Ge'ez/similarity evidence decides each verdict",
+ "counts": {
+  "missing": 231,
+  "verdicts": {
+   "index_error": 10,
+   "spelling_variant": 156,
+   "truly_missing": 1,
+   "uncertain": 64
+  },
+  "confidence": {
+   "high": 70,
+   "low": 83,
+   "medium": 78
+  },
+  "index_headwords": 3020,
+  "index_headwords_geez_forms": 115,
+  "dataset_entries": 31756,
+  "book_pages": 152
+ },
+ "entries": [
+  {
+   "headword": "abāda",
+   "index_pages": [
+    25
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "abadan",
+     "page": 25,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "abadan",
+     "id": "har:abadan",
+     "similarity": 0.909
+    }
+   ],
+   "note": "closest book form 'abadan' (0.91), closest dataset entry 'abadan' (0.91)"
+  },
+  {
+   "headword": "əbi'",
+   "index_pages": [
+    25
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "əbiʾ",
+    "id": "har:abi",
+    "page": 25,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "əbiʾ",
+     "page": 25,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "əbiʾ",
+     "id": "har:abi",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(igī) ūd",
+   "index_pages": [
+    27
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "igi ad",
+    "id": "har:igi-ad",
+    "page": 0,
+    "similarity": 0.833
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(iğı) ūd",
+     "page": 27,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "igi ad",
+     "id": "har:igi-ad",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "agwānnā",
+   "index_pages": [
+    29
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "agräñña",
+     "page": 29,
+     "similarity": 0.857
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "agräñña",
+     "id": "har:agranna",
+     "similarity": 0.857
+    }
+   ],
+   "note": "closest book form 'agräñña' (0.86), closest dataset entry 'agräñña' (0.86)"
+  },
+  {
+   "headword": "oḥo' bāya",
+   "index_pages": [
+    30
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ohoʾ bāya",
+    "id": "har:oho-baya-3dffe8",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "oḥoʼ bāya",
+     "page": 30,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ohoʾ bāya",
+     "id": "har:oho-baya-3dffe8",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "axxa'",
+   "index_pages": [
+    31
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "axxā",
+    "id": "har:axxa",
+    "page": 31,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "axxā",
+     "page": 31,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "axxā",
+     "id": "har:axxa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "aḥašši'i",
+   "index_pages": [
+    31
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "aḥaššiʾi",
+    "id": "har:ahassii",
+    "page": 31,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "aḥaššiʾi",
+     "page": 31,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "aḥaššiʾi",
+     "id": "har:ahassii",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "æxista",
+   "index_pages": [
+    32
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "əxista",
+    "id": "har:axista",
+    "page": 32,
+    "similarity": 0.833
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "əxista",
+     "page": 32,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "əxista",
+     "id": "har:axista",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ənnē",
+   "index_pages": [
+    35
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "innē",
+    "id": "har:inne",
+    "page": 35,
+    "similarity": 0.75
+   },
+   "matched_via": "book alternative",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "innē",
+     "page": 35,
+     "similarity": 0.75
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ənña",
+     "id": "har:anna-0239a4",
+     "similarity": 0.75
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ənfət",
+   "index_pages": [
+    36
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "ənfīṭ",
+    "id": "har:anfit",
+    "page": 36,
+    "similarity": 0.8
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ənfīṭ",
+     "page": 36,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ənfīṭ",
+     "id": "har:anfit",
+     "similarity": 0.8
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "innāwa",
+   "index_pages": [
+    37
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 37,
+   "quote": "innāwa . . . be conjunction as a result...",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "innāwa . . . be",
+     "page": 37,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "innāwa . . . be",
+     "id": "har:innawa-be",
+     "similarity": 0.8
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "ānuziri'ti",
+   "index_pages": [
+    37
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ānuziri’ti",
+    "id": "har:anuziriti",
+    "page": 37,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ānuziri’ti",
+     "page": 37,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ānuziri’ti",
+     "id": "har:anuziriti",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ənasti",
+   "index_pages": [
+    37
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "ənəsti",
+    "id": "har:anasti",
+    "page": 37,
+    "similarity": 0.833
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ənəsti",
+     "page": 37,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ənəsti",
+     "id": "har:anasti",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ōrkut-be",
+   "index_pages": [
+    39
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "ōrkut",
+    "id": "har:orkut",
+    "page": 39,
+    "similarity": 0.769
+   },
+   "matched_via": "book alternative",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ōrkut",
+     "page": 39,
+     "similarity": 0.769
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ərkut(be)",
+     "id": "har:arkut-be-7b9a78",
+     "similarity": 0.875
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "uriyōwəri",
+   "index_pages": [
+    40
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "iriyōw iri",
+    "id": "har:iriyow-iri",
+    "page": 0,
+    "similarity": 0.737
+   },
+   "matched_via": "book alternative",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ūri",
+     "page": 39,
+     "similarity": 0.5
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "uriyōwari",
+     "id": "har:uriyowari",
+     "similarity": 0.889
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ōrti",
+   "index_pages": [
+    40
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "artu",
+    "id": "har:artu",
+    "page": 40,
+    "similarity": 0.5
+   },
+   "matched_via": "book alternative",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ōrti ūf",
+     "page": 40,
+     "similarity": 0.727
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "arti",
+     "id": "har:arti",
+     "similarity": 0.75
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ərāz",
+   "index_pages": [
+    40
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "irāz",
+    "id": "har:iraz",
+    "page": 40,
+    "similarity": 0.75
+   },
+   "matched_via": "book alternative",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "irāz",
+     "page": 40,
+     "similarity": 0.75
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "irāz",
+     "id": "har:iraz",
+     "similarity": 0.75
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "'aläś",
+   "index_pages": [
+    41
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "aṭlās",
+     "page": 45,
+     "similarity": 0.889
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "aṭlās",
+     "id": "har:atlas",
+     "similarity": 0.889
+    }
+   ],
+   "note": "closest book form 'aṭlās' (0.89), closest dataset entry 'aṭlās' (0.89)"
+  },
+  {
+   "headword": "ašiya",
+   "index_pages": [
+    43
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "ašḥiya",
+    "id": "har:ashiya",
+    "page": 0,
+    "similarity": 0.909
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "āfiya",
+     "page": 29,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ašḥiya",
+     "id": "har:ashiya",
+     "similarity": 0.909
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ašyiyya",
+   "index_pages": [
+    43
+   ],
+   "verdict": "index_error",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "ashiyya",
+    "id": "har:ashiyya",
+    "page": 0,
+    "similarity": 0.923
+   },
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ašiya, ašhiyya",
+     "page": 43,
+     "similarity": 0.7
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ashiyya",
+     "id": "har:ashiyya",
+     "similarity": 0.923
+    }
+   ],
+   "note": "the index form does not occur in the book; the dataset has a near-identical entry, so the index reading is probably wrong"
+  },
+  {
+   "headword": "aššēt",
+   "index_pages": [
+    43
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "əššēt",
+     "page": 43,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "assat",
+     "id": "har:assat",
+     "similarity": 0.8
+    }
+   ],
+   "note": "closest book form 'əššēt' (0.80), closest dataset entry 'assat' (0.80)"
+  },
+  {
+   "headword": "attēwāqa",
+   "index_pages": [
+    44
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "atēwāqa",
+    "id": "har:atewaqa",
+    "page": 44,
+    "similarity": 0.933
+   },
+   "matched_via": "book alternative",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "atēwāqa",
+     "page": 44,
+     "similarity": 0.933
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "atēwāqa",
+     "id": "har:atewaqa",
+     "similarity": 0.933
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "atṭūb",
+   "index_pages": [
+    44
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "atūb",
+     "page": 44,
+     "similarity": 0.889
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "atūb",
+     "id": "har:atub",
+     "similarity": 0.889
+    }
+   ],
+   "note": "closest book form 'atūb' (0.89), closest dataset entry 'atūb' (0.89)"
+  },
+  {
+   "headword": "(att)ēwāqa",
+   "index_pages": [
+    46
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "atēwāqa",
+    "id": "har:atewaqa",
+    "page": 44,
+    "similarity": 0.875
+   },
+   "matched_via": "book alternative",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "atēwāqa",
+     "page": 44,
+     "similarity": 0.875
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(at)ēwäqa",
+     "id": "har:at-ewaqa",
+     "similarity": 0.941
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "bu'ur",
+   "index_pages": [
+    47
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "buʾur",
+    "id": "har:buur",
+    "page": 47,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "buʾur",
+     "page": 47,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "buʾur",
+     "id": "har:buur",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "bō'a",
+   "index_pages": [
+    47
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "bō’a",
+    "id": "har:boa",
+    "page": 47,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bō’a",
+     "page": 47,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bō’a",
+     "id": "har:boa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "bō'ara",
+   "index_pages": [
+    47
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "bōʾara",
+    "id": "har:boara",
+    "page": 47,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bōʾara",
+     "page": 47,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bōʾara",
+     "id": "har:boara",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "—be",
+   "index_pages": [
+    47
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "-beḥ",
+     "page": 48,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "-be",
+     "id": "har:be",
+     "similarity": 1.0
+    }
+   ],
+   "note": "closest book form '-beḥ' (0.80), closest dataset entry '-be' (1.00)"
+  },
+  {
+   "headword": "(a)bāħara",
+   "index_pages": [
+    48
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "a-bāhara",
+    "id": "har:a-bahara-394870",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(a)bäḥara",
+     "page": 48,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "a-bāhara",
+     "id": "har:a-bahara-394870",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(at)badaħa",
+   "index_pages": [
+    48
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "atbadaha",
+    "id": "har:atbadaha",
+    "page": 0,
+    "similarity": 0.941
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(at)bādaḥa",
+     "page": 48,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(at)bādaḥa",
+     "id": "har:at-badaha",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "baħaro",
+   "index_pages": [
+    48
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "baharo",
+    "id": "har:baharo",
+    "page": 48,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "baharo",
+     "page": 48,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "baharo",
+     "id": "har:baharo",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "baħsi āśa",
+   "index_pages": [
+    48
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "baḥsi āsa",
+    "id": "har:bahsi-asa",
+    "page": 48,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "baḥsi āsa",
+     "page": 48,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "baḥsi āsa",
+     "id": "har:bahsi-asa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "bufħāñ",
+   "index_pages": [
+    48
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "bufḥāň",
+    "id": "har:bufhan",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "buḥfān̄",
+     "page": 48,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bufḥāň",
+     "id": "har:bufhan",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "buħ bāya",
+   "index_pages": [
+    48
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "buḥ bāya",
+    "id": "har:buh-baya",
+    "page": 48,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "buḥ bāya",
+     "page": 48,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "buḥ bāya",
+     "id": "har:buh-baya",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "bäd bāya",
+   "index_pages": [
+    48
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bäg bāya",
+     "page": 48,
+     "similarity": 0.875
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bäg bāya",
+     "id": "har:bag-baya",
+     "similarity": 0.875
+    }
+   ],
+   "note": "closest book form 'bäg bāya' (0.88), closest dataset entry 'bäg bāya' (0.88)"
+  },
+  {
+   "headword": "bāgħiħ",
+   "index_pages": [
+    48
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "bāgiḥ",
+    "id": "har:bagih",
+    "page": 48,
+    "similarity": 0.909
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bāgiḥ",
+     "page": 48,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bāgiḥ",
+     "id": "har:bagih",
+     "similarity": 0.909
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "bāħar",
+   "index_pages": [
+    48
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "bäḥar",
+    "id": "har:bahar",
+    "page": 48,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bäḥar",
+     "page": 48,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bäḥar",
+     "id": "har:bahar",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "—baħ",
+   "index_pages": [
+    48
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "-baḥ",
+    "id": "har:bah",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bāgiḥ",
+     "page": 48,
+     "similarity": 0.75
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "-baḥ",
+     "id": "har:bah",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "bäläčču",
+   "index_pages": [
+    49
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "low",
+   "matched_entry": {
+    "headword": "bäläču",
+    "id": "har:balacu",
+    "page": 49,
+    "similarity": 0.923
+   },
+   "matched_via": "dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bäläču",
+     "page": 49,
+     "similarity": 0.923
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bäläču",
+     "id": "har:balacu",
+     "similarity": 0.923
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "bəksimat",
+   "index_pages": [
+    49
+   ],
+   "verdict": "index_error",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bukṣumāt",
+     "page": 48,
+     "similarity": 0.75
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bukṣumāt",
+     "id": "har:buksumat",
+     "similarity": 0.75
+    }
+   ],
+   "note": "no trace of this form in the book or the dataset"
+  },
+  {
+   "headword": "(tä)bälälä",
+   "index_pages": [
+    50
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "tä-bälala",
+    "id": "har:ta-balala-32cf49",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(tä)bäläla",
+     "page": 50,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "tä-bälala",
+     "id": "har:ta-balala-32cf49",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "buño-be mähaṭa",
+   "index_pages": [
+    51
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "buñño-be mähaṭa",
+    "id": "har:bunno-be-mahata",
+    "page": 51,
+    "similarity": 0.966
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "buñño-be mähaṭa",
+     "page": 51,
+     "similarity": 0.966
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "buñño-be mähaṭa",
+     "id": "har:bunno-be-mahata",
+     "similarity": 0.966
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "birdiğ bāya",
+   "index_pages": [
+    53
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 53,
+   "quote": "birdig bäya b-ew he is confused because of things being...",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "biriq bāya",
+     "page": 54,
+     "similarity": 0.857
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "biriq bāya",
+     "id": "har:biriq-baya",
+     "similarity": 0.857
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "birkə",
+   "index_pages": [
+    53
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "birka",
+    "id": "har:birka",
+    "page": 53,
+    "similarity": 0.8
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "birka",
+     "page": 53,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "birka",
+     "id": "har:birka",
+     "similarity": 0.8
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "bäräð",
+   "index_pages": [
+    53
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bāra",
+     "page": 52,
+     "similarity": 0.889
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bāra",
+     "id": "har:bara",
+     "similarity": 0.889
+    }
+   ],
+   "note": "closest book form 'bāra' (0.89), closest dataset entry 'bāra' (0.89)"
+  },
+  {
+   "headword": "bārūð",
+   "index_pages": [
+    53
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bädu",
+     "page": 47,
+     "similarity": 0.667
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bārūd",
+     "id": "har:barud",
+     "similarity": 0.8
+    }
+   ],
+   "note": "closest book form 'bädu' (0.67), closest dataset entry 'bārūd' (0.80)"
+  },
+  {
+   "headword": "bōräða",
+   "index_pages": [
+    53
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "boräda",
+     "page": 53,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "boräda",
+     "id": "har:borada",
+     "similarity": 0.833
+    }
+   ],
+   "note": "closest book form 'boräda' (0.83), closest dataset entry 'boräda' (0.83)"
+  },
+  {
+   "headword": "bɔrčəgo",
+   "index_pages": [
+    53
+   ],
+   "verdict": "index_error",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "barčägo",
+     "page": 53,
+     "similarity": 0.714
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "barčägo",
+     "id": "har:barcago",
+     "similarity": 0.714
+    }
+   ],
+   "note": "no trace of this form in the book or the dataset"
+  },
+  {
+   "headword": "biriniq bāya",
+   "index_pages": [
+    54
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "biririq bāya",
+    "id": "har:biririq-baya",
+    "page": 54,
+    "similarity": 0.917
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "biririq bāya",
+     "page": 54,
+     "similarity": 0.917
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "biririq bāya",
+     "id": "har:biririq-baya",
+     "similarity": 0.917
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "bäräss",
+   "index_pages": [
+    54
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "bäräs",
+    "id": "har:baras",
+    "page": 54,
+    "similarity": 0.909
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bäräs",
+     "page": 54,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bäräs",
+     "id": "har:baras",
+     "similarity": 0.909
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "baṣṣās",
+   "index_pages": [
+    55
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bəssas",
+     "page": 55,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bäšbäš",
+     "id": "har:basbas",
+     "similarity": 0.833
+    }
+   ],
+   "note": "closest book form 'bəssas' (0.83), closest dataset entry 'bäšbäš' (0.83)"
+  },
+  {
+   "headword": "bässäla",
+   "index_pages": [
+    55
+   ],
+   "verdict": "index_error",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bäqäla",
+     "page": 51,
+     "similarity": 0.769
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bäqäla",
+     "id": "har:baqala",
+     "similarity": 0.769
+    }
+   ],
+   "note": "no trace of this form in the book or the dataset"
+  },
+  {
+   "headword": "bässär",
+   "index_pages": [
+    55
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "basara",
+     "page": 55,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bāsār",
+     "id": "har:basar",
+     "similarity": 0.909
+    }
+   ],
+   "note": "closest book form 'basara' (0.83), closest dataset entry 'bāsār' (0.91)"
+  },
+  {
+   "headword": "bōssāra",
+   "index_pages": [
+    55
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "bosara",
+    "id": "har:bosara",
+    "page": 55,
+    "similarity": 0.923
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bosara",
+     "page": 55,
+     "similarity": 0.923
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "bosara",
+     "id": "har:bosara",
+     "similarity": 0.923
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "čaxāl",
+   "index_pages": [
+    57
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "low",
+   "matched_entry": {
+    "headword": "čəxāl",
+    "id": "har:caxal",
+    "page": 57,
+    "similarity": 0.8
+   },
+   "matched_via": "dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "čəxāl",
+     "page": 57,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "čəxāl",
+     "id": "har:caxal",
+     "similarity": 0.8
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "—(be) bāyti",
+   "index_pages": [
+    57
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "-(be) bayti",
+    "id": "har:be-bayti",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "bāyti",
+     "page": 57,
+     "similarity": 0.769
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "-(be) bayti",
+     "id": "har:be-bayti",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "—(le) bāyti",
+   "index_pages": [
+    57
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "-(le) bayti",
+    "id": "har:le-bayti",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "lēli, lāyli",
+     "page": 108,
+     "similarity": 0.667
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "-(le) bayti",
+     "id": "har:le-bayti",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(ač)čēnäqa",
+   "index_pages": [
+    59
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "(ač)činäqä",
+    "id": "har:ac-cinaqa",
+    "page": 59,
+    "similarity": 0.889
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(ač)činäqä",
+     "page": 59,
+     "similarity": 0.889
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(ač)činäqä",
+     "id": "har:ac-cinaqa",
+     "similarity": 0.889
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "čāra",
+   "index_pages": [
+    60
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "chara",
+    "id": "har:chara",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "čēhara",
+     "page": 58,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "chara",
+     "id": "har:chara",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "digāl",
+   "index_pages": [
+    62
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "digälo",
+     "page": 63,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "didgal",
+     "id": "har:didgal",
+     "similarity": 0.909
+    }
+   ],
+   "note": "closest book form 'digälo' (0.91), closest dataset entry 'didgal' (0.91)"
+  },
+  {
+   "headword": "däfāna(m)",
+   "index_pages": [
+    62
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 62,
+   "quote": "...dafana hide dūpnā coffin dāfānā cover däfānä däfna däfāna(m) däfāna(m) däfāna(m) əzənä dufun deaf, lit. whose ear...",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "däfāna",
+     "page": 62,
+     "similarity": 0.857
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "däfāna",
+     "id": "har:dafana",
+     "similarity": 0.857
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "däga'",
+   "index_pages": [
+    62
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "dāgā",
+    "id": "har:daga",
+    "page": 62,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "dāgā",
+     "page": 62,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "dāgā",
+     "id": "har:daga",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(tä)dögāna",
+   "index_pages": [
+    63
+   ],
+   "verdict": "index_error",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(tä)mēgäna",
+     "page": 112,
+     "similarity": 0.778
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(tä)mēgäna",
+     "id": "har:ta-megana",
+     "similarity": 0.778
+    }
+   ],
+   "note": "no trace of this form in the book or the dataset"
+  },
+  {
+   "headword": "(ad)dālaha",
+   "index_pages": [
+    64
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "addalaha",
+    "id": "har:addalaha",
+    "page": 0,
+    "similarity": 0.941
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(ad)dälaḥa",
+     "page": 64,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "addalaha",
+     "id": "har:addalaha",
+     "similarity": 0.941
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "dinäqa-",
+   "index_pages": [
+    65
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "dänäqa",
+    "id": "har:danaqa",
+    "page": 65,
+    "similarity": 0.833
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "dänäqa",
+     "page": 65,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "dänäqa",
+     "id": "har:danaqa",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "dinäčča",
+   "index_pages": [
+    65
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "dinničča",
+     "page": 65,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "dinničča",
+     "id": "har:dinnicca",
+     "similarity": 0.8
+    }
+   ],
+   "note": "closest book form 'dinničča' (0.80), closest dataset entry 'dinničča' (0.80)"
+  },
+  {
+   "headword": "dəngaš bāya",
+   "index_pages": [
+    65
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "dəŋgəš bāya",
+    "id": "har:danggas-baya",
+    "page": 65,
+    "similarity": 0.909
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "dəŋgəš bāya",
+     "page": 65,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "dəŋgəš bāya",
+     "id": "har:danggas-baya",
+     "similarity": 0.909
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(ad)dëräqa",
+   "index_pages": [
+    67
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "addaraqa",
+    "id": "har:addaraqa",
+    "page": 0,
+    "similarity": 0.824
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(ad)däräqa",
+     "page": 67,
+     "similarity": 0.889
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "addaraqa",
+     "id": "har:addaraqa",
+     "similarity": 0.824
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "duwā'",
+   "index_pages": [
+    68
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "duwā",
+    "id": "har:duwa",
+    "page": 68,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "duwā",
+     "page": 68,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "duwā",
+     "id": "har:duwa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "filäfäila",
+   "index_pages": [
+    70
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "filäfälä",
+    "id": "har:filafala",
+    "page": 70,
+    "similarity": 0.941
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "filäfälä",
+     "page": 70,
+     "similarity": 0.941
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "filäfälä",
+     "id": "har:filafala",
+     "similarity": 0.941
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "fäḷqām āṣa",
+   "index_pages": [
+    70
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "fəlqəm āša",
+     "page": 70,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "felqam aSa",
+     "id": "har:felqam-asa",
+     "similarity": 0.9
+    }
+   ],
+   "note": "closest book form 'fəlqəm āša' (0.80), closest dataset entry 'felqam aSa' (0.90)"
+  },
+  {
+   "headword": "finčān",
+   "index_pages": [
+    71
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "fiŋgān",
+     "page": 71,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "fingan",
+     "id": "har:fingan",
+     "similarity": 0.833
+    }
+   ],
+   "note": "closest book form 'fiŋgān' (0.83), closest dataset entry 'fingan' (0.83)"
+  },
+  {
+   "headword": "fiqq bāya",
+   "index_pages": [
+    71
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "fiq bāya",
+    "id": "har:fiq-baya",
+    "page": 71,
+    "similarity": 0.941
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "fiq bāya",
+     "page": 71,
+     "similarity": 0.941
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "fiq bāya",
+     "id": "har:fiq-baya",
+     "similarity": 0.941
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "fääläṭa",
+   "index_pages": [
+    71
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "falata",
+    "id": "har:falata",
+    "page": 71,
+    "similarity": 0.923
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "falata",
+     "page": 71,
+     "similarity": 0.923
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "falata",
+     "id": "har:falata",
+     "similarity": 0.923
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "fənčəq",
+   "index_pages": [
+    71
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 71,
+   "quote": "fənčəq āša verb splash water fänättäqä splash water",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "fənčəq āša",
+     "page": 71,
+     "similarity": 0.75
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "fənčəq āša",
+     "id": "har:fancaq-asa",
+     "similarity": 0.75
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "(a)fōrāra",
+   "index_pages": [
+    72
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "aforara",
+    "id": "har:aforara",
+    "page": 0,
+    "similarity": 0.933
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(a)förrära",
+     "page": 72,
+     "similarity": 0.941
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(a)förrära",
+     "id": "har:a-forrara",
+     "similarity": 0.941
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(sən)fīrgiç āša",
+   "index_pages": [
+    72
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "(sən)firqiç āša",
+    "id": "har:san-firqic-asa",
+    "page": 72,
+    "similarity": 0.929
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(sən)firqiç āša",
+     "page": 72,
+     "similarity": 0.929
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(sən)firqiç āša",
+     "id": "har:san-firqic-asa",
+     "similarity": 0.929
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "fisso (for fit-zo)",
+   "index_pages": [
+    73
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 73,
+   "quote": "...of Allah fit agolalla veil close the face fisso (for fit-zo) qiməṭṭə äša frown he wrinkled up his face...",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "fitān fit",
+     "page": 73,
+     "similarity": 0.48
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "fuddi fohri",
+     "id": "har:fuddi-fohri",
+     "similarity": 0.519
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "fit hēša",
+   "index_pages": [
+    73
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "fit-be",
+     "page": 73,
+     "similarity": 0.714
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "fit hega",
+     "id": "har:fit-hega",
+     "similarity": 0.875
+    }
+   ],
+   "note": "closest book form 'fit-be' (0.71), closest dataset entry 'fit hega' (0.88)"
+  },
+  {
+   "headword": "fāṭṭiš",
+   "index_pages": [
+    73
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 73,
+   "quote": "fāṭṭiš äša verb examine",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "fāṭṭiš äša",
+     "page": 73,
+     "similarity": 0.75
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "fāṭṭiš äša",
+     "id": "har:fattis-asa",
+     "similarity": 0.75
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "gē lāmäḍ",
+   "index_pages": [
+    74
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "low",
+   "matched_entry": {
+    "headword": "ga lamad",
+    "id": "har:ga-lamad",
+    "page": 0,
+    "similarity": 0.875
+   },
+   "matched_via": "dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "gē ēlād",
+     "page": 74,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ga lamad",
+     "id": "har:ga-lamad",
+     "similarity": 0.875
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "gē-usu'",
+   "index_pages": [
+    74
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "gé usu'",
+    "id": "har:ge-usu-973040",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "gē-usu",
+     "page": 74,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "gé usu'",
+     "id": "har:ge-usu-973040",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "gabör käfälä",
+   "index_pages": [
+    75
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "gəbär käfäla",
+    "id": "har:gabar-kafala",
+    "page": 75,
+    "similarity": 0.833
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "gəbär käfäla",
+     "page": 75,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "gəbär käfäla",
+     "id": "har:gabar-kafala",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(tä)gäčča",
+   "index_pages": [
+    76
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "(tä)gāča",
+    "id": "har:ta-gaca",
+    "page": 76,
+    "similarity": 0.933
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(tä)gāča",
+     "page": 76,
+     "similarity": 0.933
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(tä)gāča",
+     "id": "har:ta-gaca",
+     "similarity": 0.933
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "guluafa āša",
+   "index_pages": [
+    79
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "gulufa äśä",
+    "id": "har:gulufa-asa",
+    "page": 79,
+    "similarity": 0.952
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "gulufa äśä",
+     "page": 79,
+     "similarity": 0.952
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "gulufa äśä",
+     "id": "har:gulufa-asa",
+     "similarity": 0.952
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "gəlib",
+   "index_pages": [
+    79
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "galib",
+    "id": "har:galib",
+    "page": 79,
+    "similarity": 0.8
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "galib",
+     "page": 79,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "galib",
+     "id": "har:galib",
+     "similarity": 0.8
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(a)gārāda",
+   "index_pages": [
+    83
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "agarada",
+    "id": "har:agarada",
+    "page": 0,
+    "similarity": 0.933
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(a)gäräda",
+     "page": 83,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "agarada",
+     "id": "har:agarada",
+     "similarity": 0.933
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "gärida",
+   "index_pages": [
+    83
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "gäräda",
+    "id": "har:garada",
+    "page": 83,
+    "similarity": 0.833
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "gäräda",
+     "page": 83,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "gäräda",
+     "id": "har:garada",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "gäubi",
+   "index_pages": [
+    85
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "gäbti",
+     "page": 76,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "gäbti",
+     "id": "har:gabti",
+     "similarity": 0.8
+    }
+   ],
+   "note": "closest book form 'gäbti' (0.80), closest dataset entry 'gäbti' (0.80)"
+  },
+  {
+   "headword": "ğäbri",
+   "index_pages": [
+    85
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 85,
+   "quote": "ġabri assa verb compensate",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "gāmbāri",
+     "page": 80,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "gāmbāri",
+     "id": "har:gambari",
+     "similarity": 0.833
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "ğūh",
+   "index_pages": [
+    85
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ġuħ",
+    "id": "har:guh",
+    "page": 85,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ġuħ",
+     "page": 85,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ġuħ",
+     "id": "har:guh",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "huwwa kut",
+   "index_pages": [
+    86
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "low",
+   "matched_entry": {
+    "headword": "huwa kut",
+    "id": "har:huwa-kut",
+    "page": 86,
+    "similarity": 0.941
+   },
+   "matched_via": "dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "huwa kut",
+     "page": 86,
+     "similarity": 0.941
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "huwa kut",
+     "id": "har:huwa-kut",
+     "similarity": 0.941
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ḥi",
+   "index_pages": [
+    86
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "ħī",
+    "id": "har:hi",
+    "page": 86,
+    "similarity": 1.0
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ħī",
+     "page": 86,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ħī",
+     "id": "har:hi",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ḥaça-",
+   "index_pages": [
+    87
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ḥacā",
+    "id": "har:haca",
+    "page": 87,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥacā",
+     "page": 87,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥacā",
+     "id": "har:haca",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ḥaddäir",
+   "index_pages": [
+    88
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "ḥaddār",
+    "id": "har:haddar",
+    "page": 88,
+    "similarity": 0.923
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥaddār",
+     "page": 88,
+     "similarity": 0.923
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥaddār",
+     "id": "har:haddar",
+     "similarity": 0.923
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ḥummā'",
+   "index_pages": [
+    91
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ḥummā",
+    "id": "har:humma-2bb06a",
+    "page": 91,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥummāʼ",
+     "page": 91,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥummā",
+     "id": "har:humma-2bb06a",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ḥēmälälxāna",
+   "index_pages": [
+    92
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ḥemälāl xāna",
+    "id": "har:hemalal-xana",
+    "page": 92,
+    "similarity": 0.957
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥemälāl xāna",
+     "page": 92,
+     "similarity": 0.957
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥemälāl xāna",
+     "id": "har:hemalal-xana",
+     "similarity": 0.957
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "haarda",
+   "index_pages": [
+    93
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "ḥarda",
+    "id": "har:harda",
+    "page": 93,
+    "similarity": 0.909
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥarda",
+     "page": 93,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥarda",
+     "id": "har:harda",
+     "similarity": 0.909
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "haqqa",
+   "index_pages": [
+    93
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "ḥaqāqa",
+    "id": "har:haqaqa",
+    "page": 93,
+    "similarity": 0.909
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥaqāqa",
+     "page": 93,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥaqāqa",
+     "id": "har:haqaqa",
+     "similarity": 0.909
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "haqʔa",
+   "index_pages": [
+    93
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ḥaq'a",
+    "id": "har:haqa",
+    "page": 93,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥaq'a",
+     "page": 93,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥaq'a",
+     "id": "har:haqa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "haŋkāssa",
+   "index_pages": [
+    93
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ḥankāssa",
+    "id": "har:hankassa",
+    "page": 93,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥankāssa",
+     "page": 93,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥankāssa",
+     "id": "har:hankassa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "haŋqöt",
+   "index_pages": [
+    93
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ḥanqōt",
+    "id": "har:hanqot",
+    "page": 93,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥanqōt",
+     "page": 93,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥanqōt",
+     "id": "har:hanqot",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "haŋuna",
+   "index_pages": [
+    93
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ḥanūna",
+    "id": "har:hanuna",
+    "page": 93,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥanūna",
+     "page": 93,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥanūna",
+     "id": "har:hanuna",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "haŋäqa",
+   "index_pages": [
+    93
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ḥanäqa",
+    "id": "har:hanaqa",
+    "page": 93,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥanäqa",
+     "page": 93,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥanäqa",
+     "id": "har:hanaqa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "huŋqa",
+   "index_pages": [
+    93
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ḥunqa",
+    "id": "har:hunqa",
+    "page": 93,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥunqa",
+     "page": 93,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥunqa",
+     "id": "har:hunqa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "hiriç bāya",
+   "index_pages": [
+    94
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "ḥiriğ bāya",
+    "id": "har:hirig-baya",
+    "page": 94,
+    "similarity": 0.9
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥiriğ bāya",
+     "page": 94,
+     "similarity": 0.9
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥiriğ bāya",
+     "id": "har:hirig-baya",
+     "similarity": 0.9
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "huruma",
+   "index_pages": [
+    94
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "ḥurruma",
+    "id": "har:hurruma",
+    "page": 94,
+    "similarity": 0.923
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥurruma",
+     "page": 94,
+     "similarity": 0.923
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥurruma",
+     "id": "har:hurruma",
+     "similarity": 0.923
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(at)ḥōrāra",
+   "index_pages": [
+    95
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "at-horara",
+    "id": "har:at-horara",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(at)hōra",
+     "page": 95,
+     "similarity": 0.875
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "at-horara",
+     "id": "har:at-horara",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ḥariir",
+   "index_pages": [
+    95
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "harī ṣīr",
+     "page": 95,
+     "similarity": 0.857
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "harir",
+     "id": "har:harir",
+     "similarity": 0.909
+    }
+   ],
+   "note": "closest book form 'harī ṣīr' (0.86), closest dataset entry 'harir' (0.91)"
+  },
+  {
+   "headword": "ḥawā'",
+   "index_pages": [
+    97
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ḥawa",
+    "id": "har:hawa",
+    "page": 97,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥawa",
+     "page": 97,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥawa",
+     "id": "har:hawa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ḥaya'ānna",
+   "index_pages": [
+    97
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ḥayläñña",
+     "page": 97,
+     "similarity": 0.875
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ḥayläñña",
+     "id": "har:haylanna",
+     "similarity": 0.875
+    }
+   ],
+   "note": "closest book form 'ḥayläñña' (0.88), closest dataset entry 'ḥayläñña' (0.88)"
+  },
+  {
+   "headword": "(a)käfäla",
+   "index_pages": [
+    99
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "akafala",
+    "id": "har:akafala",
+    "page": 0,
+    "similarity": 0.933
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(a)käfäla",
+     "page": 99,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "at-kafala",
+     "id": "har:at-kafala-6b3130",
+     "similarity": 0.941
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(at)käfäla",
+   "index_pages": [
+    99
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "at-kafala",
+    "id": "har:at-kafala-6b3130",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(at)käfäla",
+     "page": 99,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "at-kafala",
+     "id": "har:at-kafala-6b3130",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "kāŋgi",
+   "index_pages": [
+    101
+   ],
+   "verdict": "truly_missing",
+   "confidence": "medium",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 101,
+   "quote": "kāngi an s-shaped hook of iron",
+   "proposed_entry": {
+    "headword": "kāngi",
+    "page": 101,
+    "part_of_speech": null,
+    "definition": "an s-shaped hook of iron",
+    "evidence": "entry headword in the book extraction"
+   },
+   "book_candidates": [
+    {
+     "headword": "kāngi",
+     "page": 101,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "kāŋi",
+     "id": "har:kangi",
+     "similarity": 0.889
+    }
+   ],
+   "note": "closest dataset entry 'kāŋi' (0.89); check it before adding"
+  },
+  {
+   "headword": "keriñkeriñ bāya",
+   "index_pages": [
+    102
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "kəriñkəriñ bāya",
+    "id": "har:karinkarin-baya",
+    "page": 102,
+    "similarity": 0.867
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "kəriñkəriñ bāya",
+     "page": 102,
+     "similarity": 0.867
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "kəriñkəriñ bāya",
+     "id": "har:karinkarin-baya",
+     "similarity": 0.867
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "kut(it)",
+   "index_pages": [
+    103
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 103,
+   "quote": "kut(i) particle also spelled kut(it) as, like, in order that kut be about,...",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "kut(i)",
+     "page": 103,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "kut(i)",
+     "id": "har:kut-i",
+     "similarity": 0.909
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "(a)xōfaraʾ",
+   "index_pages": [
+    104
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "(a)xōfara'",
+    "id": "har:a-xofara",
+    "page": 104,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(a)xōfara'",
+     "page": 104,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(a)xōfara'",
+     "id": "har:a-xofara",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "läʾay",
+   "index_pages": [
+    106
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "low",
+   "matched_entry": {
+    "headword": "läy",
+    "id": "har:lay",
+    "page": 106,
+    "similarity": 0.857
+   },
+   "matched_via": "dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "läy",
+     "page": 106,
+     "similarity": 0.857
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "läy",
+     "id": "har:lay",
+     "similarity": 0.857
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "lägläg",
+   "index_pages": [
+    107
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 107,
+   "quote": "lägläğ bāya- feel shaky in the legs due to...",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "lāgālqa",
+     "page": 107,
+     "similarity": 0.769
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "lāgālqa",
+     "id": "har:lagalqa",
+     "similarity": 0.769
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "lägläg bāya",
+   "index_pages": [
+    107
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "lägläğ bāya-",
+    "id": "har:laglag-baya",
+    "page": 107,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "lägläğ bāya-",
+     "page": 107,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "lägläğ bāya-",
+     "id": "har:laglag-baya",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(tä)lēħaqa",
+   "index_pages": [
+    108
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "(tä)lēḥaqa",
+    "id": "har:ta-lehaqa",
+    "page": 108,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(tä)lēḥaqa",
+     "page": 108,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(tä)lēḥaqa",
+     "id": "har:ta-lehaqa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "läħasa",
+   "index_pages": [
+    108
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "lāḥasa",
+    "id": "har:lahasa",
+    "page": 108,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "lāḥasa",
+     "page": 108,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "lāḥasa",
+     "id": "har:lahasa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "lēxa",
+   "index_pages": [
+    108
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "laʾaxa",
+    "id": "har:laaxa",
+    "page": 106,
+    "similarity": 0.667
+   },
+   "matched_via": "book alternative",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "lāxa",
+     "page": 108,
+     "similarity": 0.75
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "lāxa",
+     "id": "har:laxa",
+     "similarity": 0.75
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "lēħaṭa",
+   "index_pages": [
+    108
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "lēḥaṭa",
+    "id": "har:lehata",
+    "page": 108,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "lēḥaṭa",
+     "page": 108,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "lēḥaṭa",
+     "id": "har:lehata",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "—lēl-",
+   "index_pages": [
+    108
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "-lēl-",
+    "id": "har:lel",
+    "page": 108,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "-lēl-",
+     "page": 108,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "-lēl-",
+     "id": "har:lel",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "lāzim",
+   "index_pages": [
+    110
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "low",
+   "matched_entry": {
+    "headword": "lāzəm",
+    "id": "har:lazam",
+    "page": 110,
+    "similarity": 0.8
+   },
+   "matched_via": "dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "lāzəm",
+     "page": 110,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "lāzəm",
+     "id": "har:lazam",
+     "similarity": 0.8
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "——m",
+   "index_pages": [
+    110
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "-m",
+    "id": "har:m-8cc195",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "m",
+     "page": 110,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "-m",
+     "id": "har:m-8cc195",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "——ma,",
+   "index_pages": [
+    110
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "ma",
+    "id": "har:ma",
+    "page": 110,
+    "similarity": 1.0
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ma",
+     "page": 110,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ma",
+     "id": "har:ma",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "mäđābāya",
+   "index_pages": [
+    111
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "mäʼddabaya",
+     "page": 111,
+     "similarity": 0.824
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "madabaya",
+     "id": "har:madabaya",
+     "similarity": 0.875
+    }
+   ],
+   "note": "closest book form 'mäʼddabaya' (0.82), closest dataset entry 'madabaya' (0.88)"
+  },
+  {
+   "headword": "mäđōša",
+   "index_pages": [
+    111
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "mäʼdosä",
+     "page": 111,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "mäʼdosä",
+     "id": "har:ma-dosa",
+     "similarity": 0.833
+    }
+   ],
+   "note": "closest book form 'mäʼdosä' (0.83), closest dataset entry 'mäʼdosä' (0.83)"
+  },
+  {
+   "headword": "mēđān",
+   "index_pages": [
+    111
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "mēlän",
+     "page": 115,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "medän",
+     "id": "har:medan",
+     "similarity": 0.8
+    }
+   ],
+   "note": "closest book form 'mēlän' (0.80), closest dataset entry 'medän' (0.80)"
+  },
+  {
+   "headword": "mähzāy",
+   "index_pages": [
+    114
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "mäḥzab",
+     "page": 114,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "mäḥzab",
+     "id": "har:mahzab",
+     "similarity": 0.833
+    }
+   ],
+   "note": "closest book form 'mäḥzab' (0.83), closest dataset entry 'mäḥzab' (0.83)"
+  },
+  {
+   "headword": "(a)mäläṭa",
+   "index_pages": [
+    115
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "amalata",
+    "id": "har:amalata",
+    "page": 0,
+    "similarity": 0.933
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(a)mälaṭa",
+     "page": 115,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(a)mdalata",
+     "id": "har:a-mdalata",
+     "similarity": 0.941
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(tä)mēläka",
+   "index_pages": [
+    115
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "(tä)mellāka",
+    "id": "har:ta-mellaka",
+    "page": 115,
+    "similarity": 0.947
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(tä)mellāka",
+     "page": 115,
+     "similarity": 0.947
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(tä)mellāka",
+     "id": "har:ta-mellaka",
+     "similarity": 0.947
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "mälaʔa",
+   "index_pages": [
+    115
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "mäla'a",
+    "id": "har:malaa",
+    "page": 115,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "mäla'a",
+     "page": 115,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "mäla'a",
+     "id": "har:malaa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "mängäđ",
+   "index_pages": [
+    116
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "mängäd",
+     "page": 116,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "manga",
+     "id": "har:manga",
+     "similarity": 0.909
+    }
+   ],
+   "note": "closest book form 'mängäd' (0.83), closest dataset entry 'manga' (0.91)"
+  },
+  {
+   "headword": "mängəsti",
+   "index_pages": [
+    116
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "mängasti",
+    "id": "har:mangasti",
+    "page": 116,
+    "similarity": 0.875
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "mängasti",
+     "page": 116,
+     "similarity": 0.875
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "mängasti",
+     "id": "har:mangasti",
+     "similarity": 0.875
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(a)māqaha-",
+   "index_pages": [
+    117
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "amaqaha-",
+    "id": "har:amaqaha",
+    "page": 0,
+    "similarity": 0.933
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(a)fāraḥa",
+     "page": 72,
+     "similarity": 0.75
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "amaqaha-",
+     "id": "har:amaqaha",
+     "similarity": 0.933
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "murāda",
+   "index_pages": [
+    118
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 118,
+   "quote": "murād noun also murāda expectation, marriage murād originally 'wish, expectation' came to...",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "murād",
+     "page": 118,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "murād",
+     "id": "har:murad",
+     "similarity": 0.909
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "märräbräba",
+   "index_pages": [
+    118
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "märäbräba",
+    "id": "har:marabraba",
+    "page": 118,
+    "similarity": 0.947
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "märäbräba",
+     "page": 118,
+     "similarity": 0.947
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "märäbräba",
+     "id": "har:marabraba",
+     "similarity": 0.947
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "märräga",
+   "index_pages": [
+    118
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "low",
+   "matched_entry": {
+    "headword": "märaga",
+    "id": "har:maraga",
+    "page": 118,
+    "similarity": 0.923
+   },
+   "matched_via": "dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "märaga",
+     "page": 118,
+     "similarity": 0.923
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "märaga",
+     "id": "har:maraga",
+     "similarity": 0.923
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "mōrräga",
+   "index_pages": [
+    118
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "möräga",
+    "id": "har:moraga",
+    "page": 118,
+    "similarity": 0.923
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "möräga",
+     "page": 118,
+     "similarity": 0.923
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "möräga",
+     "id": "har:moraga",
+     "similarity": 0.923
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "mārār",
+   "index_pages": [
+    119
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "marmar",
+     "page": 119,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "märära",
+     "id": "har:marara",
+     "similarity": 0.909
+    }
+   ],
+   "note": "closest book form 'marmar' (0.91), closest dataset entry 'märära' (0.91)"
+  },
+  {
+   "headword": "(a)märätsa",
+   "index_pages": [
+    120
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "(a)mrāṭäsa",
+    "id": "har:a-mratasa",
+    "page": 120,
+    "similarity": 0.889
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(a)mrāṭäsa",
+     "page": 120,
+     "similarity": 0.889
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(a)mrāṭäsa",
+     "id": "har:a-mratasa",
+     "similarity": 0.889
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "marawaħa",
+   "index_pages": [
+    120
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "marawaḥa",
+    "id": "har:marawaha",
+    "page": 120,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "marawaḥa",
+     "page": 120,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "marawaḥa",
+     "id": "har:marawaha",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "märtoa",
+   "index_pages": [
+    120
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "märto",
+    "id": "har:marto",
+    "page": 120,
+    "similarity": 0.909
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "märto",
+     "page": 120,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "märto",
+     "id": "har:marto",
+     "similarity": 0.909
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "mäšina",
+   "index_pages": [
+    120
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "māšēna",
+    "id": "har:masena",
+    "page": 120,
+    "similarity": 0.833
+   },
+   "matched_via": "book alternative",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "mäkina",
+     "page": 114,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "mäkina",
+     "id": "har:makina",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "mäšsäča",
+   "index_pages": [
+    120
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "mässä",
+     "page": 120,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "mäśča",
+     "id": "har:masca",
+     "similarity": 0.833
+    }
+   ],
+   "note": "closest book form 'mässä' (0.83), closest dataset entry 'mäśča' (0.83)"
+  },
+  {
+   "headword": "mätpeqär",
+   "index_pages": [
+    123
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "mätfeqār",
+     "page": 123,
+     "similarity": 0.875
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "mätfeqār",
+     "id": "har:matfeqar",
+     "similarity": 0.875
+    }
+   ],
+   "note": "closest book form 'mätfeqār' (0.88), closest dataset entry 'mätfeqār' (0.88)"
+  },
+  {
+   "headword": "mätqāhal",
+   "index_pages": [
+    123
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "mätkāhal",
+     "page": 123,
+     "similarity": 0.875
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "mätkāhal",
+     "id": "har:matkahal",
+     "similarity": 0.875
+    }
+   ],
+   "note": "closest book form 'mätkāhal' (0.88), closest dataset entry 'mätkāhal' (0.88)"
+  },
+  {
+   "headword": "mätro'ä-be",
+   "index_pages": [
+    123
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "mätrōga-be",
+    "id": "har:matroga-be",
+    "page": 123,
+    "similarity": 0.947
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "mätrōga-be",
+     "page": 123,
+     "similarity": 0.947
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "mätrōga-be",
+     "id": "har:matroga-be",
+     "similarity": 0.947
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "mawṭa'",
+   "index_pages": [
+    124
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "mawṭaʾ",
+    "id": "har:mawta",
+    "page": 124,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "mawṭaʾ",
+     "page": 124,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "mawṭaʾ",
+     "id": "har:mawta",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "nä-dāba",
+   "index_pages": [
+    125
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "näḍäba",
+    "id": "har:nadaba",
+    "page": 125,
+    "similarity": 0.923
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "näḍäba",
+     "page": 125,
+     "similarity": 0.923
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "näḍäba",
+     "id": "har:nadaba",
+     "similarity": 0.923
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "näkaʔa",
+   "index_pages": [
+    126
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "näka'a",
+    "id": "har:nakaa",
+    "page": 126,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "näka'a",
+     "page": 126,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "näka'a",
+     "id": "har:nakaa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ñē'a",
+   "index_pages": [
+    128
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ñēʔa",
+    "id": "har:nea",
+    "page": 128,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ñēʔa",
+     "page": 128,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ñēʔa",
+     "id": "har:nea",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "qēħ",
+   "index_pages": [
+    130
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "qēh",
+    "id": "har:qeh",
+    "page": 130,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "qēh",
+     "page": 130,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "qēh",
+     "id": "har:qeh",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(a)qälälä",
+   "index_pages": [
+    132
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 132,
+   "quote": "...noun expresses 'un-, without' qll be thin, small (a)qäläla make thin gäläta ḥušmāt ḥayā' näfa'a ṭālās ḥabi...",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(a)ḥmāläla",
+     "page": 92,
+     "similarity": 0.824
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(a)ḥmāläla",
+     "id": "har:a-hmalala",
+     "similarity": 0.824
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "(tä)qlāqäla",
+   "index_pages": [
+    132
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "taqlaqla",
+    "id": "har:taqlaqla",
+    "page": 0,
+    "similarity": 0.889
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(tä)qlāqäla",
+     "page": 132,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "taqlaqla",
+     "id": "har:taqlaqla",
+     "similarity": 0.889
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "nāfi",
+   "index_pages": [
+    132
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 132,
+   "quote": "...qalīl ungrateful ḥušmāt qalīl disrespectful ḥayā' qalīl disrespectful näfi qalīl useless ṭālās qalīl ill-mannered ḥabi qalīl idle...",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "näfis",
+     "page": 126,
+     "similarity": 0.889
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "nafči",
+     "id": "har:nafci",
+     "similarity": 0.889
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "qaličča",
+   "index_pages": [
+    132
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "qalličča",
+    "id": "har:qallicca",
+    "page": 132,
+    "similarity": 0.933
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "qalličča",
+     "page": 132,
+     "similarity": 0.933
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "qalličča",
+     "id": "har:qallicca",
+     "similarity": 0.933
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "qalqalio",
+   "index_pages": [
+    132
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "qalqallo",
+     "page": 132,
+     "similarity": 0.875
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "qalqallo",
+     "id": "har:qalqallo",
+     "similarity": 0.875
+    }
+   ],
+   "note": "closest book form 'qalqallo' (0.88), closest dataset entry 'qalqallo' (0.88)"
+  },
+  {
+   "headword": "qulufta ēšāba",
+   "index_pages": [
+    132
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "qulufa ēsäba",
+    "id": "har:qulufa-esaba",
+    "page": 132,
+    "similarity": 0.96
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "qulufa ēsäba",
+     "page": 132,
+     "similarity": 0.96
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "qulufa ēsäba",
+     "id": "har:qulufa-esaba",
+     "similarity": 0.96
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "qańhūr",
+   "index_pages": [
+    135
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "qaňħur",
+    "id": "har:qanhur",
+    "page": 135,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "qaňħur",
+     "page": 135,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "qaňħur",
+     "id": "har:qanhur",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "qonṭor",
+   "index_pages": [
+    135
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "qōnṭär",
+    "id": "har:qontar",
+    "page": 135,
+    "similarity": 0.833
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "qōnṭär",
+     "page": 135,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "qōnṭär",
+     "id": "har:qontar",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "qoñqiñ",
+   "index_pages": [
+    135
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "qäňqïň",
+    "id": "har:qanqin",
+    "page": 135,
+    "similarity": 0.833
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "qäňqïň",
+     "page": 135,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "qäňqïň",
+     "id": "har:qanqin",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "qäqqaäbi",
+   "index_pages": [
+    135
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "qäqqäbi",
+    "id": "har:qaqqabi",
+    "page": 135,
+    "similarity": 0.933
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "qäqqäbi",
+     "page": 135,
+     "similarity": 0.933
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "qäqqäbi",
+     "id": "har:qaqqabi",
+     "similarity": 0.933
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "qur'an",
+   "index_pages": [
+    136
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "qurān",
+    "id": "har:quran",
+    "page": 136,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "qurān",
+     "page": 136,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "qurān",
+     "id": "har:quran",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "quṭa äša",
+   "index_pages": [
+    136
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "quṛa äša",
+     "page": 136,
+     "similarity": 0.875
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "quṛa äša",
+     "id": "har:qura-asa",
+     "similarity": 0.875
+    }
+   ],
+   "note": "closest book form 'quṛa äša' (0.88), closest dataset entry 'quṛa äša' (0.88)"
+  },
+  {
+   "headword": "qärr",
+   "index_pages": [
+    136
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "qär",
+     "page": 136,
+     "similarity": 0.857
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "qär",
+     "id": "har:qar",
+     "similarity": 0.857
+    }
+   ],
+   "note": "closest book form 'qär' (0.86), closest dataset entry 'qär' (0.86)"
+  },
+  {
+   "headword": "qarfa'",
+   "index_pages": [
+    137
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "qarfaʾ",
+    "id": "har:qarfa",
+    "page": 137,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "qarfaʾ",
+     "page": 137,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "qarfaʾ",
+     "id": "har:qarfa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "qärrna",
+   "index_pages": [
+    137
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "qārūra",
+     "page": 138,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "qarira",
+     "id": "har:qarira",
+     "similarity": 0.833
+    }
+   ],
+   "note": "closest book form 'qārūra' (0.83), closest dataset entry 'qarira' (0.83)"
+  },
+  {
+   "headword": "(a)qosa",
+   "index_pages": [
+    138
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "aqosa",
+    "id": "har:aqosa",
+    "page": 0,
+    "similarity": 0.909
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(a)qōmāsa",
+     "page": 134,
+     "similarity": 0.857
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "aqosa",
+     "id": "har:aqosa",
+     "similarity": 0.909
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(a)qāṭāra",
+   "index_pages": [
+    139
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "aqatara",
+    "id": "har:aqatara",
+    "page": 0,
+    "similarity": 0.933
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(a)qāṭära",
+     "page": 139,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "aqatara",
+     "id": "har:aqatara",
+     "similarity": 0.933
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "rgäg",
+   "index_pages": [
+    141
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "*rgbāg",
+     "page": 141,
+     "similarity": 0.889
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "*rgbāg",
+     "id": "har:rgbag",
+     "similarity": 0.889
+    }
+   ],
+   "note": "closest book form '*rgbāg' (0.89), closest dataset entry '*rgbāg' (0.89)"
+  },
+  {
+   "headword": "rixrāx",
+   "index_pages": [
+    142
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "low",
+   "matched_entry": {
+    "headword": "raxrax",
+    "id": "har:raxrax",
+    "page": 142,
+    "similarity": 0.833
+   },
+   "matched_via": "dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "raxrax",
+     "page": 142,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "raxrax",
+     "id": "har:raxrax",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "rägmi",
+   "index_pages": [
+    143
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ränġi",
+     "page": 143,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ränġi",
+     "id": "har:rangi",
+     "similarity": 0.8
+    }
+   ],
+   "note": "closest book form 'ränġi' (0.80), closest dataset entry 'ränġi' (0.80)"
+  },
+  {
+   "headword": "rägqa",
+   "index_pages": [
+    143
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "raga",
+     "page": 141,
+     "similarity": 0.889
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "raga",
+     "id": "har:raga",
+     "similarity": 0.889
+    }
+   ],
+   "note": "closest book form 'raga' (0.89), closest dataset entry 'raga' (0.89)"
+  },
+  {
+   "headword": "rägqu",
+   "index_pages": [
+    143
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "räqqu",
+     "page": 143,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "räqqu",
+     "id": "har:raqqu",
+     "similarity": 0.8
+    }
+   ],
+   "note": "closest book form 'räqqu' (0.80), closest dataset entry 'räqqu' (0.80)"
+  },
+  {
+   "headword": "rägäda",
+   "index_pages": [
+    143
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "rāga'a",
+     "page": 141,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "rāggāda",
+     "id": "har:raggada",
+     "similarity": 0.923
+    }
+   ],
+   "note": "closest book form \"rāga'a\" (0.91), closest dataset entry 'rāggāda' (0.92)"
+  },
+  {
+   "headword": "rägäqqa",
+   "index_pages": [
+    143
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "rāga'a",
+     "page": 141,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "rāga'a",
+     "id": "har:ragaa",
+     "similarity": 0.833
+    }
+   ],
+   "note": "closest book form \"rāga'a\" (0.83), closest dataset entry \"rāga'a\" (0.83)"
+  },
+  {
+   "headword": "rägäsa",
+   "index_pages": [
+    143
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "low",
+   "matched_entry": {
+    "headword": "rāga'a",
+    "id": "har:ragaa",
+    "page": 141,
+    "similarity": 0.909
+   },
+   "matched_via": "dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "rāga'a",
+     "page": 141,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "rāga'a",
+     "id": "har:ragaa",
+     "similarity": 0.909
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "rägās",
+   "index_pages": [
+    143
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "raga",
+     "page": 141,
+     "similarity": 0.889
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "raga",
+     "id": "har:raga",
+     "similarity": 0.889
+    }
+   ],
+   "note": "closest book form 'raga' (0.89), closest dataset entry 'raga' (0.89)"
+  },
+  {
+   "headword": "rägṭli",
+   "index_pages": [
+    143
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "räṭli",
+    "id": "har:ratli",
+    "page": 143,
+    "similarity": 0.909
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "räṭli",
+     "page": 143,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "räṭli",
+     "id": "har:ratli",
+     "similarity": 0.909
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "s",
+   "index_pages": [
+    144
+   ],
+   "verdict": "index_error",
+   "confidence": "medium",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "sa",
+     "page": 143,
+     "similarity": 0.667
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "sa",
+     "id": "har:sa",
+     "similarity": 0.667
+    }
+   ],
+   "note": "no trace of this form in the book or the dataset"
+  },
+  {
+   "headword": "so'oza",
+   "index_pages": [
+    144
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "so’oza",
+    "id": "har:sooza",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ṣo'za",
+     "page": 144,
+     "similarity": 0.889
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "so’oza",
+     "id": "har:sooza",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "säbaha",
+   "index_pages": [
+    144
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "sābaħa",
+    "id": "har:sabaha",
+    "page": 144,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "sābaħa",
+     "page": 144,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "sābaħa",
+     "id": "har:sabaha",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "sädaša",
+   "index_pages": [
+    145
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "sädäba",
+     "page": 145,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "sädäba",
+     "id": "har:sadaba",
+     "similarity": 0.833
+    }
+   ],
+   "note": "closest book form 'sädäba' (0.83), closest dataset entry 'sädäba' (0.83)"
+  },
+  {
+   "headword": "sahħār",
+   "index_pages": [
+    146
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "saḥḥar",
+    "id": "har:sahhar",
+    "page": 146,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "saḥḥar",
+     "page": 146,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "saḥḥar",
+     "id": "har:sahhar",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "sahħāra",
+   "index_pages": [
+    146
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "saḥḥara",
+    "id": "har:sahhara",
+    "page": 146,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "saḥḥara",
+     "page": 146,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "saḥḥara",
+     "id": "har:sahhara",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "säħna",
+   "index_pages": [
+    146
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "säḥna",
+    "id": "har:sahna",
+    "page": 146,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "säḥna",
+     "page": 146,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "säḥna",
+     "id": "har:sahna",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "sāħib",
+   "index_pages": [
+    146
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "sāhib",
+    "id": "har:sahib",
+    "page": 146,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "sāhib",
+     "page": 146,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "sāhib",
+     "id": "har:sahib",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "sāħir",
+   "index_pages": [
+    146
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "sahir",
+    "id": "har:sahir",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "šāhi",
+     "page": 153,
+     "similarity": 0.889
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "sahir",
+     "id": "har:sahir",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "sēħaqa",
+   "index_pages": [
+    146
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "sēḥaqa",
+    "id": "har:sehaqa",
+    "page": 146,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "sēḥaqa",
+     "page": 146,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "sēḥaqa",
+     "id": "har:sehaqa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "sēħaṭa",
+   "index_pages": [
+    146
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "sēḥaṭa",
+    "id": "har:sehata",
+    "page": 146,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "sēḥaṭa",
+     "page": 146,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "sēḥaṭa",
+     "id": "har:sehata",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "silliqqe-zo wäþä'a",
+   "index_pages": [
+    147
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "siliqqe-zo wāṭa'a",
+    "id": "har:siliqqe-zo-wataa",
+    "page": 147,
+    "similarity": 0.909
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "siliqqe-zo wāṭa'a",
+     "page": 147,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "siliqqe-zo wāṭa'a",
+     "id": "har:siliqqe-zo-wataa",
+     "similarity": 0.909
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "säläþä",
+   "index_pages": [
+    147
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "säläba",
+     "page": 147,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "säläba",
+     "id": "har:salaba",
+     "similarity": 0.833
+    }
+   ],
+   "note": "closest book form 'säläba' (0.83), closest dataset entry 'säläba' (0.83)"
+  },
+  {
+   "headword": "sämaawi",
+   "index_pages": [
+    148
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "sämäwi",
+    "id": "har:samawi",
+    "page": 148,
+    "similarity": 0.923
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "sämäwi",
+     "page": 148,
+     "similarity": 0.923
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "sämäwi",
+     "id": "har:samawi",
+     "similarity": 0.923
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(a)snāga",
+   "index_pages": [
+    149
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "asnaga",
+    "id": "har:asnaga",
+    "page": 0,
+    "similarity": 0.923
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(a)snāŋä",
+     "page": 149,
+     "similarity": 0.857
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "asnaga",
+     "id": "har:asnaga",
+     "similarity": 0.923
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "sēnqi",
+   "index_pages": [
+    149
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "sənqi",
+    "id": "har:sanqi",
+    "page": 149,
+    "similarity": 0.8
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "sənqi",
+     "page": 149,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "sənqi",
+     "id": "har:sanqi",
+     "similarity": 0.8
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(as)särära",
+   "index_pages": [
+    150
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "assarara",
+    "id": "har:assarara",
+    "page": 0,
+    "similarity": 0.941
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(as)sārāra",
+     "page": 150,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(as)säraära",
+     "id": "har:as-saraara",
+     "similarity": 0.947
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "sər",
+   "index_pages": [
+    150
+   ],
+   "verdict": "index_error",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "sərri",
+     "page": 150,
+     "similarity": 0.75
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "sərri",
+     "id": "har:sarri",
+     "similarity": 0.75
+    }
+   ],
+   "note": "no trace of this form in the book or the dataset"
+  },
+  {
+   "headword": "šimqiṭ bāya",
+   "index_pages": [
+    154
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "šimqiq bāya",
+    "id": "har:simqiq-baya",
+    "page": 154,
+    "similarity": 0.909
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "šimqiq bāya",
+     "page": 154,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "šimqiq bāya",
+     "id": "har:simqiq-baya",
+     "similarity": 0.909
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "šäŋgo",
+   "index_pages": [
+    154
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "šāngo",
+    "id": "har:sango",
+    "page": 154,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "šāngo",
+     "page": 154,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "šāngo",
+     "id": "har:sango",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "t",
+   "index_pages": [
+    156
+   ],
+   "verdict": "index_error",
+   "confidence": "medium",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ta",
+     "page": 156,
+     "similarity": 0.667
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ta",
+     "id": "har:ta",
+     "similarity": 0.667
+    }
+   ],
+   "note": "no trace of this form in the book or the dataset"
+  },
+  {
+   "headword": "tāčona",
+   "index_pages": [
+    156
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "tāčəna",
+    "id": "har:tacana",
+    "page": 156,
+    "similarity": 0.833
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "tāčəna",
+     "page": 156,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "tāčəna",
+     "id": "har:tacana",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "tariҳ",
+   "index_pages": [
+    158
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ta'rīx",
+     "page": 156,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ṭarfi",
+     "id": "har:tarfi",
+     "similarity": 0.8
+    }
+   ],
+   "note": "closest book form \"ta'rīx\" (0.80), closest dataset entry 'ṭarfi' (0.80)"
+  },
+  {
+   "headword": "ṭubbuqo",
+   "index_pages": [
+    160
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ṭubbuqqo",
+     "page": 160,
+     "similarity": 0.933
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "tubbuqgo",
+     "id": "har:tubbuqgo",
+     "similarity": 0.933
+    }
+   ],
+   "note": "closest book form 'ṭubbuqqo' (0.93), closest dataset entry 'tubbuqgo' (0.93)"
+  },
+  {
+   "headword": "ṭäbṭäb",
+   "index_pages": [
+    160
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 160,
+   "quote": "ṭäbṭäb bāya verb be prepared, be ready ṭäb bāya",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ṭäbäba",
+     "page": 159,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ṭäbäba",
+     "id": "har:tababa",
+     "similarity": 0.833
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "ṭēhəna",
+   "index_pages": [
+    160
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "ṭēhana",
+    "id": "har:tehana",
+    "page": 160,
+    "similarity": 0.833
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ṭēhana",
+     "page": 160,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ṭēhana",
+     "id": "har:tehana",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(tä)ṭēnäba",
+   "index_pages": [
+    162
+   ],
+   "verdict": "index_error",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(tä)näsäba",
+     "page": 127,
+     "similarity": 0.778
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "(ta)betena",
+     "id": "har:ta-betena",
+     "similarity": 0.778
+    }
+   ],
+   "note": "no trace of this form in the book or the dataset"
+  },
+  {
+   "headword": "*ṭmt",
+   "index_pages": [
+    162
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "ṭmt",
+    "id": "har:tmt",
+    "page": 162,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ṭmt",
+     "page": 162,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ṭmt",
+     "id": "har:tmt",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ṭēma",
+   "index_pages": [
+    162
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 162,
+   "quote": "ṭāma verb variant: ṭēma taste good, be tasty, have flavor, taste (transitive)...",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ṭāma",
+     "page": 162,
+     "similarity": 0.75
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "temfas",
+     "id": "har:temfas",
+     "similarity": 0.8
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "ṭənneyyo",
+   "index_pages": [
+    163
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "low",
+   "matched_entry": {
+    "headword": "ṭənnäyyo",
+    "id": "har:tannayyo",
+    "page": 163,
+    "similarity": 0.875
+   },
+   "matched_via": "dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "ṭənnäyyo",
+     "page": 163,
+     "similarity": 0.875
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "ṭənnäyyo",
+     "id": "har:tannayyo",
+     "similarity": 0.875
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "wədəda",
+   "index_pages": [
+    165
+   ],
+   "verdict": "index_error",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "wəddäda",
+     "page": 166,
+     "similarity": 0.769
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "wəddäda",
+     "id": "har:waddada",
+     "similarity": 0.769
+    }
+   ],
+   "note": "no trace of this form in the book or the dataset"
+  },
+  {
+   "headword": "wādäla",
+   "index_pages": [
+    166
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "low",
+   "matched_entry": {
+    "headword": "wa'ala",
+    "id": "har:waala",
+    "page": 165,
+    "similarity": 0.909
+   },
+   "matched_via": "dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "wa'ala",
+     "page": 165,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "wa'ala",
+     "id": "har:waala",
+     "similarity": 0.909
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "wādälla",
+   "index_pages": [
+    166
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "low",
+   "matched_entry": {
+    "headword": "wändällä",
+    "id": "har:wandalla",
+    "page": 0,
+    "similarity": 0.933
+   },
+   "matched_via": "dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "wədälla",
+     "page": 166,
+     "similarity": 0.857
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "wändällä",
+     "id": "har:wandalla",
+     "similarity": 0.933
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "wəddəda",
+   "index_pages": [
+    166
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "wəddäda",
+    "id": "har:waddada",
+    "page": 166,
+    "similarity": 0.857
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "wəddäda",
+     "page": 166,
+     "similarity": 0.857
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "wəddäda",
+     "id": "har:waddada",
+     "similarity": 0.857
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "wədəqa",
+   "index_pages": [
+    166
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "wədäqa",
+    "id": "har:wadaqa",
+    "page": 166,
+    "similarity": 0.833
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "wədäqa",
+     "page": 166,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "wədäqa",
+     "id": "har:wadaqa",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "fem. wändäqīt",
+   "index_pages": [
+    168
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 168,
+   "quote": "wändäq fem. wändäqît hired servant gâr wändäq servant hired for house...",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "fäŋqāṭ",
+     "page": 71,
+     "similarity": 0.556
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "fangat",
+     "id": "har:fangat",
+     "similarity": 0.556
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "walänin",
+   "index_pages": [
+    168
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 168,
+   "quote": "walân conj. also walânin or immân . . . walânin either ....",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "walân",
+     "page": 168,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "walân",
+     "id": "har:walan",
+     "similarity": 0.833
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "wäläbāb",
+   "index_pages": [
+    168
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "wäläba",
+     "page": 167,
+     "similarity": 0.923
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "wäläba",
+     "id": "har:walaba",
+     "similarity": 0.923
+    }
+   ],
+   "note": "closest book form 'wäläba' (0.92), closest dataset entry 'wäläba' (0.92)"
+  },
+  {
+   "headword": "wärr",
+   "index_pages": [
+    169
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "wår",
+     "page": 169,
+     "similarity": 0.857
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "wår",
+     "id": "har:war",
+     "similarity": 0.857
+    }
+   ],
+   "note": "closest book form 'wår' (0.86), closest dataset entry 'wår' (0.86)"
+  },
+  {
+   "headword": "waɣ",
+   "index_pages": [
+    170
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "-wa",
+     "page": 165,
+     "similarity": 0.8
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "-wa",
+     "id": "har:wa",
+     "similarity": 0.8
+    }
+   ],
+   "note": "closest book form '-wa' (0.80), closest dataset entry '-wa' (0.80)"
+  },
+  {
+   "headword": "wāṭa'a",
+   "index_pages": [
+    170
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "wāṭaʔa",
+    "id": "har:wataa",
+    "page": 170,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "wāṭaʔa",
+     "page": 170,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "wāṭaʔa",
+     "id": "har:wataa",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "(a)wāza'a",
+   "index_pages": [
+    171
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "a-wäzaʾa",
+    "id": "har:a-wazaa-c9d4d2",
+    "page": 0,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "(a)wāzaʾa",
+     "page": 171,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "a-wäzaʾa",
+     "id": "har:a-wazaa-c9d4d2",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "ya'",
+   "index_pages": [
+    171
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "yaʾ",
+    "id": "har:ya",
+    "page": 171,
+    "similarity": 1.0
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "yaʾ",
+     "page": 171,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "yaʾ",
+     "id": "har:ya",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "yikùta",
+   "index_pages": [
+    171
+   ],
+   "verdict": "uncertain",
+   "confidence": "low",
+   "matched_entry": null,
+   "matched_via": null,
+   "page": 171,
+   "quote": "...languages yī-ruṭ thus, like this, such a thing yīkuta thus, like this, such a thing yīkut-zo again...",
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "yikūṭ",
+     "page": 171,
+     "similarity": 0.909
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "yikūṭ",
+     "id": "har:yikut",
+     "similarity": 0.909
+    }
+   ],
+   "note": "occurs in running text but not as an entry headword; no entry can be proposed from this alone"
+  },
+  {
+   "headword": "yā'i",
+   "index_pages": [
+    171
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "yāʾi",
+    "id": "har:yai",
+    "page": 171,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "yāʾi",
+     "page": 171,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "yāʾi",
+     "id": "har:yai",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "zəḥtāñ",
+   "index_pages": [
+    173
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "medium",
+   "matched_entry": {
+    "headword": "zäḥtāñ",
+    "id": "har:zahtan",
+    "page": 173,
+    "similarity": 0.833
+   },
+   "matched_via": "book+dataset",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "zäḥtāñ",
+     "page": 173,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "zäḥtāñ",
+     "id": "har:zahtan",
+     "similarity": 0.833
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "zältā-m",
+   "index_pages": [
+    174
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "zältäm",
+    "id": "har:zaltam",
+    "page": 0,
+    "similarity": 0.923
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "zalta",
+     "page": 174,
+     "similarity": 0.833
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "zältäm",
+     "id": "har:zaltam",
+     "similarity": 0.923
+    }
+   ],
+   "note": null
+  },
+  {
+   "headword": "zärfi",
+   "index_pages": [
+    175
+   ],
+   "verdict": "spelling_variant",
+   "confidence": "high",
+   "matched_entry": {
+    "headword": "zär'fi",
+    "id": "har:zarfi",
+    "page": 175,
+    "similarity": 1.0
+   },
+   "matched_via": "squash",
+   "page": null,
+   "quote": null,
+   "proposed_entry": null,
+   "book_candidates": [
+    {
+     "headword": "zär'fi",
+     "page": 175,
+     "similarity": 1.0
+    }
+   ],
+   "dataset_candidates": [
+    {
+     "headword": "zär'fi",
+     "id": "har:zarfi",
+     "similarity": 1.0
+    }
+   ],
+   "note": null
+  }
+ ]
+}
