@@ -1,0 +1,300 @@
+{
+  "task": "dataset_reconcile",
+  "records": 19131,
+  "context_chars": 2936941,
+  "usage": {
+    "prompt_tokens": 1391674,
+    "completion_tokens": 11218,
+    "total_tokens": 1402892,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 9041
+    }
+  },
+  "seconds": 192.0,
+  "model": "subq-savant-1.4",
+  "raw": "{\n  \"cross_script_conflicts\": [\n    {\"forms\": [\"-x\", \"ጥ\", \"ك\"], \"problem\": \"Latin -x is paired with Ge'ez ጥ (ṭ) but Arabic ك (k); the three scripts do not represent the same consonant.\"},\n    {\"forms\": [\"ag\", \"ግ\", \"اج\"], \"problem\": \"For 'tusk', Ge'ez has ግ (g) while Arabic has اج (j); Latin ag agrees with Ge'ez, not Arabic.\"},\n    {\"forms\": [\"ağal\", \"ል\", \"اال\"], \"problem\": \"The Ge'ez field is only ል (l) although Latin is ağal and Arabic is اال; Ge'ez does not represent the full headword.\"},\n    {\"forms\": [\"addinya / addünya\", \"ድዲንየ / ድዱንየ\", \"اددنيا / اددونيا\"], \"problem\": \"Same gloss 'world' is split into two Latin, two Ge'ez and two Arabic spellings.\"},\n    {\"forms\": [\"harbaniio / harbānño / harbāño\", \"ሀርበኒ / ሀርበንኞ / ሀርበኞ\", \"هاربان / حاربانينيو / هارباني\"], \"problem\": \"Same gloss 'hare' has three different Latin forms and correspondingly different Ge'ez and Arabic forms.\"},\n    {\"forms\": [\"bāra / ba'ara / baʾara\", \"በረ / በአረ\", \"بارا / باارا / باأارا\"], \"problem\": \"Same gloss 'ox, bull' is split across Latin bāra, ba'ara and baʾara with differing Arabic spellings.\"},\n    {\"forms\": [\"ṭäy / tey\", \"ተይ / ቴይ\", \"تاي / تي\"], \"problem\": \"Same gloss 'sheep' appears with ṭäy and tey; Ge'ez and Arabic differ in the initial consonant/vowel.\"}\n  ],\n  \"duplicate_or_split_entries\": [\n    {\"canonical\": \"addünya\", \"variants\": [\"addinya\"], \"sources\": [\"Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)\", \"Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"harbānño\", \"variants\": [\"harbaniio\", \"harbāño\"], \"sources\": [\"Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)\", \"Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)\", \"Leslau 1963, Harari dictionary (index section)\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"bāra\", \"variants\": [\"ba'ara\", \"baʾara\"], \"sources\": [\"Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"ṭāy\", \"variants\": [\"tey\"], \"sources\": [\"Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"wäḥri\", \"variants\": [\"wārhi\", \"wärhi\"], \"sources\": [\"vision\", \"Leslau 1963, Harari dictionary (index section)\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"wāčāra\", \"variants\": [\"wagara\"], \"sources\": [\"Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"sibab\", \"variants\": [\"sābab\", \"ሰበብ\"], \"sources\": [\"Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)\", \"vision\", \"Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"qurān\", \"variants\": [\"qur'an\", \"quran\"], \"sources\": [\"Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"mätnāsa'\", \"variants\": [\"mitnasa\"], \"sources\": [\"vision\", \"Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"ṭāqēt\", \"variants\": [\"taqat\"], \"sources\": [\"Leslau 1963, Harari dictionary (index section)\", \"Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"tuxān\", \"variants\": [\"tuxun\"], \"sources\": [\"Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)\", \"Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"qumay\", \"variants\": [\"qumiay\"], \"sources\": [\"Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"sūs\", \"variants\": [\"sis\"], \"sources\": [\"vision\", \"Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)\"], \"verdict\": \"duplicate\"}\n  ],\n  \"morphology\": {\n    \"gender\": {\n      \"rule\": \"Feminine is often marked by -it (absuma 'grandchild (male)' → absumit 'grandchild (female)'; armalla 'widow, divorced' → armallīt). Animal sex is lexical: anasti X = female, horma X = male.\",\n      \"examples\": [\"absuma → absumit\", \"armalla → armallīt\", \"anasti daw 'she-goat' vs horma daw 'he-goat'\", \"anasti faraz 'mare'\", \"horma gamala 'he-camel'\", \"anasti gamala 'she-camel'\"]\n    },\n    \"plural\": {\n      \"rules\": [\"Plural/collective is often lexical or marked by -āč/-at; the dictionary also uses plural pronouns/adjectives in -āč.\", \"Some entries give singular/collective and plural/derived forms side by side, e.g. hiyāč, yiyāč, azziyāč, azziyat.\"],\n      \"examples\": [\"hiya 'this (fem.)' → hiyāč 'these'\", \"yī 'this (masc.)' → yiyāč 'these'\", \"azziyāč 'those (adj.), they'\", \"azziyat 'those (adj.), they'\", \"ināy 'respectable lady' → ināyāč 'the women closely related to the prophet'\"]\n    },\n    \"honorific_register\": {\n      \"examples\": [\"axaxu 'you (polite, speaking to someone)'\", \"aḫāḫu (polite) 'you'\", \"azziyu 'he (polite form when speaking of someone)'\", \"abba 'form of address to father or older brother or male older than speaker'\", \"abbay 'elder sister, mother'\", \"abbayyo 'lady' when name is unknown or not mentioned\"]\n    },\n    \"tense_aspect\": {\n      \"forms\": [\"perfect\", \"imperfect\", \"jussive\", \"relative imperfect\", \"negative\"],\n      \"examples\": [\"-qada 'while (preceded by the imperfect)'\", \"ilawa-imperfect-géssi 'until (conjunction)'\", \"mām (with preceding jussive) 'if girum'\", \"yilzäl is the relative imperfect of bäya\", \"zi + perfect + qəssi 'as much as'\", \"alta ... al + ta 'he is' + postposition -m\"]\n    }\n  },\n  \"data_quality\": {\n    \"geez_coverage\": \"Uneven and partial: many Leslau index and vision entries lack a Ge'ez field (e.g. *(at)wälädä, *gān, *rgbāg, (a)bäṭāsa), while Gey Sinan/Ritma entries often have Ge'ez; some Ge'ez fields are only a fragment (ağal G:ል, aw G:ው).\",\n    \"worst_sources\": [\n      \"Leslau 1963, Harari dictionary (index section)\",\n      \"Glosbe English-Harari dictionary (community-contributed)\",\n      \"vision\",\n      \"ocr+vision\"\n    ],\n    \"recommended_fixes\": [\n      \"Normalize Latin transliteration and reconcile variant spellings before merging.\",\n      \"Collapse duplicate headwords across Gey Sinan, Leslau and Glosbe into canonical entries with source tags.\",\n      \"Keep homographs separate, e.g. ṭäy 'black' vs 'sheep', in 'eye' vs 'cheater'.\",\n      \"Fill or explicitly mark missing Ge'ez and Arabic fields instead of leaving partial script fragments.\",\n      \"Correct OCR/vision entries and Glosbe glosses against a checked source.\",\n      \"Store POS and example phrases as structured fields rather than prose fragments.\"\n    ]\n  }\n}",
+  "report": {
+    "cross_script_conflicts": [
+      {
+        "forms": [
+          "-x",
+          "ጥ",
+          "ك"
+        ],
+        "problem": "Latin -x is paired with Ge'ez ጥ (ṭ) but Arabic ك (k); the three scripts do not represent the same consonant."
+      },
+      {
+        "forms": [
+          "ag",
+          "ግ",
+          "اج"
+        ],
+        "problem": "For 'tusk', Ge'ez has ግ (g) while Arabic has اج (j); Latin ag agrees with Ge'ez, not Arabic."
+      },
+      {
+        "forms": [
+          "ağal",
+          "ል",
+          "اال"
+        ],
+        "problem": "The Ge'ez field is only ል (l) although Latin is ağal and Arabic is اال; Ge'ez does not represent the full headword."
+      },
+      {
+        "forms": [
+          "addinya / addünya",
+          "ድዲንየ / ድዱንየ",
+          "اددنيا / اددونيا"
+        ],
+        "problem": "Same gloss 'world' is split into two Latin, two Ge'ez and two Arabic spellings."
+      },
+      {
+        "forms": [
+          "harbaniio / harbānño / harbāño",
+          "ሀርበኒ / ሀርበንኞ / ሀርበኞ",
+          "هاربان / حاربانينيو / هارباني"
+        ],
+        "problem": "Same gloss 'hare' has three different Latin forms and correspondingly different Ge'ez and Arabic forms."
+      },
+      {
+        "forms": [
+          "bāra / ba'ara / baʾara",
+          "በረ / በአረ",
+          "بارا / باارا / باأارا"
+        ],
+        "problem": "Same gloss 'ox, bull' is split across Latin bāra, ba'ara and baʾara with differing Arabic spellings."
+      },
+      {
+        "forms": [
+          "ṭäy / tey",
+          "ተይ / ቴይ",
+          "تاي / تي"
+        ],
+        "problem": "Same gloss 'sheep' appears with ṭäy and tey; Ge'ez and Arabic differ in the initial consonant/vowel."
+      }
+    ],
+    "duplicate_or_split_entries": [
+      {
+        "canonical": "addünya",
+        "variants": [
+          "addinya"
+        ],
+        "sources": [
+          "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+          "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "harbānño",
+        "variants": [
+          "harbaniio",
+          "harbāño"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+          "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)",
+          "Leslau 1963, Harari dictionary (index section)"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "bāra",
+        "variants": [
+          "ba'ara",
+          "baʾara"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "ṭāy",
+        "variants": [
+          "tey"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "wäḥri",
+        "variants": [
+          "wārhi",
+          "wärhi"
+        ],
+        "sources": [
+          "vision",
+          "Leslau 1963, Harari dictionary (index section)"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "wāčāra",
+        "variants": [
+          "wagara"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "sibab",
+        "variants": [
+          "sābab",
+          "ሰበብ"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+          "vision",
+          "Harari Ritma Academy trilingual dictionary (Harari-Oromo-Amharic), 2002 EC"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "qurān",
+        "variants": [
+          "qur'an",
+          "quran"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "mätnāsa'",
+        "variants": [
+          "mitnasa"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "ṭāqēt",
+        "variants": [
+          "taqat"
+        ],
+        "sources": [
+          "Leslau 1963, Harari dictionary (index section)",
+          "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "tuxān",
+        "variants": [
+          "tuxun"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)",
+          "Leslau 1963, Harari dictionary (Ge’ez/Arabic indexes)"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "qumay",
+        "variants": [
+          "qumiay"
+        ],
+        "sources": [
+          "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "sūs",
+        "variants": [
+          "sis"
+        ],
+        "sources": [
+          "vision",
+          "Gey Sinan Harari dictionary (rmzi/gey-sinan, GitHub)"
+        ],
+        "verdict": "duplicate"
+      }
+    ],
+    "morphology": {
+      "gender": {
+        "rule": "Feminine is often marked by -it (absuma 'grandchild (male)' → absumit 'grandchild (female)'; armalla 'widow, divorced' → armallīt). Animal sex is lexical: anasti X = female, horma X = male.",
+        "examples": [
+          "absuma → absumit",
+          "armalla → armallīt",
+          "anasti daw 'she-goat' vs horma daw 'he-goat'",
+          "anasti faraz 'mare'",
+          "horma gamala 'he-camel'",
+          "anasti gamala 'she-camel'"
+        ]
+      },
+      "plural": {
+        "rules": [
+          "Plural/collective is often lexical or marked by -āč/-at; the dictionary also uses plural pronouns/adjectives in -āč.",
+          "Some entries give singular/collective and plural/derived forms side by side, e.g. hiyāč, yiyāč, azziyāč, azziyat."
+        ],
+        "examples": [
+          "hiya 'this (fem.)' → hiyāč 'these'",
+          "yī 'this (masc.)' → yiyāč 'these'",
+          "azziyāč 'those (adj.), they'",
+          "azziyat 'those (adj.), they'",
+          "ināy 'respectable lady' → ināyāč 'the women closely related to the prophet'"
+        ]
+      },
+      "honorific_register": {
+        "examples": [
+          "axaxu 'you (polite, speaking to someone)'",
+          "aḫāḫu (polite) 'you'",
+          "azziyu 'he (polite form when speaking of someone)'",
+          "abba 'form of address to father or older brother or male older than speaker'",
+          "abbay 'elder sister, mother'",
+          "abbayyo 'lady' when name is unknown or not mentioned"
+        ]
+      },
+      "tense_aspect": {
+        "forms": [
+          "perfect",
+          "imperfect",
+          "jussive",
+          "relative imperfect",
+          "negative"
+        ],
+        "examples": [
+          "-qada 'while (preceded by the imperfect)'",
+          "ilawa-imperfect-géssi 'until (conjunction)'",
+          "mām (with preceding jussive) 'if girum'",
+          "yilzäl is the relative imperfect of bäya",
+          "zi + perfect + qəssi 'as much as'",
+          "alta ... al + ta 'he is' + postposition -m"
+        ]
+      }
+    },
+    "data_quality": {
+      "geez_coverage": "Uneven and partial: many Leslau index and vision entries lack a Ge'ez field (e.g. *(at)wälädä, *gān, *rgbāg, (a)bäṭāsa), while Gey Sinan/Ritma entries often have Ge'ez; some Ge'ez fields are only a fragment (ağal G:ል, aw G:ው).",
+      "worst_sources": [
+        "Leslau 1963, Harari dictionary (index section)",
+        "Glosbe English-Harari dictionary (community-contributed)",
+        "vision",
+        "ocr+vision"
+      ],
+      "recommended_fixes": [
+        "Normalize Latin transliteration and reconcile variant spellings before merging.",
+        "Collapse duplicate headwords across Gey Sinan, Leslau and Glosbe into canonical entries with source tags.",
+        "Keep homographs separate, e.g. ṭäy 'black' vs 'sheep', in 'eye' vs 'cheater'.",
+        "Fill or explicitly mark missing Ge'ez and Arabic fields instead of leaving partial script fragments.",
+        "Correct OCR/vision entries and Glosbe glosses against a checked source.",
+        "Store POS and example phrases as structured fields rather than prose fragments."
+      ]
+    }
+  },
+  "parse_error": null
+}

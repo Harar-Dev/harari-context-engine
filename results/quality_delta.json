@@ -1,0 +1,530 @@
+{
+  "generated_by": "harari_ctx.quality_delta",
+  "runs": {
+    "original": {
+      "source": "results/dataset_reconcile.json",
+      "metadata": {
+        "task": "dataset_reconcile",
+        "entries": 31756,
+        "context_chars": 2332271,
+        "usage": {
+          "prompt_tokens": 1536188,
+          "completion_tokens": 8330,
+          "total_tokens": 1544518,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4477
+          }
+        },
+        "seconds": 185.6,
+        "model": "subq-savant-1.4"
+      }
+    },
+    "control": {
+      "records": 31745,
+      "context_chars": 2331611,
+      "usage": {
+        "prompt_tokens": 1535811,
+        "completion_tokens": 9912,
+        "total_tokens": 1545723,
+        "prompt_tokens_details": {
+          "cached_tokens": 1535744
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 6590
+        }
+      },
+      "seconds": 129.5,
+      "model": "subq-savant-1.4",
+      "valid": true,
+      "parse_error": null
+    },
+    "v2": {
+      "records": 19131,
+      "context_chars": 2936941,
+      "usage": {
+        "prompt_tokens": 1391674,
+        "completion_tokens": 11218,
+        "total_tokens": 1402892,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 9041
+        }
+      },
+      "seconds": 192.0,
+      "model": "subq-savant-1.4",
+      "valid": true,
+      "parse_error": null
+    }
+  },
+  "reports_valid": {
+    "original": true,
+    "control": true,
+    "v2": true
+  },
+  "drift": {
+    "original_entries_now": 31745,
+    "v2_source_entries": 31756,
+    "only_in_v2_provenance": 21,
+    "only_in_current_original": 10,
+    "shared": 31735
+  },
+  "data_quality_text": {
+    "original": "Ge'ez is given for most Leslau, Gey Sinan and 'vision' entries, but it is missing for many entries (e.g. (altä')ēmāra, (č̣āt), aböč, abzah girum) and for most corpus-attested items; some Ge'ez fields merely repeat the Latin headword (ሀረሪ, ሀረር, ሙሒጥ) or contain an Amharic/Oromo gloss instead of a script rendering.",
+    "control": "Partial and uneven. Many Latin headwords have a G field, but many are empty or contain Latin letters instead of Ge'ez (e.g., G:aብ, G:āča, G:čāት, G:šiቦ); many Leslau and OCR entries have no Ge'ez at all (e.g., aböč 'husband'). Arabic script is far rarer than Ge'ez and often only partially filled.",
+    "v2": "Uneven and partial: many Leslau index and vision entries lack a Ge'ez field (e.g. *(at)wälädä, *gān, *rgbāg, (a)bäṭāsa), while Gey Sinan/Ritma entries often have Ge'ez; some Ge'ez fields are only a fragment (ağal G:ል, aw G:ው)."
+  },
+  "sections": {
+    "cross_script_conflicts": {
+      "counts": {
+        "original": 23,
+        "control": 12,
+        "v2": 7
+      },
+      "noise_control_vs_original": {
+        "counts": {
+          "base": 23,
+          "other": 12,
+          "same": 0,
+          "new": 12,
+          "gone": 23
+        },
+        "same": [],
+        "new": [
+          "-baḥ / በሕ / باح",
+          "-x / ጥ / ك",
+          "āğ / (no script forms)",
+          "aḥad / አሐድ / احاد",
+          "alḥad / አልሐድ / الحاد",
+          "aṭir / ጢር / اطر",
+          "axāx / አጠ፞ጥ / اكاك",
+          "aብ",
+          "čāt / čāት / čات",
+          "ḥamāči / ሐመ፞či / حاماč",
+          "ḥay / ሐይ / حاي",
+          "xäda'a / ጥደአ"
+        ],
+        "gone": [
+          "abōč",
+          "adurru",
+          "aṭān ḥūl",
+          "ax",
+          "azar",
+          "gār",
+          "gidir",
+          "ġum'a",
+          "guma",
+          "hači",
+          "hogi",
+          "huluf baya",
+          "hurdi",
+          "inči",
+          "isat",
+          "mi",
+          "qahwa",
+          "qarsi",
+          "sam",
+          "šama",
+          "subax",
+          "tay",
+          "xamis"
+        ]
+      },
+      "delta_v2_vs_control": {
+        "counts": {
+          "base": 12,
+          "other": 7,
+          "same": 0,
+          "new": 7,
+          "gone": 12
+        },
+        "same": [],
+        "new": [
+          "-x",
+          "addinya / addünya",
+          "ag",
+          "ağal",
+          "bāra / ba'ara / baʾara",
+          "harbaniio / harbānño / harbāño",
+          "ṭäy / tey"
+        ],
+        "gone": [
+          "-baḥ / በሕ / باح",
+          "-x / ጥ / ك",
+          "āğ / (no script forms)",
+          "aḥad / አሐድ / احاد",
+          "alḥad / አልሐድ / الحاد",
+          "aṭir / ጢር / اطر",
+          "axāx / አጠ፞ጥ / اكاك",
+          "aብ",
+          "čāt / čāት / čات",
+          "ḥamāči / ሐመ፞či / حاماč",
+          "ḥay / ሐይ / حاي",
+          "xäda'a / ጥደአ"
+        ]
+      }
+    },
+    "duplicate_or_split_entries": {
+      "counts": {
+        "original": 24,
+        "control": 25,
+        "v2": 13
+      },
+      "noise_control_vs_original": {
+        "counts": {
+          "base": 24,
+          "other": 25,
+          "same": 5,
+          "new": 20,
+          "gone": 19
+        },
+        "same": [
+          "bāri",
+          "gar",
+          "hammisti",
+          "hay",
+          "mi"
+        ],
+        "new": [
+          "abadan",
+          "abba",
+          "adari",
+          "afdiga",
+          "alla",
+          "aman",
+          "amir",
+          "aqa",
+          "baya",
+          "daw",
+          "ir",
+          "lam",
+          "moy",
+          "qahwa",
+          "ruh",
+          "sin",
+          "sum",
+          "xana",
+          "yam",
+          "zär"
+        ],
+        "gone": [
+          "adurru",
+          "ān",
+          "axax",
+          "dukkān",
+          "faraz",
+          "galib",
+          "gidir",
+          "guma",
+          "hamburti",
+          "hogi",
+          "isat",
+          "mēt",
+          "miz",
+          "qarsi",
+          "qitte",
+          "sam",
+          "subax",
+          "tay",
+          "wärhi"
+        ]
+      },
+      "delta_v2_vs_control": {
+        "counts": {
+          "base": 25,
+          "other": 13,
+          "same": 0,
+          "new": 13,
+          "gone": 25
+        },
+        "same": [],
+        "new": [
+          "addünya",
+          "bāra",
+          "harbānño",
+          "mätnāsa'",
+          "qumay",
+          "qurān",
+          "sibab",
+          "sūs",
+          "ṭāqēt",
+          "ṭāy",
+          "tuxān",
+          "wāčāra",
+          "wäḥri"
+        ],
+        "gone": [
+          "abadan",
+          "abba",
+          "adari",
+          "afdiga",
+          "alla",
+          "aman",
+          "amir",
+          "aqa",
+          "bāri",
+          "baya",
+          "daw",
+          "gar",
+          "hammisti",
+          "hay",
+          "ir",
+          "lam",
+          "mi",
+          "moy",
+          "qahwa",
+          "ruh",
+          "sin",
+          "sum",
+          "xana",
+          "yam",
+          "zär"
+        ]
+      }
+    },
+    "morphology": {
+      "counts": {
+        "original": 38,
+        "control": 32,
+        "v2": 31
+      },
+      "noise_control_vs_original": {
+        "counts": {
+          "base": 38,
+          "other": 32,
+          "same": 4,
+          "new": 28,
+          "gone": 34
+        },
+        "same": [
+          "gender/examples: absuma 'grandchild (male)' -> absumit 'grandchild (female)'",
+          "honorific_register/examples: aḫāḫu 'you (polite)'",
+          "honorific_register/examples: axaxu 'you (polite, speaking to someone)'",
+          "honorific_register/examples: azziyu 'he (polite form when speaking of someone)'"
+        ],
+        "new": [
+          "gender/examples: armalla 'widow, divorced' -> armallit 'widow, divorced'",
+          "gender/examples: bab 'grandfather' vs umma 'grandmother'",
+          "gender/examples: korma 'male (animal), brave' vs anasti 'female'",
+          "gender/examples: wāḥači 'young girl' -> wāḥačinät 'youth of a girl'",
+          "gender/rule: Feminine is productively marked by -it/-t on nouns and adjectives; some pairs use different lexical roots (bab 'grandfather' vs umma 'grandmother'; korma 'male animal' vs anasti 'female').",
+          "honorific_register/examples: abbayyo / abbāyyo 'lady'",
+          "honorific_register/examples: gīfti 'lady'",
+          "honorific_register/examples: ināy / indy 'respectable lady, matron'",
+          "honorific_register/examples: qurra-be / mihi-be '(prep.) sir'",
+          "plural/examples: axāxāč 'you (plural)'",
+          "plural/examples: azziyāč 'those (adj.), they'",
+          "plural/examples: hiyāč 'these'",
+          "plural/examples: qäläčäč 'children'",
+          "plural/examples: ənñāč 'we'",
+          "plural/rules: -āč marks plural/collective, especially in pronouns: ənña 'we (base)' -> ənnāč 'we'; axāx 'you (sg.)' -> axāxāč 'you (plural)'; hīya 'this (fem.)' -> hiyāč 'these'; yī 'this (masc.)' -> yiyāč 'these'",
+          "plural/rules: -nät forms abstract/collective nouns, not simple plurals: dārma 'young man' -> darmanat 'youth of a boy'; wāḥači 'young girl' -> wāḥačinät 'youth of a girl'",
+          "tense_aspect/examples: agäba 'bring home' from gäba'a 'return home'",
+          "tense_aspect/examples: alta 'he is not' vs xana 'be, become'",
+          "tense_aspect/examples: baya 'say' is the perfect base; yil 'let him say' is jussive",
+          "tense_aspect/examples: tägēba 'sit' / tägēbäla 'sit down, stay'",
+          "tense_aspect/examples: zäl 'he who is there' vs yibazhi 'the many one'",
+          "tense_aspect/forms: causative a-/as-/at- (agäba 'bring home'; asäda 'transport'; aträtära 'shake the grain')",
+          "tense_aspect/forms: imperfect with yi-/yē- (yibazhi 'most, the majority'; yäqin 'certain, sure'; yūqqal 'intelligent')",
+          "tense_aspect/forms: jussive (yäx 'take!, here!'; yil 'let him say')",
+          "tense_aspect/forms: negative al-/altā (alta 'he is not'; al-dallagi 'idle'; al-mäla'a 'not to fill')",
+          "tense_aspect/forms: passive/reciprocal tä-/ta- (tägēbäla 'sit down, stay'; tāqabāta 'disappear, vanish')",
+          "tense_aspect/forms: perfect (suffix-conjugated base: baya 'say', kädaba 'write', gäba'a 'return home')",
+          "tense_aspect/forms: relative perfect zi-/zäl- (zäl 'he who is there'; zibōrāda 'mature, lit. who reached')"
+        ],
+        "gone": [
+          "gender/examples: abba 'elder brother' -> abbāy 'elder sister, mother'",
+          "gender/examples: armalla 'widow, divorced' -> armallīt 'widow, divorced' (fem.)",
+          "gender/examples: axax 'you (sg. masc.)' -> axāš 'you (sg. fem.)'",
+          "gender/examples: azzo 'he, that' -> azze 'she, that'",
+          "gender/examples: gumna 'person leading a promiscuous life (male)' -> gumnit '(female)'",
+          "gender/examples: korma 'male (animal)' -> anasti 'female'",
+          "gender/rule: gender is partly lexical and partly marked: feminine is often marked by -it/-t or by a distinct lexeme, while male defaults are unmarked or end in -a/-o",
+          "honorific_register/examples: abba 'form of address to father or to an older brother or to an older male person'",
+          "honorific_register/examples: abbāy 'elder sister, mother'",
+          "honorific_register/examples: abbāyyo 'lady' (used if one does not know her name or does not want to mention it)",
+          "honorific_register/examples: gifi / gīfti 'lady'",
+          "honorific_register/examples: ināy 'respectable lady, matron'",
+          "plural/examples: aḫāḫ 'you (sg. masc.)' -> aḫāḫät 'you (pl. masc./fem.)'",
+          "plural/examples: axax 'you sg.' -> axāxāč 'you pl.'",
+          "plural/examples: azzo 'he/that' -> azziyāč 'those (adj.), they'",
+          "plural/examples: hiya 'this (fem.)' -> hiyāč 'these'",
+          "plural/examples: əňňa 'we' alongside əňňāč 'we'",
+          "plural/rules: -āč marks plural in pronouns and some nouns (əňňāč 'we', aḫāḫät 'you pl.', hiyāč 'these')",
+          "plural/rules: many nouns use collective/unmarked forms or a separate plural lexeme rather than a regular suffix",
+          "plural/rules: plural of demonstratives is formed with -āč (azziyāč 'those')",
+          "tense_aspect/examples: al-nāra 'he is not' (negative)",
+          "tense_aspect/examples: bäla 'eat' (perfect) vs yibla 'may he eat' (jussive)",
+          "tense_aspect/examples: mäḥaṭa 'hit' (perfect) vs yimaḥaṭ 'he hits' (imperative/imperfect pattern)",
+          "tense_aspect/examples: tägäbäla 'sit down' (perfect)",
+          "tense_aspect/examples: yäx 'take!, here!' (imperative)",
+          "tense_aspect/examples: yäxni-mäm 'whatever it is, however' (jussive of xāna + -mäm)",
+          "tense_aspect/examples: yimāǧ 'which is better' (relative imperfect of māġa)",
+          "tense_aspect/forms: converb/verbal noun (mä-)",
+          "tense_aspect/forms: imperative",
+          "tense_aspect/forms: imperfect",
+          "tense_aspect/forms: jussive",
+          "tense_aspect/forms: negative (al-)",
+          "tense_aspect/forms: perfect",
+          "tense_aspect/forms: relative imperfect"
+        ]
+      },
+      "delta_v2_vs_control": {
+        "counts": {
+          "base": 32,
+          "other": 31,
+          "same": 3,
+          "new": 28,
+          "gone": 29
+        },
+        "same": [
+          "honorific_register/examples: axaxu 'you (polite, speaking to someone)'",
+          "honorific_register/examples: azziyu 'he (polite form when speaking of someone)'",
+          "plural/examples: azziyāč 'those (adj.), they'"
+        ],
+        "new": [
+          "gender/examples: absuma → absumit",
+          "gender/examples: anasti daw 'she-goat' vs horma daw 'he-goat'",
+          "gender/examples: anasti faraz 'mare'",
+          "gender/examples: anasti gamala 'she-camel'",
+          "gender/examples: armalla → armallīt",
+          "gender/examples: horma gamala 'he-camel'",
+          "gender/rule: Feminine is often marked by -it (absuma 'grandchild (male)' → absumit 'grandchild (female)'; armalla 'widow, divorced' → armallīt). Animal sex is lexical: anasti X = female, horma X = male.",
+          "honorific_register/examples: abba 'form of address to father or older brother or male older than speaker'",
+          "honorific_register/examples: abbay 'elder sister, mother'",
+          "honorific_register/examples: abbayyo 'lady' when name is unknown or not mentioned",
+          "honorific_register/examples: aḫāḫu (polite) 'you'",
+          "plural/examples: azziyat 'those (adj.), they'",
+          "plural/examples: hiya 'this (fem.)' → hiyāč 'these'",
+          "plural/examples: ināy 'respectable lady' → ināyāč 'the women closely related to the prophet'",
+          "plural/examples: yī 'this (masc.)' → yiyāč 'these'",
+          "plural/rules: Plural/collective is often lexical or marked by -āč/-at; the dictionary also uses plural pronouns/adjectives in -āč.",
+          "plural/rules: Some entries give singular/collective and plural/derived forms side by side, e.g. hiyāč, yiyāč, azziyāč, azziyat.",
+          "tense_aspect/examples: -qada 'while (preceded by the imperfect)'",
+          "tense_aspect/examples: alta ... al + ta 'he is' + postposition -m",
+          "tense_aspect/examples: ilawa-imperfect-géssi 'until (conjunction)'",
+          "tense_aspect/examples: mām (with preceding jussive) 'if girum'",
+          "tense_aspect/examples: yilzäl is the relative imperfect of bäya",
+          "tense_aspect/examples: zi + perfect + qəssi 'as much as'",
+          "tense_aspect/forms: imperfect",
+          "tense_aspect/forms: jussive",
+          "tense_aspect/forms: negative",
+          "tense_aspect/forms: perfect",
+          "tense_aspect/forms: relative imperfect"
+        ],
+        "gone": [
+          "gender/examples: absuma 'grandchild (male)' -> absumit 'grandchild (female)'",
+          "gender/examples: armalla 'widow, divorced' -> armallit 'widow, divorced'",
+          "gender/examples: bab 'grandfather' vs umma 'grandmother'",
+          "gender/examples: korma 'male (animal), brave' vs anasti 'female'",
+          "gender/examples: wāḥači 'young girl' -> wāḥačinät 'youth of a girl'",
+          "gender/rule: Feminine is productively marked by -it/-t on nouns and adjectives; some pairs use different lexical roots (bab 'grandfather' vs umma 'grandmother'; korma 'male animal' vs anasti 'female').",
+          "honorific_register/examples: abbayyo / abbāyyo 'lady'",
+          "honorific_register/examples: aḫāḫu 'you (polite)'",
+          "honorific_register/examples: gīfti 'lady'",
+          "honorific_register/examples: ināy / indy 'respectable lady, matron'",
+          "honorific_register/examples: qurra-be / mihi-be '(prep.) sir'",
+          "plural/examples: axāxāč 'you (plural)'",
+          "plural/examples: hiyāč 'these'",
+          "plural/examples: qäläčäč 'children'",
+          "plural/examples: ənñāč 'we'",
+          "plural/rules: -āč marks plural/collective, especially in pronouns: ənña 'we (base)' -> ənnāč 'we'; axāx 'you (sg.)' -> axāxāč 'you (plural)'; hīya 'this (fem.)' -> hiyāč 'these'; yī 'this (masc.)' -> yiyāč 'these'",
+          "plural/rules: -nät forms abstract/collective nouns, not simple plurals: dārma 'young man' -> darmanat 'youth of a boy'; wāḥači 'young girl' -> wāḥačinät 'youth of a girl'",
+          "tense_aspect/examples: agäba 'bring home' from gäba'a 'return home'",
+          "tense_aspect/examples: alta 'he is not' vs xana 'be, become'",
+          "tense_aspect/examples: baya 'say' is the perfect base; yil 'let him say' is jussive",
+          "tense_aspect/examples: tägēba 'sit' / tägēbäla 'sit down, stay'",
+          "tense_aspect/examples: zäl 'he who is there' vs yibazhi 'the many one'",
+          "tense_aspect/forms: causative a-/as-/at- (agäba 'bring home'; asäda 'transport'; aträtära 'shake the grain')",
+          "tense_aspect/forms: imperfect with yi-/yē- (yibazhi 'most, the majority'; yäqin 'certain, sure'; yūqqal 'intelligent')",
+          "tense_aspect/forms: jussive (yäx 'take!, here!'; yil 'let him say')",
+          "tense_aspect/forms: negative al-/altā (alta 'he is not'; al-dallagi 'idle'; al-mäla'a 'not to fill')",
+          "tense_aspect/forms: passive/reciprocal tä-/ta- (tägēbäla 'sit down, stay'; tāqabāta 'disappear, vanish')",
+          "tense_aspect/forms: perfect (suffix-conjugated base: baya 'say', kädaba 'write', gäba'a 'return home')",
+          "tense_aspect/forms: relative perfect zi-/zäl- (zäl 'he who is there'; zibōrāda 'mature, lit. who reached')"
+        ]
+      }
+    },
+    "data_quality": {
+      "counts": {
+        "original": 12,
+        "control": 10,
+        "v2": 10
+      },
+      "noise_control_vs_original": {
+        "counts": {
+          "base": 12,
+          "other": 10,
+          "same": 0,
+          "new": 10,
+          "gone": 12
+        },
+        "same": [],
+        "new": [
+          "recommended_fixes: Deduplicate entries by canonical headword across Leslau, Gey Sinan, Ritma and vision sources",
+          "recommended_fixes: Fill Ge'ez and Arabic fields from one verified source and remove Latin letters from Ge'ez fields",
+          "recommended_fixes: Mark homographs with sense numbers (e.g., sum 'name' vs šūm 'chief'; zär 'seed/river/spirit')",
+          "recommended_fixes: Normalize Latin transliteration to one orthography (č/č̣, š, x, q; e.g., align cat with čāt, aqa with āqa)",
+          "recommended_fixes: Re-OCR and review entries marked 'vision' or 'ocr+vision' that end in ellipses or have missing glosses",
+          "recommended_fixes: Validate Glosbe English glosses against Harari entries before using them",
+          "worst_sources: Gey Sinan Harari dictionary (many 'unknown noun example', 'unknown verb example', inconsistent Latin spellings)",
+          "worst_sources: Glosbe English-Harari dictionary (machine-glossed; mistranslations such as 'Hyperpysreixa,fever', 'Gyrus | yellow', 'Lough')",
+          "worst_sources: Leslau 1963 Ge'ez index / OCR (truncated source labels '(inde', '(Ge’e', missing or partial glosses)",
+          "worst_sources: OCR+vision entries (truncated glosses ending in ellipses, 'main gloss not visible', source labels like 'S:ocr+vision')"
+        ],
+        "gone": [
+          "recommended_fixes: correct Arabic script where it disagrees with the Ge'ez (e.g. abät, aṭān ḥūl)",
+          "recommended_fixes: merge duplicate headwords by Arabic script and Ge'ez form, not by Latin spelling",
+          "recommended_fixes: normalize transliteration (ḥ/h, ṭ/t, š/s, x/ḫ, ġ/g) across sources",
+          "recommended_fixes: record gender and plural productively (absuma/absumit) instead of listing them as unrelated entries",
+          "recommended_fixes: recover missing Ge'ez from Leslau's original entries and mark entries that have none",
+          "recommended_fixes: remove placeholder glosses such as 'unknown noun example' and truncated 'of the' fragments",
+          "recommended_fixes: split homographs such as guma 'blood-money' vs gum'a 'Friday' and sam 'share' vs sam 'butcher-shop owner'",
+          "worst_sources: duplicated headwords split across ṭ/t, ḥ/h, š/s and ġ/g spellings",
+          "worst_sources: Glosbe English-Harari dictionary entries whose Ge'ez equals the headword",
+          "worst_sources: Harari Ritma Academy entries lacking Ge'ez or Arabic script",
+          "worst_sources: Leslau 1963 OCR fragments (truncated entries with ' S:vision' appended)",
+          "worst_sources: vision-only entries with truncated definitions ('D:of', 'D:the', 'D:- --')"
+        ]
+      },
+      "delta_v2_vs_control": {
+        "counts": {
+          "base": 10,
+          "other": 10,
+          "same": 0,
+          "new": 10,
+          "gone": 10
+        },
+        "same": [],
+        "new": [
+          "recommended_fixes: Collapse duplicate headwords across Gey Sinan, Leslau and Glosbe into canonical entries with source tags.",
+          "recommended_fixes: Correct OCR/vision entries and Glosbe glosses against a checked source.",
+          "recommended_fixes: Fill or explicitly mark missing Ge'ez and Arabic fields instead of leaving partial script fragments.",
+          "recommended_fixes: Keep homographs separate, e.g. ṭäy 'black' vs 'sheep', in 'eye' vs 'cheater'.",
+          "recommended_fixes: Normalize Latin transliteration and reconcile variant spellings before merging.",
+          "recommended_fixes: Store POS and example phrases as structured fields rather than prose fragments.",
+          "worst_sources: Glosbe English-Harari dictionary (community-contributed)",
+          "worst_sources: Leslau 1963, Harari dictionary (index section)",
+          "worst_sources: ocr+vision",
+          "worst_sources: vision"
+        ],
+        "gone": [
+          "recommended_fixes: Deduplicate entries by canonical headword across Leslau, Gey Sinan, Ritma and vision sources",
+          "recommended_fixes: Fill Ge'ez and Arabic fields from one verified source and remove Latin letters from Ge'ez fields",
+          "recommended_fixes: Mark homographs with sense numbers (e.g., sum 'name' vs šūm 'chief'; zär 'seed/river/spirit')",
+          "recommended_fixes: Normalize Latin transliteration to one orthography (č/č̣, š, x, q; e.g., align cat with čāt, aqa with āqa)",
+          "recommended_fixes: Re-OCR and review entries marked 'vision' or 'ocr+vision' that end in ellipses or have missing glosses",
+          "recommended_fixes: Validate Glosbe English glosses against Harari entries before using them",
+          "worst_sources: Gey Sinan Harari dictionary (many 'unknown noun example', 'unknown verb example', inconsistent Latin spellings)",
+          "worst_sources: Glosbe English-Harari dictionary (machine-glossed; mistranslations such as 'Hyperpysreixa,fever', 'Gyrus | yellow', 'Lough')",
+          "worst_sources: Leslau 1963 Ge'ez index / OCR (truncated source labels '(inde', '(Ge’e', missing or partial glosses)",
+          "worst_sources: OCR+vision entries (truncated glosses ending in ellipses, 'main gloss not visible', source labels like 'S:ocr+vision')"
+        ]
+      }
+    }
+  }
+}

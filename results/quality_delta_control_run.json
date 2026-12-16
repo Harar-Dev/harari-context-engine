@@ -1,0 +1,504 @@
+{
+  "task": "dataset_reconcile",
+  "records": 31745,
+  "context_chars": 2331611,
+  "usage": {
+    "prompt_tokens": 1535811,
+    "completion_tokens": 9912,
+    "total_tokens": 1545723,
+    "prompt_tokens_details": {
+      "cached_tokens": 1535744
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6590
+    }
+  },
+  "seconds": 129.5,
+  "model": "subq-savant-1.4",
+  "raw": "{\n  \"cross_script_conflicts\": [\n    {\"forms\": [\"-baḥ / በሕ / باح\", \"-bah / በህ / باه\"], \"problem\": \"Same postposition 'with, together with': Ge'ez ሕ vs ህ and Arabic ح vs ه.\"},\n    {\"forms\": [\"alḥad / አልሐድ / الحاد\", \"alhad / አልሀድ / الهاد\"], \"problem\": \"'Sunday' is written with ሐ/ح in one entry and ሀ/ه in another.\"},\n    {\"forms\": [\"aḥad / አሐድ / احاد\", \"ahad / አሀድ / اهاد\"], \"problem\": \"'one, same': Ge'ez ሐ vs ሀ and Arabic ح vs ه for one numeral.\"},\n    {\"forms\": [\"axāx / አጠ፞ጥ / اكاك\", \"axax / አጠጥ / اكاك\"], \"problem\": \"2sg pronoun: Ge'ez ጠ vs ጥ while Latin and Arabic are identical.\"},\n    {\"forms\": [\"xäda'a / ጥደአ\", \"xadaʾa / ጠደአ\"], \"problem\": \"'abjure, deny, betray': same Latin x is rendered ጥ in one entry and ጠ in the other.\"},\n    {\"forms\": [\"-x / ጥ / ك\"], \"problem\": \"Latin x is given as ጥ here, but elsewhere x corresponds to ጠ (xana ጠነ, xara ጠረ); Arabic ك does not distinguish the two.\"},\n    {\"forms\": [\"āğ / (no script forms)\", \"ag / aግ / اج\"], \"problem\": \"'tusk' appears as āğ with no Ge'ez/Arabic in one entry and as ag with Ge'ez aግ and Arabic اج in another; the Ge'ez field also mixes Latin a with ግ.\"},\n    {\"forms\": [\"čāt / čāት / čات\", \"cat / ጨት / كات\"], \"problem\": \"'narcotic plant': Latin č vs c; one Ge'ez field mixes Latin č with ት while the other uses ጨ.\"},\n    {\"forms\": [\"ḥay / ሐይ / حاي\", \"hay / ሀይ / هاي\"], \"problem\": \"'milk': Ge'ez ሐ vs ሀ and Arabic ح vs ه.\"},\n    {\"forms\": [\"aṭir / ጢር / اطر\", \"atir / ቲር / اتر\"], \"problem\": \"'scent, perfume': Ge'ez ጢ vs ቲ and Arabic ط vs ت.\"},\n    {\"forms\": [\"ḥamāči / ሐመ፞či / حاماč\", \"hamati / ሀመቲ / هامات\"], \"problem\": \"'in-laws': Ge'ez ሐ vs ሀ, Latin č vs t, Arabic ح vs ه.\"},\n    {\"forms\": [\"aብ\", \"aግ\", \"āča\", \"čāት\", \"šiቦ\"], \"problem\": \"Many Ge'ez fields contain Latin letters (a, č, i, š) instead of Ge'ez characters, so the script fields do not represent the same form.\"}\n  ],\n  \"duplicate_or_split_entries\": [\n    {\"canonical\": \"abba\", \"variants\": [\"abba\"], \"sources\": [\"Leslau 1963\", \"Gey Sinan\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"abadan\", \"variants\": [\"abadan\", \"abad\", \"abād\", \"abalan\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"adari\", \"variants\": [\"adari\", \"adäri\"], \"sources\": [\"Gey Sinan\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"afdiga\", \"variants\": [\"afdiga\", \"afḍiġa\"], \"sources\": [\"Gey Sinan\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"alla\", \"variants\": [\"alla\"], \"sources\": [\"Leslau 1963\", \"Gey Sinan\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"aman\", \"variants\": [\"amān\", \"aman\", \"amin\"], \"sources\": [\"Leslau 1963\", \"Gey Sinan\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"amir\", \"variants\": [\"amir\", \"amīr\", \"Amin\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"aqa\", \"variants\": [\"aqa\", \"āqa\", \"āqiba\"], \"sources\": [\"Gey Sinan\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"baya\", \"variants\": [\"baya\", \"bāya\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"daw\", \"variants\": [\"daw\", \"dāw\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"gar\", \"variants\": [\"gar\", \"gār\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"hammisti\", \"variants\": [\"hammisti\", \"ḥammisti\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"hay\", \"variants\": [\"hay\", \"ḥay\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"ir\", \"variants\": [\"ir\", \"īr\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"lam\", \"variants\": [\"lam\", \"lām\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"mi\", \"variants\": [\"mi\", \"mī\", \"miy\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\", \"Ritma\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"moy\", \"variants\": [\"moy\", \"mōy\", \"moʾoy\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"qahwa\", \"variants\": [\"qahwa\", \"qaḥwa\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"ruh\", \"variants\": [\"ruh\", \"ruḥ\", \"rūḥ\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"sin\", \"variants\": [\"sin\", \"sən\"], \"sources\": [\"Gey Sinan\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"sum\", \"variants\": [\"sum 'name'\", \"šūm 'chief'\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\"], \"verdict\": \"homograph\"},\n    {\"canonical\": \"xana\", \"variants\": [\"xana\", \"xāna\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"yam\", \"variants\": [\"yam\", \"yām\"], \"sources\": [\"Gey Sinan\", \"Leslau 1963\", \"vision\"], \"verdict\": \"duplicate\"},\n    {\"canonical\": \"zär\", \"variants\": [\"zär 'seed'\", \"zär 'river'\", \"zär 'spirit'\"], \"sources\": [\"vision\", \"Leslau 1963\"], \"verdict\": \"homograph\"},\n    {\"canonical\": \"bāri\", \"variants\": [\"bāri\", \"beri\", \"biri\"], \"sources\": [\"Gey Sinan\", \"vision\"], \"verdict\": \"duplicate\"}\n  ],\n  \"morphology\": {\n    \"gender\": {\n      \"rule\": \"Feminine is productively marked by -it/-t on nouns and adjectives; some pairs use different lexical roots (bab 'grandfather' vs umma 'grandmother'; korma 'male animal' vs anasti 'female').\",\n      \"examples\": [\"absuma 'grandchild (male)' -> absumit 'grandchild (female)'\", \"armalla 'widow, divorced' -> armallit 'widow, divorced'\", \"bab 'grandfather' vs umma 'grandmother'\", \"korma 'male (animal), brave' vs anasti 'female'\", \"wāḥači 'young girl' -> wāḥačinät 'youth of a girl'\"]\n    },\n    \"plural\": {\n      \"rules\": [\"-āč marks plural/collective, especially in pronouns: ənña 'we (base)' -> ənnāč 'we'; axāx 'you (sg.)' -> axāxāč 'you (plural)'; hīya 'this (fem.)' -> hiyāč 'these'; yī 'this (masc.)' -> yiyāč 'these'\", \"-nät forms abstract/collective nouns, not simple plurals: dārma 'young man' -> darmanat 'youth of a boy'; wāḥači 'young girl' -> wāḥačinät 'youth of a girl'\"],\n      \"examples\": [\"ənñāč 'we'\", \"axāxāč 'you (plural)'\", \"hiyāč 'these'\", \"azziyāč 'those (adj.), they'\", \"qäläčäč 'children'\"]\n    },\n    \"honorific_register\": {\n      \"examples\": [\"axaxu 'you (polite, speaking to someone)'\", \"aḫāḫu 'you (polite)'\", \"azziyu 'he (polite form when speaking of someone)'\", \"abbayyo / abbāyyo 'lady'\", \"gīfti 'lady'\", \"ināy / indy 'respectable lady, matron'\", \"qurra-be / mihi-be '(prep.) sir'\"]\n    },\n    \"tense_aspect\": {\n      \"forms\": [\"perfect (suffix-conjugated base: baya 'say', kädaba 'write', gäba'a 'return home')\", \"imperfect with yi-/yē- (yibazhi 'most, the majority'; yäqin 'certain, sure'; yūqqal 'intelligent')\", \"jussive (yäx 'take!, here!'; yil 'let him say')\", \"relative perfect zi-/zäl- (zäl 'he who is there'; zibōrāda 'mature, lit. who reached')\", \"negative al-/altā (alta 'he is not'; al-dallagi 'idle'; al-mäla'a 'not to fill')\", \"causative a-/as-/at- (agäba 'bring home'; asäda 'transport'; aträtära 'shake the grain')\", \"passive/reciprocal tä-/ta- (tägēbäla 'sit down, stay'; tāqabāta 'disappear, vanish')\"],\n      \"examples\": [\"baya 'say' is the perfect base; yil 'let him say' is jussive\", \"zäl 'he who is there' vs yibazhi 'the many one'\", \"alta 'he is not' vs xana 'be, become'\", \"agäba 'bring home' from gäba'a 'return home'\", \"tägēba 'sit' / tägēbäla 'sit down, stay'\"]\n    }\n  },\n  \"data_quality\": {\n    \"geez_coverage\": \"Partial and uneven. Many Latin headwords have a G field, but many are empty or contain Latin letters instead of Ge'ez (e.g., G:aብ, G:āča, G:čāት, G:šiቦ); many Leslau and OCR entries have no Ge'ez at all (e.g., aböč 'husband'). Arabic script is far rarer than Ge'ez and often only partially filled.\",\n    \"worst_sources\": [\n      \"Glosbe English-Harari dictionary (machine-glossed; mistranslations such as 'Hyperpysreixa,fever', 'Gyrus | yellow', 'Lough')\",\n      \"OCR+vision entries (truncated glosses ending in ellipses, 'main gloss not visible', source labels like 'S:ocr+vision')\",\n      \"Leslau 1963 Ge'ez index / OCR (truncated source labels '(inde', '(Ge’e', missing or partial glosses)\",\n      \"Gey Sinan Harari dictionary (many 'unknown noun example', 'unknown verb example', inconsistent Latin spellings)\"\n    ],\n    \"recommended_fixes\": [\n      \"Normalize Latin transliteration to one orthography (č/č̣, š, x, q; e.g., align cat with čāt, aqa with āqa)\",\n      \"Fill Ge'ez and Arabic fields from one verified source and remove Latin letters from Ge'ez fields\",\n      \"Deduplicate entries by canonical headword across Leslau, Gey Sinan, Ritma and vision sources\",\n      \"Re-OCR and review entries marked 'vision' or 'ocr+vision' that end in ellipses or have missing glosses\",\n      \"Mark homographs with sense numbers (e.g., sum 'name' vs šūm 'chief'; zär 'seed/river/spirit')\",\n      \"Validate Glosbe English glosses against Harari entries before using them\"\n    ]\n  }\n}",
+  "report": {
+    "cross_script_conflicts": [
+      {
+        "forms": [
+          "-baḥ / በሕ / باح",
+          "-bah / በህ / باه"
+        ],
+        "problem": "Same postposition 'with, together with': Ge'ez ሕ vs ህ and Arabic ح vs ه."
+      },
+      {
+        "forms": [
+          "alḥad / አልሐድ / الحاد",
+          "alhad / አልሀድ / الهاد"
+        ],
+        "problem": "'Sunday' is written with ሐ/ح in one entry and ሀ/ه in another."
+      },
+      {
+        "forms": [
+          "aḥad / አሐድ / احاد",
+          "ahad / አሀድ / اهاد"
+        ],
+        "problem": "'one, same': Ge'ez ሐ vs ሀ and Arabic ح vs ه for one numeral."
+      },
+      {
+        "forms": [
+          "axāx / አጠ፞ጥ / اكاك",
+          "axax / አጠጥ / اكاك"
+        ],
+        "problem": "2sg pronoun: Ge'ez ጠ vs ጥ while Latin and Arabic are identical."
+      },
+      {
+        "forms": [
+          "xäda'a / ጥደአ",
+          "xadaʾa / ጠደአ"
+        ],
+        "problem": "'abjure, deny, betray': same Latin x is rendered ጥ in one entry and ጠ in the other."
+      },
+      {
+        "forms": [
+          "-x / ጥ / ك"
+        ],
+        "problem": "Latin x is given as ጥ here, but elsewhere x corresponds to ጠ (xana ጠነ, xara ጠረ); Arabic ك does not distinguish the two."
+      },
+      {
+        "forms": [
+          "āğ / (no script forms)",
+          "ag / aግ / اج"
+        ],
+        "problem": "'tusk' appears as āğ with no Ge'ez/Arabic in one entry and as ag with Ge'ez aግ and Arabic اج in another; the Ge'ez field also mixes Latin a with ግ."
+      },
+      {
+        "forms": [
+          "čāt / čāት / čات",
+          "cat / ጨት / كات"
+        ],
+        "problem": "'narcotic plant': Latin č vs c; one Ge'ez field mixes Latin č with ት while the other uses ጨ."
+      },
+      {
+        "forms": [
+          "ḥay / ሐይ / حاي",
+          "hay / ሀይ / هاي"
+        ],
+        "problem": "'milk': Ge'ez ሐ vs ሀ and Arabic ح vs ه."
+      },
+      {
+        "forms": [
+          "aṭir / ጢር / اطر",
+          "atir / ቲር / اتر"
+        ],
+        "problem": "'scent, perfume': Ge'ez ጢ vs ቲ and Arabic ط vs ت."
+      },
+      {
+        "forms": [
+          "ḥamāči / ሐመ፞či / حاماč",
+          "hamati / ሀመቲ / هامات"
+        ],
+        "problem": "'in-laws': Ge'ez ሐ vs ሀ, Latin č vs t, Arabic ح vs ه."
+      },
+      {
+        "forms": [
+          "aብ",
+          "aግ",
+          "āča",
+          "čāት",
+          "šiቦ"
+        ],
+        "problem": "Many Ge'ez fields contain Latin letters (a, č, i, š) instead of Ge'ez characters, so the script fields do not represent the same form."
+      }
+    ],
+    "duplicate_or_split_entries": [
+      {
+        "canonical": "abba",
+        "variants": [
+          "abba"
+        ],
+        "sources": [
+          "Leslau 1963",
+          "Gey Sinan",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "abadan",
+        "variants": [
+          "abadan",
+          "abad",
+          "abād",
+          "abalan"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "adari",
+        "variants": [
+          "adari",
+          "adäri"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "afdiga",
+        "variants": [
+          "afdiga",
+          "afḍiġa"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "alla",
+        "variants": [
+          "alla"
+        ],
+        "sources": [
+          "Leslau 1963",
+          "Gey Sinan",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "aman",
+        "variants": [
+          "amān",
+          "aman",
+          "amin"
+        ],
+        "sources": [
+          "Leslau 1963",
+          "Gey Sinan",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "amir",
+        "variants": [
+          "amir",
+          "amīr",
+          "Amin"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "aqa",
+        "variants": [
+          "aqa",
+          "āqa",
+          "āqiba"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "baya",
+        "variants": [
+          "baya",
+          "bāya"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "daw",
+        "variants": [
+          "daw",
+          "dāw"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "gar",
+        "variants": [
+          "gar",
+          "gār"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "hammisti",
+        "variants": [
+          "hammisti",
+          "ḥammisti"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "hay",
+        "variants": [
+          "hay",
+          "ḥay"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "ir",
+        "variants": [
+          "ir",
+          "īr"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "lam",
+        "variants": [
+          "lam",
+          "lām"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "mi",
+        "variants": [
+          "mi",
+          "mī",
+          "miy"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963",
+          "Ritma"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "moy",
+        "variants": [
+          "moy",
+          "mōy",
+          "moʾoy"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "qahwa",
+        "variants": [
+          "qahwa",
+          "qaḥwa"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "ruh",
+        "variants": [
+          "ruh",
+          "ruḥ",
+          "rūḥ"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "sin",
+        "variants": [
+          "sin",
+          "sən"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "sum",
+        "variants": [
+          "sum 'name'",
+          "šūm 'chief'"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963"
+        ],
+        "verdict": "homograph"
+      },
+      {
+        "canonical": "xana",
+        "variants": [
+          "xana",
+          "xāna"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "yam",
+        "variants": [
+          "yam",
+          "yām"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "Leslau 1963",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      },
+      {
+        "canonical": "zär",
+        "variants": [
+          "zär 'seed'",
+          "zär 'river'",
+          "zär 'spirit'"
+        ],
+        "sources": [
+          "vision",
+          "Leslau 1963"
+        ],
+        "verdict": "homograph"
+      },
+      {
+        "canonical": "bāri",
+        "variants": [
+          "bāri",
+          "beri",
+          "biri"
+        ],
+        "sources": [
+          "Gey Sinan",
+          "vision"
+        ],
+        "verdict": "duplicate"
+      }
+    ],
+    "morphology": {
+      "gender": {
+        "rule": "Feminine is productively marked by -it/-t on nouns and adjectives; some pairs use different lexical roots (bab 'grandfather' vs umma 'grandmother'; korma 'male animal' vs anasti 'female').",
+        "examples": [
+          "absuma 'grandchild (male)' -> absumit 'grandchild (female)'",
+          "armalla 'widow, divorced' -> armallit 'widow, divorced'",
+          "bab 'grandfather' vs umma 'grandmother'",
+          "korma 'male (animal), brave' vs anasti 'female'",
+          "wāḥači 'young girl' -> wāḥačinät 'youth of a girl'"
+        ]
+      },
+      "plural": {
+        "rules": [
+          "-āč marks plural/collective, especially in pronouns: ənña 'we (base)' -> ənnāč 'we'; axāx 'you (sg.)' -> axāxāč 'you (plural)'; hīya 'this (fem.)' -> hiyāč 'these'; yī 'this (masc.)' -> yiyāč 'these'",
+          "-nät forms abstract/collective nouns, not simple plurals: dārma 'young man' -> darmanat 'youth of a boy'; wāḥači 'young girl' -> wāḥačinät 'youth of a girl'"
+        ],
+        "examples": [
+          "ənñāč 'we'",
+          "axāxāč 'you (plural)'",
+          "hiyāč 'these'",
+          "azziyāč 'those (adj.), they'",
+          "qäläčäč 'children'"
+        ]
+      },
+      "honorific_register": {
+        "examples": [
+          "axaxu 'you (polite, speaking to someone)'",
+          "aḫāḫu 'you (polite)'",
+          "azziyu 'he (polite form when speaking of someone)'",
+          "abbayyo / abbāyyo 'lady'",
+          "gīfti 'lady'",
+          "ināy / indy 'respectable lady, matron'",
+          "qurra-be / mihi-be '(prep.) sir'"
+        ]
+      },
+      "tense_aspect": {
+        "forms": [
+          "perfect (suffix-conjugated base: baya 'say', kädaba 'write', gäba'a 'return home')",
+          "imperfect with yi-/yē- (yibazhi 'most, the majority'; yäqin 'certain, sure'; yūqqal 'intelligent')",
+          "jussive (yäx 'take!, here!'; yil 'let him say')",
+          "relative perfect zi-/zäl- (zäl 'he who is there'; zibōrāda 'mature, lit. who reached')",
+          "negative al-/altā (alta 'he is not'; al-dallagi 'idle'; al-mäla'a 'not to fill')",
+          "causative a-/as-/at- (agäba 'bring home'; asäda 'transport'; aträtära 'shake the grain')",
+          "passive/reciprocal tä-/ta- (tägēbäla 'sit down, stay'; tāqabāta 'disappear, vanish')"
+        ],
+        "examples": [
+          "baya 'say' is the perfect base; yil 'let him say' is jussive",
+          "zäl 'he who is there' vs yibazhi 'the many one'",
+          "alta 'he is not' vs xana 'be, become'",
+          "agäba 'bring home' from gäba'a 'return home'",
+          "tägēba 'sit' / tägēbäla 'sit down, stay'"
+        ]
+      }
+    },
+    "data_quality": {
+      "geez_coverage": "Partial and uneven. Many Latin headwords have a G field, but many are empty or contain Latin letters instead of Ge'ez (e.g., G:aብ, G:āča, G:čāት, G:šiቦ); many Leslau and OCR entries have no Ge'ez at all (e.g., aböč 'husband'). Arabic script is far rarer than Ge'ez and often only partially filled.",
+      "worst_sources": [
+        "Glosbe English-Harari dictionary (machine-glossed; mistranslations such as 'Hyperpysreixa,fever', 'Gyrus | yellow', 'Lough')",
+        "OCR+vision entries (truncated glosses ending in ellipses, 'main gloss not visible', source labels like 'S:ocr+vision')",
+        "Leslau 1963 Ge'ez index / OCR (truncated source labels '(inde', '(Ge’e', missing or partial glosses)",
+        "Gey Sinan Harari dictionary (many 'unknown noun example', 'unknown verb example', inconsistent Latin spellings)"
+      ],
+      "recommended_fixes": [
+        "Normalize Latin transliteration to one orthography (č/č̣, š, x, q; e.g., align cat with čāt, aqa with āqa)",
+        "Fill Ge'ez and Arabic fields from one verified source and remove Latin letters from Ge'ez fields",
+        "Deduplicate entries by canonical headword across Leslau, Gey Sinan, Ritma and vision sources",
+        "Re-OCR and review entries marked 'vision' or 'ocr+vision' that end in ellipses or have missing glosses",
+        "Mark homographs with sense numbers (e.g., sum 'name' vs šūm 'chief'; zär 'seed/river/spirit')",
+        "Validate Glosbe English glosses against Harari entries before using them"
+      ]
+    }
+  },
+  "parse_error": null
+}
