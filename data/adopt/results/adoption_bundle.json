@@ -1,0 +1,94 @@
+{
+ "generated_by": "data/adopt/simulate.py",
+ "method": "applies the bundle to in-memory copies; reads the harari project read-only; writes only this file",
+ "pages": {
+  "55": {
+   "index_rows": 20,
+   "before_entries": 27,
+   "after_entries": 26,
+   "before_index_matched": 15,
+   "after_index_matched": 16,
+   "after_review": 5,
+   "dropped_old_only": 8,
+   "summary_consistent": true
+  },
+  "65": {
+   "index_rows": 19,
+   "before_entries": 16,
+   "after_entries": 20,
+   "before_index_matched": 14,
+   "after_index_matched": 15,
+   "after_review": 2,
+   "dropped_old_only": 1,
+   "summary_consistent": true
+  },
+  "107": {
+   "index_rows": 17,
+   "before_entries": 28,
+   "after_entries": 20,
+   "before_index_matched": 14,
+   "after_index_matched": 15,
+   "after_review": 3,
+   "dropped_old_only": 11,
+   "summary_consistent": true
+  }
+ },
+ "dataset": {
+  "entries": 31756,
+  "unique_headword_forms_before": 19264,
+  "lookup_forms_after": 19272,
+  "aliases": 12,
+  "alias_targets_found": 12,
+  "alias_targets_missing": [],
+  "alias_forms": 17,
+  "alias_forms_new_to_dataset": 8,
+  "alias_form_collisions_with_other_headwords": [
+   {
+    "form": "daraqa",
+    "headword_owner": "har:daraqa-c85645",
+    "alias_target": "har:addaraqa"
+   },
+   {
+    "form": "macca",
+    "headword_owner": "har:ta-macca",
+    "alias_target": "har:meca"
+   },
+   {
+    "form": "malata",
+    "headword_owner": "har:ta-malata",
+    "alias_target": "har:amalata"
+   },
+   {
+    "form": "aqatara",
+    "headword_owner": "har:aqatara",
+    "alias_target": "har:qatara"
+   },
+   {
+    "form": "qatara",
+    "headword_owner": "har:qatara-865408",
+    "alias_target": "har:qatara"
+   },
+   {
+    "form": "saraara",
+    "headword_owner": "har:as-saraara",
+    "alias_target": "har:sarara"
+   }
+  ],
+  "index_headword_forms": 3141,
+  "index_covered_before": 2917,
+  "index_covered_after": 2920,
+  "index_coverage_before": 0.928685,
+  "index_coverage_after": 0.92964
+ },
+ "parallel_pairs": {
+  "unique_pairs_before": 59431,
+  "drop_keys": 286,
+  "drop_keys_found_in_universe": 286,
+  "drop_keys_missing_from_universe": [],
+  "unique_pairs_after": 59145,
+  "reviewed_pairs_before": 302,
+  "reviewed_pairs_after": 16,
+  "reviewed_drop_pairs": 286,
+  "source_positions_removed": 572
+ }
+}

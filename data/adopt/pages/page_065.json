@@ -1,0 +1,1847 @@
+{
+ "page": 65,
+ "source": null,
+ "header": null,
+ "dictionary_page_number": null,
+ "reconciled_from": {
+  "old": "/home/hash/projects/harari/extracted/dictionary/page_065.json",
+  "new": "data/prep/repage/merged/page_065.json"
+ },
+ "index_rows": [
+  "(a)dāmäsa",
+  "(ad)dānän-ti",
+  "dankay",
+  "dinäqa-",
+  "dinäčča",
+  "dinābāṭa",
+  "dinādin",
+  "dongora",
+  "dänäqa",
+  "dāmōz",
+  "dāna",
+  "dāngulle",
+  "dīn",
+  "dīn",
+  "dīna",
+  "dōni",
+  "dōni",
+  "dəngaš bāya",
+  "dənki"
+ ],
+ "summary": {
+  "old_entries": 16,
+  "old_unique_keys": 16,
+  "new_entries": 18,
+  "new_unique_keys": 18,
+  "union_keys": 21,
+  "kept": 20,
+  "review": 2,
+  "dropped_old_only": 1,
+  "index_rows": 19,
+  "old_index_matched": 14,
+  "new_index_matched": 14,
+  "kept_index_matched": 15
+ },
+ "entries": [
+  {
+   "headword": "(a)dāmäsa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "verb",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "demolish, destroy, annul, violate",
+     "part_of_speech": null,
+     "usage_notes": "used with various objects to mean annul/violate",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "wa'di adāmäsa",
+       "translation": "annul the promise",
+       "literal_translation": null,
+       "cross_references": [
+        "wa'di"
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "rixi adāmäsa",
+       "translation": "violate an agreement",
+       "literal_translation": null,
+       "cross_references": [
+        "rixi"
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "qannun adāmäsa",
+       "translation": "violate the regulation",
+       "literal_translation": null,
+       "cross_references": [
+        "qannun"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "tädamäsa",
+        "meaning": "be destroyed"
+       },
+       {
+        "language": "G.",
+        "word": "damässä",
+        "meaning": "spoil"
+       },
+       {
+        "language": "Tna.",
+        "word": "damässä",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "damässä",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "damässässä",
+        "meaning": null
+       },
+       {
+        "language": "Gur.",
+        "word": "dasä(m)",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "(ni)šmad",
+        "meaning": "be destroyed, exterminated"
+       }
+      ]
+     }
+    ],
+    "notes": "Littmann ZA 25 (1911), 321-322 compares Amh. Tna. dng 'be marvellous' with Acc. damāqu. Since mq in contact becomes ng as in Acc. dumqu for dumqu, A. yidänqu (imperfect) for yidämqu, it is possible that the root dng 'be surprising, be marvellous, be splendid' that occurs in all the Ethiopic languages (except in Geez and Tigre) is formed from a form such as yidänqu (for yidämqu) so that dng is to be identified with dmq of Accadian, Harari and Aymellel; see also dänäqa, below. Gur. dasä(m) shows weakening of m (Fleisch 399). Heb. (ni)šmad: see Leslau, Eth. Contributions 54."
+   },
+   "derived_forms": [
+    {
+     "type": "verb",
+     "form": "tādāmäsa",
+     "definition": "be demolished"
+    },
+    {
+     "type": "adjective",
+     "form": "dummus",
+     "definition": "destroyed"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "mādōšä"
+    }
+   ],
+   "source": {
+    "page": 65,
+    "column": null,
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision"
+   },
+   "origin": "old",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "(a)dāmäsa"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dämäsa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "demolish, destroy, annul, violate",
+     "part_of_speech": null,
+     "usage_notes": "Printed as (a)dämäsa in the dictionary.",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "waʾdi adāmāsa",
+       "translation": "annul the promise",
+       "literal_translation": null,
+       "cross_references": [
+        "waʾdi"
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "kihli adāmāsa",
+       "translation": "violate an agreement",
+       "literal_translation": null,
+       "cross_references": [
+        "kihli"
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "qānūn adāmāsa",
+       "translation": "violate the regulation",
+       "literal_translation": null,
+       "cross_references": [
+        "qānūn"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "tädämsä",
+        "meaning": "be destroyed"
+       },
+       {
+        "language": "G.",
+        "word": "dämsäsä",
+        "meaning": "spoil"
+       },
+       {
+        "language": "Tna.",
+        "word": "dämsäsä",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "dämsäsa",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "dämässäsä",
+        "meaning": null
+       },
+       {
+        "language": "Gur.",
+        "word": "*dasä(m)",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Comparison per Cerulli 244. Gur. *dasä(m) is compared 'with weakening of m'. The Geez-script forms accompanying the G. cognates are [unclear] in this crop; only their transliterations are given here."
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "tādāmāsa",
+     "definition": "be demolished"
+    },
+    {
+     "type": "adjective",
+     "form": "dumus",
+     "definition": "destroyed"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "waʾdi"
+    },
+    {
+     "type": "see",
+     "target": "kihli"
+    },
+    {
+     "type": "see",
+     "target": "qānūn"
+    }
+   ],
+   "source": {
+    "page": 65,
+    "column": "left",
+    "raw_text": "(a)dämäsa 'demolish, destroy, annul, violate'; tādāmāsa 'be demolished'; waʾdi adāmāsa 'annul the promise' (see waʾdi); kihli adāmāsa 'violate an agreement' (see kihli); qānūn adāmāsa 'violate the regulation' (see qānūn); dumus 'destroyed'; G. [Geez script unclear] tädämsä 'be destroyed', G. [Geez script unclear] dämsäsä 'spoil', Tna. dämsäsä, Te. dämsäsa, Amh. dämässäsä (Cerulli 244); is perhaps to be compared with Gur. *dasä(m) with weakening of m",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_065_left_top"
+   },
+   "origin": "new",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "(a)dāmäsa"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "(ad)dānän-ti",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "verb",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "carry something on the head without supporting it with the hand",
+     "part_of_speech": null,
+     "usage_notes": "fem.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": "right",
+    "raw_text": "(ad)dānän-ti (fem.) 'carry something on the head without supporting it with the hand'.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_065_right_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "(ad)dānän-ti",
+    "new_headword": "(ad)dānän-ti",
+    "old_source": {
+     "page": 65,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 65,
+     "column": "right",
+     "raw_text": "(ad)dānän-ti (fem.) 'carry something on the head without supporting it with the hand'.",
+     "confidence": 0.9,
+     "method": "ocr+vision",
+     "crop": "page_065_right_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "(ad)dānän-ti"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dankay",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "clod of earth",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ga.",
+     "word": "dānkaya",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "dənkul",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "cf. perhaps also Tna. dənkul"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": "right",
+    "raw_text": "dankay 'clod of earth'; from Ga. dānkaya; cf. perhaps also Tna. dənkul.",
+    "confidence": 0.92,
+    "method": "ocr+vision",
+    "crop": "page_065_right_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "dankay",
+    "new_headword": "dankay",
+    "old_source": {
+     "page": 65,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 65,
+     "column": "right",
+     "raw_text": "dankay 'clod of earth'; from Ga. dānkaya; cf. perhaps also Tna. dənkul.",
+     "confidence": 0.92,
+     "method": "ocr+vision",
+     "crop": "page_065_right_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dankay"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dinābāṭa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be frightened, be startled",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Gaf.",
+        "word": "dänäbbäšä",
+        "meaning": null
+       },
+       {
+        "language": "Ms.",
+        "word": "dänäbbätä",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "dänäbätä",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "dänäbätä",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "dänäbätä",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "dänäggätä",
+        "meaning": null
+       },
+       {
+        "language": "Arg.",
+        "word": "(dngt)",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "(dngt)",
+        "meaning": null
+       },
+       {
+        "language": "A.",
+        "word": "(dngt)",
+        "meaning": null
+       },
+       {
+        "language": "G.",
+        "word": "(dngs)",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "(dngs)",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "(dngs)",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Cerulli 245, following Littmann, ZA 33, 107, compares this root with dngt. The original root was perhaps dngʷt with gʷ becoming b in dnbt. It is also possible that dnbt is a crossing of dnbr 'be startled' (Amh. A.) and of dngt."
+   },
+   "derived_forms": [
+    {
+     "type": "noun",
+     "form": "dimbāč",
+     "definition": "fright"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "ginābāṭa"
+    }
+   ],
+   "source": {
+    "page": 65,
+    "column": "right",
+    "raw_text": "dinābāṭa 'be frightened, be startled'; dimbāč 'fright'; Gaf. dänäbbäšä, Ms. dänäbbätä, S. W. Z. dänäbätä. Cerulli 245, following Littmann, ZA 33, 107, compares this root with dngt: Amh. dänäggätä, also Arg. Go. A. (dngt), G. Tna. Te. (dngs). The original root was perhaps dngʷt with gʷ becoming b in dnbt. It is also possible that dnbt is a crossing of dnbr 'be startled' (Amh. A.) and of dngt. See also ginābāṭa.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_065_right_top"
+   },
+   "origin": "new",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dinābāṭa"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": [
+     5
+    ]
+   }
+  },
+  {
+   "headword": "dinābāṭa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "'be frightened, be startled'; dinbāṭ 'fright'",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": null,
+    "raw_text": null,
+    "confidence": 0.7,
+    "method": "ocr+vision"
+   },
+   "origin": "old",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dinābāṭa"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": [
+     4
+    ]
+   }
+  },
+  {
+   "headword": "dinadin",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "tortoise, slow in action",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Som.",
+     "word": "dīn",
+     "meaning": null,
+     "notes": "Cerulli 245"
+    },
+    "cognates": [],
+    "notes": "[unclear] entry begins above the crop; only this part of the entry is visible"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": "right",
+    "raw_text": "dinadin tortoise, slow in action'; from Som. dīn (Cerulli 245).",
+    "confidence": 0.75,
+    "method": "ocr+vision",
+    "crop": "page_065_right_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "dinädin",
+    "new_headword": "dinadin",
+    "old_source": {
+     "page": 65,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 65,
+     "column": "right",
+     "raw_text": "dinadin tortoise, slow in action'; from Som. dīn (Cerulli 245).",
+     "confidence": 0.75,
+     "method": "ocr+vision",
+     "crop": "page_065_right_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dinādin"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dongora",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "n.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "pick",
+     "part_of_speech": "n.",
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ga.",
+     "word": "dōngora",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "dongora",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": "right",
+    "raw_text": "dongora 'pick' (n.); Amh. dongora; from Ga. dōngora.",
+    "confidence": 0.92,
+    "method": "ocr+vision",
+    "crop": "page_065_right_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "dongora",
+    "new_headword": "dongora",
+    "old_source": {
+     "page": 65,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 65,
+     "column": "right",
+     "raw_text": "dongora 'pick' (n.); Amh. dongora; from Ga. dōngora.",
+     "confidence": 0.92,
+     "method": "ocr+vision",
+     "crop": "page_065_right_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dongora"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dänäqa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "verb",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be amazing, be surprising",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "[unclear] entry is cut off at the bottom of the crop; further text is not visible"
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "dänäqa-",
+     "definition": "be surprised, be amazed, be astonished, wonder"
+    },
+    {
+     "type": "verb",
+     "form": "dänäqa-",
+     "definition": "be surprised, be amazed, be astonished, wonder"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": "right",
+    "raw_text": "dänäqa 'be amazing, be surprising'; dänäqa- 'be surprised, be amazed, be astonished, wonder';",
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_065_right_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "dänäqa",
+    "new_headword": "dänäqa",
+    "old_source": {
+     "page": 65,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 65,
+     "column": "right",
+     "raw_text": "dänäqa 'be amazing, be surprising'; dänäqa- 'be surprised, be amazed, be astonished, wonder';",
+     "confidence": 0.8,
+     "method": "ocr+vision",
+     "crop": "page_065_right_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dänäqa"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dämōz",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "salary",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "dämoz",
+        "meaning": "salary"
+       },
+       {
+        "language": "Amh.",
+        "word": "dämoz",
+        "meaning": "salary"
+       },
+       {
+        "language": "Gur.",
+        "word": "dämoz",
+        "meaning": "salary"
+       }
+      ]
+     }
+    ],
+    "notes": "from *dämä wāz 'blood and sweat'; for -ä meaning 'and', cf. Tna. tel-ä bäggi 'small domestic animals', lit. 'goats and sheep'; for Harari -ā and Amh. -a in the same meaning, see -ā, above."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "-ā"
+    }
+   ],
+   "source": {
+    "page": 65,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_065_left_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "dāmōz",
+    "new_headword": "dämōz",
+    "old_source": {
+     "page": 65,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 65,
+     "column": "left",
+     "raw_text": null,
+     "confidence": 0.95,
+     "method": "ocr+vision",
+     "crop": "page_065_left_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dāmōz"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dāna",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "cloud",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "däm(m)äna",
+        "meaning": "cloud"
+       },
+       {
+        "language": "Tna.",
+        "word": "dämmäna",
+        "meaning": "cloud"
+       },
+       {
+        "language": "Tna.",
+        "word": "däbäna",
+        "meaning": "cloud"
+       },
+       {
+        "language": "Amh.",
+        "word": "dammäna",
+        "meaning": "cloud"
+       },
+       {
+        "language": "Arg.",
+        "word": "dammäna",
+        "meaning": "cloud"
+       },
+       {
+        "language": "Gaf.",
+        "word": "dämmänä",
+        "meaning": "cloud"
+       },
+       {
+        "language": "Č.",
+        "word": "dabära",
+        "meaning": "cloud"
+       },
+       {
+        "language": "E.",
+        "word": "dabära",
+        "meaning": "cloud"
+       },
+       {
+        "language": "Gt.",
+        "word": "dabära",
+        "meaning": "cloud"
+       },
+       {
+        "language": "En.",
+        "word": "damära",
+        "meaning": "cloud"
+       },
+       {
+        "language": "Ed.",
+        "word": "däwäna",
+        "meaning": "cloud"
+       },
+       {
+        "language": "M.",
+        "word": "dabäna",
+        "meaning": "cloud"
+       },
+       {
+        "language": "Ms.",
+        "word": "dabäna",
+        "meaning": "cloud"
+       },
+       {
+        "language": "Go.",
+        "word": "dabäna",
+        "meaning": "cloud"
+       },
+       {
+        "language": "A.",
+        "word": "dabäna",
+        "meaning": "cloud"
+       },
+       {
+        "language": "W.",
+        "word": "dabänä",
+        "meaning": "cloud"
+       },
+       {
+        "language": "S.",
+        "word": "däbäna",
+        "meaning": "cloud"
+       },
+       {
+        "language": "Z.",
+        "word": "däbäna",
+        "meaning": "cloud"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ag.",
+        "word": "dammini",
+        "meaning": "cloud"
+       }
+      ]
+     }
+    ],
+    "notes": "Cerulli, Sidamo 221-222, connects these nouns with the Cushitic root tum, dum 'be black'. For the Harari form without m, see p. 4."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_065_left_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "dāna",
+    "new_headword": "dāna",
+    "old_source": {
+     "page": 65,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 65,
+     "column": "left",
+     "raw_text": null,
+     "confidence": 0.95,
+     "method": "ocr+vision",
+     "crop": "page_065_left_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dāna"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dāngulle",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "pea",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ga.",
+     "word": "dāngulle",
+     "meaning": null,
+     "notes": "from Cushitic"
+    },
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ar.",
+        "word": "daǧr",
+        "meaning": null
+       },
+       {
+        "language": "Mehri",
+        "word": "deǧir",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "perhaps connected with Ar. daǧr, Mehri deǧir as suggested in Leslau 576 (see also Lex. Soq. 122, under digir). For the other Ethiopic languages, see Cerulli 245."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "digir"
+    }
+   ],
+   "source": {
+    "page": 65,
+    "column": "right",
+    "raw_text": "dāngulle 'pea'; from Cushitic: Ga. dāngulle; perhaps connected with Ar. daǧr, Mehri deǧir as suggested in Leslau 576 (see also Lex. Soq. 122, under digir). For the other Ethiopic languages, see Cerulli 245.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_065_right_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "dāngulle",
+    "new_headword": "dāngulle",
+    "old_source": {
+     "page": 65,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 65,
+     "column": "right",
+     "raw_text": "dāngulle 'pea'; from Cushitic: Ga. dāngulle; perhaps connected with Ar. daǧr, Mehri deǧir as suggested in Leslau 576 (see also Lex. Soq. 122, under digir). For the other Ethiopic languages, see Cerulli 245.",
+     "confidence": 0.9,
+     "method": "ocr+vision",
+     "crop": "page_065_right_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dāngulle"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dīn",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "belief, religion",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "dīn",
+     "meaning": "belief, religion",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": "for its Iranian origin, see Jeffery 132; see also Landberg 902."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_065_left_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "dīn",
+    "new_headword": "dīn",
+    "old_source": {
+     "page": 65,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 65,
+     "column": "left",
+     "raw_text": null,
+     "confidence": 0.95,
+     "method": "ocr+vision",
+     "crop": "page_065_left_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dīn",
+     "dīn"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dīn",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "sulphur",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "compound",
+     "form": "dīnzār",
+     "definition": "kind of drum; lit. 'river of sulphur'"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "zār"
+    }
+   ],
+   "source": {
+    "page": 65,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_065_left_bottom",
+    "merged_crops": [
+     "page_065_left_bottom",
+     "page_065_right_top"
+    ]
+   },
+   "continuations": [
+    {
+     "crop": "page_065_right_top",
+     "raw_text": "Tna. din 'sulphur', Amh. din, diň; also in Ga. dīňi."
+    }
+   ],
+   "origin": "new",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dīn",
+     "dīn"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dina",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "enemy",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ga.",
+     "word": "dīna",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "dina",
+        "meaning": null
+       },
+       {
+        "language": "Gur.",
+        "word": "dina",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": "right",
+    "raw_text": "dina 'enemy'; Amh. Gur. dina; from Ga. dīna.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_065_right_top"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "dīna",
+    "new_headword": "dina",
+    "old_source": {
+     "page": 65,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 65,
+     "column": "right",
+     "raw_text": "dina 'enemy'; Amh. Gur. dina; from Ga. dīna.",
+     "confidence": 0.95,
+     "method": "ocr+vision",
+     "crop": "page_065_right_top"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dīna"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dōni",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "light yellow, dull, not bright",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": "right",
+    "raw_text": "dōni 'light yellow, dull, not bright'.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_065_right_top"
+   },
+   "origin": "new",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dōni",
+     "dōni"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dōni",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "small boat",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "dūnī",
+     "meaning": null,
+     "notes": "of Persian origin (dūni, dūnīg)"
+    },
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "dōni",
+        "meaning": null
+       },
+       {
+        "language": "Som.",
+        "word": "dōni",
+        "meaning": null
+       },
+       {
+        "language": "Af.",
+        "word": "dōni",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "of Persian origin (dūni, dūnīg), for which see H. Kindermann, „Schiff\" im Arabischen, pp. 28-31."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": "right",
+    "raw_text": "dōni 'small boat'; from Ar. dūnī; also in Cushitic: Ga. Som. Af. dōni; of Persian origin (dūni, dūnīg), for which see H. Kindermann, „Schiff\" im Arabischen, pp. 28-31.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_065_right_top"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "dōni",
+    "new_headword": "dōni",
+    "old_source": {
+     "page": 65,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 65,
+     "column": "right",
+     "raw_text": "dōni 'small boat'; from Ar. dūnī; also in Cushitic: Ga. Som. Af. dōni; of Persian origin (dūni, dūnīg), for which see H. Kindermann, „Schiff\" im Arabischen, pp. 28-31.",
+     "confidence": 0.95,
+     "method": "ocr+vision",
+     "crop": "page_065_right_top"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dōni",
+     "dōni"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dənki",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "midget, dwarf",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "dənki",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "dənkit",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "dənk",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "dənk",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "dənki",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "dənkiyyä",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "dinki",
+        "meaning": null
+       },
+       {
+        "language": "Kam.",
+        "word": "dənka",
+        "meaning": null
+       },
+       {
+        "language": "Tem.",
+        "word": "dinka",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "printed as 'Amh. S. dənk', read here as Amh. dənk and S. dənk; also in Cushitic"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": "right",
+    "raw_text": "dənki 'midget, dwarf'; Tna. dənki, dənkit, Amh. S. dənk, Z. dənki, M. dənkiyyä; also in Cushitic: Ga. dinki, Kam. dənka, Tem. dinka.",
+    "confidence": 0.88,
+    "method": "ocr+vision",
+    "crop": "page_065_right_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "dənki",
+    "new_headword": "dənki",
+    "old_source": {
+     "page": 65,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 65,
+     "column": "right",
+     "raw_text": "dənki 'midget, dwarf'; Tna. dənki, dənkit, Amh. S. dənk, Z. dənki, M. dənkiyyä; also in Cushitic: Ga. dinki, Kam. dənka, Tem. dinka.",
+     "confidence": 0.88,
+     "method": "ocr+vision",
+     "crop": "page_065_right_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "dənki"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dinničča",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "potatoes",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "dännäṭ",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "dännäš",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "dännäš",
+        "meaning": null
+       },
+       {
+        "language": "Č.",
+        "word": "dəniṭä",
+        "meaning": null
+       },
+       {
+        "language": "E.",
+        "word": "dənnäčča",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "dənnäčča",
+        "meaning": null
+       },
+       {
+        "language": "Ms.",
+        "word": "dənnäčča",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "dənnäčča",
+        "meaning": null
+       },
+       {
+        "language": "A.",
+        "word": "dənnäčča",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "dənnäčča",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "dənnäčča",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "dənnäčča",
+        "meaning": null
+       },
+       {
+        "language": "En.",
+        "word": "dīnča",
+        "meaning": null
+       },
+       {
+        "language": "Gt.",
+        "word": "dīnča",
+        "meaning": null
+       },
+       {
+        "language": "Ed.",
+        "word": "dīnčä",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "dinničä",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": "right",
+    "raw_text": "dinničča 'potatoes'; Amh. dənnač, Tna. Te. dənnaš, Č. dəniča, E. M. Ms. Go. A. S. W. Z. dənnačča, En. Gt. dinča, Ed. dinčä; also in Ga. dinniča.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_065_right_top",
+    "merged_crops": [
+     "page_065_right_top"
+    ]
+   },
+   "continuations": [
+    {
+     "crop": "page_065_right_top",
+     "raw_text": "[unclear] partial text at bottom edge"
+    }
+   ],
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "dinničča",
+    "new_headword": "dinničča",
+    "old_source": {
+     "page": 65,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 65,
+     "column": "right",
+     "raw_text": "dinničča 'potatoes'; Amh. dənnač, Tna. Te. dənnaš, Č. dəniča, E. M. Ms. Go. A. S. W. Z. dənnačča, En. Gt. dinča, Ed. dinčä; also in Ga. dinniča.",
+     "confidence": 0.95,
+     "method": "ocr+vision",
+     "crop": "page_065_right_top",
+     "merged_crops": [
+      "page_065_right_top"
+     ]
+    }
+   },
+   "adoption": {
+    "index_support": false,
+    "index_rows": [],
+    "status": "review",
+    "note": "both reads attest it but the printed index does not list this spelling",
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "dəngəš bāya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "become numb (foot, hand)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Sid.",
+     "word": "Qab. dingižž iyo, Al. dingižžo",
+     "meaning": null,
+     "notes": "perhaps"
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "W.",
+        "word": "dängʷəšäš balä",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "dängʷəšäš bea-",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "perhaps from Sidamo; Qab. and Al. forms given as Sidamo dialect forms"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 65,
+    "column": "right",
+    "raw_text": "dəngəš bāya 'become numb (foot, hand)'; W. dängʷəšäš balä, Go. dängʷəšäš bea-; perhaps from Sidamo: Qab. dingižž iyo, Al. dingižžo.",
+    "confidence": 0.7,
+    "method": "ocr+vision",
+    "crop": "page_065_right_bottom"
+   },
+   "origin": "new",
+   "adoption": {
+    "index_support": false,
+    "index_rows": [],
+    "status": "review",
+    "note": "only the re-extraction attests it and the printed index does not support it",
+    "possible_duplicate_of": []
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "headword": "dəŋgəš bāya",
+   "senses": [
+    "become numb (foot, hand)"
+   ],
+   "origin": "old",
+   "reason": "old-only entry with no printed-index support",
+   "source": {
+    "page": 65,
+    "column": null,
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision"
+   }
+  }
+ ]
+}

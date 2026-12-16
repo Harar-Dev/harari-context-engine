@@ -1,0 +1,2204 @@
+{
+ "page": 55,
+ "source": "Leslau, Wolf. Etymological Dictionary of Harari (1963, UC Press).",
+ "header": "birrat — bisdya",
+ "dictionary_page_number": 47,
+ "reconciled_from": {
+  "old": "/home/hash/projects/harari/extracted/dictionary/page_055.json",
+  "new": "data/prep/repage/merged/page_055.json"
+ },
+ "index_rows": [
+  "baṣṣās",
+  "birrāt",
+  "birzi",
+  "bisklit",
+  "bissi",
+  "bisāya",
+  "bisāṭ",
+  "bosana",
+  "bosätti",
+  "burtuxān",
+  "buskumāt",
+  "busul ḥurdi",
+  "bäs",
+  "bässäla",
+  "bässär",
+  "bässö",
+  "bēsa",
+  "bēsa",
+  "bōssāra",
+  "bərzāz"
+ ],
+ "summary": {
+  "old_entries": 27,
+  "old_unique_keys": 26,
+  "new_entries": 21,
+  "new_unique_keys": 21,
+  "union_keys": 34,
+  "kept": 26,
+  "review": 5,
+  "dropped_old_only": 8,
+  "index_rows": 20,
+  "old_index_matched": 15,
+  "new_index_matched": 15,
+  "kept_index_matched": 16
+ },
+ "entries": [
+  {
+   "headword": "bassās",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "spy",
+     "part_of_speech": "noun",
+     "usage_notes": "(n.)",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "baṣṣāṣ",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.98,
+    "method": "ocr+vision",
+    "crop": "page_055_right_bottom"
+   },
+   "origin": "new",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "baṣṣās"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "birrāt",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "mark on skin left by a blow",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Som.",
+        "word": "būrr",
+        "meaning": null
+       },
+       {
+        "language": "Sa.",
+        "word": "birta",
+        "meaning": null
+       },
+       {
+        "language": "Qab.",
+        "word": "burri",
+        "meaning": null
+       },
+       {
+        "language": "Tem.",
+        "word": "baria",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "correctly suspects a Cushitic origin"
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "birrā"
+    },
+    {
+     "type": "see",
+     "target": "birra"
+    }
+   ],
+   "source": {
+    "page": 55,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_055_left_top"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "birrāt",
+    "new_headword": "birrāt",
+    "old_source": {
+     "page": 55,
+     "column": null,
+     "raw_text": "birrat 'mark on skin left by a blow'; see also birra.",
+     "confidence": 0.85,
+     "method": "ocr+vision"
+    },
+    "new_source": {
+     "page": 55,
+     "column": "left",
+     "raw_text": null,
+     "confidence": 0.95,
+     "method": "ocr+vision",
+     "crop": "page_055_left_top"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "birrāt"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "birzi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "honeyed water",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "birzi āša",
+       "translation": "dilute honey with water",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "bərzi",
+        "meaning": "honeyed water"
+       },
+       {
+        "language": "Amh.",
+        "word": "bərz",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "bärräzä(m)",
+        "meaning": "dilute honey with water"
+       },
+       {
+        "language": "Go.",
+        "word": "berräzä-m",
+        "meaning": "dilute honey with water"
+       },
+       {
+        "language": "A.",
+        "word": "birräzä-m",
+        "meaning": "dilute honey with water"
+       },
+       {
+        "language": "W.",
+        "word": "beräzä",
+        "meaning": "dilute honey with water"
+       },
+       {
+        "language": "Arg.",
+        "word": "bärräza",
+        "meaning": "dilute honey with water"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Qab.",
+        "word": "bərzi-ta",
+        "meaning": "honeyed water"
+       }
+      ]
+     }
+    ],
+    "notes": "in the other SE. languages the root brz means 'dilute honey with water'"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_055_left_top"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "birzi",
+    "new_headword": "birzi",
+    "old_source": {
+     "page": 55,
+     "column": null,
+     "raw_text": "birzi 'honeyed water'; birzi Ga 'dilute honey with water'; Tna. bavzi, Amh. barz...",
+     "confidence": 0.85,
+     "method": "ocr+vision"
+    },
+    "new_source": {
+     "page": 55,
+     "column": "left",
+     "raw_text": null,
+     "confidence": 0.95,
+     "method": "ocr+vision",
+     "crop": "page_055_left_top"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "birzi"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "bisklit",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "bicycle",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "French",
+     "word": "bicyclette",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": null,
+    "raw_text": "bisklit 'bicycle'; from French bicyclette.",
+    "confidence": 0.85,
+    "method": "ocr+vision"
+   },
+   "origin": "old",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "bisklit"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "bissi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "fruit",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "där bissi",
+       "translation": "lemon",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "där"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "bissi-wā bisāya",
+       "translation": "all kinds of fruit",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "bisāya"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "bissi",
+        "meaning": "fruit"
+       }
+      ]
+     }
+    ],
+    "notes": "probably goes back to Sem. bsl 'be ripe' (see bäsäla, below)"
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "bäsäla"
+    }
+   ],
+   "source": {
+    "page": 55,
+    "column": "left",
+    "raw_text": "bissi 'fruit'; där bissi 'lemon' (see där); bissi-wā bisāya 'all kinds of fruit' (see bisāya); from Ga. bissi 'fruit' that probably goes back to Sem. bsl 'be ripe' (see bäsäla, below).",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_055_left_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "bissi",
+    "new_headword": "bissi",
+    "old_source": {
+     "page": 55,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.7,
+     "method": "ocr+vision"
+    },
+    "new_source": {
+     "page": 55,
+     "column": "left",
+     "raw_text": "bissi 'fruit'; där bissi 'lemon' (see där); bissi-wā bisāya 'all kinds of fruit' (see bisāya); from Ga. bissi 'fruit' that probably goes back to Sem. bsl 'be ripe' (see bäsäla, below).",
+     "confidence": 0.95,
+     "method": "vision",
+     "crop": "page_055_left_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "bissi"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "bisāya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "fruit",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "harši bisāya",
+       "translation": "farm products",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "harši"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "bissi-wā bisāya",
+       "translation": "all kinds of fruit",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "bissi"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "bäsäla"
+    },
+    {
+     "type": "see",
+     "target": "bisi"
+    },
+    {
+     "type": "see",
+     "target": "basəla"
+    }
+   ],
+   "source": {
+    "page": 55,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.98,
+    "method": "ocr+vision",
+    "crop": "page_055_right_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "bisāya",
+    "new_headword": "bisāya",
+    "old_source": {
+     "page": 55,
+     "column": null,
+     "raw_text": "bisdya 'fruit'; hav&i bisdya 'farm products'; bisi-wa bisdya 'all kinds of fruit'; see basdla.",
+     "confidence": 0.85,
+     "method": "ocr+vision"
+    },
+    "new_source": {
+     "page": 55,
+     "column": "right",
+     "raw_text": null,
+     "confidence": 0.98,
+     "method": "ocr+vision",
+     "crop": "page_055_right_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "bisāya"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "bisāṭ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "rug of wool",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "bisāṭ",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "bisti",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Cerulli has bisti 'coat'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.98,
+    "method": "ocr+vision",
+    "crop": "page_055_right_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "bisāṭ",
+    "new_headword": "bisāṭ",
+    "old_source": {
+     "page": 55,
+     "column": null,
+     "raw_text": "bist 'tug of wool'; Cerulli has bisti 'coat'; from Ar. bisa; also in Ga. bisti.",
+     "confidence": 0.85,
+     "method": "ocr+vision"
+    },
+    "new_source": {
+     "page": 55,
+     "column": "right",
+     "raw_text": null,
+     "confidence": 0.98,
+     "method": "ocr+vision",
+     "crop": "page_055_right_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "bisāṭ"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "bosana",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "thick forest",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ga.",
+     "word": "bosana",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_055_right_top"
+   },
+   "origin": "new",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "bosana"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": [
+     8
+    ]
+   }
+  },
+  {
+   "headword": "bosana",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "‘thick forest’; from Ga. bosana.",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": null,
+    "raw_text": null,
+    "confidence": 0.7,
+    "method": "ocr+vision"
+   },
+   "origin": "old",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "bosana"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": [
+     7
+    ]
+   }
+  },
+  {
+   "headword": "bosätti",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "bad housewife",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "bosətti",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "from Ga. bosətti"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.98,
+    "method": "ocr+vision",
+    "crop": "page_055_right_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "bosätti",
+    "new_headword": "bosätti",
+    "old_source": {
+     "page": 55,
+     "column": null,
+     "raw_text": "bosatti 'bad housewife'; from Ga. bosatti.",
+     "confidence": 0.85,
+     "method": "ocr+vision"
+    },
+    "new_source": {
+     "page": 55,
+     "column": "right",
+     "raw_text": null,
+     "confidence": 0.98,
+     "method": "ocr+vision",
+     "crop": "page_055_right_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "bosätti"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "burtuxān",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "orange",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Amh.",
+     "word": "burtukan",
+     "meaning": null,
+     "notes": "an alternation of 'Portuguese'"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_055_left_top"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "burtuxān",
+    "new_headword": "burtuxān",
+    "old_source": {
+     "page": 55,
+     "column": null,
+     "raw_text": "burtux4n 'orange'; Amh, burtukan; an alternation of 'Portugal'.",
+     "confidence": 0.85,
+     "method": "ocr+vision"
+    },
+    "new_source": {
+     "page": 55,
+     "column": "left",
+     "raw_text": null,
+     "confidence": 0.95,
+     "method": "ocr+vision",
+     "crop": "page_055_left_top"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "burtuxān"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "buskumāt",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "bread of millet",
+     "part_of_speech": null,
+     "usage_notes": "see buksumāt, above",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "buksumāt"
+    }
+   ],
+   "source": {
+    "page": 55,
+    "column": "left",
+    "raw_text": "buskumāt 'bread of millet'; see buksumāt, above.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_055_left_bottom"
+   },
+   "origin": "new",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "buskumāt"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": [
+     12
+    ]
+   }
+  },
+  {
+   "headword": "buskumāt",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "'bread of millet'; see buksumāt, above.",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": null,
+    "raw_text": null,
+    "confidence": 0.7,
+    "method": "ocr+vision"
+   },
+   "origin": "old",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "buskumāt"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": [
+     11
+    ]
+   }
+  },
+  {
+   "headword": "busul ḫurdi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "dark yellow",
+     "part_of_speech": null,
+     "usage_notes": "lit. 'cooked or ripe yellow'",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "bäsäla"
+    },
+    {
+     "type": "see",
+     "target": "ḫurdi"
+    }
+   ],
+   "source": {
+    "page": 55,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_055_right_top"
+   },
+   "origin": "new",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "busul ḥurdi"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": [
+     14
+    ]
+   }
+  },
+  {
+   "headword": "busul hurdi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "dark yellow', lit. 'cooked or",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": null,
+    "raw_text": null,
+    "confidence": 0.7,
+    "method": "ocr+vision"
+   },
+   "origin": "old",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "busul ḥurdi"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": [
+     13
+    ]
+   }
+  },
+  {
+   "headword": "bäs",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "sound used to chase away a cat",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "baso",
+        "meaning": "cat"
+       }
+      ]
+     }
+    ],
+    "notes": "probably from Ga. baso 'cat'"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "left",
+    "raw_text": "bäs, sound used to chase away a cat; probably from Ga. baso 'cat'.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_055_left_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "bäs",
+    "new_headword": "bäs",
+    "old_source": {
+     "page": 55,
+     "column": null,
+     "raw_text": "bas, sound used to chase away a cat; probably from Ga. baso 'cat'.",
+     "confidence": 0.85,
+     "method": "ocr+vision"
+    },
+    "new_source": {
+     "page": 55,
+     "column": "left",
+     "raw_text": "bäs, sound used to chase away a cat; probably from Ga. baso 'cat'.",
+     "confidence": 0.95,
+     "method": "vision",
+     "crop": "page_055_left_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "bäs"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "bässo",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "flour made from roasted barley",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "bässo",
+        "meaning": "flour slightly roasted"
+       },
+       {
+        "language": "Tna.",
+        "word": "bosso",
+        "meaning": "flour slightly roasted"
+       }
+      ]
+     }
+    ],
+    "notes": "[unclear] the Tigrinya gloss is cut off after 'flour slightly roasted'"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_055_left_top",
+    "merged_crops": [
+     "page_055_left_top",
+     "page_055_left_bottom"
+    ]
+   },
+   "continuations": [
+    {
+     "crop": "page_055_left_bottom",
+     "raw_text": "and then mixed with butter and water, Amh. Ed. Ms. S. W. bässo, Z. bässu, Č. bäswä, E. M. Go. bässuwä, A. bässuwa, En. bäsu'ä, Gt. bäsuwä; from Cushitic: Ga. basso 'barley fried, ground, and then mixed with water', Qab. bassí-ta, Ag. bessu."
+    }
+   ],
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "bāsso",
+    "new_headword": "bässo",
+    "old_source": {
+     "page": 55,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.7,
+     "method": "ocr+vision"
+    },
+    "new_source": {
+     "page": 55,
+     "column": "left",
+     "raw_text": null,
+     "confidence": 0.85,
+     "method": "ocr+vision",
+     "crop": "page_055_left_top",
+     "merged_crops": [
+      "page_055_left_top",
+      "page_055_left_bottom"
+     ]
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "bässö"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "bēsa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "Noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "ancient coin, penny",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Hindustani",
+     "word": "besa",
+     "meaning": null,
+     "notes": "also in Ga. bēssa, Som. bēsad; from Hindustani besa (Reinisch, Somali 92)"
+    },
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "bēssa"
+       },
+       {
+        "language": "Som.",
+        "word": "bēsad"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "besa"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "left",
+    "raw_text": "bēsa 'ancient coin, penny'; Amh. besa; also in Ga. bēssa, Som. bēsad; from Hindustani besa (Reinisch, Somali 92).",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_055_left_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "bēsa",
+    "new_headword": "bēsa",
+    "old_source": {
+     "page": 55,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 55,
+     "column": "left",
+     "raw_text": "bēsa 'ancient coin, penny'; Amh. besa; also in Ga. bēssa, Som. bēsad; from Hindustani besa (Reinisch, Somali 92).",
+     "confidence": 0.95,
+     "method": "vision",
+     "crop": "page_055_left_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "bēsa",
+     "bēsa"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": [
+     18
+    ]
+   }
+  },
+  {
+   "headword": "bēsa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "ancient coin, penny",
+     "part_of_speech": "noun",
+     "usage_notes": null,
+     "examples": []
+    },
+    {
+     "sense_number": 2,
+     "definition": "be preferred",
+     "part_of_speech": "verb",
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "abəsə",
+       "translation": "prefer",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Hindustani",
+     "word": "besə",
+     "meaning": null,
+     "notes": "Reinsch, Somali 92"
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "besə",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "bəssə",
+        "meaning": null
+       },
+       {
+        "language": "Som.",
+        "word": "bəsəd",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": null,
+    "raw_text": "bēsa 'ancient coin, penny': Amh, besa; also in Ga. béssa, Som. bésad; from Hindustani besa...",
+    "confidence": 0.85,
+    "method": "ocr+vision"
+   },
+   "origin": "old",
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "bēsa",
+     "bēsa"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": [
+     17,
+     19
+    ]
+   }
+  },
+  {
+   "headword": "bēsa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "Verb",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be preferred",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "abēsa",
+     "definition": "prefer"
+    },
+    {
+     "type": null,
+     "form": "abēsa",
+     "definition": "'prefer'"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "left",
+    "raw_text": "bēsa 'be preferred'; abēsa 'prefer'.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_055_left_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "bēsa",
+    "new_headword": "bēsa",
+    "old_source": {
+     "page": 55,
+     "column": null,
+     "raw_text": null,
+     "confidence": 0.9,
+     "method": "vision"
+    },
+    "new_source": {
+     "page": 55,
+     "column": "left",
+     "raw_text": "bēsa 'be preferred'; abēsa 'prefer'.",
+     "confidence": 0.95,
+     "method": "vision",
+     "crop": "page_055_left_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "bēsa",
+     "bēsa"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": [
+     18
+    ]
+   }
+  },
+  {
+   "headword": "bərzāz",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "dream",
+     "part_of_speech": "noun",
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "bərzāz āša",
+       "translation": "dream (verb)",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Gaf.",
+        "word": "birzazä",
+        "meaning": "dream"
+       },
+       {
+        "language": "Ms.",
+        "word": "bərzaz",
+        "meaning": "dream"
+       },
+       {
+        "language": "S.",
+        "word": "bərzaz",
+        "meaning": "dream"
+       },
+       {
+        "language": "W.",
+        "word": "bərzaz",
+        "meaning": "dream"
+       },
+       {
+        "language": "Z.",
+        "word": "bərzaz",
+        "meaning": "dream"
+       },
+       {
+        "language": "Č.",
+        "word": "bärzaz",
+        "meaning": "dream"
+       },
+       {
+        "language": "E.",
+        "word": "bärzaz",
+        "meaning": "dream"
+       },
+       {
+        "language": "Gt.",
+        "word": "bärzaz",
+        "meaning": "dream"
+       },
+       {
+        "language": "M.",
+        "word": "bärzaz",
+        "meaning": "dream"
+       },
+       {
+        "language": "Go.",
+        "word": "bärzaz",
+        "meaning": "dream"
+       },
+       {
+        "language": "A.",
+        "word": "bärzaz",
+        "meaning": "dream"
+       },
+       {
+        "language": "Ed.",
+        "word": "bäzāz",
+        "meaning": "dream"
+       },
+       {
+        "language": "En.",
+        "word": "bärzāz",
+        "meaning": "dream"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "birzāz",
+        "meaning": "dream"
+       }
+      ]
+     }
+    ],
+    "notes": "Littmann ZS I, 55, connects this root with Ar. baraza 'appear'"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_055_left_top"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "bərzāz",
+    "new_headword": "bərzāz",
+    "old_source": {
+     "page": 55,
+     "column": null,
+     "raw_text": "berzaz 'dream' (n.); barzaz ata 'dream' (v.); Ethiopic: Gaf. barzazē...",
+     "confidence": 0.85,
+     "method": "ocr+vision"
+    },
+    "new_source": {
+     "page": 55,
+     "column": "left",
+     "raw_text": null,
+     "confidence": 0.95,
+     "method": "ocr+vision",
+     "crop": "page_055_left_top"
+    }
+   },
+   "adoption": {
+    "index_support": true,
+    "index_rows": [
+     "bərzāz"
+    ],
+    "status": "keep",
+    "note": null,
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "biskilit",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "bicycle",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "French",
+     "word": "bicyclette",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "left",
+    "raw_text": "biskilit 'bicycle'; from French bicyclette.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_055_left_bottom"
+   },
+   "origin": "new",
+   "adoption": {
+    "index_support": false,
+    "index_rows": [],
+    "status": "review",
+    "note": "only the re-extraction attests it and the printed index does not support it",
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "bäsäla",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "be ripe, be cooked well",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "därsi abäsäla",
+       "translation": "study the lesson",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "därsi"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "abäsälä-ma akäfäla",
+       "translation": "take the responsibility for making the necessary preparations of food for a festivity, cook and prepare everything",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "käfäla"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "qurʾān busul",
+       "translation": "who studies the Koran",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "qurʾān"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "busul ḫurdi",
+       "translation": "dark yellow",
+       "literal_translation": "cooked or ripe yellow",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "ḫurdi"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "bäšal",
+        "meaning": "boil"
+       },
+       {
+        "language": "Soq.",
+        "word": "behel",
+        "meaning": "be cooked"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "bäsälä",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "bäsälä",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "bäsla",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "bässälä(m)",
+        "meaning": null
+       },
+       {
+        "language": "Gaf.",
+        "word": "bässälä(m)",
+        "meaning": null
+       },
+       {
+        "language": "Ms.",
+        "word": "bässälä(m)",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "bässälä(m)",
+        "meaning": null
+       },
+       {
+        "language": "A.",
+        "word": "bässälä(m)",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "bäsälä",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "bäsälä",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "bäsälä",
+        "meaning": null
+       },
+       {
+        "language": "Č.",
+        "word": "a-bäsärä(m)",
+        "meaning": null
+       },
+       {
+        "language": "En.",
+        "word": "a-bäsärä(m)",
+        "meaning": null
+       },
+       {
+        "language": "E.",
+        "word": "abässärä-m",
+        "meaning": null
+       },
+       {
+        "language": "Ed.",
+        "word": "bässärä(m)",
+        "meaning": null
+       },
+       {
+        "language": "Gt.",
+        "word": "bäsärä",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "bässejä-m",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "see also bissi 'fruit', above."
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "abäsäla",
+     "definition": "cook, bother (lit. 'make someone cooked')"
+    },
+    {
+     "type": null,
+     "form": "busul",
+     "definition": "ripe"
+    },
+    {
+     "type": null,
+     "form": "bisäya",
+     "definition": "fruit"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "bissi"
+    }
+   ],
+   "source": {
+    "page": 55,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_055_right_top"
+   },
+   "origin": "new",
+   "adoption": {
+    "index_support": false,
+    "index_rows": [],
+    "status": "review",
+    "note": "only the re-extraction attests it and the printed index does not support it",
+    "possible_duplicate_of": []
+   }
+  },
+  {
+   "headword": "bäsär",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "meat",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_055_right_top"
+   },
+   "origin": "new",
+   "adoption": {
+    "index_support": false,
+    "index_rows": [],
+    "status": "review",
+    "note": "only the re-extraction attests it and the printed index does not support it",
+    "possible_duplicate_of": [
+     24
+    ]
+   }
+  },
+  {
+   "headword": "bāsār",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "meat (main gloss not visible in this crop)",
+     "part_of_speech": null,
+     "usage_notes": "[unclear] The entry begins above this crop; the headword is inferred from the compounds and etymology. The first compound also has '(see BES 7, 85)'.",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "šīšti bāsār",
+       "translation": "boneless meat taken from three different places of the animal",
+       "literal_translation": "the three meats",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "šīšti"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "qāmā bāsār aḥli",
+       "translation": "blood relatives",
+       "literal_translation": "relatives of body and flesh",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "qām"
+        },
+        {
+         "type": "see",
+         "target": "aḥli"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "bāsār mōča",
+       "translation": "spatula for meat",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "mōča"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "kutuf bāsār",
+       "translation": "chopped meat",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "kätäfa"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "bāśār",
+        "meaning": "meat"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Gur.",
+        "word": "bäsär",
+        "meaning": null
+       },
+       {
+        "language": "G.",
+        "word": "bäsor",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "G. bäsor is most probably a loanword (so Dillmann 509 against Praetorius 14). [unclear] No separate glosses are printed for Gur. bäsär and G. bäsor; an Ethiopic-script form also precedes G. bäsor in the source."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.7,
+    "method": "ocr+vision",
+    "crop": "page_055_right_bottom"
+   },
+   "origin": "new",
+   "adoption": {
+    "index_support": false,
+    "index_rows": [],
+    "status": "review",
+    "note": "only the re-extraction attests it and the printed index does not support it",
+    "possible_duplicate_of": [
+     23
+    ]
+   }
+  },
+  {
+   "headword": "bōsära",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "verb",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "rot, spoil (fruit), decay",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 55,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.98,
+    "method": "ocr+vision",
+    "crop": "page_055_right_bottom"
+   },
+   "origin": "both",
+   "reconciliation": {
+    "old_headword": "bosara",
+    "new_headword": "bōsära",
+    "old_source": {
+     "page": 55,
+     "column": null,
+     "raw_text": "bosara 'rot, spoil (fruit), decay'.",
+     "confidence": 0.85,
+     "method": "ocr+vision"
+    },
+    "new_source": {
+     "page": 55,
+     "column": "right",
+     "raw_text": null,
+     "confidence": 0.98,
+     "method": "ocr+vision",
+     "crop": "page_055_right_bottom"
+    }
+   },
+   "adoption": {
+    "index_support": false,
+    "index_rows": [],
+    "status": "review",
+    "note": "both reads attest it but the printed index does not list this spelling",
+    "possible_duplicate_of": []
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "headword": "basara",
+   "senses": [
+    "meat"
+   ],
+   "origin": "old",
+   "reason": "old-only entry with no printed-index support",
+   "source": {
+    "page": 55,
+    "column": null,
+    "raw_text": "basar 'meat': šiš basara 'boneless meat taken from three different places of the animal'...",
+    "confidence": 0.85,
+    "method": "ocr+vision"
+   }
+  },
+  {
+   "headword": "basəla",
+   "senses": [
+    "be ripe, be cooked well",
+    "cook, bother (causative)"
+   ],
+   "origin": "old",
+   "reason": "old-only entry with no printed-index support",
+   "source": {
+    "page": 55,
+    "column": null,
+    "raw_text": "basdla 'be ripe, be cooked well'; Sem. basal boil...",
+    "confidence": 0.85,
+    "method": "ocr+vision"
+   }
+  },
+  {
+   "headword": "basəsə",
+   "senses": [
+    "flour made from roasted barley"
+   ],
+   "origin": "old",
+   "reason": "old-only entry with no printed-index support",
+   "source": {
+    "page": 55,
+    "column": null,
+    "raw_text": "basəsə 'flour made from roasted barley'; Tna. basəsə, bosso...",
+    "confidence": 0.85,
+    "method": "ocr+vision"
+   }
+  },
+  {
+   "headword": "bisi",
+   "senses": [
+    "fruit"
+   ],
+   "origin": "old",
+   "reason": "old-only entry with no printed-index support",
+   "source": {
+    "page": 55,
+    "column": null,
+    "raw_text": "bissi 'fruit'; ddr bissi 'lemon'; bissi-wa bisdya 'all kinds of fruit'...",
+    "confidence": 0.85,
+    "method": "ocr+vision"
+   }
+  },
+  {
+   "headword": "bosanna",
+   "senses": [
+    "thick forest"
+   ],
+   "origin": "old",
+   "reason": "old-only entry with no printed-index support",
+   "source": {
+    "page": 55,
+    "column": null,
+    "raw_text": "bosana 'thick forest'; from Ga. bosana.",
+    "confidence": 0.85,
+    "method": "ocr+vision"
+   }
+  },
+  {
+   "headword": "buskunət",
+   "senses": [
+    "bread of millet"
+   ],
+   "origin": "old",
+   "reason": "old-only entry with no printed-index support",
+   "source": {
+    "page": 55,
+    "column": null,
+    "raw_text": "buskumit 'bread of millet'; see buksumdt, above.",
+    "confidence": 0.85,
+    "method": "ocr+vision"
+   }
+  },
+  {
+   "headword": "busul",
+   "senses": [
+    "ripe"
+   ],
+   "origin": "old",
+   "reason": "old-only entry with no printed-index support",
+   "source": {
+    "page": 55,
+    "column": null,
+    "raw_text": "busul 'ripe'; busul hurdi 'dark yellow', lit. 'cooked or ripe yellow'; see hurdi.",
+    "confidence": 0.85,
+    "method": "ocr+vision"
+   }
+  },
+  {
+   "headword": "bəssas",
+   "senses": [
+    "spy"
+   ],
+   "origin": "old",
+   "reason": "old-only entry with no printed-index support",
+   "source": {
+    "page": 55,
+    "column": null,
+    "raw_text": "bassas 'spy' (n.); from Ar. bassas.",
+    "confidence": 0.85,
+    "method": "ocr+vision"
+   }
+  }
+ ]
+}

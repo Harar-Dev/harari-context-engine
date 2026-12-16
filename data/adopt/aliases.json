@@ -1,0 +1,224 @@
+[
+ {
+  "entry_id": "har:addaraqa",
+  "alias": "(ad)däräqa",
+  "evidence": {
+   "page": 67,
+   "headword_normalized": "ad daraqa",
+   "page_senses": [
+    "force"
+   ],
+   "verdict": "merged_under_variant",
+   "reason": "headword rewritten but sense matches",
+   "matched_headword": "addaraqa",
+   "score": 6.471,
+   "alias_forms": [
+    "addaraqa",
+    "daraqa"
+   ]
+  }
+ },
+ {
+  "entry_id": "har:a-gaba",
+  "alias": "(ta)gəba",
+  "evidence": {
+   "page": 75,
+   "headword_normalized": "ta gəba",
+   "page_senses": [
+    "sit"
+   ],
+   "verdict": "merged_under_variant",
+   "reason": "headword rewritten but sense matches",
+   "matched_headword": "(a)gäba",
+   "score": 6.085,
+   "alias_forms": [
+    "gəba",
+    "tagəba"
+   ]
+  }
+ },
+ {
+  "entry_id": "har:a-gabara",
+  "alias": "gəbära",
+  "evidence": {
+   "page": 75,
+   "headword_normalized": "gəbara",
+   "page_senses": [
+    "give an amount of money or cloth to the bride at the conclusion of the engagement"
+   ],
+   "verdict": "merged_under_variant",
+   "reason": "headword rewritten but sense matches",
+   "matched_headword": "(a)gäbära",
+   "score": 6.699,
+   "alias_forms": [
+    "gəbara"
+   ]
+  }
+ },
+ {
+  "entry_id": "har:guh",
+  "alias": "ġuḥ",
+  "evidence": {
+   "page": 85,
+   "headword_normalized": "guh",
+   "page_senses": [
+    "deep red';"
+   ],
+   "verdict": "merged_under_variant",
+   "reason": "headword rewritten but sense matches",
+   "matched_headword": "ġuħ",
+   "score": 6.4,
+   "alias_forms": [
+    "guh"
+   ]
+  }
+ },
+ {
+  "entry_id": "har:kangi",
+  "alias": "kāngi",
+  "evidence": {
+   "page": 101,
+   "headword_normalized": "kangi",
+   "page_senses": [
+    "an s-shaped hook of iron"
+   ],
+   "verdict": "merged_under_variant",
+   "reason": "headword rewritten but sense matches",
+   "matched_headword": "kāŋi",
+   "score": 6.833,
+   "alias_forms": [
+    "kangi"
+   ]
+  }
+ },
+ {
+  "entry_id": "har:meca",
+  "alias": "mäčča",
+  "evidence": {
+   "page": 111,
+   "headword_normalized": "macca",
+   "page_senses": [
+    "wash clothes",
+    "sell (in slang)"
+   ],
+   "verdict": "merged_under_variant",
+   "reason": "headword rewritten but sense matches",
+   "matched_headword": "mēča",
+   "score": 5.88,
+   "alias_forms": [
+    "macca"
+   ]
+  }
+ },
+ {
+  "entry_id": "har:amalata",
+  "alias": "(a)mälaṭa",
+  "evidence": {
+   "page": 115,
+   "headword_normalized": "a malata",
+   "page_senses": [
+    "escape"
+   ],
+   "verdict": "merged_under_variant",
+   "reason": "headword rewritten but sense matches",
+   "matched_headword": "amalata",
+   "score": 6.467,
+   "alias_forms": [
+    "amalata",
+    "malata"
+   ]
+  }
+ },
+ {
+  "entry_id": "har:a-qlaqala",
+  "alias": "(tä)qlāqäla",
+  "evidence": {
+   "page": 132,
+   "headword_normalized": "ta qlaqala",
+   "page_senses": [
+    "be mixed together, be intermingled"
+   ],
+   "verdict": "merged_under_variant",
+   "reason": "headword rewritten but sense matches",
+   "matched_headword": "(a)qläqäla",
+   "score": 6.807,
+   "alias_forms": [
+    "qlaqala",
+    "taqlaqala"
+   ]
+  }
+ },
+ {
+  "entry_id": "har:qatara",
+  "alias": "(a)qāṭära",
+  "evidence": {
+   "page": 139,
+   "headword_normalized": "a qatara",
+   "page_senses": [
+    "line up in a circle"
+   ],
+   "verdict": "merged_under_variant",
+   "reason": "headword rewritten but sense matches",
+   "matched_headword": "qāṭära",
+   "score": 6.554,
+   "alias_forms": [
+    "aqatara",
+    "qatara"
+   ]
+  }
+ },
+ {
+  "entry_id": "har:sabaha",
+  "alias": "sābaḥa",
+  "evidence": {
+   "page": 144,
+   "headword_normalized": "sabaha",
+   "page_senses": [
+    "be fat (animal), be fertile’;"
+   ],
+   "verdict": "merged_under_variant",
+   "reason": "headword rewritten but sense matches",
+   "matched_headword": "sābaħa",
+   "score": 6.455,
+   "alias_forms": [
+    "sabaha"
+   ]
+  }
+ },
+ {
+  "entry_id": "har:sarara",
+  "alias": "säraära",
+  "evidence": {
+   "page": 150,
+   "headword_normalized": "saraara",
+   "page_senses": [
+    "mount (male on female)"
+   ],
+   "verdict": "merged_under_variant",
+   "reason": "headword rewritten but sense matches",
+   "matched_headword": "ṣärära",
+   "score": 6.533,
+   "alias_forms": [
+    "saraara"
+   ]
+  }
+ },
+ {
+  "entry_id": "har:way",
+  "alias": "wəy",
+  "evidence": {
+   "page": 170,
+   "headword_normalized": "wəy",
+   "page_senses": [
+    "hot"
+   ],
+   "verdict": "merged_under_variant",
+   "reason": "headword rewritten but sense matches",
+   "matched_headword": "wāy",
+   "score": 6.167,
+   "alias_forms": [
+    "wəy"
+   ]
+  }
+ }
+]
