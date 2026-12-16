@@ -24,6 +24,7 @@ the tag report.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import math
 import re
@@ -38,8 +39,22 @@ if str(ROOT) not in sys.path:
 
 DEFAULT_PAIRS = ROOT / "results" / "sentence_pairs.jsonl"
 DEFAULT_TAGGED = ROOT / "results" / "sentence_pairs_tagged.jsonl"
+DEFAULT_TAGGED_V2 = ROOT / "results" / "sentence_pairs_tagged_v2.jsonl"
 DEFAULT_SPLITS = ROOT / "data" / "mt_sent"
 DEFAULT_REPORT = ROOT / "results" / "sent_tags_report.json"
+DEFAULT_REPORT_V2 = ROOT / "results" / "sent_tags_report_v2.json"
+
+# Read-only external lexicons.  The path is an input, not something this repo
+# owns; callers can override it and the loader degrades to whatever is present.
+DEFAULT_LEXICON_DIR = Path("/home/hash/projects/harari/external_sources/corpus")
+DEFAULT_LEXICON_V1 = ROOT / "results" / "lexicon_v1.json"
+
+# Lexicon-overlap decision rule.  A share is the fraction of tokens matched by
+# a language's lexicon (shared tokens are split fractionally).  A language wins
+# only with both a real share and a clear lead, so one ambiguous gloss cannot
+# decide a tag.  The values are calibrated in docs/sent_tags.md.
+LEXICON_MIN_SHARE = 0.5
+LEXICON_MARGIN = 0.2
 
 LANGUAGES = ("en", "am", "om", "de", "ar", "other", "unknown")
 SCRIPT_STYLES = ("fidel", "latin_plain", "latin_academic", "arabic", "mixed")
@@ -247,11 +262,296 @@ def _latin_lang(text: str) -> dict:
 
 
 # ---------------------------------------------------------------------------
+# Lexicon-overlap classifier (second pass)
+# ---------------------------------------------------------------------------
+# Why: the script/function-word rules above are strong on running text but a
+# one-word gloss ("furmaata", "አዞ") often has no function word and no spelling
+# cue, so 27% of pairs stayed unknown.  The project already has lexicons; a
+# token that is attested for exactly one language is much better evidence than
+# guessing from the source label.
+#
+# A token attested in several lexicons gets fractional weight (1/n), the same
+# idea the Latin profiles use.  A language wins only when its share reaches
+# ``LEXICON_MIN_SHARE`` and leads the runner-up by ``LEXICON_MARGIN``;
+# otherwise the honest answer is still ``unknown`` - never a majority vote.
+
+#: Lexicon language name -> target_lang tag.  ``other`` is Harari itself, the
+#: same convention pass 1 uses for a text that is not one of the named targets.
+LEXICON_TAGS = {"harari": "other", "amharic": "am", "oromo": "om", "english": "en"}
+
+#: ``{language: {"latin": frozenset, "ethiopic": frozenset}}``.
+Lexicons = dict[str, dict[str, frozenset[str]]]
+
+
+_ETHIOPIC_RUN = re.compile(r"[\u1200-\u139F\u2D80-\u2DDF\uAB00-\uAB2F]+")
+
+
+def _ethiopic_tokens(text: str) -> list[str]:
+    """Ethiopic letter runs only, so punctuation never joins a word."""
+    return _ETHIOPIC_RUN.findall(text or "")
+
+
+def _lexicon_tokens(text: str) -> list[str]:
+    """Latin + Ethiopic word tokens, with apostrophe glyphs unified."""
+    latin = [token.replace("’", "'") for token in _latin_tokens(text)]
+    return latin + _ethiopic_tokens(text)
+
+
+def _token_membership(lexicons: Lexicons) -> dict[str, frozenset[str]]:
+    """One lookup from a token to every language whose lexicon attests it."""
+    table: dict[str, set[str]] = defaultdict(set)
+    for language, scripts in lexicons.items():
+        for forms in scripts.values():
+            for token in forms:
+                table[token].add(language)
+    return {token: frozenset(languages) for token, languages in table.items()}
+
+
+_MEMBERSHIP_CACHE: dict[int, tuple[Lexicons, dict[str, frozenset[str]]]] = {}
+
+
+def _membership_for(lexicons: Lexicons) -> dict[str, frozenset[str]]:
+    """Cached membership table; calibration calls this tens of thousands of times."""
+    cached = _MEMBERSHIP_CACHE.get(id(lexicons))
+    if cached is not None and cached[0] is lexicons:
+        return cached[1]
+    membership = _token_membership(lexicons)
+    _MEMBERSHIP_CACHE[id(lexicons)] = (lexicons, membership)
+    return membership
+
+
+def lexicon_shares(text: str, lexicons: Lexicons) -> dict[str, float]:
+    """Per-language share of ``text`` tokens attested in that lexicon.
+
+    The denominator is every word token, including tokens no lexicon knows:
+    a short gloss with one hit and three misses is weaker evidence than a
+    one-word gloss that hits, and the share says so.
+    """
+    tokens = _lexicon_tokens(text)
+    if not tokens:
+        return {}
+    membership = _membership_for(lexicons)
+    scores: Counter = Counter()
+    for token in tokens:
+        languages = membership.get(token)
+        if not languages:
+            continue
+        weight = 1.0 / len(languages)
+        for language in languages:
+            scores[language] += weight
+    return {language: score / len(tokens) for language, score in scores.items()}
+
+
+def lexicon_target_lang(
+    text: str,
+    lexicons: Lexicons,
+    min_share: float = LEXICON_MIN_SHARE,
+    margin: float = LEXICON_MARGIN,
+) -> dict:
+    """Lexicon-only language tag with an explicit abstention.
+
+    Returns ``{lang, confidence, evidence, shares}``.  ``lang`` is a
+    target_lang code (am/en/om/other) or ``unknown`` when the best language
+    misses the minimum share or the margin over the runner-up.
+    """
+    shares = lexicon_shares(text, lexicons)
+    ranked = sorted(shares.items(), key=lambda item: (-item[1], item[0]))
+    best, best_share = ranked[0] if ranked else ("", 0.0)
+    runner_up = ranked[1][1] if len(ranked) > 1 else 0.0
+    evidence = [
+        "lexicon shares "
+        + ", ".join(f"{language} {value:.2f}" for language, value in ranked[:4])
+        if ranked
+        else "no lexicon tokens",
+        f"best {best or 'none'} {best_share:.2f}, runner-up {runner_up:.2f}",
+        f"need share >= {min_share:.2f} and margin >= {margin:.2f}",
+    ]
+    if best and best_share >= min_share and best_share - runner_up >= margin:
+        return {
+            "lang": LEXICON_TAGS[best],
+            "confidence": round(min(0.95, best_share), 3),
+            "evidence": evidence,
+            "shares": {key: round(value, 3) for key, value in ranked},
+        }
+    return {
+        "lang": "unknown",
+        "confidence": 0.0,
+        "evidence": ["no lexicon language cleared the margin", *evidence],
+        "shares": {key: round(value, 3) for key, value in ranked},
+    }
+
+
+def _load_word_list(path: Path) -> list[str]:
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def load_lexicons(
+    lexicon_dir: Path = DEFAULT_LEXICON_DIR,
+    lexicon_v1: Path = DEFAULT_LEXICON_V1,
+) -> tuple[Lexicons, dict]:
+    """Build the four lexicons from the project's read-only files.
+
+    Harari Latin evidence comes from ``results/lexicon_v1.json`` only.
+    ``harari_latin_lexicon.json`` was inspected but is mostly English
+    headwords (about, abstract, accent, ...); using it wholesale made English
+    phrases look Harari (English calibration fell from 0.96 to 0.64
+    agreement-when-fired), so it is deliberately not loaded.
+    """
+    directory = Path(lexicon_dir)
+    languages: dict[str, dict[str, set[str]]] = {
+        language: {"latin": set(), "ethiopic": set()}
+        for language in LEXICON_TAGS
+    }
+    provenance: list[dict] = []
+
+    def add(language: str, script: str, forms) -> int:
+        before = len(languages[language][script])
+        languages[language][script].update(forms)
+        return len(languages[language][script]) - before
+
+    fidel_path = directory / "harari_fidel_lexicon.json"
+    if fidel_path.exists():
+        forms = []
+        for word in _load_word_list(fidel_path):
+            forms.extend(_ethiopic_tokens(word))
+        added = add("harari", "ethiopic", forms)
+        provenance.append({"file": str(fidel_path), "language": "harari",
+                           "script": "ethiopic", "added": added})
+
+    amharic_path = directory / "amharic_fidel_lexicon.json"
+    if amharic_path.exists():
+        forms = []
+        for word in _load_word_list(amharic_path):
+            forms.extend(_ethiopic_tokens(word))
+        added = add("amharic", "ethiopic", forms)
+        provenance.append({"file": str(amharic_path), "language": "amharic",
+                           "script": "ethiopic", "added": added})
+
+    oromo_path = directory / "harari_oromo_amharic.jsonl"
+    if oromo_path.exists():
+        forms = set(_OM_WORDS)
+        with oromo_path.open(encoding="utf-8") as handle:
+            for line in handle:
+                line = line.strip()
+                if not line:
+                    continue
+                for sentence in json.loads(line).get("oromo") or []:
+                    forms.update(token.replace("’", "'") for token in _latin_tokens(sentence))
+        added = add("oromo", "latin", forms)
+        provenance.append({"file": str(oromo_path), "language": "oromo",
+                           "script": "latin", "added": added})
+    else:
+        add("oromo", "latin", _OM_WORDS)
+        provenance.append({"file": "harari_ctx.langtag:_OM_WORDS",
+                           "language": "oromo", "script": "latin",
+                           "added": len(_OM_WORDS)})
+
+    add("english", "latin", _EN_WORDS)
+    provenance.append({"file": "harari_ctx.langtag:_EN_WORDS",
+                       "language": "english", "script": "latin",
+                       "added": len(_EN_WORDS)})
+
+    v1_path = Path(lexicon_v1)
+    if v1_path.exists():
+        unified = json.loads(v1_path.read_text(encoding="utf-8"))
+        latin: set[str] = set()
+        ethiopic: set[str] = set()
+        for entry in unified.get("lexemes", {}).values():
+            scripts = entry.get("scripts", {})
+            for form in scripts.get("latin", []):
+                latin.update(token.replace("’", "'")
+                             for token in _latin_tokens(form.get("form", "")))
+            for form in scripts.get("geez", []):
+                ethiopic.update(_ethiopic_tokens(form.get("form", "")))
+        provenance.append({"file": str(v1_path), "language": "harari",
+                           "script": "latin", "added": add("harari", "latin", latin)})
+        provenance.append({"file": str(v1_path), "language": "harari",
+                           "script": "ethiopic", "added": add("harari", "ethiopic", ethiopic)})
+
+    excluded = directory / "harari_latin_lexicon.json"
+    if excluded.exists():
+        provenance.append({
+            "file": str(excluded),
+            "language": "harari",
+            "script": "latin",
+            "added": 0,
+            "excluded_because": (
+                "contains English headwords; Harari Latin forms come from "
+                "results/lexicon_v1.json instead"
+            ),
+        })
+
+    frozen: Lexicons = {
+        language: {script: frozenset(forms) for script, forms in scripts.items()}
+        for language, scripts in languages.items()
+    }
+    return frozen, {
+        "sources": provenance,
+        "sizes": {
+            language: {script: len(forms) for script, forms in scripts.items()}
+            for language, scripts in frozen.items()
+        },
+    }
+
+
+def calibrate_lexicons(
+    rows: list[dict],
+    lexicons: Lexicons,
+    min_share: float = LEXICON_MIN_SHARE,
+    margin: float = LEXICON_MARGIN,
+) -> dict:
+    """Agreement of the lexicon rule with pass-1 labels, per language.
+
+    Pass 1's labels are heuristics, not gold, so this measures agreement with
+    the existing tags - not accuracy.  ``agreement`` is over every row of that
+    label (abstentions count against it); ``agreement_when_fired`` is over the
+    rows where the lexicon rule committed.  Both are reported because one
+    number alone would hide the coverage/precision trade-off.
+    """
+    by_language: dict[str, dict] = {}
+    fired_total = agreed_total = rows_total = 0
+    for tag in ("am", "en", "om", "other"):
+        group = [row for row in rows if row.get("target_lang") == tag]
+        predictions: Counter = Counter()
+        fired = agreed = 0
+        for row in group:
+            result = lexicon_target_lang(row.get("parallel", ""), lexicons, min_share, margin)
+            predictions[result["lang"]] += 1
+            if result["lang"] != "unknown":
+                fired += 1
+                if result["lang"] == tag:
+                    agreed += 1
+        rows_total += len(group)
+        fired_total += fired
+        agreed_total += agreed
+        by_language[tag] = {
+            "rows": len(group),
+            "fired": fired,
+            "agreed": agreed,
+            "agreement": round(agreed / len(group), 3) if group else None,
+            "agreement_when_fired": round(agreed / fired, 3) if fired else None,
+            "predictions": dict(sorted(predictions.items())),
+        }
+    return {
+        "by_language": by_language,
+        "overall": {
+            "rows": rows_total,
+            "fired": fired_total,
+            "agreed": agreed_total,
+            "agreement": round(agreed_total / rows_total, 3) if rows_total else None,
+            "agreement_when_fired": (
+                round(agreed_total / fired_total, 3) if fired_total else None
+            ),
+        },
+    }
+
+
+# ---------------------------------------------------------------------------
 # Public taggers
 # ---------------------------------------------------------------------------
 
-def target_lang(text: str) -> dict:
-    """Heuristic language of the translation side of a pair.
+def _target_lang_heuristic(text: str) -> dict:
+    """Pass-1 script/function-word rules, unchanged.
 
     Returns ``{lang, confidence, evidence}`` with lang in en/am/om/de/ar/other/
     unknown.  ``other`` means the text is recognisably not one of the named
@@ -332,9 +632,27 @@ def target_lang(text: str) -> dict:
     }
 
 
-def tag_row(row: dict) -> dict:
+def target_lang(text: str, lexicons: Lexicons | None = None) -> dict:
+    """Pass-1 tag, optionally falling back to the lexicon-overlap rule.
+
+    The documented script/function-word rules run first and are never
+    overridden.  ``lexicons=None`` reproduces pass 1 exactly; when lexicons are
+    supplied, only an ``unknown`` result is retried, and the two evidence lists
+    are kept so the report can show why a row moved.
+    """
+    result = _target_lang_heuristic(text)
+    if result["lang"] != "unknown" or lexicons is None:
+        return result
+    fallback = lexicon_target_lang(text, lexicons)
+    if fallback["lang"] == "unknown":
+        return result
+    fallback["evidence"] = [*result["evidence"], *fallback["evidence"]]
+    return fallback
+
+
+def tag_row(row: dict, lexicons: Lexicons | None = None) -> dict:
     """Return a copy of a pair with the three tag fields added."""
-    target = target_lang(row.get("parallel", ""))
+    target = target_lang(row.get("parallel", ""), lexicons)
     tagged = dict(row)
     tagged["target_lang"] = target["lang"]
     tagged["target_lang_confidence"] = target["confidence"]
@@ -429,6 +747,15 @@ def _pipeline_rows(psd, rows: list[dict], min_tokens: int, max_tokens: int) -> l
     in_range, _ = psd.filter_length(confident, min_tokens, max_tokens)
     deduped = psd.dedupe_rows(in_range)
     return psd.drop_containment(deduped)
+
+
+def _split_hashes(out_dir: Path) -> dict[str, str]:
+    """SHA-256 of every emitted split file, to prove membership did not move."""
+    hashes: dict[str, str] = {}
+    for path in sorted(Path(out_dir).glob("*")):
+        if path.suffix in {".src", ".tgt", ".direction"}:
+            hashes[path.name] = hashlib.sha256(path.read_bytes()).hexdigest()
+    return hashes
 
 
 def rebuild_splits(
@@ -586,6 +913,194 @@ def build_report(rows: list[dict], limit: int = 25) -> dict:
 
 
 # ---------------------------------------------------------------------------
+# Second pass: lexicon re-tagging and its report
+# ---------------------------------------------------------------------------
+
+def _v2_example(row: dict, lexicons: Lexicons) -> dict:
+    shares = lexicon_shares(row.get("parallel", ""), lexicons)
+    ranked = sorted(shares.items(), key=lambda item: (-item[1], item[0]))
+    return {
+        "source_file": row.get("source_file", ""),
+        "locator": row.get("locator", ""),
+        "lang": row.get("lang", ""),
+        "target_lang_pass1": row.get("target_lang_pass1", ""),
+        "target_lang": row.get("target_lang", ""),
+        "target_lang_confidence": row.get("target_lang_confidence", 0),
+        "parallel": row.get("parallel", "")[:200],
+        "harari": row.get("harari", "")[:120],
+        "lexicon_shares": {language: round(value, 3) for language, value in ranked[:4]},
+    }
+
+
+def retag_unknown(
+    rows: list[dict],
+    lexicons: Lexicons,
+    min_share: float = LEXICON_MIN_SHARE,
+    margin: float = LEXICON_MARGIN,
+) -> list[dict]:
+    """Second-pass tag: only ``unknown`` rows may move, old tag preserved.
+
+    Every row gets ``target_lang_pass1`` so a later review can always compare
+    the two passes.  A non-unknown pass-1 tag is copied through untouched.
+    """
+    out: list[dict] = []
+    for row in rows:
+        tagged = dict(row)
+        pass1 = row.get("target_lang", "")
+        tagged["target_lang_pass1"] = pass1
+        if pass1 == "unknown":
+            result = lexicon_target_lang(row.get("parallel", ""), lexicons, min_share, margin)
+            if result["lang"] != "unknown":
+                tagged["target_lang"] = result["lang"]
+                tagged["target_lang_confidence"] = result["confidence"]
+        out.append(tagged)
+    return out
+
+
+def build_v2_report(
+    rows: list[dict],
+    tagged_v2: list[dict],
+    lexicons: Lexicons,
+    provenance: dict,
+    calibration: dict,
+    min_share: float = LEXICON_MIN_SHARE,
+    margin: float = LEXICON_MARGIN,
+    limit: int = 5,
+    split_rebuild: dict | None = None,
+) -> dict:
+    """Everything in results/sent_tags_report_v2.json."""
+    unknown = [row for row in rows if row.get("target_lang") == "unknown"]
+    resolved = [
+        row for row in tagged_v2
+        if row.get("target_lang_pass1") == "unknown" and row.get("target_lang") != "unknown"
+    ]
+    remaining = [row for row in tagged_v2 if row.get("target_lang") == "unknown"]
+
+    examples: dict[str, list] = defaultdict(list)
+    for row in resolved:
+        tag = row.get("target_lang", "")
+        if len(examples[tag]) < limit:
+            examples[tag].append(_v2_example(row, lexicons))
+    if remaining:
+        examples["unknown"] = [_v2_example(row, lexicons) for row in remaining[:10]]
+
+    reasons: Counter = Counter()
+    for row in remaining:
+        shares = lexicon_shares(row.get("parallel", ""), lexicons)
+        reasons["no_lexicon_tokens" if not shares else "no_margin"] += 1
+
+    return {
+        "generated_by": "harari_ctx.langtag",
+        "source": str(DEFAULT_TAGGED.relative_to(ROOT)),
+        "output": str(DEFAULT_TAGGED_V2.relative_to(ROOT)),
+        "rows": len(rows),
+        "rule": {
+            "min_share": min_share,
+            "margin": margin,
+            "decision": (
+                "a language wins only when its token share is >= min_share and "
+                "leads the runner-up by >= margin; otherwise the row stays unknown"
+            ),
+            "shared_tokens": "a token attested in n lexicons contributes 1/n to each",
+            "why_no_majority_vote": (
+                "the source lang label and the most common lexicon are not "
+                "evidence about this text, so ties abstain instead of guessing"
+            ),
+        },
+        "lexicons": provenance,
+        "calibration": {
+            "note": (
+                "The lexicon rule alone, applied to rows pass 1 already "
+                "labelled.  Pass-1 tags are heuristics, not gold, so these are "
+                "agreement rates, not accuracy."
+            ),
+            **calibration,
+        },
+        "unknown_rows_pass1": len(unknown),
+        "resolved": len(resolved),
+        "resolved_by_target_lang": dict(sorted(Counter(
+            row.get("target_lang", "") for row in resolved
+        ).items())),
+        "remaining_unknown": len(remaining),
+        "remaining_unknown_by_reason": dict(sorted(reasons.items())),
+        "remaining_unknown_by_source_label": dict(sorted(Counter(
+            row.get("lang", "") for row in remaining
+        ).items())),
+        "pass1_distribution": _counts(rows, "target_lang"),
+        "v2_distribution": _counts(tagged_v2, "target_lang"),
+        "examples": dict(sorted(examples.items())),
+        "split_rebuild": split_rebuild,
+        "limits": [
+            "Lexicon membership is evidence, not a translation judgement.",
+            "One-word glosses can hit exactly one lexicon and still be a loanword.",
+            "Oromo and Harari share many Latin word shapes, so ambiguous rows abstain.",
+            "The pass-1 labels used for calibration are themselves heuristics; the low 'other' agreement mostly reflects pass 1's marker proxy, not proof that the rows are Harari.",
+            "English has only a stopword list, so English content words may stay unknown.",
+        ],
+    }
+
+
+def run_lexicon_pass(
+    tagged_path: Path = DEFAULT_TAGGED,
+    out_path: Path = DEFAULT_TAGGED_V2,
+    report_path: Path = DEFAULT_REPORT_V2,
+    out_dir: Path = DEFAULT_SPLITS,
+    lexicon_dir: Path = DEFAULT_LEXICON_DIR,
+    lexicon_v1: Path = DEFAULT_LEXICON_V1,
+    min_share: float = LEXICON_MIN_SHARE,
+    margin: float = LEXICON_MARGIN,
+    min_tokens: int = 2,
+    max_tokens: int = 40,
+    seed: int = 1729,
+    rebuild: bool = True,
+) -> dict:
+    """Re-tag unknown rows, optionally rebuild the manifest, write the report.
+
+    The split rebuild is allowed only because tags are additive: the splitter's
+    filters and grouping never read ``target_lang``.  Hashes of every split file
+    are compared before and after and a change is a hard error, not a warning.
+    """
+    rows = load_jsonl(Path(tagged_path))
+    lexicons, provenance = load_lexicons(lexicon_dir, lexicon_v1)
+    calibration = calibrate_lexicons(rows, lexicons, min_share, margin)
+    tagged_v2 = retag_unknown(rows, lexicons, min_share, margin)
+    write_jsonl(Path(out_path), tagged_v2)
+
+    manifest = None
+    split_rebuild = {"ran": False}
+    if rebuild:
+        before = _split_hashes(out_dir)
+        manifest = rebuild_splits(Path(out_path), out_dir, min_tokens, max_tokens, seed)
+        after = _split_hashes(out_dir)
+        if before != after:
+            changed = sorted(
+                name for name in set(before) | set(after)
+                if before.get(name) != after.get(name)
+            )
+            raise RuntimeError(f"split membership changed for {changed}")
+        split_rebuild = {
+            "ran": True,
+            "membership_unchanged": True,
+            "files": {
+                name: {"sha256_before": before[name], "sha256_after": after[name]}
+                for name in sorted(before)
+            },
+            "manifest_tags_regenerated": True,
+        }
+
+    report = build_v2_report(
+        rows, tagged_v2, lexicons, provenance, calibration,
+        min_share, margin, split_rebuild=split_rebuild,
+    )
+    Path(report_path).parent.mkdir(parents=True, exist_ok=True)
+    Path(report_path).write_text(
+        json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
+    return {"report": report, "manifest": manifest}
+
+
+# ---------------------------------------------------------------------------
 # CLI
 # ---------------------------------------------------------------------------
 
@@ -620,7 +1135,39 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--min-tokens", type=int, default=2)
     parser.add_argument("--max-tokens", type=int, default=40)
     parser.add_argument("--seed", type=int, default=1729)
+    parser.add_argument(
+        "--lexicon-pass", action="store_true",
+        help="re-tag only unknown rows with the lexicon rule and write the v2 report",
+    )
+    parser.add_argument("--tagged-v2", type=Path, default=DEFAULT_TAGGED_V2)
+    parser.add_argument("--report-v2", type=Path, default=DEFAULT_REPORT_V2)
+    parser.add_argument("--lexicon-dir", type=Path, default=DEFAULT_LEXICON_DIR)
+    parser.add_argument("--lexicon-v1", type=Path, default=DEFAULT_LEXICON_V1)
+    parser.add_argument("--min-share", type=float, default=LEXICON_MIN_SHARE)
+    parser.add_argument("--margin", type=float, default=LEXICON_MARGIN)
+    parser.add_argument("--no-rebuild", action="store_true")
     args = parser.parse_args(argv)
+
+    if args.lexicon_pass:
+        result = run_lexicon_pass(
+            args.tagged, args.tagged_v2, args.report_v2, args.out,
+            args.lexicon_dir, args.lexicon_v1, args.min_share, args.margin,
+            args.min_tokens, args.max_tokens, args.seed, not args.no_rebuild,
+        )
+        report = result["report"]
+        print(
+            f"resolved {report['resolved']} of {report['unknown_rows_pass1']} unknown "
+            f"({', '.join(f'{k} {v}' for k, v in report['resolved_by_target_lang'].items())}); "
+            f"{report['remaining_unknown']} remain unknown",
+            file=sys.stderr,
+        )
+        if result["manifest"] is not None:
+            print(
+                f"splits rebuilt, membership unchanged "
+                f"({result['manifest']['totals']['rows']} rows)",
+                file=sys.stderr,
+            )
+        return 0
 
     result = run_all(
         args.pairs, args.tagged, args.out, args.report,
