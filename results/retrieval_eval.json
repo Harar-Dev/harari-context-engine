@@ -1,0 +1,269 @@
+{
+  "schema_version": "retrieval_eval.v1",
+  "generated_by": "harari_ctx/retrieval.py",
+  "task": "word-level glossing: Harari form -> ranked gloss candidates",
+  "inputs": {
+    "lexicon": "/home/hash/.local/share/opencode/worktree/c6f6ae/retrieval/results/lexicon_v1.json",
+    "clean_glosses": "/home/hash/.local/share/opencode/worktree/c6f6ae/retrieval/results/clean_glosses.json",
+    "eval": "/home/hash/.local/share/opencode/worktree/c6f6ae/retrieval/data/mt/eval.src"
+  },
+  "lexicon": {
+    "lexemes": 19131,
+    "latin_keys": 7334,
+    "canonical_keys": 9305,
+    "geez_keys": 18436,
+    "arabic_keys": 6986
+  },
+  "ladder": [
+    "1. exact normalized match (normalize() on Latin headwords)",
+    "2. canonical transliteration match (to_canonical())",
+    "3. script-form match (normalize_ethiopic / normalize_arabic; parenthetical variants expanded)",
+    "4. bounded edit distance: 0 edits for keys <4 chars, 1 for 4-7, 2 for 8+ (same script only)"
+  ],
+  "hit_rule": "candidate gloss-token set intersects the reference-set token set; normalize_gloss on both sides, whitespace tokens, non-empty intersection. Reference set = eval.tgt + atomic references from clean_glosses. No candidate means a miss.",
+  "k": 5,
+  "scores": {
+    "ALL": {
+      "rows": 642,
+      "coverage": 1.0,
+      "top1": 0.9813,
+      "top5": 1.0,
+      "strict_top1": 0.9813,
+      "strict_top5": 1.0,
+      "raw_reference_top1": 0.9813,
+      "raw_reference_top5": 1.0,
+      "retrieval_chrF": 74.6824
+    },
+    "har-am": {
+      "rows": 583,
+      "coverage": 1.0,
+      "top1": 0.9811,
+      "top5": 1.0,
+      "strict_top1": 0.9811,
+      "strict_top5": 1.0,
+      "raw_reference_top1": 0.9811,
+      "raw_reference_top5": 1.0,
+      "retrieval_chrF": 75.5474
+    },
+    "har-en": {
+      "rows": 59,
+      "coverage": 1.0,
+      "top1": 0.9831,
+      "top5": 1.0,
+      "strict_top1": 0.9831,
+      "strict_top5": 1.0,
+      "raw_reference_top1": 0.9831,
+      "raw_reference_top5": 1.0,
+      "retrieval_chrF": 68.7531
+    }
+  },
+  "generalization": {
+    "eval_rows": 642,
+    "exact_script_match_rows": 638,
+    "exact_script_match_coverage": 0.9938,
+    "note": "Coverage here is lookup coverage, not generalization. The eval rows are drawn from the same dictionary that built the lexicon, so their forms (and glosses) are in the index; the MT split itself shares no surface forms with train.src, but that does not keep the lexicon from containing them. A form that is not in the lexicon returns no candidate at all, so unseen-form coverage is 0 by construction. Treat these scores as an upper bound for covered words, not as evidence about OOV words."
+  },
+  "nllb_comparison": {
+    "note": "chrF and hit rate are different metrics: chrF is character n-gram F-score against one reference string, hit rate is set overlap of a reference set. retrieval_chrF uses the same chrF implementation and single reference so those numbers are directly comparable; hit rate is the metric this baseline is actually about.",
+    "runs": [
+      {
+        "run": "mt_run1_narrow",
+        "metric": "chrF",
+        "overall": 5.2423,
+        "per_direction": {
+          "har-am": 5.0182,
+          "har-en": 7.1308
+        }
+      },
+      {
+        "run": "mt_run2_wide",
+        "metric": "chrF",
+        "overall": 7.5698,
+        "per_direction": {
+          "har-am": 7.586,
+          "har-en": 7.5479
+        }
+      }
+    ]
+  },
+  "examples": [
+    {
+      "source": "ሐለፋ",
+      "reference": "ፈጠነ",
+      "direction": "har-am",
+      "candidates": [
+        {
+          "lexeme": "ሐለፋ",
+          "rung": "script",
+          "glosses": [
+            "ፈጠነ"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ሐላል",
+      "reference": "በሃይማኖት እንዲደረግ የተፈቀደ",
+      "direction": "har-am",
+      "candidates": [
+        {
+          "lexeme": "ሐላል",
+          "rung": "script",
+          "glosses": [
+            "በሃይማኖት እንዲደረግ የተፈቀደ",
+            "በሐይማኖት እንዲደረግ የተፈቀደ"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ሐላል",
+      "reference": "በሐይማኖት እንዲደረግ የተፈቀደ",
+      "direction": "har-am",
+      "candidates": [
+        {
+          "lexeme": "ሐላል",
+          "rung": "script",
+          "glosses": [
+            "በሃይማኖት እንዲደረግ የተፈቀደ",
+            "በሐይማኖት እንዲደረግ የተፈቀደ"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ሐልሊ ሚጅጃ",
+      "reference": "የመፍትሔ እርምጃ",
+      "direction": "har-am",
+      "candidates": [
+        {
+          "lexeme": "ሐልሊ ሚጅጃ",
+          "rung": "script",
+          "glosses": [
+            "የመፍትሔ እርምጃ"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ሐስቢ ዘልኻና",
+      "reference": "ያልታሰረ",
+      "direction": "har-am",
+      "candidates": [
+        {
+          "lexeme": "ሐስቢ ዘልኻና",
+          "rung": "script",
+          "glosses": [
+            "ያልታሰረ"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ሐርሺ ሐበሮ",
+      "reference": "የእርሻ እናት",
+      "direction": "har-am",
+      "candidates": [
+        {
+          "lexeme": "ሐርሺ ሐበሮ",
+          "rung": "script",
+          "glosses": [
+            "የእርሻ እናት"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ሐቅቤ መቃነን",
+      "reference": "እውነቱን ማግኘት (መስራት)",
+      "direction": "har-am",
+      "candidates": [
+        {
+          "lexeme": "ሐቅቤ መቃነን",
+          "rung": "script",
+          "glosses": [
+            "(Oromo) dhugaa argachuu/ hordofuu/",
+            "እውነቱን ማግኘት (መስራት)"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ሐበሪ",
+      "reference": "አበባ",
+      "direction": "har-am",
+      "candidates": [
+        {
+          "lexeme": "habari",
+          "rung": "script",
+          "glosses": [
+            "blossom"
+          ]
+        },
+        {
+          "lexeme": "ሐበሪ",
+          "rung": "script",
+          "glosses": [
+            "አበባ"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ሐበሻ አሚር",
+      "reference": "የአበሻ ንጉስ",
+      "direction": "har-am",
+      "candidates": [
+        {
+          "lexeme": "ሐበሻ አሚር",
+          "rung": "script",
+          "glosses": [
+            "የአበሻ ንጉስ"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ሐቢ ኩቱብ",
+      "reference": "ተውኔት",
+      "direction": "har-am",
+      "candidates": [
+        {
+          "lexeme": "ሐቢ ኩቱብ",
+          "rung": "script",
+          "glosses": [
+            "ተውኔት"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ሐትቲ ሐትቲ",
+      "reference": "ሰኞ ማክሰኞ ጨዋታ",
+      "direction": "har-am",
+      "candidates": [
+        {
+          "lexeme": "ሐትቲ ሐትቲ",
+          "rung": "script",
+          "glosses": [
+            "ሰኞ ማክሰኞ ጨዋታ"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ሐኒድ",
+      "reference": "ሐኒድ/ የበሰለ ስጋ/",
+      "direction": "har-am",
+      "candidates": [
+        {
+          "lexeme": "ሐኒድ",
+          "rung": "script",
+          "glosses": [
+            "ሐኒድ (የበሰለ ስጋ)"
+          ]
+        }
+      ]
+    }
+  ]
+}
