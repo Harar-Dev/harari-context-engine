@@ -1,0 +1,499 @@
+{
+  "calibration": {
+    "by_language": {
+      "am": {
+        "agreed": 11783,
+        "agreement": 0.762,
+        "agreement_when_fired": 0.962,
+        "fired": 12245,
+        "predictions": {
+          "am": 11783,
+          "other": 462,
+          "unknown": 3223
+        },
+        "rows": 15468
+      },
+      "en": {
+        "agreed": 163,
+        "agreement": 0.477,
+        "agreement_when_fired": 0.964,
+        "fired": 169,
+        "predictions": {
+          "en": 163,
+          "other": 6,
+          "unknown": 173
+        },
+        "rows": 342
+      },
+      "om": {
+        "agreed": 3184,
+        "agreement": 0.997,
+        "agreement_when_fired": 1.0,
+        "fired": 3184,
+        "predictions": {
+          "om": 3184,
+          "unknown": 9
+        },
+        "rows": 3193
+      },
+      "other": {
+        "agreed": 10,
+        "agreement": 0.033,
+        "agreement_when_fired": 0.04,
+        "fired": 253,
+        "predictions": {
+          "am": 243,
+          "other": 10,
+          "unknown": 46
+        },
+        "rows": 299
+      }
+    },
+    "note": "The lexicon rule alone, applied to rows pass 1 already labelled.  Pass-1 tags are heuristics, not gold, so these are agreement rates, not accuracy.",
+    "overall": {
+      "agreed": 15140,
+      "agreement": 0.784,
+      "agreement_when_fired": 0.955,
+      "fired": 15851,
+      "rows": 19302
+    }
+  },
+  "examples": {
+    "en": [
+      {
+        "harari": "አኑም ቲማጂንተኝ፡፡",
+        "lang": "en",
+        "lexicon_shares": {
+          "english": 0.5
+        },
+        "locator": "lines 692-692",
+        "parallel": "‘am Timaj.",
+        "source_file": "files/spoken-harari-in-conversation-uzv.pdf",
+        "target_lang": "en",
+        "target_lang_confidence": 0.5,
+        "target_lang_pass1": "unknown"
+      }
+    ],
+    "om": [
+      {
+        "harari": "ሐለባ",
+        "lang": "om",
+        "lexicon_shares": {
+          "oromo": 1.0
+        },
+        "locator": "lines 1173-1176",
+        "parallel": "elme",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "om",
+        "target_lang_confidence": 0.95,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሐለብ",
+        "lang": "om",
+        "lexicon_shares": {
+          "oromo": 1.0
+        },
+        "locator": "lines 1177-1181",
+        "parallel": "luuccaa (rifeensa laafaa)",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "om",
+        "target_lang_confidence": 0.95,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሐለብ ረግጋጣ",
+        "lang": "om",
+        "lexicon_shares": {
+          "oromo": 1.0
+        },
+        "locator": "lines 1182-1185",
+        "parallel": "rifeensa jajjabaa",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "om",
+        "target_lang_confidence": 0.95,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሐለንጋ",
+        "lang": "om",
+        "lexicon_shares": {
+          "oromo": 1.0
+        },
+        "locator": "lines 1191-1194",
+        "parallel": "halangaa",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "om",
+        "target_lang_confidence": 0.95,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሐለኝ",
+        "lang": "om",
+        "lexicon_shares": {
+          "oromo": 1.0
+        },
+        "locator": "lines 1195-1198",
+        "parallel": "niinqaba",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "om",
+        "target_lang_confidence": 0.95,
+        "target_lang_pass1": "unknown"
+      }
+    ],
+    "other": [
+      {
+        "harari": "አያም",
+        "lang": "en",
+        "lexicon_shares": {
+          "harari": 1.0
+        },
+        "locator": "lines 809-810",
+        "parallel": "Ayam",
+        "source_file": "files/spoken-harari-in-conversation-uzv.pdf",
+        "target_lang": "other",
+        "target_lang_confidence": 0.95,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሴስቲና",
+        "lang": "en",
+        "lexicon_shares": {
+          "harari": 1.0
+        },
+        "locator": "lines 809-810",
+        "parallel": "Sestina",
+        "source_file": "files/spoken-harari-in-conversation-uzv.pdf",
+        "target_lang": "other",
+        "target_lang_confidence": 0.95,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ቃሊ",
+        "lang": "en",
+        "lexicon_shares": {
+          "harari": 1.0
+        },
+        "locator": "lines 2087-2088",
+        "parallel": "Qali",
+        "source_file": "files/spoken-harari-in-conversation-uzv.pdf",
+        "target_lang": "other",
+        "target_lang_confidence": 0.95,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሐፍቲ",
+        "lang": "en",
+        "lexicon_shares": {
+          "harari": 1.0
+        },
+        "locator": "lines 2102-2103",
+        "parallel": "Hafti",
+        "source_file": "files/spoken-harari-in-conversation-uzv.pdf",
+        "target_lang": "other",
+        "target_lang_confidence": 0.95,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ዚያራ",
+        "lang": "en",
+        "lexicon_shares": {
+          "harari": 1.0
+        },
+        "locator": "lines 2102-2103",
+        "parallel": "Ziyara",
+        "source_file": "files/spoken-harari-in-conversation-uzv.pdf",
+        "target_lang": "other",
+        "target_lang_confidence": 0.95,
+        "target_lang_pass1": "unknown"
+      }
+    ],
+    "unknown": [
+      {
+        "harari": "ሐሊ?",
+        "lang": "om",
+        "lexicon_shares": {},
+        "locator": "lines 1245-1249",
+        "parallel": "nijiraa?",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "unknown",
+        "target_lang_confidence": 0.125,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሐምበይ",
+        "lang": "om",
+        "lexicon_shares": {
+          "harari": 0.5,
+          "oromo": 0.5
+        },
+        "locator": "lines 1589-1592",
+        "parallel": "baga",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "unknown",
+        "target_lang_confidence": 0.0,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሐምበይሌ",
+        "lang": "om",
+        "lexicon_shares": {
+          "harari": 0.5,
+          "oromo": 0.5
+        },
+        "locator": "lines 1593-1596",
+        "parallel": "baga",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "unknown",
+        "target_lang_confidence": 0.0,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሐቃቃ",
+        "lang": "om",
+        "lexicon_shares": {
+          "harari": 0.5,
+          "oromo": 0.5
+        },
+        "locator": "lines 2320-2324",
+        "parallel": "haqaqa",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "unknown",
+        "target_lang_confidence": 0.0,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሐቤኖ",
+        "lang": "om",
+        "lexicon_shares": {},
+        "locator": "lines 2589-2598",
+        "parallel": "jaamina halkanii",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "unknown",
+        "target_lang_confidence": 0.177,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሑርሪ",
+        "lang": "om",
+        "lexicon_shares": {
+          "harari": 0.5,
+          "oromo": 0.5
+        },
+        "locator": "lines 3845-3848",
+        "parallel": "walaba",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "unknown",
+        "target_lang_confidence": 0.0,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሒጥ ባቲ",
+        "lang": "om",
+        "lexicon_shares": {},
+        "locator": "lines 4798-4808",
+        "parallel": "lakkaa'e",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "unknown",
+        "target_lang_confidence": 0.125,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሔላ",
+        "lang": "om",
+        "lexicon_shares": {
+          "harari": 0.5,
+          "oromo": 0.5
+        },
+        "locator": "lines 4847-4851",
+        "parallel": "mala",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "unknown",
+        "target_lang_confidence": 0.0,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "ሎንጊቲዩድ ሰጥራ",
+        "lang": "om",
+        "lexicon_shares": {
+          "harari": 0.25,
+          "oromo": 0.25
+        },
+        "locator": "lines 6059-6068",
+        "parallel": "sarara longitityudii",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "unknown",
+        "target_lang_confidence": 0.088,
+        "target_lang_pass1": "unknown"
+      },
+      {
+        "harari": "መስለብ",
+        "lang": "om",
+        "lexicon_shares": {},
+        "locator": "lines 7008-7017",
+        "parallel": "salaabummaa",
+        "source_file": "text/Jv7msq.txt",
+        "target_lang": "unknown",
+        "target_lang_confidence": 0.25,
+        "target_lang_pass1": "unknown"
+      }
+    ]
+  },
+  "generated_by": "harari_ctx.langtag",
+  "lexicons": {
+    "sizes": {
+      "amharic": {
+        "ethiopic": 8362,
+        "latin": 0
+      },
+      "english": {
+        "ethiopic": 0,
+        "latin": 99
+      },
+      "harari": {
+        "ethiopic": 16111,
+        "latin": 6180
+      },
+      "oromo": {
+        "ethiopic": 0,
+        "latin": 9232
+      }
+    },
+    "sources": [
+      {
+        "added": 9370,
+        "file": "/home/hash/projects/harari/external_sources/corpus/harari_fidel_lexicon.json",
+        "language": "harari",
+        "script": "ethiopic"
+      },
+      {
+        "added": 8362,
+        "file": "/home/hash/projects/harari/external_sources/corpus/amharic_fidel_lexicon.json",
+        "language": "amharic",
+        "script": "ethiopic"
+      },
+      {
+        "added": 9232,
+        "file": "/home/hash/projects/harari/external_sources/corpus/harari_oromo_amharic.jsonl",
+        "language": "oromo",
+        "script": "latin"
+      },
+      {
+        "added": 99,
+        "file": "harari_ctx.langtag:_EN_WORDS",
+        "language": "english",
+        "script": "latin"
+      },
+      {
+        "added": 6180,
+        "file": "/home/hash/.local/share/opencode/worktree/c6f6ae/langtag2/results/lexicon_v1.json",
+        "language": "harari",
+        "script": "latin"
+      },
+      {
+        "added": 6741,
+        "file": "/home/hash/.local/share/opencode/worktree/c6f6ae/langtag2/results/lexicon_v1.json",
+        "language": "harari",
+        "script": "ethiopic"
+      },
+      {
+        "added": 0,
+        "excluded_because": "contains English headwords; Harari Latin forms come from results/lexicon_v1.json instead",
+        "file": "/home/hash/projects/harari/external_sources/corpus/harari_latin_lexicon.json",
+        "language": "harari",
+        "script": "latin"
+      }
+    ]
+  },
+  "limits": [
+    "Lexicon membership is evidence, not a translation judgement.",
+    "One-word glosses can hit exactly one lexicon and still be a loanword.",
+    "Oromo and Harari share many Latin word shapes, so ambiguous rows abstain.",
+    "The pass-1 labels used for calibration are themselves heuristics; the low 'other' agreement mostly reflects pass 1's marker proxy, not proof that the rows are Harari.",
+    "English has only a stopword list, so English content words may stay unknown."
+  ],
+  "output": "results/sentence_pairs_tagged_v2.jsonl",
+  "pass1_distribution": {
+    "am": 15468,
+    "en": 342,
+    "om": 3193,
+    "other": 299,
+    "unknown": 7340
+  },
+  "remaining_unknown": 132,
+  "remaining_unknown_by_reason": {
+    "no_lexicon_tokens": 75,
+    "no_margin": 57
+  },
+  "remaining_unknown_by_source_label": {
+    "am": 1,
+    "en": 43,
+    "om": 88
+  },
+  "resolved": 7208,
+  "resolved_by_target_lang": {
+    "en": 1,
+    "om": 7199,
+    "other": 8
+  },
+  "rows": 26642,
+  "rule": {
+    "decision": "a language wins only when its token share is >= min_share and leads the runner-up by >= margin; otherwise the row stays unknown",
+    "margin": 0.2,
+    "min_share": 0.5,
+    "shared_tokens": "a token attested in n lexicons contributes 1/n to each",
+    "why_no_majority_vote": "the source lang label and the most common lexicon are not evidence about this text, so ties abstain instead of guessing"
+  },
+  "source": "results/sentence_pairs_tagged.jsonl",
+  "split_rebuild": {
+    "files": {
+      "dev.direction": {
+        "sha256_after": "b7577c5069e4c1e6eb7368dc9fc8b64f07dd6df8417d089b5c4d87fd8179fda9",
+        "sha256_before": "b7577c5069e4c1e6eb7368dc9fc8b64f07dd6df8417d089b5c4d87fd8179fda9"
+      },
+      "dev.src": {
+        "sha256_after": "4c3004aa8233f945b6f402cac20e01a4569cd013e403e64aa20f7ab52482cf2d",
+        "sha256_before": "4c3004aa8233f945b6f402cac20e01a4569cd013e403e64aa20f7ab52482cf2d"
+      },
+      "dev.tgt": {
+        "sha256_after": "cc7616cfa16a018ee57c55ddfa49790a79487ab22bfb3158a85786f55442e234",
+        "sha256_before": "cc7616cfa16a018ee57c55ddfa49790a79487ab22bfb3158a85786f55442e234"
+      },
+      "eval.direction": {
+        "sha256_after": "6a50db4020dfa343f601fb26cd9d1950a9d3dea2abdf962ce672495544ff3d03",
+        "sha256_before": "6a50db4020dfa343f601fb26cd9d1950a9d3dea2abdf962ce672495544ff3d03"
+      },
+      "eval.src": {
+        "sha256_after": "a76cbaa01f4032d788105515e3103df9fcf6e996f2c1713de466725439d60fbb",
+        "sha256_before": "a76cbaa01f4032d788105515e3103df9fcf6e996f2c1713de466725439d60fbb"
+      },
+      "eval.tgt": {
+        "sha256_after": "fc8b134296e32b78e7a364484834633b3d93d73cf72b5c4da267e3dfefe7446d",
+        "sha256_before": "fc8b134296e32b78e7a364484834633b3d93d73cf72b5c4da267e3dfefe7446d"
+      },
+      "train.direction": {
+        "sha256_after": "7a594067eebc79c93a7a8b8696c95ef001fe34502d0f3c848229366cf5f4739e",
+        "sha256_before": "7a594067eebc79c93a7a8b8696c95ef001fe34502d0f3c848229366cf5f4739e"
+      },
+      "train.src": {
+        "sha256_after": "56e55aba1291531f144c5627e1db03dc3513dfc6bebb5cfd3f02ac990268023b",
+        "sha256_before": "56e55aba1291531f144c5627e1db03dc3513dfc6bebb5cfd3f02ac990268023b"
+      },
+      "train.tgt": {
+        "sha256_after": "d447db21d832aa38ac0de4d54225e99f764c17f335eb646c0fb51e7a0d7de960",
+        "sha256_before": "d447db21d832aa38ac0de4d54225e99f764c17f335eb646c0fb51e7a0d7de960"
+      }
+    },
+    "manifest_tags_regenerated": true,
+    "membership_unchanged": true,
+    "ran": true
+  },
+  "unknown_rows_pass1": 7340,
+  "v2_distribution": {
+    "am": 15468,
+    "en": 343,
+    "om": 10392,
+    "other": 307,
+    "unknown": 132
+  }
+}

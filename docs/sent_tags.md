@@ -119,9 +119,92 @@ No disagreement reaches 0.75. The `om -> en` row is an Oromo phrase containing
 an English-looking word and is more likely a classifier false positive than a
 mislabelled pair.
 
+## Lexicon-overlap pass (v2)
+
+Pass 1 left 7,340 rows `unknown`, mostly one-word glosses with no function word
+or spelling cue. The v2 pass re-tags **only** those rows from lexicon evidence
+and leaves every pass-1 tag untouched:
+
+```
+python -m harari_ctx.langtag --lexicon-pass
+```
+
+writes `results/sentence_pairs_tagged_v2.jsonl` (old tag kept in
+`target_lang_pass1`), `results/sent_tags_report_v2.json`, and regenerates the
+manifest tag breakdowns. `--no-rebuild` skips the split rebuild.
+
+### Rule
+
+For each parallel text, every word token counts once in the denominator. A
+token attested by `n` language lexicons contributes `1/n` to each of them, the
+same fractional idea the Latin profiles use. A language wins only when its
+share is **>= 0.5** and leads the runner-up by **>= 0.2**; otherwise the row
+stays `unknown`. There is no majority vote and no use of the source `lang`
+label to fill a tie.
+
+### Lexicons
+
+| Language | Evidence | Forms |
+| --- | --- | ---: |
+| Harari (`other`) | `harari_fidel_lexicon.json` + Ge'ez forms in `results/lexicon_v1.json` | 16,111 |
+| Harari (`other`) | Latin forms in `results/lexicon_v1.json` | 6,180 |
+| Amharic (`am`) | `amharic_fidel_lexicon.json` | 8,362 |
+| Oromo (`om`) | `oromo` field of `harari_oromo_amharic.jsonl` + inline `_OM_WORDS` | 9,232 |
+| English (`en`) | inline `_EN_WORDS` stopword/word list | 99 |
+
+`harari_latin_lexicon.json` was inspected but is deliberately **not** loaded:
+it is mostly English headwords (`about`, `abstract`, `accent`, ...). Using it
+wholesale made English phrases look Harari and dropped English
+agreement-when-fired from 0.96 to 0.64.
+
+### Calibration (honesty check)
+
+The rule alone, run on rows pass 1 had already labelled. Pass-1 tags are
+heuristics, not gold, so these are agreement rates, not accuracy.
+
+| Pass-1 label | Rows | Fired | Agreed | Agreement | Agreement when fired |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| `am` | 15,468 | 12,245 | 11,783 | 0.762 | 0.962 |
+| `en` | 342 | 169 | 163 | 0.477 | 0.964 |
+| `om` | 3,193 | 3,184 | 3,184 | 0.997 | 1.000 |
+| `other` | 299 | 253 | 10 | 0.033 | 0.040 |
+| **overall** | 19,302 | 15,851 | 15,140 | 0.784 | 0.955 |
+
+The `other` number is the important bad one: pass 1's marker proxy calls many
+Amharic strings Harari (e.g. `አዞ`, `ጉዳይ መጨረስ`), so the lexicon rule mostly
+disagrees with that label. That is evidence about the proxy, not proof the
+rows are Amharic. `en` agreement is lower than when-fired because 173 of 342
+English-labelled rows have no lexicon hit at all (one-word glosses).
+
+### Result
+
+| | Rows |
+| --- | ---: |
+| Unknown before | 7,340 |
+| Resolved | 7,208 |
+| -> `om` | 7,199 |
+| -> `other` | 8 |
+| -> `en` | 1 |
+| Remaining `unknown` | 132 |
+
+The 132 remaining rows split into 75 with no lexicon token at all and 57 with
+a lexicon hit but no margin (often a word shape shared by Oromo and Harari).
+They stay `unknown` on purpose. The 8 Harari and 1 English resolutions are
+single-word glosses that hit exactly one lexicon; they are evidence-based but
+still only as good as that lexicon.
+
+The split is rebuilt from the v2 file. Split-file SHA-256 hashes are compared
+before and after and are identical (membership unchanged, leak check passes);
+only the tag breakdowns in `manifest.json` change. Final split (9,124 rows):
+`am` 6,538, `en` 307, `om` 2,160, `other` 99, `unknown` 20.
+
 ## Limits
 
 * Heuristics only. `unknown` is a real outcome, not a failure.
+* The v2 calibration for `other` is low because the pass-1 Harari marker proxy
+  over-calls Amharic; the number is reported as measured.
+* A lexicon hit is membership evidence, not a translation judgement: a
+  loanword can hit exactly one lexicon and still be misclassified.
 * English and Oromo share Latin script; short glosses cannot be separated.
 * The Harari marker share can miss Harari written in plain Amharic fidel and
   can over-count an Amharic token containing `ጨ`.

@@ -97,7 +97,7 @@
     }
   },
   "source": {
-    "path": "results/sentence_pairs_tagged.jsonl",
+    "path": "results/sentence_pairs_tagged_v2.jsonl",
     "rows": 26642
   },
   "splits": {
@@ -147,20 +147,20 @@
         "by_target_lang": {
           "am": 341,
           "en": 13,
-          "om": 47,
+          "om": 104,
           "other": 3,
-          "unknown": 58
+          "unknown": 1
         },
         "by_target_lang_confidence": {
           "am:high": 336,
           "am:medium": 5,
           "en:high": 9,
           "en:medium": 4,
-          "om:high": 15,
-          "om:medium": 32,
+          "om:high": 69,
+          "om:low": 1,
+          "om:medium": 34,
           "other:medium": 3,
-          "unknown:low": 57,
-          "unknown:none": 1
+          "unknown:low": 1
         },
         "cross_tab": {
           "am": {
@@ -171,13 +171,13 @@
             "latin_plain": 5
           },
           "om": {
-            "fidel": 47
+            "fidel": 104
           },
           "other": {
             "fidel": 3
           },
           "unknown": {
-            "fidel": 58
+            "fidel": 1
           }
         }
       }
@@ -230,21 +230,18 @@
         "by_target_lang": {
           "am": 327,
           "en": 17,
-          "om": 50,
-          "other": 4,
-          "unknown": 62
+          "om": 112,
+          "other": 4
         },
         "by_target_lang_confidence": {
           "am:high": 313,
           "am:medium": 14,
           "en:high": 9,
           "en:medium": 8,
-          "om:high": 7,
-          "om:medium": 43,
+          "om:high": 65,
+          "om:medium": 47,
           "other:low": 1,
-          "other:medium": 3,
-          "unknown:low": 60,
-          "unknown:none": 2
+          "other:medium": 3
         },
         "cross_tab": {
           "am": {
@@ -257,13 +254,10 @@
             "mixed": 1
           },
           "om": {
-            "fidel": 50
+            "fidel": 112
           },
           "other": {
             "fidel": 4
-          },
-          "unknown": {
-            "fidel": 62
           }
         }
       }
@@ -316,24 +310,24 @@
         },
         "by_target_lang": {
           "am": 5870,
-          "en": 276,
-          "om": 889,
+          "en": 277,
+          "om": 1944,
           "other": 92,
-          "unknown": 1075
+          "unknown": 19
         },
         "by_target_lang_confidence": {
           "am:high": 5626,
           "am:medium": 244,
           "en:high": 140,
-          "en:low": 1,
+          "en:low": 2,
           "en:medium": 135,
-          "om:high": 92,
-          "om:low": 9,
-          "om:medium": 788,
+          "om:high": 1093,
+          "om:low": 13,
+          "om:medium": 838,
           "other:low": 4,
           "other:medium": 88,
-          "unknown:low": 1041,
-          "unknown:none": 34
+          "unknown:low": 17,
+          "unknown:none": 2
         },
         "cross_tab": {
           "am": {
@@ -341,19 +335,19 @@
             "mixed": 11
           },
           "en": {
-            "fidel": 187,
+            "fidel": 188,
             "latin_academic": 2,
             "latin_plain": 70,
             "mixed": 17
           },
           "om": {
-            "fidel": 889
+            "fidel": 1944
           },
           "other": {
             "fidel": 92
           },
           "unknown": {
-            "fidel": 1069,
+            "fidel": 13,
             "latin_plain": 3,
             "mixed": 3
           }
@@ -494,9 +488,9 @@
     "counterfactual_drop_unclassified_target": {
       "by_target_lang": {
         "other": 99,
-        "unknown": 1195
+        "unknown": 20
       },
-      "rows": 1294
+      "rows": 119
     },
     "rows_changed_split": 0,
     "why": "Tagging is additive.  The original lang label still drives the direction file and the group split, so membership is byte-identical to the untagged build; mismatches are reported for review instead."
@@ -532,24 +526,24 @@
       },
       "by_target_lang": {
         "am": 6538,
-        "en": 306,
-        "om": 986,
+        "en": 307,
+        "om": 2160,
         "other": 99,
-        "unknown": 1195
+        "unknown": 20
       },
       "by_target_lang_confidence": {
         "am:high": 6275,
         "am:medium": 263,
         "en:high": 158,
-        "en:low": 1,
+        "en:low": 2,
         "en:medium": 147,
-        "om:high": 114,
-        "om:low": 9,
-        "om:medium": 863,
+        "om:high": 1227,
+        "om:low": 14,
+        "om:medium": 919,
         "other:low": 5,
         "other:medium": 94,
-        "unknown:low": 1158,
-        "unknown:none": 37
+        "unknown:low": 18,
+        "unknown:none": 2
       },
       "cross_tab": {
         "am": {
@@ -557,19 +551,19 @@
           "mixed": 12
         },
         "en": {
-          "fidel": 207,
+          "fidel": 208,
           "latin_academic": 2,
           "latin_plain": 79,
           "mixed": 18
         },
         "om": {
-          "fidel": 986
+          "fidel": 2160
         },
         "other": {
           "fidel": 99
         },
         "unknown": {
-          "fidel": 1189,
+          "fidel": 14,
           "latin_plain": 3,
           "mixed": 3
         }
