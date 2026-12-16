@@ -142,12 +142,23 @@ def lora_target_modules(model_name: str) -> list[str]:
 
 
 def build_training_arguments(cls, kwargs: dict):
-    """Support both the old ``evaluation_strategy`` and new ``eval_strategy``."""
+    """Support both the old ``evaluation_strategy`` and new ``eval_strategy``.
+
+    Transformers 5 also dropped fields that older versions accepted (e.g.
+    ``warmup_ratio``), so anything the installed version does not accept is
+    dropped with a warning instead of crashing the run on a Colab VM we do
+    not control.
+    """
     params = inspect.signature(cls.__init__).parameters
     if "eval_strategy" in params:
         kwargs["eval_strategy"] = "epoch"
     elif "evaluation_strategy" in params:
         kwargs["evaluation_strategy"] = "epoch"
+    has_var_kw = any(p.kind == p.VAR_KEYWORD for p in params.values())
+    if not has_var_kw:
+        for key in sorted(k for k in kwargs if k not in params):
+            print(f"[train] dropping unsupported TrainingArguments field: {key}")
+            kwargs.pop(key)
     return cls(**kwargs)
 
 
