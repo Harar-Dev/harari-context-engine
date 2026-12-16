@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-15T22:30Z",
+  "updated": "2026-12-16T01:30Z",
   "mode": "handoff sessions + parallel worker pool (AX is the PM)",
-  "running": {
-    "opencode:indexgap": "worktree indexgap - classify the ~240 index headwords missing from the dataset (proposal only)"
-  },
+  "running": {},
   "long_running_jobs": {
-    "scanned_books_language_check": "harari project, external_sources/language_check.py --batch 10 --workers 1, persisted, ~3 rows/min, 5,545 rows to go, appends to external_sources/check/scanned_books.jsonl"
+    "scanned_books_language_check": "harari project, external_sources/language_check.py --batch 10 --workers 1, persisted, ~3 rows/min, ~5,500 rows to go, appends to external_sources/check/scanned_books.jsonl"
   },
-  "merged_state": "all deliverables merged up to 2758aec; 640 unit tests green; see QUEUE.md and docs/report.md",
-  "next": "review indexgap when it returns; the rest of the backlog needs Ash's decisions",
+  "merged_state": "all deliverables merged up to 9c39274; 796 unit tests green; docs/night_report.md has the one-screen summary, docs/report.md the full technical report",
+  "next": "awaiting Ash's decisions - the worker queue has nothing independent and valuable left",
   "blocked_on_ash": [
     "which lexicon is canonical for corpus.harar.dev (23,293-cluster seed vs 19,131 export) + 7 more integration questions",
     "whether to work the 1,035-item script review queue (tool ready: docs/script_review.html)",
     "a 200-entry human gold sample",
     "archive restore in the harari project (8,483 archived rows judged Harari/mixed - owner's call)",
+    "adopting re-extracted pages 55/65/107; applying the 286 pair drops and 12 alias corrections; reviewing the 64 uncertain index rows",
     "ingesting the friends' teaching chat into the harari project"
   ],
   "done_recently": [
+    "night wave: eval stability, pair review + better checker, backup/dataset-gap reconciliation, live drift, page completeness, 69-job re-extraction, index-gap classification - all merged with artifacts",
     "Contextmaxxing entry submitted by Ash (repo public, X post, form) - recorded in SUBMISSION.md",
     "corpus.harar.dev: Amharic/English rows archived - 3,026 in the seed files, 1,502 in the live DB (nothing deleted)",
     "review tool for script conflicts (docs/script_review.html + harari_ctx/review_apply.py)"
