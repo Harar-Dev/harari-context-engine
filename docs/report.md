@@ -1,8 +1,10 @@
 # The Harari Context Engine: whole-corpus curation for an endangered language
 
 Technical report of the harar.dev digitization pipeline. Every number below is
-read from a named artifact in `results/`, `exports/` or `data/derived/`; where a
-number is uncertain the artifact's own caveat is repeated.
+read from a named artifact in `results/`, `exports/`, `data/` or the project
+ledger `STATE.json`; where a number is uncertain the artifact's own caveat is
+repeated. Last refreshed 2026-12-16, after the translation, MT, sentence-data
+and catalog wave.
 
 ---
 
@@ -23,9 +25,15 @@ agreement, 97.92% at the compatible-vs-conflict boundary), a Ge'ez-to-Arabic
 derivation holdout at 86.0% consonant-skeleton accuracy, and the adjudication of
 all 1,288 script-conflict lexemes, consolidated into 153 automatic decisions and
 a 1,035-item human review queue. A 248-artifact reproducibility audit finds 209
-byte-identical regenerations and 0 different. Every result is reported with its
-caveats: much of the work is model-judged or rests on small gold sets, and
-Sections 6 and 8 say exactly where.
+byte-identical regenerations and 0 different. A later wave adds a whole-context
+translation engine behind a LibreTranslate fork, a fine-tuned MT baseline
+(chrF 5.24, 7.57 with a wide LoRA, 8.06 multi-reference) beside a lexicon
+retrieval baseline that reaches top-1 98.1% and top-5 100% on covered words,
+gloss cleaning into 38,043 atomic references, 26,642 sentence-aligned pairs
+split leak-free into 9,124 MT rows with language and script tags, and the 2026
+catalog acquisitions (574 transliteration and 20 English pairs). Every result
+is reported with its caveats: much of the work is model-judged or rests on
+small gold sets, and Sections 6 and 8 say exactly where.
 
 ---
 
@@ -77,10 +85,28 @@ Alongside the merged dataset:
 | Gey Sinan dictionary CSV | `data/external/gey_sinan_dictionary.csv` | **4,629 rows**, 4,622 unique headwords (`results/gey_sinan_script_eval.json`) |
 | Community material | extracted from a shared teaching chat | **88 attested forms** plus 14 model-inferred kept apart (`results/community_forms_report.json`) |
 | Grammar sources | Leslau 1965, Ali Naji 2012, Rose | **150 attested cells** (91 high, 46 medium, 13 low) (`docs/grammar_reference.md`, `results/grammar_reference.json`) |
+| Sentence-level parallel pairs | `results/sentence_pairs.jsonl` | **26,642 pairs** (15,735 Amharic, 10,481 Oromo, 426 English) from 92 files and 539,952 lines (`results/sentence_report.json`) |
+| Catalog 2026 acquisitions | private catalog, summary `results/catalog_report.json` | 6 items, **903,157 chars**, **574 transliteration + 20 English pairs** (540 high, 54 medium) (`docs/catalog_2026.md`) |
 
 The page extractions and the merged dataset overlap; the graph stage merges edges
 by `(source, target, type)` so a citation seen twice appears once with two
 locators (`docs/etymology_graph.md`).
+
+The sentence pairs come from a second pass over the text archive that recovers
+structure the line miner could not see: entry-dictionary blocks, phrasebook
+table columns, quote blocks with an anchor or a translation cue, and inline
+glosses. Deduplicated against the existing pair sets, it reproduces 9,436
+lexical pairs and adds 426 English, 6,299 Amharic and 10,481 Oromo pairs
+(`results/sentence_report.json`, `docs/sentence_alignment.md`).
+
+Two dataset snapshots coexist. `results/lexicon_v1.json` reports 31,756
+entries, while the `dataset.slim.json` read by the gloss cleaner has 31,745
+(`docs/gloss_cleaning.md`). The difference is the staged adoption of three
+reconciled pages, described in Section 5.36.
+
+Corpus housekeeping: in corpus.harar.dev, 3,026 seed rows and 1,502 live
+database rows of Amharic/English material were archived, not deleted
+(`STATE.json`).
 
 ---
 
@@ -131,8 +157,8 @@ The pipeline as it now stands:
 
 1. **Normalize** spelling (`harari_ctx/normalize.py`) and transliteration
    (`harari_ctx/translit.py`).
-2. **Extract and mine**: pages, the text archive, parallel texts, community
-   forms.
+2. **Extract and mine**: pages, the text archive, sentence alignment of the
+   bilingual books, parallel texts, community forms, and the 2026 catalog.
 3. **Ask globally** with Savant: whole-book audit, whole-dataset
    reconciliation, sense adjudication.
 4. **Verify** every model claim against the full inventory
@@ -144,6 +170,8 @@ The pipeline as it now stands:
 6. **Write back** to a derived dataset (`dataset_v2.json`) with invariants that
    must pass before anything is written.
 7. **Project** into exports and an API.
+8. **Translate** with the whole-context engine (`harari_ctx/translate.py`) and
+   expose it through the LibreTranslate fork in `apps/translate/`.
 
 ---
 
@@ -445,7 +473,8 @@ a run rather than computed output; the 4 no-generator files include
 `results/grammar_reference.json` and `results/script_alignment_v2.json`. At the
 audited commit only 6 of the 44 files in `results/` regenerate from the repo
 alone, while the whole `exports/` pack (203 files) does. That audit was taken at
-`988fcb9` and predates the night wave below.
+`988fcb9` and predates the night wave and every artifact added since (Sections
+5.23-5.36).
 
 ### 5.23 Page completeness and re-extraction
 
@@ -464,7 +493,8 @@ headwords** have no counterpart in the new extraction against **95 recovered**,
 and the net entry change is **-42** (`results/repage_report.json`). The crops
 lose headwords at the top/bottom seams and lump several headwords into one
 entry, so a count closer to the index is not a cleaner page. Only pages 55, 65
-and 107 should be adopted; 118 and 142 are neutral.
+and 107 were worth adopting (they later were; Section 5.36); 118 and 142 are
+neutral.
 
 ### 5.24 Index gap
 
@@ -492,7 +522,8 @@ reconciled against the whole 31,756-entry book: **12 absent headwords**, all
 superset, 47 reword (notation only), 1 subset and 0 contradictions**
 (`results/dataset_gaps.json`, `docs/dataset_gaps.md`). Every absent headword
 resolves to an existing entry, so nothing was lost; **12 `add_alias`
-corrections are proposed (3 high, 9 medium confidence)** and none was applied.
+corrections are proposed (3 high, 9 medium confidence)** and were later applied
+in the harari project (Section 5.36), not to this repo's dataset.
 Two records deserve a human look: `mäčča` has its senses duplicated under
 `(ta)mäčča` and `mēča`, and `wəy` "hot" was appended to the homonym `wāy`
 "woe!, misery".
@@ -528,6 +559,240 @@ mixed-script glosses, 4 extreme length ratios, 3 parenthetical identities, 3
 markup glosses, 2 unattested Harari sides, 2 language-tag conflicts and 1
 placeholder. A flag is a suspicion, not a verdict; no native speaker was
 consulted and no model was used.
+
+### 5.28 Translation core
+
+`harari_ctx/translate.py` is the engine behind the Harari translation demo. It
+is **not a trained MT system**: it does whole-context reasoning over the
+unified lexicon (19,131 lexemes), the parallel corpus (27,483 pairs) and the
+attested grammar reference (150 cells) (`docs/translate.md`). Directions are
+`en-har`, `am-har` and `har-en`; `har-am` exists only as the round-trip leg of
+`am-har`. Each request assembles a deterministic evidence packet - at most 40
+matched lexemes, the top 12 nearest parallel examples by Jaccard overlap (never
+padded with zero-overlap pairs), a grammar slice (pronoun table, up to 48
+attested verb cells, the `-it / -t` feminine note) and a term-coverage figure -
+then asks for a strict seven-field JSON answer. The reply is validated; one
+repair request is allowed, and if both replies are invalid the engine returns an
+explicit empty answer rather than a guess. A non-empty answer is translated back
+for a round-trip chrF-like score, which is reported but not enforced. Published
+confidence is computed from evidence (term coverage, round-trip, best example
+score), not copied from the model; the model's own label is kept separately as
+`model_confidence` (`docs/translate.md`).
+
+The committed evaluation is `results/translate_eval.json`: an **offline stub
+dry run** with `n = 20` `en-har` rows, because this environment has no
+`SUBQ_API_KEY`. It exercises the pipeline but measures retrieval, not the
+model:
+
+| Metric | Value |
+| --- | ---: |
+| Rows run / with a translation / errors | 20 / 17 / 0 |
+| Round-trip mean / median | 0.7084 / 0.8791 |
+| Reference lexicon coverage mean / median | 1.0 / 1.0 |
+| Headword hit rate | 0.8 |
+| Confidence (high / medium / low) | 14 / 3 / 3 |
+
+### 5.29 Translation app
+
+`apps/translate/` is a fork of LibreTranslate at commit
+`9ea7a9939fc60d329465ca49f7870123f0cc57d0` (2026-12-14, AGPL-3.0), vendored
+under `apps/translate/upstream/` with no file edited. The Harari layer lives
+outside `upstream/` in `apps/translate/harar_web/`: `backend.py` maps the
+`en/am/har` codes to the engine directions and reshapes its result,
+`feedback.py` validates `correct` / `suggest` / `decline` and appends to the
+suggestion ledger, `service.py` holds HTTP-agnostic handlers for `/translate`,
+`/feedback`, the LibreTranslate-compatible `/suggest` alias and language
+discovery, `server.py` is a thin Flask adapter, and `web/` is the Harar UI
+(`docs/translate_app.md`). The upstream Argos runtime is not used; the
+LibreTranslate API contract is kept (`translatedText`, `alternatives`,
+`detectedLanguage`) with a `harar` object carrying engine evidence.
+
+The fork suite has **39 tests OK** (8 route tests skipped when Flask is absent;
+all 39 pass with Flask present), and the engine suite is green (`STATE.json`
+records 796 unit tests at the merged state). The app is **not publicly
+deployed**: it needs a CI runner registration token, a tunnel route for
+`translate.harar.dev`, `SUBQ_API_KEY` in a secret store, and a writable
+persistent path for the feedback ledger (`docs/translate_app.md`).
+
+### 5.30 MT baseline
+
+`scripts/mt/` prepares Harari-to-X data from the leak-free upstream splits
+(Harari always the source), with `har-en` and `har-am` by default. Counts:
+train 17,508 (10,981 `har-am`, 6,527 `har-en`), dev 650, eval 642, total 18,800
+(12,161 `har-am`, 6,639 `har-en`); the 9,521 `har-om` rows are dropped by
+default (`docs/mt.md`). The default model is `google/mt5-small` with LoRA
+(rank 16, alpha 32, `q`/`v`, learning rate 1e-3); `facebook/nllb-200-distilled-600M`
+is the larger alternative, using Amharic as the source surrogate because Harari
+is not an NLLB language. Neither model has meaningful Harari coverage: this is
+fine-tuning, not zero-shot translation.
+
+ChrF on the 642 eval rows (single reference, character order 6, beta 2):
+
+| Run | ALL | har-am (583) | har-en (59) | Artifact |
+| --- | ---: | ---: | ---: | --- |
+| Narrow LoRA | **5.2423** | 5.0182 | 7.1308 | `results/mt_run1_eval.json` |
+| Wide LoRA | **7.5698** | 7.5860 | 7.5479 | `results/mt_run2_wide_eval.json` |
+| Wide LoRA, multi-reference | **8.0566** | - | - | `results/mt_eval_multiref.json` |
+| Narrow LoRA, multi-reference | 5.5556 | - | - | `results/mt_eval_multiref.json` |
+
+The multi-reference numbers re-score the **same predictions** against a reference
+set (mean size 1.215; 78 rows gained extra references and 27 had no match). The
+artifact's own caveat applies: the higher number is fairer, not evidence of a
+better model, and nothing was retrained. The harness targets a free Colab T4;
+no GPU is available in this environment, so the notebook is untested end to end
+(`docs/mt.md`).
+
+### 5.31 Retrieval baseline
+
+`harari_ctx/retrieval.py` indexes all 19,131 lexemes under normalized Latin
+(7,334 keys), canonical transliteration (9,305), Ge'ez (18,436) and Arabic
+(6,986) forms, plus every sense gloss and variant. Lookup walks a fixed ladder -
+exact Latin, canonical, script form, then bounded same-script edit distance -
+and ranks candidates by sense count, never by the reference. On the same 642
+eval rows at k=5 (`results/retrieval_eval.json`):
+
+| Slice | Rows | Coverage | Top-1 | Top-5 | Retrieval chrF |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| ALL | 642 | 1.000 | **0.9813** | **1.000** | **74.6824** |
+| har-am | 583 | 1.000 | 0.9811 | 1.000 | 75.5474 |
+| har-en | 59 | 1.000 | 0.9831 | 1.000 | 68.7531 |
+
+The 12 top-1 misses are homograph ranking errors, and every intended gloss is in
+the top-5. Coverage is 1.000 only because the eval entries are in the lexicon;
+before parenthetical-variant expansion, 638 of 642 rows match their Ge'ez form
+exactly (0.9938). The artifact is explicit that this is an upper bound for
+covered words, not generalization: an unseen form returns no candidate, so OOV
+coverage is 0 by construction. On these rows retrieval scores two orders of
+magnitude above the neural word-glosser (chrF 74.68 against 5.24 / 7.57), which
+is why the recommendation is to ship retrieval for covered words and keep MT
+only for OOV forms, morphology the lexicon lacks, and context-dependent sense
+selection (`docs/retrieval.md`).
+
+### 5.32 Gloss cleaning
+
+`harari_ctx/gloss_clean` proposes atomic references for the English glosses and
+never rewrites the source dataset. It read **31,745 entries** and **32,823
+definitions**, producing **38,043 atomic references** (**21,514 distinct**
+normalized) (`results/clean_glosses.json`, `results/gloss_typos.json`):
+
+| Count | Value |
+| --- | ---: |
+| Definitions with more than one reference | 3,622 |
+| Entries with more than one reference | 3,550 |
+| References flagged non-English | 20,951 (20,944 non-Latin script, 7 Latin only) |
+| Entries flagged non-English | 19,465 |
+| Parenthetical-only references / entries | 52 / 52 |
+| Suspected typo tokens (definitions / entries) | 255 (238 / 238) |
+| Definitions with no reference left | 15 |
+| Separator or placeholder fragments dropped | 465 |
+| Duplicate references dropped inside a definition | 2 |
+
+Splitting is on comma, semicolon, slash and enumerating `or`, with parentheses
+protected. Typo flags require rarity, no known-word explanation, and a close
+same-initial neighbour. No English word list is installed here, so the known
+dictionary is corpus-only and recall is limited; a flag is a suspicion, not a
+correction (`docs/gloss_cleaning.md`).
+
+### 5.33 Sentence alignment
+
+`harari_ctx/sentalign` reads the whole text archive and recovers parallel pairs
+the line miner cannot see. Over **92 files and 539,952 lines** it recognised
+**44,998 bilingual sections** and emitted **26,642 pairs**: 15,735 Amharic,
+10,481 Oromo and 426 English; 22,683 high, 3,952 medium and 7 low confidence.
+It left **5,531 ambiguous blocks** unpaired, found 43 files with both sides and
+49 monolingual files (`results/sentence_pairs.jsonl`,
+`results/sentence_report.json`). Four strategies justify each pair: entry
+dictionary blocks, phrasebook table columns, quote blocks with a shared anchor
+or an explicit translation cue, and inline glosses (`docs/sentence_alignment.md`).
+Deduplicated against existing sets, it reproduces 9,436 pairs (all Amharic,
+mostly the Ritma dictionary) and contributes 426 English, 6,299 Amharic and
+10,481 Oromo new pairs. Nothing is translated by a model and nothing is guessed;
+the near-zero overlap with the 433 adjacency-based pairs is expected, because
+those are line neighbours rather than translations.
+
+### 5.34 Sentence splits and language/script tags
+
+`data/mt_sent/` is the sentence-level replacement for the dictionary-word split
+in `data/mt/` (`docs/sentence_splits.md`). From the 26,642 pairs: 7 low-confidence
+rows dropped; the 2-40 token length rule keeps 9,240 (17,381 too short, 14 too
+long); deduplication drops 0; containment drops 116 Harari sides that are
+subsequences of longer kept pairs. The result is **9,124 rows in 6,018 groups**:
+
+| Split | Rows | Groups | har-am | har-en | har-om | High | Medium |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| train | 8,202 | 5,416 | 5,942 | 312 | 1,948 | 5,519 | 2,683 |
+| dev | 462 | 301 | 344 | 14 | 104 | 290 | 172 |
+| eval | 460 | 301 | 328 | 20 | 112 | 308 | 152 |
+| **total** | **9,124** | **6,018** | **6,614** | **346** | **2,164** | **6,117** | **3,007** |
+
+The split is grouped by the first five normalized Harari tokens, 90/5/5 with
+seed 1729. The manifest's leak check reports **0 cross-split duplicates** for
+pairs, Harari sides and group keys (`passed: true`). Scripts are 9,007 Ethiopic
+Harari, 84 Latin and 33 mixed.
+
+`harari_ctx/langtag.py` then tags every pair (`docs/sent_tags.md`). Pass 1 over
+all 26,642 rows gives target language `am` 15,468, `om` 3,193, `en` 342,
+`other` 299 and `unknown` 7,340; Harari script style is 26,492 fidel,
+101 latin_plain, 2 latin_academic and 47 mixed. The v2 lexicon pass re-tags
+**only** the 7,340 unknown rows: **7,208 resolved** (7,199 Oromo, 8 other,
+1 English) and **132 remain** (75 with no lexicon token, 57 with no margin).
+The final distribution is `am` 15,468, `om` 10,392, `en` 343, `other` 307,
+`unknown` 132 (`results/sent_tags_report_v2.json`). Calibrated against pass-1
+labels, the v2 rule agrees on 0.784 of rows overall and 0.955 when it fires;
+agreement is only 0.033 for pass 1's `other`, because its marker proxy over-calls
+Amharic as Harari. Tags are heuristics, not gold. Tagging changes no split
+membership: the split files keep identical SHA-256 hashes and the leak check
+still passes.
+
+### 5.35 Catalog 2026 acquisitions and material inventory
+
+Six items were acquired in 2026; the source files stay in the private catalog and the public repo carries the summary `results/catalog_report.json`
+(`docs/catalog_2026.md`). Text extraction used `pdftotext -layout` or an HTML
+parser, with no vision model. The dumps total **903,157 chars / 23,095 lines**
+(fidel 25,230, latin 521,244, arabic 11,007). Alignment produced **574
+transliteration and 20 English pairs** (540 high, 54 medium):
+
+| Item | Pages | Aligned pairs |
+| --- | ---: | --- |
+| `riddles_hibiri_wa_gibery.pdf` | 79 | 572 transliteration (523 high, 49 medium) |
+| `harfi_kitab.pdf` | 119 | 0 (three separate script sections, not interleaved) |
+| `2010_literature_of_harar.pdf` | 36 | 13 English (8 high, 5 medium) |
+| `history_of_harar_and_harari.pdf` | 435 | 5 English (5 high) |
+| `garad_wagner_1998_excerpt.pdf` | 11 | 0 (image-only, about 1 KB of cover text) |
+| `hamzazafer_old_harari.html` | 1 | 2 transliteration + 2 English (4 high) |
+
+The companion inventory, checked 2026-12-16 by filename, records 8 catalog items
+already held and 10 still missing (`docs/material_inventory.md`). The most
+valuable missing items are Cerulli 1936, Garad & Wagner 1998 and the school books
+for parallel text, the school books and riddles for monolingual prose, and the
+Harfi Kitab and riddles for script triples. Matching is heuristic - "held"
+means a file with that title/author is present, not that its text was extracted -
+and the pasted catalog lost its URLs, so acquisition needs the original
+document or an exact-title search.
+
+### 5.36 Staged adoption build
+
+Before anything was applied to the harari project, the real dictionary build was
+run on a throwaway copy with the three reconciled pages, then with the alias
+patch (`results/adoption_stage.json`, `docs/adoption_stage.md`):
+
+| Metric | Baseline | After pages | After aliases |
+| --- | ---: | ---: | ---: |
+| Unique entries | 31,756 | 31,745 | 31,745 |
+| Duplicate ids | 0 | 0 | 0 |
+| Printed-index covered forms | 2,917 / 3,141 (0.928685) | 2,918 / 3,141 (0.929004) | **2,921 / 3,141 (0.929959)** |
+| Dataset lookup forms | 19,264 | 19,251 | - |
+| `by_headword_normalized` keys | 18,972 | 18,961 | 18,961 |
+
+Per page, index-matched headwords rose 15 to 16 on page 55, 14 to 15 on page 65
+and 14 to 15 on page 107. The alias patch added all 12 records (17
+`by_alias_normalized` keys, 6 documented collisions) and coverage gained `guh`,
+`sabaha` and `taqlaqala`. The build then really was applied in the harari
+project: three pages, 12 aliases and 572 parallel-pair positions, rebuilt at
+31,745 entries with 0 duplicate ids, index coverage 0.929959 and 35 engine tests
+OK (`STATE.json`). It is **not pushed and not deployed**, and the alias index is
+still a post-build data patch that the next build overwrites
+(`docs/adoption_stage.md`).
 
 ---
 
@@ -594,6 +859,32 @@ The Gey Sinan rates are **indicative only**: 30 and 8 phrases is a very small
 gold set (one phrase is 3.3% of the Ethiopic rate), the Latin omits length marks
 the TECkit map expects, and the Arabic map is incomplete upstream.
 
+### 6.4 MT, retrieval and the translation engine
+
+| Test | n | Result | Artifact |
+| --- | ---: | --- | --- |
+| MT, narrow LoRA, chrF | 642 | **5.2423** (har-am 5.0182, har-en 7.1308) | `results/mt_run1_eval.json` |
+| MT, wide LoRA, chrF | 642 | **7.5698** (har-am 7.5860, har-en 7.5479) | `results/mt_run2_wide_eval.json` |
+| MT, wide LoRA, multi-reference chrF | 642 | **8.0566** (same predictions; optimistic re-score) | `results/mt_eval_multiref.json` |
+| Retrieval, top-1 / top-5 hit | 642 | **0.9813 / 1.000** on covered words | `results/retrieval_eval.json` |
+| Retrieval, chrF | 642 | **74.6824** | `results/retrieval_eval.json` |
+| Translation engine, offline stub | 20 | round-trip mean 0.7084, headword hit 0.8 | `results/translate_eval.json` |
+
+None of these is a human judgement. ChrF is a single-reference string metric and
+the MT eval is small (`har-en` is 59 rows), so a few points are noise; the
+retrieval score is an upper bound because the eval rows are in the lexicon; and
+the translation-engine number is from a stub, not the model.
+
+### 6.5 Sentence-split integrity
+
+The sentence split is the one new data product with a mechanical check: its
+group-aware 90/5/5 assignment reports **0 cross-split normalized duplicates** for
+pairs, Harari sides and group keys, with `passed: true`
+(`data/mt_sent/manifest.json`). That proves exact normalized duplicates are
+disjoint; it does not prove two paraphrases of one source are. Tagging leaves
+membership unchanged (identical file hashes), so the tag distributions are
+descriptive, not a re-split (`docs/sent_tags.md`).
+
 ### 6.1-bis What the evaluation does not cover
 
 There is no human gold sample yet. `GRANDPLAN.md` Phase 7 asks for 200 entries
@@ -620,6 +911,20 @@ What exists today and how to use it:
   per-letter chunks and `serve.py`. Regenerate with
   `python3 -m harari_ctx.exports`; serve with
   `python3 exports/api/serve.py --port 8000` (`docs/exports.md`).
+- **`data/mt_sent/`** - the sentence-level MT split (9,124 rows: train/dev/eval
+  `src`, `tgt`, `direction` and `manifest.json` with per-split tags, hashes and
+  the leak check). It replaces `data/mt/` for sentence training
+  (`docs/sentence_splits.md`).
+- **`apps/translate/` and `harari_ctx/translate.py`** - the whole-context
+  translation engine and its LibreTranslate fork (routes `/translate`,
+  `/feedback`, `/suggest`, `/health`), with the Harar UI. Not deployed
+  (`docs/translate.md`, `docs/translate_app.md`).
+- **`results/sentence_pairs.jsonl`** - 26,642 sentence-aligned Harari pairs,
+  and **`results/clean_glosses.json`** - 38,043 atomic gloss references with
+  review flags, plus `results/gloss_typos.json`.
+- **`results/retrieval_eval.json`** - the lexicon retrieval baseline that should
+  ship for covered words; **`results/catalog_report.json`** - the catalog 2026
+  summary (the source texts stay private).
 - **`proposals/corpus-integration/`** - a design-only proposal to add the
   lexicon and its review queue to corpus.harar.dev: a Prisma schema patch,
   migration SQL, a stdlib importer and tests. Nothing was applied; the 8 open
@@ -671,8 +976,8 @@ This is a machine-built resource with real gaps. The honest list:
 - **Reproducibility is partial.** 35 of 248 artifacts need the SubQ API,
   network or data outside the repo, so they are records of a run rather than
   computed output; at the audited commit only 6 of the 44 `results/` files
-  regenerate from the repo alone. The audit predates the night-wave artifacts in
-  Section 5.23-5.27.
+  regenerate from the repo alone. The audit predates the night wave and every
+  artifact added after it (Sections 5.23-5.36).
 - **Re-extraction is judged against the index, not the scan.** The repage check
   compares counts and index coverage, and only 3 of 18 pages improved
   (`results/repage_report.json`); a page can score better while losing real
@@ -700,6 +1005,38 @@ This is a machine-built resource with real gaps. The honest list:
   flagged for a curator instead of inventing word boundaries.
 - **The split is random by id**, not stratified, and is suitable for smoke
   evaluation, not as a linguistic benchmark.
+- **MT is weak and barely sampled.** ChrF is 5.24 narrow and 7.57 wide on 642
+  rows, with only 59 `har-en` rows; the multi-reference 8.06 is an optimistic
+  re-score of the same predictions. The notebook has not been run end to end on
+  a GPU here (`docs/mt.md`).
+- **Retrieval is an upper bound, not generalization.** The eval rows come from
+  the dictionary that built the lexicon, so coverage is 1.0 by construction;
+  unseen forms get no candidate. The hit rule is lenient (one shared token), and
+  homograph ranking is a sense-count heuristic (`docs/retrieval.md`).
+- **The translation engine is in-context reasoning, not a trained MT system.**
+  Its committed evaluation is an offline stub with 20 rows and no API key, so it
+  measures retrieval quality, not model output. Round-trip similarity measures
+  consistency, not correctness, and confidence is a documented heuristic
+  (`docs/translate.md`).
+- **Sentence alignment is structural and heuristic.** Language identification
+  inside the Ethiopic script confuses Harari and Amharic, cue detection is
+  literal, table alignment needs preserved column spacing, and 3,007 of the
+  9,124 split rows are medium-confidence, not human-verified
+  (`docs/sentence_alignment.md`, `docs/sentence_splits.md`).
+- **Language tags are heuristics, not gold.** The v2 lexicon pass agrees with
+  pass 1 on 0.784 of rows overall; agreement for pass 1's `other` label is
+  0.033, and 132 rows stay `unknown` (`docs/sent_tags.md`).
+- **Gloss cleaning is a proposal.** It never rewrites the dataset, no English
+  word list is installed here (typo recall is limited to corpus words), and
+  non-English detection is script-based; all 255 typo flags and 20,951
+  non-English references need review (`docs/gloss_cleaning.md`).
+- **Catalog pairs are few and the matching is by filename.** Only 20 English
+  pairs came from the 2026 catalog, one of six items is image-only, and the
+  material inventory's "held" means a matching file exists, not that its text was
+  extracted (`docs/catalog_2026.md`, `docs/material_inventory.md`).
+- **Adoption is not deployment.** The harari project was rebuilt at 31,745
+  entries but the changes are not pushed or deployed, and the alias index is a
+  post-build patch (`STATE.json`, `docs/adoption_stage.md`).
 - **"8 sources" is a project-level description.** The exact per-source entry
   counts are not in this report because no artifact in the worktree records
   them; only the 189 source labels and the merged total are measured.
@@ -708,8 +1045,8 @@ This is a machine-built resource with real gaps. The honest list:
 
 ## 9. Open questions and decisions needed
 
-These are unresolved. Each is a decision for the project owner (Ash), not a
-number this report can settle.
+Refreshed from `STATE.json` (updated 2026-12-16T04:35Z). These are unresolved
+decisions for the project owner, not numbers this report can settle.
 
 ### 9.1 Corpus integration (8 questions)
 
@@ -717,8 +1054,10 @@ number this report can settle.
 no changes to the corpus repository. A dry run over `exports/lexicon.jsonl`
 shapes 19,131 lexemes, 23,350 senses, 36,860 attested and 9,884 derived forms,
 and would open 145 POS plus 1,288 script review tasks. The corpus repo already
-carries a different seed lexicon (23,293 clusters from 31,387 entries). The 8
-questions, as recorded:
+carries a different seed lexicon (23,293 clusters from 31,387 entries), and its
+Amharic/English housekeeping is separate: 3,026 seed rows and 1,502 live
+database rows were archived, not deleted (`STATE.json`). The 8 questions, as
+recorded:
 
 1. **Which lexicon is canonical?** Replace that seed with the 19,131 unified
    export, or keep both with different roles?
@@ -745,19 +1084,21 @@ questions, as recorded:
 
 The consolidation leaves **1,035 of 1,188** script-conflict items for a human
 (`docs/script_review.md`), each with candidates, counts, scores and both model
-evidences. A `review` decision is a success of the evidence rule - the pipeline
-does not force a guess - but those forms are not canonical until someone
-decides. The adjudicated forms are not yet consumed by the write-back or export
-modules, so `dataset_v2.json` and `exports/` still carry the pre-adjudication
-script forms and conflict flags.
+evidences; a review tool exists (`docs/script_review.html` plus
+`harari_ctx/review_apply.py`, `STATE.json`). A `review` decision is a success of
+the evidence rule - the pipeline does not force a guess - but those forms are not
+canonical until someone decides. The adjudicated forms are not yet consumed by
+the write-back or export modules, so `dataset_v2.json` and `exports/` still carry
+the pre-adjudication script forms and conflict flags.
 
-### 9.3 Contest submission
+### 9.3 Contest submission (done)
 
-The Contextmaxxing entry is done. `SUBMISSION.md` records the public repo
-(github.com/axialhash/harari-context-engine), the X post published from Ash's
-account on 2026-12-15, and the entry form submitted the same day; `STATE.json`
-lists it under `done_recently`. The project's priority note still says the
-contest is optional and must not steer engineering decisions.
+The Contextmaxxing entry is done and is not an open question: `SUBMISSION.md`
+records the public repo (github.com/axialhash/harari-context-engine), the X post
+published from Ash's account on 2026-12-15, and the entry form submitted the
+same day; `STATE.json` lists it under `done_recently`. The project's priority
+note still says the contest is optional and must not steer engineering
+decisions.
 
 ### 9.4 Human gold sample
 
@@ -769,48 +1110,61 @@ morphology-agreement number against human labels (Section 6.1-bis, Section 8).
 
 `STATE.json` records an archive restore in the harari project as blocked on
 Ash: **8,483 archived rows** were judged Harari or mixed, and whether to restore
-them is the owner's call. Nothing in this worktree changed.
+them is the owner's call. The scanned-books language check that informs this is
+still running (about 4,700 rows to go at roughly 3 rows/min, `STATE.json`).
 
-### 9.6 Night-wave adoptions
+### 9.6 Adoption, deployment and review follow-ups
 
-The night wave produced proposals, not changes. Open decisions: adopt the
-re-extracted pages 55, 65 and 107 and leave the other 15
-(`results/repage_report.json`); apply or reject the 286 parallel-pair drops and
-the 12 `add_alias` corrections (`results/pairs_review.json`,
-`results/dataset_gaps.json`); accept the 153 automatic script decisions or work
-the 1,035-item queue (`results/script_conflict_final.json`); and review the 64
-uncertain index-gap rows (`results/index_gap.json`).
+The night-wave proposals were adopted in the harari project: three reconciled
+pages (55, 65, 107), 12 alias records and 572 parallel-pair positions, rebuilt
+at **31,745 entries** with 0 duplicate ids, index coverage **0.929959** and 35
+engine tests OK (`results/adoption_stage.json`, `STATE.json`). They are **not
+pushed and not deployed**. Still open: push/deploy the adopted changes; review
+the **64 uncertain index-gap rows** (`results/index_gap.json`); ingest the
+friends' teaching chat into the harari project; and work or accept the script
+queue (Section 9.2).
+
+### 9.7 Material acquisitions
+
+The inventory lists 10 catalog items still missing (`docs/material_inventory.md`).
+The highest-value are Cerulli 1936, Garad & Wagner 1998 and the school books for
+parallel text, and the riddle collection and Harfi Kitab for script triples.
+Acquisition is blocked by a catalog that lost its URLs and by unresolved rights;
+anything acquired stays in the private harari project, with only derived
+analysis in the public repo.
 
 ## 10. Future work
 
-The plan still owes, from `GRANDPLAN.md` and `QUEUE.md`:
+The plan still owes, from `STATE.json`, `QUEUE.md` and `GRANDPLAN.md`:
 
-1. **Script review.** Adjudication is complete with 0 unresolved, but 1,035
-   items are in the human queue and the decisions are not yet written back. A
-   curator must work the queue (or accept the 153 automatic decisions), and a
-   later write-back should carry the result into `dataset_v2` and the exports.
-2. **Human gold sample.** 200 entries checked by hand (or against Leslau page
+1. **Push and deploy the adopted changes.** The harari project rebuild is done
+   locally; deployment is not (`STATE.json`).
+2. **Script review write-back.** 1,035 items are in the human queue; a curator
+   must work them (or accept the 153 automatic decisions), and a later
+   write-back should carry the result into `dataset_v2` and the exports.
+3. **Human gold sample.** 200 entries checked by hand (or against Leslau page
    text) to measure headword-canonicalization accuracy, duplicate-merge
    precision and morphology agreement (Phase 7, not done).
-3. **Curator review of flags.** 145 POS conflicts, the 1,035 script items and
-   5,404 suspicious lemma links await a human.
-4. **Arabic mapping.** Improve on the truncated upstream map; the empirical
+4. **Curator review of flags.** 145 POS conflicts, the 1,035 script items, 5,404
+   suspicious lemma links, 255 gloss typo flags and the 20,951 non-English gloss
+   references await a human.
+5. **Corpus integration.** The design is written; applying it needs Ash's
+   go-ahead for the Harar project and answers to the 8 questions in Section 9.1.
+6. **Sentence-level MT.** Train and evaluate on `data/mt_sent/` (9,124 leak-free
+   rows) rather than the dictionary-word split; keep retrieval as the shipped
+   word-glosser for covered forms and use the neural model only for OOV or
+   context-dependent cases (`docs/retrieval.md`, `docs/sentence_splits.md`).
+7. **Deploy the translation app.** `translate.harar.dev` needs a CI runner token,
+   a tunnel route, `SUBQ_API_KEY` and a persistent ledger path
+   (`docs/translate_app.md`).
+8. **Material acquisitions.** Acquire and process the missing catalog items,
+   starting with the parallel-text sources (Section 9.7).
+9. **Arabic mapping.** Improve on the truncated upstream map; the empirical
    table is a stopgap, and Latin→Arabic is 81.68% skeleton after v2 but still a
    proposal.
-5. **Corpus integration.** The design is written; applying it needs Ash's
-   go-ahead for the Harar project and answers to the 8 questions in Section 9.1
-   (`STATE.json`).
-6. **Page re-extraction.** Adopt the three improved pages (55, 65, 107) and
-   leave the other 15; overlapping crops are the productive fix if more coverage
-   is wanted (`results/repage_report.json`).
-7. **Spectrogram round** on the mined `hararibooks` output once the mining
-   lands.
-8. **More parallel and community data**, since the corpus is lexicographic and
-   example-based rather than narrative-aligned, and the community material is
-   colloquial chat.
-9. **Index-gap review.** 64 missing index headwords are uncertain; each has
-   candidates and often a book quote, so a human can decide them faster than by
-   re-reading the book (`results/index_gap.json`).
+10. **Index-gap review.** 64 missing index headwords are uncertain; each has
+    candidates and often a book quote, so a human can decide them faster than by
+    re-reading the book (`results/index_gap.json`).
 
 The project's own yardstick, recorded in `STATE.json`, is not the contest but
 whether the Harari lexicon becomes "more correct, more complete, more usable".
@@ -865,6 +1219,20 @@ Artifact → what it measures → headline number.
 | `results/live_dictionary_drift.json` | live vs local dataset | 31,756 entries, 0 drift |
 | `results/pairs_review.json` | flagged parallel-pair review | 302 pairs: 16 keep, 286 drop, 0 fix |
 | `results/flagcheck_report.json` | stricter pair checker | 30,331 pairs; 54 new suspicious pairs |
+| `results/translate_eval.json` | translation engine, offline stub | n=20; round-trip 0.7084 mean; headword hit 0.8 |
+| `results/mt_run1_eval.json` | MT narrow LoRA | chrF 5.2423 (har-am 5.0182, har-en 7.1308), n=642 |
+| `results/mt_run2_wide_eval.json` | MT wide LoRA | chrF 7.5698 (har-am 7.5860, har-en 7.5479), n=642 |
+| `results/mt_eval_multiref.json` | MT multi-reference re-score | wide 8.0566 (+0.4868), narrow 5.5556 (+0.3133) |
+| `results/retrieval_eval.json` | lexicon retrieval baseline | top-1 0.9813, top-5 1.000, chrF 74.6824, n=642 |
+| `results/clean_glosses.json` | atomic gloss references | 38,043 references, 21,514 distinct, 31,745 entries |
+| `results/gloss_typos.json` | gloss typo flags | 255 flagged tokens in 238 definitions |
+| `results/sentence_pairs.jsonl` | sentence alignment | 26,642 pairs (15,735 am, 10,481 om, 426 en) |
+| `results/sentence_report.json` | sentence alignment detail | 92 files, 539,952 lines, 5,531 ambiguous blocks |
+| `data/mt_sent/manifest.json` | sentence MT splits | 9,124 rows / 6,018 groups; leak check passed |
+| `results/sent_tags_report.json` | pass-1 language/script tags | 26,642 rows; 7,340 unknown, 26,492 fidel |
+| `results/sent_tags_report_v2.json` | lexicon-pass re-tagging | 7,208 resolved, 132 unknown; split unchanged |
+| `results/catalog_report.json` | catalog 2026 summary | 903,157 chars; 574 translit + 20 en pairs |
+| `results/adoption_stage.json` | staged adoption build | 31,745 entries; index coverage 0.929959 with aliases |
 | `exports/dataset_card.md` | export products | 19,131 lexemes; 10,026 lemma links; 196 API chunks |
 | `results/reproducibility.json` | artifact audit | 248 artifacts: 209 identical, 35 not reproducible offline, 4 no generator, 0 different |
 | `proposals/corpus-integration/DESIGN.md` | corpus.harar.dev integration | design only; 8 open questions |
