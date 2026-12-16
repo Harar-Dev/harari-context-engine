@@ -1,0 +1,136 @@
+{
+ "generated_by": "staged adoption experiment in .tmp/stage (throwaway copy of dictionary-engine)",
+ "method": "rsync the engine into .tmp/stage, run scripts/build.py twice (unmodified pages, then the 3 reconciled pages), measure both datasets with data/adopt/adoptlib.py, then apply the plan's alias patch and run the engine tests",
+ "staged": {
+  "source": "/home/hash/projects/harari/dictionary-engine",
+  "target": ".tmp/stage",
+  "rsync_excludes": ["node_modules", "dist", ".git", "__pycache__"],
+  "pages_replaced": {
+   "55": {"entries": 26, "index_rows": 20},
+   "65": {"entries": 20, "index_rows": 19},
+   "107": {"entries": 20, "index_rows": 17}
+  },
+  "page_metadata_stripped": ["summary", "dropped", "index_rows", "reconciled_from", "entries[].origin", "entries[].adoption", "entries[].reconciliation"]
+ },
+ "baseline": {
+  "dataset": "fresh build from unmodified pages; identical headline metrics to the committed data/processed/dataset.slim.json",
+  "build": {
+   "build_id": "42930fd65e903c8e",
+   "raw_entries_loaded": 32728,
+   "normalized": 32722,
+   "unique_entries": 31756,
+   "duplicates_found": 966,
+   "legacy_merges": 672,
+   "page_merges": 294,
+   "plugin_merges": 0,
+   "letters": 27,
+   "pos_buckets": 17,
+   "indexed_pages": 608,
+   "cross_references_resolved": "1664/1978",
+   "dataset_validation": "OK"
+  },
+  "metrics": {
+   "total_entries": 31756,
+   "duplicate_ids": 0,
+   "duplicate_senses_across_entries": 8064,
+   "duplicate_senses_within_entries": 59,
+   "printed_index_covered": 2917,
+   "printed_index_total": 3141,
+   "printed_index_coverage": 0.928685,
+   "dataset_lookup_forms": 19264,
+   "by_headword_normalized_keys": 18972
+  },
+  "per_page": {
+   "55": {"raw_entries": 27, "index_rows": 20, "index_matched_headwords": 15},
+   "65": {"raw_entries": 16, "index_rows": 19, "index_matched_headwords": 14},
+   "107": {"raw_entries": 28, "index_rows": 17, "index_matched_headwords": 14}
+  }
+ },
+ "after_pages": {
+  "build": {
+   "build_id": "1c05e50e9c180cf4",
+   "raw_entries_loaded": 32723,
+   "normalized": 32717,
+   "unique_entries": 31745,
+   "duplicates_found": 972,
+   "legacy_merges": 672,
+   "page_merges": 300,
+   "plugin_merges": 0,
+   "letters": 27,
+   "pos_buckets": 17,
+   "indexed_pages": 608,
+   "cross_references_resolved": "1676/1995",
+   "dataset_validation": "OK"
+  },
+  "metrics": {
+   "total_entries": 31745,
+   "duplicate_ids": 0,
+   "duplicate_senses_across_entries": 8064,
+   "duplicate_senses_within_entries": 57,
+   "printed_index_covered": 2918,
+   "printed_index_total": 3141,
+   "printed_index_coverage": 0.929004,
+   "dataset_lookup_forms": 19251,
+   "by_headword_normalized_keys": 18961
+  },
+  "per_page": {
+   "55": {"raw_entries": 26, "index_rows": 20, "index_matched_headwords": 16},
+   "65": {"raw_entries": 20, "index_rows": 19, "index_matched_headwords": 15},
+   "107": {"raw_entries": 20, "index_rows": 17, "index_matched_headwords": 15}
+  },
+  "newly_covered_index_form": "bassas"
+ },
+ "delta": {
+  "entries": -11,
+  "duplicate_ids": 0,
+  "printed_index_covered": 1,
+  "printed_index_coverage": 0.000319,
+  "dataset_lookup_forms": -13,
+  "by_headword_normalized_keys": -11,
+  "page_index_matched": {"55": 1, "65": 1, "107": 1}
+ },
+ "alias_step": {
+  "applied": true,
+  "why_applied": "build succeeded, no duplicate ids, and printed-index coverage improved (+1 form)",
+  "implementation": "the apply plan's post-build patch: append the alias to entries[].aliases and populate indexes.by_alias_normalized, never by_headword_normalized",
+  "alias_records_added": 12,
+  "by_alias_keys": 17,
+  "entries_with_aliases": 12,
+  "alias_targets_resolvable": "12/12",
+  "by_headword_normalized_keys_unchanged": 18961,
+  "collisions_with_other_headwords": 6,
+  "collision_detail": [
+   {"form": "aqatara", "headword_owner": "har:aqatara", "alias_target": "har:qatara"},
+   {"form": "daraqa", "headword_owner": "har:daraqa-c85645", "alias_target": "har:addaraqa"},
+   {"form": "macca", "headword_owner": "har:ta-macca", "alias_target": "har:meca"},
+   {"form": "malata", "headword_owner": "har:ta-malata", "alias_target": "har:amalata"},
+   {"form": "qatara", "headword_owner": "har:qatara-865408", "alias_target": "har:qatara"},
+   {"form": "saraara", "headword_owner": "har:as-saraara", "alias_target": "har:sarara"}
+  ],
+  "printed_index_coverage_with_aliases": {
+   "covered": 2921,
+   "total": 3141,
+   "coverage": 0.929959,
+   "added_forms": ["guh", "sabaha", "taqlaqala"]
+  },
+  "validation": {
+   "dataset_json": "OK",
+   "dataset_slim_json": "fails with \"'build' is a required property\"; the same failure exists on the untouched baseline slim file, so it is pre-existing and unrelated to the aliases",
+   "scripts_validate_exit": 1
+  },
+  "tests": {
+   "command": "python3 -m unittest discover tests",
+   "exit": 0,
+   "ran": 35,
+   "result": "OK",
+   "duration_seconds": 876.162
+  }
+ },
+ "notes": [
+  "The build is slow (~15 min) because data/raw now feeds 32,728 entries through transliteration and merge; both builds were run to completion.",
+  "Merged entry count is not the page correction count: the 3 pages went 71 -> 66 raw entries, while the merged dataset moved 31756 -> 31745 because 6 more page pairs merged.",
+  "The plan's simulation predicted 2920 covered forms after aliases; the real build measured 2921. simulate.py unions only alias forms into the dataset forms and never re-reads the reconciled pages, so it misses 'bassas' from the page replacement.",
+  "The alias patch is a post-build patch by the plan's own design; the next scripts/build.py overwrites it (the test suite's integration test did exactly that). Making by_alias_normalized a build-time index is not part of this bundle."
+ ],
+ "failures": []
+}
