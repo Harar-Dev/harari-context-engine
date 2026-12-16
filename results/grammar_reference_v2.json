@@ -1,0 +1,5358 @@
+{
+  "meta": {
+    "title": "Harari grammar reference (machine-readable)",
+    "language": "Harari (ISO 639-3: har)",
+    "compiled": "2026-12-15",
+    "evidence_policy": "Only forms actually seen in the listed sources are included. Cells not attested in the sources are omitted, never invented. Confidence is 'low' where the source form is ambiguous, OCR-damaged or a duplicated cell.",
+    "sources": [
+      "BreakdownHarariGrammerEH.pdf / .txt (Ali Naji, 2012) - cited by printed page and text line",
+      "Gleanings-in-Harari-Grammar-I-Leslau.pdf / .txt (Wolf Leslau, 1965) - cited by printed page and text line",
+      "dataset.slim.json (Leslau 1963 Etymological Dictionary of Harari, merged) and extracted/dictionary/page_XXX.json - cited by entry and page"
+    ]
+  },
+  "pronouns": [
+    {
+      "form": "an",
+      "gloss": "I",
+      "category": "subject",
+      "person": "1",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 90; text line 4765"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 90; text line 4765",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "I - aan",
+          "confidence": "high",
+          "role": "new",
+          "classification": "variant",
+          "form": "aan",
+          "gloss": "I",
+          "register": "neutral",
+          "variant_kinds": [
+            "vowel-length"
+          ],
+          "note": "vowel length is phonemic (phonology.vowel_length), so this may be a different form rather than a spelling variant",
+          "gloss_checked": true,
+          "also_matches": []
+        }
+      ],
+      "status": "variant",
+      "variant": {
+        "kinds": [
+          "vowel-length"
+        ],
+        "forms": [
+          "aan"
+        ],
+        "note": "vowel length is phonemic (phonology.vowel_length), so this may be a different form rather than a spelling variant"
+      }
+    },
+    {
+      "form": "enach (also inach)",
+      "gloss": "we",
+      "category": "subject",
+      "person": "1",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 90; text lines 4767, 4854"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 90; text lines 4767, 4854",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "us/we - enach",
+          "confidence": "high",
+          "role": "new",
+          "classification": "confirmed",
+          "form": "enach",
+          "gloss": "we, us",
+          "register": "neutral",
+          "variant_kinds": [],
+          "note": "",
+          "gloss_checked": true,
+          "also_matches": []
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "akhakh",
+      "gloss": "you (masculine singular)",
+      "category": "subject",
+      "person": "2",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 90; text line 4770"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 90; text line 4770",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "you (male) - akhakh",
+          "confidence": "high",
+          "role": "new",
+          "classification": "confirmed",
+          "form": "akhakh",
+          "gloss": "you (male singular)",
+          "register": "male addressee",
+          "variant_kinds": [],
+          "note": "",
+          "gloss_checked": true,
+          "also_matches": []
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R43:L2471+L2965; asas:R29:L903+L1067; asas:R22:L437+L483",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 7,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "akhash",
+      "gloss": "you (feminine singular)",
+      "category": "subject",
+      "person": "2",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 90; text line 4771"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 90; text line 4771",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "you (female) - akhash",
+          "confidence": "high",
+          "role": "new",
+          "classification": "confirmed",
+          "form": "akhash",
+          "gloss": "you (female singular)",
+          "register": "female addressee",
+          "variant_kinds": [],
+          "note": "",
+          "gloss_checked": true,
+          "also_matches": []
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R29:L903+L1067; asas:R12:L296+L304; asas:R22:L437+L483",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 7,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "akhakhach",
+      "gloss": "you (plural)",
+      "category": "subject",
+      "person": "2",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 90; text line 4772"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 90; text line 4772",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "you (plural) - akhakhach",
+          "confidence": "high",
+          "role": "new",
+          "classification": "confirmed",
+          "form": "akhakhach",
+          "gloss": "you (plural)",
+          "register": "plural",
+          "variant_kinds": [],
+          "note": "",
+          "gloss_checked": true,
+          "also_matches": []
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R29:L903+L1067; asas:R22:L437+L483; asas:R18:L424+L468",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 4,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "azo",
+      "gloss": "he",
+      "category": "subject",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 90; text line 4776"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 90; text line 4776",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "he - ezo",
+          "confidence": "high",
+          "role": "new",
+          "classification": "variant",
+          "form": "ezo",
+          "gloss": "he",
+          "register": "neutral",
+          "variant_kinds": [
+            "vowel-quality"
+          ],
+          "note": "a and e are distinct vowels; the chat's a/e spelling is orthographic and needs review",
+          "gloss_checked": true,
+          "also_matches": []
+        }
+      ],
+      "status": "variant",
+      "variant": {
+        "kinds": [
+          "vowel-quality"
+        ],
+        "forms": [
+          "ezo"
+        ],
+        "note": "a and e are distinct vowels; the chat's a/e spelling is orthographic and needs review"
+      }
+    },
+    {
+      "form": "azze",
+      "gloss": "she",
+      "category": "subject",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 90; text line 4777"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 90; text line 4777",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "she - eze",
+          "confidence": "high",
+          "role": "new",
+          "classification": "variant",
+          "form": "eze",
+          "gloss": "she",
+          "register": "neutral",
+          "variant_kinds": [
+            "vowel-quality",
+            "gemination"
+          ],
+          "note": "gemination is contrastive (phonology.gemination), so the doubled-letter fold alone does not prove a variant; a and e are distinct vowels; the chat's a/e spelling is orthographic and needs review",
+          "gloss_checked": true,
+          "also_matches": []
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R11:L240+L236; asas:R43:L2471+L2965; asas:R26:L726+L836",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 12,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed",
+      "variant": {
+        "kinds": [
+          "gemination",
+          "vowel-quality"
+        ],
+        "forms": [
+          "eze"
+        ],
+        "note": "gemination is contrastive (phonology.gemination), so the doubled-letter fold alone does not prove a variant; a and e are distinct vowels; the chat's a/e spelling is orthographic and needs review"
+      }
+    },
+    {
+      "form": "azeyach",
+      "gloss": "they",
+      "category": "subject",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 90; text line 4778"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 90; text line 4778",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "they - ezeyach",
+          "confidence": "high",
+          "role": "new",
+          "classification": "variant",
+          "form": "ezeyach",
+          "gloss": "they",
+          "register": "neutral",
+          "variant_kinds": [
+            "vowel-quality"
+          ],
+          "note": "a and e are distinct vowels; the chat's a/e spelling is orthographic and needs review",
+          "gloss_checked": true,
+          "also_matches": []
+        }
+      ],
+      "status": "variant",
+      "variant": {
+        "kinds": [
+          "vowel-quality"
+        ],
+        "forms": [
+          "ezeyach"
+        ],
+        "note": "a and e are distinct vowels; the chat's a/e spelling is orthographic and needs review"
+      }
+    },
+    {
+      "form": "axāxu",
+      "gloss": "you (polite, speaking to someone)",
+      "category": "subject-polite",
+      "person": "2",
+      "register": "polite",
+      "evidence": {
+        "source": "dataset.slim.json; extracted/dictionary/page_031.json (Leslau 1963)",
+        "locator": "entry 'axāxu', p. 31"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json; extracted/dictionary/page_031.json (Leslau 1963)",
+          "locator": "entry 'axāxu', p. 31",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "you plural to old ppl (respect) - akhakhu",
+          "confidence": "high",
+          "role": "new",
+          "classification": "variant",
+          "form": "akhakhu",
+          "gloss": "you (respect, elders)",
+          "register": "honorific",
+          "variant_kinds": [
+            "transliteration-x"
+          ],
+          "note": "x/kh is one consonant /x/ in the phonology inventory, so this is a transliteration difference",
+          "gloss_checked": true,
+          "also_matches": []
+        }
+      ],
+      "status": "variant",
+      "variant": {
+        "kinds": [
+          "transliteration-x"
+        ],
+        "forms": [
+          "akhakhu"
+        ],
+        "note": "x/kh is one consonant /x/ in the phonology inventory, so this is a transliteration difference"
+      }
+    },
+    {
+      "form": "azziyu",
+      "gloss": "he (polite form when speaking of someone)",
+      "category": "subject-polite",
+      "person": "3",
+      "gender": "m",
+      "register": "polite",
+      "evidence": {
+        "source": "dataset.slim.json; extracted/dictionary/page_047.json (Leslau 1963)",
+        "locator": "entry 'azziyu', p. 47"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json; extracted/dictionary/page_047.json (Leslau 1963)",
+          "locator": "entry 'azziyu', p. 47",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R29:L903+L1067; asas:R27:L746+L865",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 3,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        },
+        {
+          "source": "Salat prayer book (Latin/Fidel twins)",
+          "source_id": "salat_prayer",
+          "locator": "salat:INTRO",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 1,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "-e",
+      "gloss": "my (possessive suffix)",
+      "category": "possessive-suffix",
+      "person": "1",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 94; text line 5046 (kitabe 'my book'); cf. Gleanings p. 155 line 298"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 94; text line 5046 (kitabe 'my book'); cf. Gleanings p. 155 line 298",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "-zina",
+      "gloss": "our (possessive suffix)",
+      "category": "possessive-suffix",
+      "person": "1",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 94; text lines 5029, 5047 (kitabzina); Gleanings p. 155 line 299 (-zina, -zinia)"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 94; text lines 5029, 5047 (kitabzina); Gleanings p. 155 line 299 (-zina, -zinia)",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "-kha",
+      "gloss": "your (masculine singular, possessive suffix)",
+      "category": "possessive-suffix",
+      "person": "2",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 94; text line 5049 (kitabkha); Gleanings p. 155 line 293 (-xa)"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 94; text line 5049 (kitabkha); Gleanings p. 155 line 293 (-xa)",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "-khash",
+      "gloss": "your (feminine singular, possessive suffix)",
+      "category": "possessive-suffix",
+      "person": "2",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 94; text line 5050 (kitabkhash); Gleanings p. 155 line 296 (-xas)"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 94; text line 5050 (kitabkhash); Gleanings p. 155 line 296 (-xas)",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "-kho",
+      "gloss": "your (plural, possessive suffix)",
+      "category": "possessive-suffix",
+      "person": "2",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 94; text line 5051 (kitabkho); Gleanings p. 155 line 294 (-xo)"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 94; text line 5051 (kitabkho); Gleanings p. 155 line 294 (-xo)",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "-zo",
+      "gloss": "his (possessive suffix)",
+      "category": "possessive-suffix",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 94; text line 5053 (garzo); Gleanings p. 155 line 288 (-zo)"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 94; text line 5053 (garzo); Gleanings p. 155 line 288 (-zo)",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "-ze",
+      "gloss": "her (possessive suffix)",
+      "category": "possessive-suffix",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 94; text line 5041 (garze); Gleanings p. 155 line 291 (-ze)"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 94; text line 5041 (garze); Gleanings p. 155 line 291 (-ze)",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "-ziyu",
+      "gloss": "their (possessive suffix)",
+      "category": "possessive-suffix",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 94; text line 5040 (gar ziyo); Gleanings p. 155 line 289 (-ziyu)"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 94; text line 5040 (gar ziyo); Gleanings p. 155 line 289 (-ziyu)",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "-xma",
+      "gloss": "one's (generalized impersonal possessive suffix)",
+      "category": "possessive-suffix",
+      "person": "impersonal",
+      "evidence": {
+        "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+        "locator": "p. 155; text lines 300-307 (gelrxd, banddrxdd-be, toyaxad-be)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+          "locator": "p. 155; text lines 300-307 (gelrxd, banddrxdd-be, toyaxad-be)",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "an uruse",
+      "gloss": "I myself",
+      "category": "reflexive",
+      "person": "1",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 99; text line 5325"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 99; text line 5325",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "enach uruszina",
+      "gloss": "we ourselves",
+      "category": "reflexive",
+      "person": "1",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 99; text line 5327"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 99; text line 5327",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "akhak uruskha",
+      "gloss": "you yourself (m.)",
+      "category": "reflexive",
+      "person": "2",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 99; text line 5329"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 99; text line 5329",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "akhash uniskhash",
+      "gloss": "you yourself (f.)",
+      "category": "reflexive",
+      "person": "2",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 99; text line 5331"
+      },
+      "confidence": "low",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 99; text line 5331",
+          "confidence": "low",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "akhakhach uraskho",
+      "gloss": "you yourselves",
+      "category": "reflexive",
+      "person": "2",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 99; text line 5332"
+      },
+      "confidence": "low",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 99; text line 5332",
+          "confidence": "low",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "azo uruszo",
+      "gloss": "he himself",
+      "category": "reflexive",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 99; text line 5334"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 99; text line 5334",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "azze urasze",
+      "gloss": "she herself",
+      "category": "reflexive",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 99; text lines 5336, 5365"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 99; text lines 5336, 5365",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "azeyach uruszeyy",
+      "gloss": "they themselves",
+      "category": "reflexive",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 99; text line 5338"
+      },
+      "confidence": "low",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 99; text line 5338",
+          "confidence": "low",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yi",
+      "gloss": "this (masculine)",
+      "category": "demonstrative",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 96; text lines 5088, 5183"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 96; text lines 5088, 5183",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "atta (also etta)",
+      "gloss": "this (feminine)",
+      "category": "demonstrative",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "dataset.slim.json (Leslau 1963)",
+        "locator": "entries 'ətta', 'atta' (p. 35); Breakdown p. 96 text line 5088"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json (Leslau 1963)",
+          "locator": "entries 'ətta', 'atta' (p. 35); Breakdown p. 96 text line 5088",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "hiyach",
+      "gloss": "these",
+      "category": "demonstrative",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 96; text lines 5089, 5187"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 96; text lines 5089, 5187",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "ya",
+      "gloss": "that (masculine)",
+      "category": "demonstrative",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 96; text lines 5088, 5185"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 96; text lines 5088, 5185",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yaach",
+      "gloss": "those",
+      "category": "demonstrative",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 96; text line 5189"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 96; text line 5189",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R20:L430+L475; asas:R29:L903+L1067; asas:R15:L369+L398",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 3,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "azziyāč",
+      "gloss": "those; they",
+      "category": "demonstrative",
+      "number": "pl",
+      "evidence": {
+        "source": "dataset.slim.json; extracted/dictionary/page_047.json (Leslau 1963)",
+        "locator": "entry 'azziyāč', p. 47"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json; extracted/dictionary/page_047.json (Leslau 1963)",
+          "locator": "entry 'azziyāč', p. 47",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    }
+  ],
+  "verbs": [
+    {
+      "form": "esechakh",
+      "lemma": "secha 'drink'",
+      "gloss": "I drink",
+      "category": "imperfect",
+      "person": "1",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3345"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3345",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "nisechana",
+      "lemma": "secha 'drink'",
+      "gloss": "we drink",
+      "category": "imperfect",
+      "person": "1",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3353"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3353",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tisechakh",
+      "lemma": "secha 'drink'",
+      "gloss": "you drink (m.)",
+      "category": "imperfect",
+      "person": "2",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3361"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3361",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tisechash",
+      "lemma": "secha 'drink'",
+      "gloss": "you drink (f.)",
+      "category": "imperfect",
+      "person": "2",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3369"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3369",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tisechakhu",
+      "lemma": "secha 'drink'",
+      "gloss": "you drink (pl.)",
+      "category": "imperfect",
+      "person": "2",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3349"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3349",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yesechal",
+      "lemma": "secha 'drink'",
+      "gloss": "he drinks",
+      "category": "imperfect",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3357"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3357",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tisechat",
+      "lemma": "secha 'drink'",
+      "gloss": "she drinks",
+      "category": "imperfect",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3365"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3365",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yesechalu",
+      "lemma": "secha 'drink'",
+      "gloss": "they drink",
+      "category": "imperfect",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3373"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3373",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "asenakh",
+      "lemma": "asenena 'speak'",
+      "gloss": "I speak",
+      "category": "imperfect",
+      "person": "1",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3386"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3386",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "nesinana",
+      "lemma": "asenena 'speak'",
+      "gloss": "we speak",
+      "category": "imperfect",
+      "person": "1",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3390"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3390",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tasenakh",
+      "lemma": "asenena 'speak'",
+      "gloss": "you speak (m.)",
+      "category": "imperfect",
+      "person": "2",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3394"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3394",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tasinash",
+      "lemma": "asenena 'speak'",
+      "gloss": "you speak (f.)",
+      "category": "imperfect",
+      "person": "2",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3398"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3398",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tasinakhu",
+      "lemma": "asenena 'speak'",
+      "gloss": "you speak (pl.)",
+      "category": "imperfect",
+      "person": "2",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3402"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3402",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yasinal",
+      "lemma": "asenena 'speak'",
+      "gloss": "he speaks",
+      "category": "imperfect",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3406"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3406",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tasinat",
+      "lemma": "asenena 'speak'",
+      "gloss": "she speaks",
+      "category": "imperfect",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3410"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3410",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yesinalu",
+      "lemma": "asenena 'speak'",
+      "gloss": "they speak",
+      "category": "imperfect",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 62; text line 3414"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 62; text line 3414",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "inasakh",
+      "lemma": "ena 'take'",
+      "gloss": "I take",
+      "category": "imperfect",
+      "person": "1",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3459"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3459",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "ninsana",
+      "lemma": "ena 'take'",
+      "gloss": "we take",
+      "category": "imperfect",
+      "person": "1",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3474"
+      },
+      "confidence": "low",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3474",
+          "confidence": "low",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tinasakh",
+      "lemma": "ena 'take'",
+      "gloss": "you take (m.)",
+      "category": "imperfect",
+      "person": "2",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3449"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3449",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tinasash",
+      "lemma": "ena 'take'",
+      "gloss": "you take (f.)",
+      "category": "imperfect",
+      "person": "2",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3454"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3454",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tinasakhu",
+      "lemma": "ena 'take'",
+      "gloss": "you take (pl.)",
+      "category": "imperfect",
+      "person": "2",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3469"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3469",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yenesal",
+      "lemma": "ena 'take'",
+      "gloss": "he takes",
+      "category": "imperfect",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3439"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3439",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tinasat",
+      "lemma": "ena 'take'",
+      "gloss": "she takes",
+      "category": "imperfect",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3444"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3444",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yenasalu",
+      "lemma": "ena 'take'",
+      "gloss": "they take",
+      "category": "imperfect",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3464"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3464",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "ilakh",
+      "lemma": "lakam 'approach'",
+      "gloss": "I approach",
+      "category": "imperfect",
+      "person": "1",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3485"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3485",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "nilana",
+      "lemma": "lakam 'approach'",
+      "gloss": "we approach",
+      "category": "imperfect",
+      "person": "1",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3489"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3489",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "Salat prayer book (Latin/Fidel twins)",
+          "source_id": "salat_prayer",
+          "locator": "salat:INTRO",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 1,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:INTRO",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 1,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "tilakh",
+      "lemma": "lakam 'approach'",
+      "gloss": "you approach (m.)",
+      "category": "imperfect",
+      "person": "2",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3493"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3493",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tilash",
+      "lemma": "lakam 'approach'",
+      "gloss": "you approach (f.)",
+      "category": "imperfect",
+      "person": "2",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3497"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3497",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tilakhu",
+      "lemma": "lakam 'approach'",
+      "gloss": "you approach (pl.)",
+      "category": "imperfect",
+      "person": "2",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3501"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3501",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yilal",
+      "lemma": "lakam 'approach'",
+      "gloss": "he approaches",
+      "category": "imperfect",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3505"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3505",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R43:L2471+L2965; asas:R41:L2286+L2739; asas:R31:L1393+L1629",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 12,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        },
+        {
+          "source": "Salat prayer book (Latin/Fidel twins)",
+          "source_id": "salat_prayer",
+          "locator": "salat:R392:L2751+L2958; salat:R315:L2068+L2232; salat:R227:L1169+L1277",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 4,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        },
+        {
+          "source": "riddles_hibiri_wa_gibery (Fidel/Latin alignments)",
+          "source_id": "riddles",
+          "locator": "riddles:L1374-1375",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 1,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "tilat",
+      "lemma": "lakam 'approach'",
+      "gloss": "she approaches",
+      "category": "imperfect",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3509"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3509",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "riddles_hibiri_wa_gibery (Fidel/Latin alignments)",
+          "source_id": "riddles",
+          "locator": "riddles:L554-557",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 1,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "yilalu",
+      "lemma": "lakam 'approach'",
+      "gloss": "they approach",
+      "category": "imperfect",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 63; text line 3513"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 63; text line 3513",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R43:L2471+L2965; asas:R22:L437+L483",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 2,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        },
+        {
+          "source": "Salat prayer book (Latin/Fidel twins)",
+          "source_id": "salat_prayer",
+          "locator": "salat:R392:L2751+L2958",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 1,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "tegn",
+      "lemma": "copula 'be'",
+      "gloss": "I am",
+      "category": "copula-present",
+      "person": "1",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text lines 3264-3266"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text lines 3264-3266",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tena",
+      "lemma": "copula 'be'",
+      "gloss": "we are",
+      "category": "copula-present",
+      "person": "1",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text lines 3267-3269"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text lines 3267-3269",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tekh",
+      "lemma": "copula 'be'",
+      "gloss": "you are (m.)",
+      "category": "copula-present",
+      "person": "2",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text lines 3276-3277"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text lines 3276-3277",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tesh",
+      "lemma": "copula 'be'",
+      "gloss": "you are (f.)",
+      "category": "copula-present",
+      "person": "2",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text lines 3278-3279"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text lines 3278-3279",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tekhu",
+      "lemma": "copula 'be'",
+      "gloss": "you are (pl.)",
+      "category": "copula-present",
+      "person": "2",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text lines 3280-3282"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text lines 3280-3282",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "ta",
+      "lemma": "copula 'be'",
+      "gloss": "he is",
+      "category": "copula-present",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3271"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3271",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "te",
+      "lemma": "copula 'be'",
+      "gloss": "she is",
+      "category": "copula-present",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3273"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3273",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "teyu",
+      "lemma": "copula 'be'",
+      "gloss": "they are",
+      "category": "copula-present",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3275"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3275",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "halkhu",
+      "lemma": "hal 'there is; be present'",
+      "gloss": "I am (present)",
+      "category": "existential-present",
+      "person": "1",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3283"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3283",
+          "confidence": "medium",
+          "role": "v1"
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "I am coming home. Gar edijibe halkhu",
+          "confidence": "medium",
+          "role": "new",
+          "classification": "confirmed",
+          "form": "halkhu",
+          "gloss": "I am (present; in 'I am coming home')",
+          "register": "neutral",
+          "variant_kinds": [],
+          "note": "",
+          "gloss_checked": true,
+          "also_matches": [
+            "verbs:44"
+          ]
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R32:L1748+L2050; asas:R33:L1810+L2120; asas:R29:L903+L1067",
+          "role": "new",
+          "classification": "ambiguous",
+          "occurrences": 27,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "halena",
+      "lemma": "hal 'there is; be present'",
+      "gloss": "we are (present)",
+      "category": "existential-present",
+      "person": "1",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3285"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3285",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "halkhi",
+      "lemma": "hal 'there is; be present'",
+      "gloss": "you are (m., present)",
+      "category": "existential-present",
+      "person": "2",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3287"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3287",
+          "confidence": "medium",
+          "role": "v1"
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "gar tidijibe halkhi",
+          "confidence": "high",
+          "role": "new",
+          "classification": "confirmed",
+          "form": "halkhi",
+          "gloss": "you (m.) are (present; in 'are you coming home')",
+          "register": "male addressee",
+          "variant_kinds": [],
+          "note": "",
+          "gloss_checked": true,
+          "also_matches": []
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R32:L1748+L2050; asas:R33:L1810+L2120; asas:R29:L903+L1067",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 15,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "halshi",
+      "lemma": "hal 'there is; be present'",
+      "gloss": "you are (f., present)",
+      "category": "existential-present",
+      "person": "2",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3289"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3289",
+          "confidence": "medium",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R32:L1748+L2050; asas:R33:L1810+L2120; asas:R29:L903+L1067",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 16,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "halkhu",
+      "lemma": "hal 'there is; be present'",
+      "gloss": "you are (pl., present)",
+      "category": "existential-present",
+      "person": "2",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text lines 3283, 3299 (table duplicates the 1sg form; possibly -khum truncated)"
+      },
+      "confidence": "low",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text lines 3283, 3299 (table duplicates the 1sg form; possibly -khum truncated)",
+          "confidence": "low",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R32:L1748+L2050; asas:R33:L1810+L2120; asas:R29:L903+L1067",
+          "role": "new",
+          "classification": "ambiguous",
+          "occurrences": 27,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "hal",
+      "lemma": "hal 'there is; be present'",
+      "gloss": "he is (present) / there is",
+      "category": "existential-present",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3298"
+      },
+      "confidence": "low",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3298",
+          "confidence": "low",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R32:L1748+L2050; asas:R33:L1810+L2120; asas:R29:L903+L1067",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 25,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "halti",
+      "lemma": "hal 'there is; be present'",
+      "gloss": "she is (present)",
+      "category": "existential-present",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3295"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3295",
+          "confidence": "medium",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R32:L1748+L2050; asas:R33:L1810+L2120; asas:R29:L903+L1067",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 16,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "halu",
+      "lemma": "hal 'there is; be present'",
+      "gloss": "they are (present)",
+      "category": "existential-present",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text lines 3291, 3300"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text lines 3291, 3300",
+          "confidence": "medium",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R32:L1748+L2050; asas:R33:L1810+L2120; asas:R29:L903+L1067",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 14,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        },
+        {
+          "source": "Salat prayer book (Latin/Fidel twins)",
+          "source_id": "salat_prayer",
+          "locator": "salat:R243:L1594+L1716; salat:R401:L2884+L3092; salat:R168:L985+L1089",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 3,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "narkhu",
+      "lemma": "nara 'was'",
+      "gloss": "I was",
+      "category": "copula-past",
+      "person": "1",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3303"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3303",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "narna",
+      "lemma": "nara 'was'",
+      "gloss": "we were",
+      "category": "copula-past",
+      "person": "1",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3305"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3305",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "narkhi",
+      "lemma": "nara 'was'",
+      "gloss": "you were (m.)",
+      "category": "copula-past",
+      "person": "2",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3307"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3307",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R43:L2471+L2965",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 1,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "narshi",
+      "lemma": "nara 'was'",
+      "gloss": "you were (f.)",
+      "category": "copula-past",
+      "person": "2",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3308"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3308",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "narkhu",
+      "lemma": "nara 'was'",
+      "gloss": "you were (pl.)",
+      "category": "copula-past",
+      "person": "2",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3309 (duplicates 1sg form; possibly -khum truncated)"
+      },
+      "confidence": "low",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3309 (duplicates 1sg form; possibly -khum truncated)",
+          "confidence": "low",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "nara",
+      "lemma": "nara 'was'",
+      "gloss": "he was",
+      "category": "copula-past",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3311"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3311",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R12:L296+L304; asas:R5:L197+L181",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 3,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "narti",
+      "lemma": "nara 'was'",
+      "gloss": "she was",
+      "category": "copula-past",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3312"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3312",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "naru",
+      "lemma": "nara 'was'",
+      "gloss": "they were",
+      "category": "copula-past",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 61; text line 3313"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 61; text line 3313",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "altegnum",
+      "lemma": "negative copula",
+      "gloss": "I am not",
+      "category": "copula-negative",
+      "person": "1",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 33; text line 1929"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 33; text line 1929",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "altenam",
+      "lemma": "negative copula",
+      "gloss": "we are not",
+      "category": "copula-negative",
+      "person": "1",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 33; text line 1932"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 33; text line 1932",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "altekhum",
+      "lemma": "negative copula",
+      "gloss": "you are not (m.)",
+      "category": "copula-negative",
+      "person": "2",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 33; text line 1935"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 33; text line 1935",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "alteshum",
+      "lemma": "negative copula",
+      "gloss": "you are not (f.)",
+      "category": "copula-negative",
+      "person": "2",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 33; text line 1937"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 33; text line 1937",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "althkhum",
+      "lemma": "negative copula",
+      "gloss": "you are not (pl.)",
+      "category": "copula-negative",
+      "person": "2",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 33; text line 1940"
+      },
+      "confidence": "low",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 33; text line 1940",
+          "confidence": "low",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "sabara",
+      "lemma": "sabar 'break'",
+      "gloss": "he broke",
+      "category": "perfect",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 72; text line 4000 (jinam murayat sabara 'the mad broke the mirror')"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 72; text line 4000 (jinam murayat sabara 'the mad broke the mirror')",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R29:L903+L1067; asas:R49:L2558+L3066",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 3,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "bela",
+      "lemma": "bela 'eat'",
+      "gloss": "he ate",
+      "category": "perfect",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 72; text line 3998 (abdi bela)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 72; text line 3998 (abdi bela)",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "wakhabti",
+      "lemma": "wakhaba 'buy'",
+      "gloss": "she bought",
+      "category": "perfect",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 59; text line 3180 (aykha khudra wakhabti)"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 59; text line 3180 (aykha khudra wakhabti)",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "mechti",
+      "lemma": "mecha 'wash'",
+      "gloss": "she washed",
+      "category": "perfect",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 59; text line 3173 (yasmin eraz mechti)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 59; text line 3173 (yasmin eraz mechti)",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "beleu",
+      "lemma": "bela 'eat'",
+      "gloss": "they ate",
+      "category": "perfect",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 59; text line 3181 (aziyach khudru beleu)"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 59; text line 3181 (aziyach khudru beleu)",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "letu",
+      "lemma": "la 'go'",
+      "gloss": "they went",
+      "category": "perfect",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 72; text line 3996 (weldach letu 'the children went')"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 72; text line 3996 (weldach letu 'the children went')",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "they went - ezeyach letu",
+          "confidence": "high",
+          "role": "new",
+          "classification": "confirmed",
+          "form": "letu",
+          "gloss": "they went (past, 3pl)",
+          "register": "neutral",
+          "variant_kinds": [],
+          "note": "",
+          "gloss_checked": true,
+          "also_matches": []
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "sebar",
+      "lemma": "sabar 'break'",
+      "gloss": "break! (2m sg)",
+      "category": "imperative",
+      "person": "2",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 30; text lines 1750, 1786 (akhak sebiar 'you break')"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 30; text lines 1750, 1786 (akhak sebiar 'you break')",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "seberi",
+      "lemma": "sabar 'break'",
+      "gloss": "break! (2f sg)",
+      "category": "imperative",
+      "person": "2",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 30; text line 1781 (akhash seberi)"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 30; text line 1781 (akhash seberi)",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yasbar",
+      "lemma": "sabar 'break'",
+      "gloss": "let him break; may he break",
+      "category": "jussive",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 30; text lines 1750, 1788 (azo yasbar)"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 30; text lines 1750, 1788 (azo yasbar)",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tasbar",
+      "lemma": "sabar 'break'",
+      "gloss": "let her break; may she break",
+      "category": "jussive",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 30; text lines 1750, 1784 (aze tasbar)"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 30; text lines 1750, 1784 (aze tasbar)",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yesber",
+      "lemma": "sabar 'break' (passive stem)",
+      "gloss": "let it be broken (jussive)",
+      "category": "jussive",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 68; text line 3794 (jussive column of the yesebral table)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 68; text line 3794 (jussive column of the yesebral table)",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "ayseber",
+      "lemma": "sabar 'break' (passive stem)",
+      "gloss": "let it not be broken (negative jussive)",
+      "category": "jussive-negative",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 68; text line 3792 (negative column)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 68; text line 3792 (negative column)",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "tisabrat",
+      "lemma": "sabar 'break' (t-stem)",
+      "gloss": "she is broken (imperfect passive)",
+      "category": "passive-imperfect",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 68; text line 3800 (tisabrat column)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 68; text line 3800 (tisabrat column)",
+          "confidence": "medium",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R29:L903+L1067",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 1,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "tesebrumet",
+      "lemma": "sabar 'break' (t-stem)",
+      "gloss": "she is not broken (negative)",
+      "category": "passive-imperfect",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 68; text line 3802"
+      },
+      "confidence": "low",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 68; text line 3802",
+          "confidence": "low",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "titawaqbazat",
+      "lemma": "tawaqaba 'be known'",
+      "gloss": "it (f.) was known",
+      "category": "passive-perfect",
+      "person": "3",
+      "gender": "f",
+      "number": "sg",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 79; text lines 4327-4328; cf. Gleanings p. 155 line 246 (tittawdqazat)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 79; text lines 4327-4328; cf. Gleanings p. 155 line 246 (tittawdqazat)",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yidaddigazal",
+      "lemma": "daddaga 'make' (t-stem)",
+      "gloss": "it is made",
+      "category": "passive-imperfect",
+      "person": "3",
+      "gender": "m",
+      "number": "sg",
+      "evidence": {
+        "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+        "locator": "p. 155; text lines 242-244 (yidddligazalum)"
+      },
+      "confidence": "low",
+      "sources": [
+        {
+          "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+          "locator": "p. 155; text lines 242-244 (yidddligazalum)",
+          "confidence": "low",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "-ma",
+      "lemma": "converb suffix",
+      "gloss": "converb marker ('and then', same subject); suffixed to perfect, imperfect or imperative",
+      "category": "converb",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012) quoting Leslau 1970",
+        "locator": "p. 44; text lines 2577-2580"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012) quoting Leslau 1970",
+          "locator": "p. 44; text lines 2577-2580",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yihuru-ma",
+      "lemma": "hura 'go'",
+      "gloss": "having gone (converb)",
+      "category": "converb",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+        "locator": "p. 159; text lines 714-716 ('go to the river and fetch water')"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+          "locator": "p. 159; text lines 714-716 ('go to the river and fetch water')",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yilu-ma",
+      "lemma": "baya 'say'",
+      "gloss": "having said (converb)",
+      "category": "converb",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+        "locator": "p. 159; text lines 717-718"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+          "locator": "p. 159; text lines 717-718",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yiferdu-ma",
+      "lemma": "farda 'go down'",
+      "gloss": "having gone down (converb)",
+      "category": "converb",
+      "person": "3",
+      "number": "pl",
+      "evidence": {
+        "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+        "locator": "p. 158; text line 602 ('go down there and')"
+      },
+      "confidence": "low",
+      "sources": [
+        {
+          "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+          "locator": "p. 158; text line 602 ('go down there and')",
+          "confidence": "low",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "yil-ma",
+      "lemma": "wala 'spend the day'?",
+      "gloss": "having been (converb; source: 'he feels exhausted')",
+      "category": "converb",
+      "person": "3",
+      "number": "sg",
+      "evidence": {
+        "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+        "locator": "p. 156; text line 444 (luqusw yil-ma)"
+      },
+      "confidence": "low",
+      "sources": [
+        {
+          "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+          "locator": "p. 156; text line 444 (luqusw yil-ma)",
+          "confidence": "low",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "al-...-m",
+      "gloss": "past negative circumfix (al- + verb + -m)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "u basically add al for itself so almeleta to not go",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "u basically add al for itself so almeleta to not go",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "al-...-m",
+          "gloss": "past negative circumfix (al- + verb + -m)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "alletam",
+      "gloss": "he did not go (past negative)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "he didnt go is alletam",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "he didnt go is alletam",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "alletam",
+          "gloss": "he did not go (past negative)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "alletkhum",
+      "gloss": "I did not go (past negative) / you (pl.) did not go (past negative)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "i didnt go is alletkhum",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "conflict",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "i didnt go is alletkhum",
+          "confidence": "high",
+          "role": "new",
+          "classification": "conflict",
+          "form": "alletkhum",
+          "gloss": "I did not go (past negative)",
+          "register": "neutral",
+          "gloss_checked": true
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "so alletkhum is you guys plural didnt go",
+          "confidence": "high",
+          "role": "new",
+          "classification": "conflict",
+          "form": "alletkhum",
+          "gloss": "you (pl.) did not go (past negative)",
+          "register": "plural addressee",
+          "gloss_checked": true
+        }
+      ],
+      "conflict": {
+        "v1": null,
+        "new": [
+          {
+            "form": "alletkhum",
+            "gloss": "I did not go (past negative)",
+            "source": "community_forms",
+            "locator": "i didnt go is alletkhum"
+          },
+          {
+            "form": "alletkhum",
+            "gloss": "you (pl.) did not go (past negative)",
+            "source": "community_forms",
+            "locator": "so alletkhum is you guys plural didnt go"
+          }
+        ],
+        "note": "two new attestations of the same form disagree; both are kept"
+      }
+    },
+    {
+      "form": "almeleta",
+      "gloss": "to not go (negative infinitive)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "almeleta to not go",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "almeleta to not go",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "almeleta",
+          "gloss": "to not go (negative infinitive)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "asha",
+      "gloss": "he did",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "he did is ezo asha",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "he did is ezo asha",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "asha",
+          "gloss": "he did",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "ashti",
+      "gloss": "she did",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "eze ashti",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "eze ashti",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "ashti",
+          "gloss": "she did",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "edijibe",
+      "gloss": "I come (in 'I am coming home')",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "I am coming home. Gar edijibe halkhu",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "I am coming home. Gar edijibe halkhu",
+          "confidence": "medium",
+          "role": "new",
+          "classification": "new",
+          "form": "edijibe",
+          "gloss": "I come (in 'I am coming home')",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "ilitibehalkhu",
+      "gloss": "I am going (present progressive)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "i am going - ilitibehalkhu",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "i am going - ilitibehalkhu",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "ilitibehalkhu",
+          "gloss": "I am going (present progressive)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "illitebemelkhum",
+      "gloss": "I am not going anywhere (present negative, il- ... -m)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "Ahad ataym illitebemelkhum im not going anywhere",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "Ahad ataym illitebemelkhum im not going anywhere",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "illitebemelkhum",
+          "gloss": "I am not going anywhere (present negative, il- ... -m)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "leta",
+      "gloss": "he went (past, 3m sg)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "he went - ezo leta",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "he went - ezo leta",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "leta",
+          "gloss": "he went (past, 3m sg)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "leti",
+      "gloss": "she went (past, 3f sg)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "she went - eze leti",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "she went - eze leti",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "leti",
+          "gloss": "she went (past, 3f sg)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "letkhi",
+      "gloss": "you (m. sg) went (past)",
+      "category": "community-verb_form",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "you went male - akhakh letkhi",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "you went male - akhakh letkhi",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "letkhi",
+          "gloss": "you (m. sg) went (past)",
+          "register": "male addressee",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "letkhu",
+      "gloss": "you (pl.) went (past) / I went (past)",
+      "category": "community-verb_form",
+      "register": "plural addressee",
+      "evidence": {
+        "quote": "you went plural - akhash letkhu",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "conflict",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "you went plural - akhash letkhu",
+          "confidence": "high",
+          "role": "new",
+          "classification": "conflict",
+          "form": "letkhu",
+          "gloss": "you (pl.) went (past)",
+          "register": "plural addressee",
+          "gloss_checked": true
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "i went is aan letkhu",
+          "confidence": "high",
+          "role": "new",
+          "classification": "conflict",
+          "form": "letkhu",
+          "gloss": "I went (past)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ],
+      "conflict": {
+        "v1": null,
+        "new": [
+          {
+            "form": "letkhu",
+            "gloss": "you (pl.) went (past)",
+            "source": "community_forms",
+            "locator": "you went plural - akhash letkhu"
+          },
+          {
+            "form": "letkhu",
+            "gloss": "I went (past)",
+            "source": "community_forms",
+            "locator": "i went is aan letkhu"
+          }
+        ],
+        "note": "two new attestations of the same form disagree; both are kept"
+      }
+    },
+    {
+      "form": "letna",
+      "gloss": "we went (past)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "We went - letna",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "We went - letna",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "letna",
+          "gloss": "we went (past)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "letshi",
+      "gloss": "you (f. sg) went (past)",
+      "category": "community-verb_form",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "you went female - akhash letshi",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "you went female - akhash letshi",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "letshi",
+          "gloss": "you (f. sg) went (past)",
+          "register": "female addressee",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "meleta",
+      "gloss": "to go (infinitive/verbal noun)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "To go - meleta",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "To go - meleta",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "meleta",
+          "gloss": "to go (infinitive/verbal noun)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "mosha",
+      "gloss": "to do",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "to do is mosha",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "to do is mosha",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "mosha",
+          "gloss": "to do",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "ti-...",
+      "gloss": "future/imperfective prefix; negative future also carries -me-",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "ti-...",
+          "gloss": "future/imperfective prefix; negative future also carries -me-",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "tidijibe",
+      "gloss": "you (m.) come (in 'are you coming home')",
+      "category": "community-verb_form",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "gar tidijibe halkhi",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "gar tidijibe halkhi",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "tidijibe",
+          "gloss": "you (m.) come (in 'are you coming home')",
+          "register": "male addressee",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "tilintinash",
+      "gloss": "future of 'to go' (-sh ending; no person gloss given)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future is tilitinakhu, tilintinash, tilitinakh etc",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "future is tilitinakhu, tilintinash, tilitinakh etc",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "tilintinash",
+          "gloss": "future of 'to go' (-sh ending; no person gloss given)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "tilitakh",
+      "gloss": "you (m.) go (imperfective)",
+      "category": "community-verb_form",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "Where are you going? (boy) Ayde tilitakh?",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "Where are you going? (boy) Ayde tilitakh?",
+          "confidence": "medium",
+          "role": "new",
+          "classification": "new",
+          "form": "tilitakh",
+          "gloss": "you (m.) go (imperfective)",
+          "register": "male addressee",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "tilitash",
+      "gloss": "you (f.) go (imperfective)",
+      "category": "community-verb_form",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Where are you going? (girl) Ayde tilitash?",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "Where are you going? (girl) Ayde tilitash?",
+          "confidence": "medium",
+          "role": "new",
+          "classification": "new",
+          "form": "tilitash",
+          "gloss": "you (f.) go (imperfective)",
+          "register": "female addressee",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "tilitinakh",
+      "gloss": "future of 'to go' (-kh ending; no person gloss given)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future is tilitinakhu, tilintinash, tilitinakh etc",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "future is tilitinakhu, tilintinash, tilitinakh etc",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "tilitinakh",
+          "gloss": "future of 'to go' (-kh ending; no person gloss given)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "tilitinakhu",
+      "gloss": "future of 'to go' (-khu ending; no person gloss given)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future is tilitinakhu, tilintinash, tilitinakh etc",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "future is tilitinakhu, tilintinash, tilitinakh etc",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "tilitinakhu",
+          "gloss": "future of 'to go' (-khu ending; no person gloss given)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "tilitumekh",
+      "gloss": "negative future of 'to go' (-kh ending; no person gloss given)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "tilitumekh",
+          "gloss": "negative future of 'to go' (-kh ending; no person gloss given)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "tilitumekhu",
+      "gloss": "negative future of 'to go' (-khu ending; no person gloss given)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "tilitumekhu",
+          "gloss": "negative future of 'to go' (-khu ending; no person gloss given)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "tilitumesh",
+      "gloss": "negative future of 'to go' (-sh ending; no person gloss given)",
+      "category": "community-verb_form",
+      "register": "neutral",
+      "evidence": {
+        "quote": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "tilitumesh",
+          "gloss": "negative future of 'to go' (-sh ending; no person gloss given)",
+          "register": "neutral",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "ush",
+      "gloss": "you (m.) did",
+      "category": "community-verb_form",
+      "register": "male addressee",
+      "evidence": {
+        "quote": "you did is akhakh ush",
+        "speaker_stated": true
+      },
+      "confidence": "high",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "you did is akhakh ush",
+          "confidence": "high",
+          "role": "new",
+          "classification": "new",
+          "form": "ush",
+          "gloss": "you (m.) did",
+          "register": "male addressee",
+          "gloss_checked": true
+        }
+      ]
+    },
+    {
+      "form": "ushi",
+      "gloss": "do! (to a woman)",
+      "category": "community-verb_form",
+      "register": "female addressee",
+      "evidence": {
+        "quote": "Ushi",
+        "speaker_stated": true
+      },
+      "confidence": "medium",
+      "status": "new",
+      "sources": [
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "Ushi",
+          "confidence": "medium",
+          "role": "new",
+          "classification": "new",
+          "form": "ushi",
+          "gloss": "do! (to a woman)",
+          "register": "female addressee",
+          "gloss_checked": true
+        }
+      ]
+    }
+  ],
+  "nouns": [
+    {
+      "form": "-it / -t",
+      "gloss": "feminine marker on nouns (e.g. gidirit; Harari fem. nouns in -it)",
+      "category": "gender-suffix",
+      "gender": "f",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 4; text lines 391-392 ('gidirit (t) ... gender')"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 4; text lines 391-392 ('gidirit (t) ... gender')",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "adet (also idēt, indet)",
+      "gloss": "woman",
+      "category": "gender-lexical",
+      "gender": "f",
+      "evidence": {
+        "source": "dataset.slim.json (Leslau 1963)",
+        "locator": "entries 'adet', 'idēt', 'indet'"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "dataset.slim.json (Leslau 1963)",
+          "locator": "entries 'adet', 'idēt', 'indet'",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "mosit",
+      "gloss": "that woman",
+      "category": "gender-lexical",
+      "gender": "f",
+      "evidence": {
+        "source": "dataset.slim.json (Leslau 1963)",
+        "locator": "entry 'mosit'"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "dataset.slim.json (Leslau 1963)",
+          "locator": "entry 'mosit'",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "gumnit",
+      "gloss": "person leading a promiscuous life (female)",
+      "category": "gender-lexical",
+      "gender": "f",
+      "evidence": {
+        "source": "dataset.slim.json (Leslau 1963)",
+        "locator": "entry 'gumnit'"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "dataset.slim.json (Leslau 1963)",
+          "locator": "entry 'gumnit'",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "absumit",
+      "gloss": "grandchild (female)",
+      "category": "gender-lexical",
+      "gender": "f",
+      "evidence": {
+        "source": "dataset.slim.json (Leslau 1963)",
+        "locator": "entry 'absumit'"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "dataset.slim.json (Leslau 1963)",
+          "locator": "entry 'absumit'",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "ənəsti (also anasti)",
+      "gloss": "female (of animals)",
+      "category": "gender-lexical",
+      "gender": "f",
+      "evidence": {
+        "source": "dataset.slim.json (Leslau 1963)",
+        "locator": "entries 'ənəsti', 'anasti'"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "dataset.slim.json (Leslau 1963)",
+          "locator": "entries 'ənəsti', 'anasti'",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "askākahti",
+      "gloss": "cackle (fem.)",
+      "category": "gender-lexical",
+      "gender": "f",
+      "evidence": {
+        "source": "dataset.slim.json (Leslau 1963)",
+        "locator": "entry 'askākahti'"
+      },
+      "confidence": "low",
+      "sources": [
+        {
+          "source": "dataset.slim.json (Leslau 1963)",
+          "locator": "entry 'askākahti'",
+          "confidence": "low",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "-āč (-ach)",
+      "gloss": "plural suffix on nouns and pronouns",
+      "category": "plural-suffix",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 4; text line 391 ('-ach ... number, afochach'); p. 17 line 1187"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 4; text line 391 ('-ach ... number, afochach'); p. 17 line 1187",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "-yāč (-yach)",
+      "gloss": "plural allomorph after a vowel",
+      "category": "plural-suffix",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 96 lines 5089, 5187-5189 (hiyach, yaach); p. 21 line 1432 (Oromoyach, Somaliach)"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 96 lines 5089, 5187-5189 (hiyach, yaach); p. 21 line 1432 (Oromoyach, Somaliach)",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "ənñāč",
+      "gloss": "we (ənña + plural -āč)",
+      "category": "plural-suffix",
+      "evidence": {
+        "source": "dataset.slim.json (Leslau 1963)",
+        "locator": "entry 'ənña' ('ənñāč represents ənña with the plural morpheme -āč')"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json (Leslau 1963)",
+          "locator": "entry 'ənña' ('ənñāč represents ənña with the plural morpheme -āč')",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "axāxāč (also axaxié)",
+      "gloss": "you (plural)",
+      "category": "plural-suffix",
+      "evidence": {
+        "source": "dataset.slim.json (Leslau 1963)",
+        "locator": "entry 'axāxāč'"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json (Leslau 1963)",
+          "locator": "entry 'axāxāč'",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "afochach",
+      "gloss": "neighborhood associations (pl. of afocha)",
+      "category": "plural-lexical",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 4; text line 391"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 4; text line 391",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "dukanach",
+      "gloss": "shops (pl. of dukan)",
+      "category": "plural-lexical",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 21; text line 1422 (shaqut dukanach wa baser dukhanach)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 21; text line 1422 (shaqut dukanach wa baser dukhanach)",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "ugach",
+      "gloss": "roads (pl. of uga)",
+      "category": "plural-lexical",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 27; text line 1650 (bajih quchin ugach hal)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 27; text line 1650 (bajih quchin ugach hal)",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "kilabach",
+      "gloss": "books (pl. of kitab)",
+      "category": "plural-lexical",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 74; text line 4106 (aba kilabach kataba)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 74; text line 4106 (aba kilabach kataba)",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "indochach",
+      "gloss": "women",
+      "category": "plural-lexical",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 81; text lines 4378-4380 (indochachbem fizbe ... among the women)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 81; text lines 4378-4380 (indochachbem fizbe ... among the women)",
+          "confidence": "medium",
+          "role": "v1"
+        },
+        {
+          "source": "Salat prayer book (Latin/Fidel twins)",
+          "source_id": "salat_prayer",
+          "locator": "salat:R294:L1963+L2125; salat:R37:L377+L425; salat:R38:L378+L428",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 6,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "eqadach",
+      "gloss": "leaders (pl. of eqadi)",
+      "category": "plural-lexical",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 72; text line 4024 (eqadach mesamat be naru)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 72; text line 4024 (eqadach mesamat be naru)",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "qubiyach",
+      "gloss": "tombs (pl. of qubur?)",
+      "category": "plural-lexical",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 64; text line 3206 (koot qubiyach 'two tombs')"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 64; text line 3206 (koot qubiyach 'two tombs')",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "wacharach",
+      "gloss": "donkeys (pl.)",
+      "category": "plural-lexical",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 81; text line 4375 (wacharach ziyu 'their donkeys')"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 81; text line 4375 (wacharach ziyu 'their donkeys')",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "garāč",
+      "gloss": "family (plural of gar 'house')",
+      "category": "plural-lexical",
+      "evidence": {
+        "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+        "locator": "p. 155; text line 313"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "Gleanings-in-Harari-Grammar-I-Leslau.pdf (Leslau, 1965)",
+          "locator": "p. 155; text line 313",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "darma",
+      "gloss": "boys, young men",
+      "category": "plural-lexical",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 89; text lines 549-550 (darma mugad)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 89; text lines 549-550 (darma mugad)",
+          "confidence": "medium",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R25:L669+L769",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 1,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        },
+        {
+          "source": "riddles_hibiri_wa_gibery (Fidel/Latin alignments)",
+          "source_id": "riddles",
+          "locator": "riddles:L818-819",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 1,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "abayo",
+      "gloss": "women",
+      "category": "plural-lexical",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 60; text line 3197 (abayo sinanam inte 'the women is talkative')"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 60; text line 3197 (abayo sinanam inte 'the women is talkative')",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "weldach",
+      "gloss": "children",
+      "category": "plural-lexical",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 72; text line 3996 (weldach letu)"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 72; text line 3996 (weldach letu)",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "usuach",
+      "gloss": "people",
+      "category": "plural-lexical",
+      "evidence": {
+        "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+        "locator": "p. 21; text line 1443 (gider usuach 'elderly people')"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "BreakdownHarariGrammerEH.pdf (Ali Naji, 2012)",
+          "locator": "p. 21; text line 1443 (gider usuach 'elderly people')",
+          "confidence": "medium",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R29:L903+L1067; asas:R14:L368+L396",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 2,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        },
+        {
+          "source": "riddles_hibiri_wa_gibery (Fidel/Latin alignments)",
+          "source_id": "riddles",
+          "locator": "riddles:L641-644; riddles:L682-683",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 2,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    }
+  ],
+  "honorifics": [
+    {
+      "form": "axāxu",
+      "gloss": "you (polite, speaking to someone)",
+      "category": "polite-pronoun",
+      "register": "polite/deferential",
+      "evidence": {
+        "source": "dataset.slim.json; extracted/dictionary/page_031.json (Leslau 1963)",
+        "locator": "entry 'axāxu', p. 31"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json; extracted/dictionary/page_031.json (Leslau 1963)",
+          "locator": "entry 'axāxu', p. 31",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "community_forms",
+          "source_id": "community_forms",
+          "locator": "you plural to old ppl (respect) - akhakhu",
+          "confidence": "high",
+          "role": "new",
+          "classification": "variant",
+          "form": "akhakhu",
+          "gloss": "you (respect, elders)",
+          "register": "honorific",
+          "variant_kinds": [
+            "transliteration-x"
+          ],
+          "note": "x/kh is one consonant /x/ in the phonology inventory, so this is a transliteration difference",
+          "gloss_checked": true,
+          "also_matches": []
+        }
+      ],
+      "status": "variant",
+      "variant": {
+        "kinds": [
+          "transliteration-x"
+        ],
+        "forms": [
+          "akhakhu"
+        ],
+        "note": "x/kh is one consonant /x/ in the phonology inventory, so this is a transliteration difference"
+      }
+    },
+    {
+      "form": "azziyu",
+      "gloss": "he (polite form when speaking of someone)",
+      "category": "polite-pronoun",
+      "register": "polite/deferential",
+      "evidence": {
+        "source": "dataset.slim.json; extracted/dictionary/page_047.json (Leslau 1963)",
+        "locator": "entry 'azziyu', p. 47"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json; extracted/dictionary/page_047.json (Leslau 1963)",
+          "locator": "entry 'azziyu', p. 47",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R29:L903+L1067; asas:R27:L746+L865",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 3,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        },
+        {
+          "source": "Salat prayer book (Latin/Fidel twins)",
+          "source_id": "salat_prayer",
+          "locator": "salat:INTRO",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 1,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "axaxu baya",
+      "gloss": "use the form of politeness",
+      "category": "politeness-lexeme",
+      "register": "polite/deferential",
+      "evidence": {
+        "source": "dataset.slim.json (Gey Sinan Harari dictionary, rmzi/gey-sinan)",
+        "locator": "entry 'axaxu baya'"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "dataset.slim.json (Gey Sinan Harari dictionary, rmzi/gey-sinan)",
+          "locator": "entry 'axaxu baya'",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "ināy",
+      "gloss": "respectable lady, matron",
+      "category": "address-term",
+      "register": "respectful",
+      "evidence": {
+        "source": "dataset.slim.json; extracted/dictionary/page_037.json (Leslau 1963)",
+        "locator": "entry 'ināy', p. 37"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json; extracted/dictionary/page_037.json (Leslau 1963)",
+          "locator": "entry 'ināy', p. 37",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "Harari Asas primer (Latin/Fidel twins)",
+          "source_id": "asas_primer",
+          "locator": "asas:R31:L1393+L1629",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 1,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "abba",
+      "gloss": "elder brother; form of address to the father or to an older brother or to a male person older than the speaker",
+      "category": "address-term",
+      "register": "respectful",
+      "evidence": {
+        "source": "dataset.slim.json; extracted/dictionary/page_025.json (Leslau 1963)",
+        "locator": "entry 'abba', p. 25"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json; extracted/dictionary/page_025.json (Leslau 1963)",
+          "locator": "entry 'abba', p. 25",
+          "confidence": "high",
+          "role": "v1"
+        },
+        {
+          "source": "riddles_hibiri_wa_gibery (Fidel/Latin alignments)",
+          "source_id": "riddles",
+          "locator": "riddles:L1241-1242; riddles:L1315-1318; riddles:L672-677",
+          "role": "new",
+          "classification": "confirmed",
+          "occurrences": 5,
+          "note": "form attested; the aligned source gives no gloss for this token",
+          "gloss_checked": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "form": "abbāy",
+      "gloss": "elder sister, mother (form of address abbāyā)",
+      "category": "address-term",
+      "register": "respectful",
+      "evidence": {
+        "source": "dataset.slim.json; extracted/dictionary/page_026.json (Leslau 1963)",
+        "locator": "entry 'abbāy', p. 26"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json; extracted/dictionary/page_026.json (Leslau 1963)",
+          "locator": "entry 'abbāy', p. 26",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "adäb zäla",
+      "gloss": "polite",
+      "category": "politeness-lexeme",
+      "register": "polite",
+      "evidence": {
+        "source": "dataset.slim.json (Leslau 1963, index section)",
+        "locator": "entry 'adäb zäla'"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json (Leslau 1963, index section)",
+          "locator": "entry 'adäb zäla'",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "haya' zala",
+      "gloss": "polite",
+      "category": "politeness-lexeme",
+      "register": "polite",
+      "evidence": {
+        "source": "dataset.slim.json (Leslau 1963, index section)",
+        "locator": "entry 'haya' zala'"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json (Leslau 1963, index section)",
+          "locator": "entry 'haya' zala'",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "hayāʾām",
+      "gloss": "respectful, humble",
+      "category": "politeness-lexeme",
+      "register": "respectful",
+      "evidence": {
+        "source": "dataset.slim.json; extracted/dictionary/page_097.json (Leslau 1963)",
+        "locator": "entry 'hayāʾām', p. 97"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json; extracted/dictionary/page_097.json (Leslau 1963)",
+          "locator": "entry 'hayāʾām', p. 97",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "gēsa",
+      "gloss": "show respect to a saint",
+      "category": "respect-verb",
+      "register": "respectful",
+      "evidence": {
+        "source": "dataset.slim.json; extracted/dictionary/page_084.json (Leslau 1963)",
+        "locator": "entry 'gēsa', p. 84"
+      },
+      "confidence": "high",
+      "sources": [
+        {
+          "source": "dataset.slim.json; extracted/dictionary/page_084.json (Leslau 1963)",
+          "locator": "entry 'gēsa', p. 84",
+          "confidence": "high",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "form": "āwāč",
+      "gloss": "elderly people, saint, holy shrine",
+      "category": "respect-term",
+      "register": "respectful",
+      "evidence": {
+        "source": "dataset.slim.json; extracted/dictionary/page_045.json (Leslau 1963)",
+        "locator": "entry 'āwāč', p. 45"
+      },
+      "confidence": "medium",
+      "sources": [
+        {
+          "source": "dataset.slim.json; extracted/dictionary/page_045.json (Leslau 1963)",
+          "locator": "entry 'āwāč', p. 45",
+          "confidence": "medium",
+          "role": "v1"
+        }
+      ],
+      "status": "unchanged"
+    }
+  ],
+  "summary": {
+    "generated_by": "harari_ctx.grammar_merge",
+    "v1_cells": 150,
+    "added_cells": 29,
+    "total_cells": 179,
+    "counts": {
+      "confirmed": 28,
+      "new": 27,
+      "conflict": 2,
+      "variant": 5,
+      "unchanged": 117
+    },
+    "counts_by_section": {
+      "pronouns": {
+        "confirmed": 7,
+        "new": 0,
+        "conflict": 0,
+        "variant": 4,
+        "unchanged": 22
+      },
+      "verbs": {
+        "confirmed": 15,
+        "new": 27,
+        "conflict": 2,
+        "variant": 0,
+        "unchanged": 67
+      },
+      "nouns": {
+        "confirmed": 3,
+        "new": 0,
+        "conflict": 0,
+        "variant": 0,
+        "unchanged": 21
+      },
+      "honorifics": {
+        "confirmed": 3,
+        "new": 0,
+        "conflict": 0,
+        "variant": 1,
+        "unchanged": 7
+      }
+    },
+    "conflicts": [
+      {
+        "section": "verbs",
+        "index": 84,
+        "form": "alletkhum",
+        "v1": null,
+        "new": [
+          {
+            "form": "alletkhum",
+            "gloss": "I did not go (past negative)",
+            "source": "community_forms",
+            "locator": "i didnt go is alletkhum"
+          },
+          {
+            "form": "alletkhum",
+            "gloss": "you (pl.) did not go (past negative)",
+            "source": "community_forms",
+            "locator": "so alletkhum is you guys plural didnt go"
+          }
+        ],
+        "note": "two new attestations of the same form disagree; both are kept"
+      },
+      {
+        "section": "verbs",
+        "index": 94,
+        "form": "letkhu",
+        "v1": null,
+        "new": [
+          {
+            "form": "letkhu",
+            "gloss": "you (pl.) went (past)",
+            "source": "community_forms",
+            "locator": "you went plural - akhash letkhu"
+          },
+          {
+            "form": "letkhu",
+            "gloss": "I went (past)",
+            "source": "community_forms",
+            "locator": "i went is aan letkhu"
+          }
+        ],
+        "note": "two new attestations of the same form disagree; both are kept"
+      }
+    ],
+    "new_cells_list": [
+      {
+        "section": "verbs",
+        "index": 82,
+        "form": "al-...-m",
+        "gloss": "past negative circumfix (al- + verb + -m)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "u basically add al for itself so almeleta to not go",
+            "form": "al-...-m",
+            "gloss": "past negative circumfix (al- + verb + -m)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 83,
+        "form": "alletam",
+        "gloss": "he did not go (past negative)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "he didnt go is alletam",
+            "form": "alletam",
+            "gloss": "he did not go (past negative)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 85,
+        "form": "almeleta",
+        "gloss": "to not go (negative infinitive)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "almeleta to not go",
+            "form": "almeleta",
+            "gloss": "to not go (negative infinitive)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 86,
+        "form": "asha",
+        "gloss": "he did",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "he did is ezo asha",
+            "form": "asha",
+            "gloss": "he did"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 87,
+        "form": "ashti",
+        "gloss": "she did",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "eze ashti",
+            "form": "ashti",
+            "gloss": "she did"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 88,
+        "form": "edijibe",
+        "gloss": "I come (in 'I am coming home')",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "medium",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "I am coming home. Gar edijibe halkhu",
+            "form": "edijibe",
+            "gloss": "I come (in 'I am coming home')"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 89,
+        "form": "ilitibehalkhu",
+        "gloss": "I am going (present progressive)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "i am going - ilitibehalkhu",
+            "form": "ilitibehalkhu",
+            "gloss": "I am going (present progressive)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 90,
+        "form": "illitebemelkhum",
+        "gloss": "I am not going anywhere (present negative, il- ... -m)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "Ahad ataym illitebemelkhum im not going anywhere",
+            "form": "illitebemelkhum",
+            "gloss": "I am not going anywhere (present negative, il- ... -m)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 91,
+        "form": "leta",
+        "gloss": "he went (past, 3m sg)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "he went - ezo leta",
+            "form": "leta",
+            "gloss": "he went (past, 3m sg)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 92,
+        "form": "leti",
+        "gloss": "she went (past, 3f sg)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "she went - eze leti",
+            "form": "leti",
+            "gloss": "she went (past, 3f sg)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 93,
+        "form": "letkhi",
+        "gloss": "you (m. sg) went (past)",
+        "category": "community-verb_form",
+        "register": "male addressee",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "you went male - akhakh letkhi",
+            "form": "letkhi",
+            "gloss": "you (m. sg) went (past)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 95,
+        "form": "letna",
+        "gloss": "we went (past)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "We went - letna",
+            "form": "letna",
+            "gloss": "we went (past)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 96,
+        "form": "letshi",
+        "gloss": "you (f. sg) went (past)",
+        "category": "community-verb_form",
+        "register": "female addressee",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "you went female - akhash letshi",
+            "form": "letshi",
+            "gloss": "you (f. sg) went (past)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 97,
+        "form": "meleta",
+        "gloss": "to go (infinitive/verbal noun)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "To go - meleta",
+            "form": "meleta",
+            "gloss": "to go (infinitive/verbal noun)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 98,
+        "form": "mosha",
+        "gloss": "to do",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "to do is mosha",
+            "form": "mosha",
+            "gloss": "to do"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 99,
+        "form": "ti-...",
+        "gloss": "future/imperfective prefix; negative future also carries -me-",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+            "form": "ti-...",
+            "gloss": "future/imperfective prefix; negative future also carries -me-"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 100,
+        "form": "tidijibe",
+        "gloss": "you (m.) come (in 'are you coming home')",
+        "category": "community-verb_form",
+        "register": "male addressee",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "gar tidijibe halkhi",
+            "form": "tidijibe",
+            "gloss": "you (m.) come (in 'are you coming home')"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 101,
+        "form": "tilintinash",
+        "gloss": "future of 'to go' (-sh ending; no person gloss given)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "future is tilitinakhu, tilintinash, tilitinakh etc",
+            "form": "tilintinash",
+            "gloss": "future of 'to go' (-sh ending; no person gloss given)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 102,
+        "form": "tilitakh",
+        "gloss": "you (m.) go (imperfective)",
+        "category": "community-verb_form",
+        "register": "male addressee",
+        "confidence": "medium",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "Where are you going? (boy) Ayde tilitakh?",
+            "form": "tilitakh",
+            "gloss": "you (m.) go (imperfective)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 103,
+        "form": "tilitash",
+        "gloss": "you (f.) go (imperfective)",
+        "category": "community-verb_form",
+        "register": "female addressee",
+        "confidence": "medium",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "Where are you going? (girl) Ayde tilitash?",
+            "form": "tilitash",
+            "gloss": "you (f.) go (imperfective)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 104,
+        "form": "tilitinakh",
+        "gloss": "future of 'to go' (-kh ending; no person gloss given)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "future is tilitinakhu, tilintinash, tilitinakh etc",
+            "form": "tilitinakh",
+            "gloss": "future of 'to go' (-kh ending; no person gloss given)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 105,
+        "form": "tilitinakhu",
+        "gloss": "future of 'to go' (-khu ending; no person gloss given)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "future is tilitinakhu, tilintinash, tilitinakh etc",
+            "form": "tilitinakhu",
+            "gloss": "future of 'to go' (-khu ending; no person gloss given)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 106,
+        "form": "tilitumekh",
+        "gloss": "negative future of 'to go' (-kh ending; no person gloss given)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+            "form": "tilitumekh",
+            "gloss": "negative future of 'to go' (-kh ending; no person gloss given)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 107,
+        "form": "tilitumekhu",
+        "gloss": "negative future of 'to go' (-khu ending; no person gloss given)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+            "form": "tilitumekhu",
+            "gloss": "negative future of 'to go' (-khu ending; no person gloss given)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 108,
+        "form": "tilitumesh",
+        "gloss": "negative future of 'to go' (-sh ending; no person gloss given)",
+        "category": "community-verb_form",
+        "register": "neutral",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "future negation is ti so tilitumekhu, tilitumesh, tilitumekh",
+            "form": "tilitumesh",
+            "gloss": "negative future of 'to go' (-sh ending; no person gloss given)"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 109,
+        "form": "ush",
+        "gloss": "you (m.) did",
+        "category": "community-verb_form",
+        "register": "male addressee",
+        "confidence": "high",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "you did is akhakh ush",
+            "form": "ush",
+            "gloss": "you (m.) did"
+          }
+        ]
+      },
+      {
+        "section": "verbs",
+        "index": 110,
+        "form": "ushi",
+        "gloss": "do! (to a woman)",
+        "category": "community-verb_form",
+        "register": "female addressee",
+        "confidence": "medium",
+        "sources": [
+          {
+            "source": "community_forms",
+            "locator": "Ushi",
+            "form": "ushi",
+            "gloss": "do! (to a woman)"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "section": "pronouns",
+        "index": 0,
+        "form": "an",
+        "status": "variant",
+        "forms": [
+          "aan"
+        ],
+        "kinds": [
+          "vowel-length"
+        ],
+        "note": "vowel length is phonemic (phonology.vowel_length), so this may be a different form rather than a spelling variant"
+      },
+      {
+        "section": "pronouns",
+        "index": 5,
+        "form": "azo",
+        "status": "variant",
+        "forms": [
+          "ezo"
+        ],
+        "kinds": [
+          "vowel-quality"
+        ],
+        "note": "a and e are distinct vowels; the chat's a/e spelling is orthographic and needs review"
+      },
+      {
+        "section": "pronouns",
+        "index": 6,
+        "form": "azze",
+        "status": "confirmed",
+        "forms": [
+          "eze"
+        ],
+        "kinds": [
+          "gemination",
+          "vowel-quality"
+        ],
+        "note": "gemination is contrastive (phonology.gemination), so the doubled-letter fold alone does not prove a variant; a and e are distinct vowels; the chat's a/e spelling is orthographic and needs review"
+      },
+      {
+        "section": "pronouns",
+        "index": 7,
+        "form": "azeyach",
+        "status": "variant",
+        "forms": [
+          "ezeyach"
+        ],
+        "kinds": [
+          "vowel-quality"
+        ],
+        "note": "a and e are distinct vowels; the chat's a/e spelling is orthographic and needs review"
+      },
+      {
+        "section": "pronouns",
+        "index": 8,
+        "form": "axāxu",
+        "status": "variant",
+        "forms": [
+          "akhakhu"
+        ],
+        "kinds": [
+          "transliteration-x"
+        ],
+        "note": "x/kh is one consonant /x/ in the phonology inventory, so this is a transliteration difference"
+      },
+      {
+        "section": "honorifics",
+        "index": 0,
+        "form": "axāxu",
+        "status": "variant",
+        "forms": [
+          "akhakhu"
+        ],
+        "kinds": [
+          "transliteration-x"
+        ],
+        "note": "x/kh is one consonant /x/ in the phonology inventory, so this is a transliteration difference"
+      }
+    ],
+    "evidence": {
+      "community_forms": {
+        "attested": 88,
+        "unplaced": {
+          "phrases": 45
+        }
+      },
+      "corpus_alignments": {
+        "records": {
+          "leslau_vocab_analysis": 1364,
+          "salat_prayer": 406,
+          "asas_primer": 53,
+          "riddles": 569
+        },
+        "matched_cells": {
+          "asas_primer": 22,
+          "salat_prayer": 7,
+          "riddles": 5
+        }
+      },
+      "phonology": {
+        "used_for_variant_notes": true
+      }
+    },
+    "source_cells": {
+      "asas_primer": 24,
+      "community_forms": 42,
+      "riddles": 5,
+      "salat_prayer": 7
+    },
+    "notes": [
+      "Corpus confirmations are form-level: an aligned token has no gloss of its own, so the match confirms the form, not the sense.",
+      "A token shared by homographic v1 cells (for example halkhu, both 1sg and 2pl) is recorded as ambiguous and does not confirm either cell.",
+      "Register labels from the community chat are speaker descriptions, not independently checked grammatical labels.",
+      "Community phrases that are not paradigm cells were not added as cells; they remain conversational evidence.",
+      "The Leslau vocabulary alignment was scanned (1364 records) but no v1 cell form occurs in it; it is lexical material, not a paradigm table.",
+      "The private alignment files are not in the repository; master_parallel.jsonl carries the aligned pairs used here."
+    ]
+  }
+}
