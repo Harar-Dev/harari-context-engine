@@ -97,7 +97,7 @@
     }
   },
   "source": {
-    "path": "results/sentence_pairs.jsonl",
+    "path": "results/sentence_pairs_tagged.jsonl",
     "rows": 26642
   },
   "splits": {
@@ -138,7 +138,49 @@
         }
       },
       "groups": 301,
-      "rows": 462
+      "rows": 462,
+      "tags": {
+        "by_script_style": {
+          "fidel": 457,
+          "latin_plain": 5
+        },
+        "by_target_lang": {
+          "am": 341,
+          "en": 13,
+          "om": 47,
+          "other": 3,
+          "unknown": 58
+        },
+        "by_target_lang_confidence": {
+          "am:high": 336,
+          "am:medium": 5,
+          "en:high": 9,
+          "en:medium": 4,
+          "om:high": 15,
+          "om:medium": 32,
+          "other:medium": 3,
+          "unknown:low": 57,
+          "unknown:none": 1
+        },
+        "cross_tab": {
+          "am": {
+            "fidel": 341
+          },
+          "en": {
+            "fidel": 8,
+            "latin_plain": 5
+          },
+          "om": {
+            "fidel": 47
+          },
+          "other": {
+            "fidel": 3
+          },
+          "unknown": {
+            "fidel": 58
+          }
+        }
+      }
     },
     "eval": {
       "by_confidence": {
@@ -178,7 +220,53 @@
         }
       },
       "groups": 301,
-      "rows": 460
+      "rows": 460,
+      "tags": {
+        "by_script_style": {
+          "fidel": 454,
+          "latin_plain": 4,
+          "mixed": 2
+        },
+        "by_target_lang": {
+          "am": 327,
+          "en": 17,
+          "om": 50,
+          "other": 4,
+          "unknown": 62
+        },
+        "by_target_lang_confidence": {
+          "am:high": 313,
+          "am:medium": 14,
+          "en:high": 9,
+          "en:medium": 8,
+          "om:high": 7,
+          "om:medium": 43,
+          "other:low": 1,
+          "other:medium": 3,
+          "unknown:low": 60,
+          "unknown:none": 2
+        },
+        "cross_tab": {
+          "am": {
+            "fidel": 326,
+            "mixed": 1
+          },
+          "en": {
+            "fidel": 12,
+            "latin_plain": 4,
+            "mixed": 1
+          },
+          "om": {
+            "fidel": 50
+          },
+          "other": {
+            "fidel": 4
+          },
+          "unknown": {
+            "fidel": 62
+          }
+        }
+      }
     },
     "train": {
       "by_confidence": {
@@ -218,8 +306,200 @@
         }
       },
       "groups": 5416,
-      "rows": 8202
+      "rows": 8202,
+      "tags": {
+        "by_script_style": {
+          "fidel": 8096,
+          "latin_academic": 2,
+          "latin_plain": 73,
+          "mixed": 31
+        },
+        "by_target_lang": {
+          "am": 5870,
+          "en": 276,
+          "om": 889,
+          "other": 92,
+          "unknown": 1075
+        },
+        "by_target_lang_confidence": {
+          "am:high": 5626,
+          "am:medium": 244,
+          "en:high": 140,
+          "en:low": 1,
+          "en:medium": 135,
+          "om:high": 92,
+          "om:low": 9,
+          "om:medium": 788,
+          "other:low": 4,
+          "other:medium": 88,
+          "unknown:low": 1041,
+          "unknown:none": 34
+        },
+        "cross_tab": {
+          "am": {
+            "fidel": 5859,
+            "mixed": 11
+          },
+          "en": {
+            "fidel": 187,
+            "latin_academic": 2,
+            "latin_plain": 70,
+            "mixed": 17
+          },
+          "om": {
+            "fidel": 889
+          },
+          "other": {
+            "fidel": 92
+          },
+          "unknown": {
+            "fidel": 1069,
+            "latin_plain": 3,
+            "mixed": 3
+          }
+        }
+      }
     }
+  },
+  "tag_filter": {
+    "applied": false,
+    "counterfactual_drop_target_lang_mismatch": {
+      "by_target_lang": {
+        "am": 20
+      },
+      "examples": [
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 287-287",
+          "parallel": "ዪሌ ባይቲም Iትዮጵያ ሸEቢ መስለሓ ጀምሚUው",
+          "source_file": "text/Shahan-amat-25-hilqee-1-Final-April-23-201011.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 352-352",
+          "parallel": "ዚጋራብዞ Aታጮትዞው ያሺቤ ዛል Uመቲንታ።ሁሉዞ ዪ Iስታ ሒያች",
+          "source_file": "text/Shahan-amat-25-hilqee-1-Final-April-23-201011.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 382-382",
+          "parallel": "የIህAደግ መንግሥት የዴሞክራሲ ሂደት ውስጥ ተቃዋሚ ፓርቲዎች የሥርዓቱ Aካል",
+          "source_file": "text/Shahan-amat-25-hilqee-1-Final-April-23-201011.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 962-962",
+          "parallel": "Iኑማ ኤቀድ Eንግር",
+          "source_file": "text/Shahan-amat-25-hilqee-1-Final-April-23-201011.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 235-235",
+          "parallel": "Iሳል ቀዳ Aሀድ ጊር ደቺ",
+          "source_file": "text/dil-Shahan-amat-3-hilqee-1-June-2009-Final-Release-final-080620091.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 758-758",
+          "parallel": "ሀቁው Iሾት ወAል ሞሸ ሀደፍቤ",
+          "source_file": "text/dil-Shahan-amat-3-hilqee-1-June-2009-Final-Release-final-080620091.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 1363-1363",
+          "parallel": "ጊሽታኝዞ ሙሪያዞ ዝናረቤው Iልባው ለሀደመ ወጠU፡",
+          "source_file": "text/dil-Shahan-amat-3-hilqee-1-June-2009-Final-Release-final-080620091.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 1480-1480",
+          "parallel": "Aሀድ ጥቀሾ ገንዳ ፎኝ ለከም ዪላሉ። ይ Iሳቱም ዘልነደደቤው፤ ተኑም ዘልተነነቤው",
+          "source_file": "text/dil-Shahan-amat2-hilqee-1-Geez-Final-Code-21012008-Part-2.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 1541-1541",
+          "parallel": "ጨለንቆቤ ፤ጫል ዛዩማ ዚቃሩ Iህዚዩው መፋጫሌ ዚድጁ Uማዚና፤",
+          "source_file": "text/dil-Shahan-amat2-hilqee-1-Geez-Final-Code-21012008-Part-2.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 20-20",
+          "parallel": "Iንዶች ሀቅዜ ላE ዲንቤ ዛልሌ ወላ ባድ ቃኑንቤ ዚመሰረሌ Iንዶቻች ከራመዚዩ ተገደረ",
+          "source_file": "text/dil-Shahan-amat2-hilqee-2-Geez-BW-RV-05.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 567-567",
+          "parallel": "Iቶቢያ Uመቱም ጠልያኒ፤Iንግሊዝ",
+          "source_file": "text/dil-Shahan-amat2-hilqee-2-Geez-BW-RV-05.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 884-884",
+          "parallel": "ሸረፍ ዛለ Uመት ዋ Aፈር ወሰን መቄረህ ሚህረሌ ዝቀሩ Iቶቢያ ወልዳችበህ",
+          "source_file": "text/dil-Shahan-amat2-hilqee-2-Geez-BW-RV-05.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 1380-1380",
+          "parallel": "Iናችዜ ዚንቢ ሞይቤ Iሼትቤ ኪል Aፍዜ ጠረፋች",
+          "source_file": "text/dil-Shahan-amat2-hilqee-2-Geez-BW-RV-05.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 1526-1526",
+          "parallel": "ዲግዲግ ባያ። ሙሪያው ሀፍ ዛሽታ ሰA Iንና መትማረኽቤ Iጂዜ ቂጥ ቂጥ",
+          "source_file": "text/dil-Shahan-amat2-hilqee-2-Geez-BW-RV-05.txt",
+          "target_lang": "am"
+        },
+        {
+          "confidence": 0.65,
+          "lang": "en",
+          "locator": "lines 1921-1922",
+          "parallel": "`` ፉራች ዚሳመቱቦ Aታይቤ",
+          "source_file": "text/dil-Shahan-amat2-hilqee-2-Geez-BW-RV-05.txt",
+          "target_lang": "am"
+        }
+      ],
+      "rows": 20
+    },
+    "counterfactual_drop_unclassified_target": {
+      "by_target_lang": {
+        "other": 99,
+        "unknown": 1195
+      },
+      "rows": 1294
+    },
+    "rows_changed_split": 0,
+    "why": "Tagging is additive.  The original lang label still drives the direction file and the group split, so membership is byte-identical to the untagged build; mismatches are reported for review instead."
   },
   "totals": {
     "by_confidence": {
@@ -242,7 +522,59 @@
       "mixed": 33
     },
     "groups": 6018,
-    "rows": 9124
+    "rows": 9124,
+    "tags": {
+      "by_script_style": {
+        "fidel": 9007,
+        "latin_academic": 2,
+        "latin_plain": 82,
+        "mixed": 33
+      },
+      "by_target_lang": {
+        "am": 6538,
+        "en": 306,
+        "om": 986,
+        "other": 99,
+        "unknown": 1195
+      },
+      "by_target_lang_confidence": {
+        "am:high": 6275,
+        "am:medium": 263,
+        "en:high": 158,
+        "en:low": 1,
+        "en:medium": 147,
+        "om:high": 114,
+        "om:low": 9,
+        "om:medium": 863,
+        "other:low": 5,
+        "other:medium": 94,
+        "unknown:low": 1158,
+        "unknown:none": 37
+      },
+      "cross_tab": {
+        "am": {
+          "fidel": 6526,
+          "mixed": 12
+        },
+        "en": {
+          "fidel": 207,
+          "latin_academic": 2,
+          "latin_plain": 79,
+          "mixed": 18
+        },
+        "om": {
+          "fidel": 986
+        },
+        "other": {
+          "fidel": 99
+        },
+        "unknown": {
+          "fidel": 1189,
+          "latin_plain": 3,
+          "mixed": 3
+        }
+      }
+    }
   },
   "version": 1
 }

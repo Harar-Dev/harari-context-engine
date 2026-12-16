@@ -1,0 +1,128 @@
+{
+  "by_harari_script_style": {
+    "fidel": 26492,
+    "latin_academic": 2,
+    "latin_plain": 101,
+    "mixed": 47
+  },
+  "by_source_lang_label": {
+    "am": 15735,
+    "en": 426,
+    "om": 10481
+  },
+  "by_target_lang": {
+    "am": 15468,
+    "en": 342,
+    "om": 3193,
+    "other": 299,
+    "unknown": 7340
+  },
+  "by_target_lang_confidence": {
+    "high": 15682,
+    "low": 6562,
+    "medium": 3572,
+    "none": 826
+  },
+  "cross_tab_target_lang_x_script_style": {
+    "am": {
+      "fidel": 15452,
+      "mixed": 16
+    },
+    "en": {
+      "fidel": 223,
+      "latin_academic": 2,
+      "latin_plain": 91,
+      "mixed": 26
+    },
+    "om": {
+      "fidel": 3193
+    },
+    "other": {
+      "fidel": 297,
+      "mixed": 2
+    },
+    "unknown": {
+      "fidel": 7327,
+      "latin_plain": 10,
+      "mixed": 3
+    }
+  },
+  "generated_by": "harari_ctx.langtag",
+  "german_oromo": {
+    "de": 0,
+    "note": "counts over all pairs; the split keeps only am/en/om directions",
+    "om": 3193
+  },
+  "label_disagreements": {
+    "by_pair": {
+      "en->am": 25,
+      "om->en": 1
+    },
+    "confidence_at_least_0_6": 25,
+    "confidence_at_least_0_75": 0,
+    "rows": 26
+  },
+  "limits": [
+    "Tags are heuristics with confidence values, never certainties.",
+    "Oromo and English share Latin script; short glosses often stay unknown.",
+    "The Harari-lexicon share is a marker proxy, not a full lexicon lookup.",
+    "Mixed Ethiopic+Latin text is tagged other unless one script dominates 3:1."
+  ],
+  "rows": 26642,
+  "source": "results/sentence_pairs_tagged.jsonl",
+  "source_label_vs_target_lang": {
+    "am": {
+      "am": 15443,
+      "other": 291,
+      "unknown": 1
+    },
+    "en": {
+      "am": 25,
+      "en": 341,
+      "other": 8,
+      "unknown": 52
+    },
+    "om": {
+      "en": 1,
+      "om": 3193,
+      "unknown": 7287
+    }
+  },
+  "suspected_mislabels": {
+    "examples": {
+      "en->am": [
+        {
+          "harari": "ዙልሚቤ መሔገን ዝታ ነት ሸክኪም ኤልባም።",
+          "harari_script_style": "fidel",
+          "lang": "en",
+          "locator": "lines 287-287",
+          "parallel": "ዪሌ ባይቲም Iትዮጵያ ሸEቢ መስለሓ ጀምሚUው",
+          "source_file": "text/Shahan-amat-25-hilqee-1-Final-April-23-201011.txt",
+          "target_lang": "am",
+          "target_lang_confidence": 0.65
+        },
+        {
+          "harari": "Aዋል ሄራው መርጋጋብሌ",
+          "harari_script_style": "mixed",
+          "lang": "en",
+          "locator": "lines 352-352",
+          "parallel": "ዚጋራብዞ Aታጮትዞው ያሺቤ ዛል Uመቲንታ።ሁሉዞ ዪ Iስታ ሒያች",
+          "source_file": "text/Shahan-amat-25-hilqee-1-Final-April-23-201011.txt",
+          "target_lang": "am",
+          "target_lang_confidence": 0.65
+        },
+        {
+          "harari": "በመከታተል ላይ Eንገኛለን።",
+          "harari_script_style": "mixed",
+          "lang": "en",
+          "locator": "lines 382-382",
+          "parallel": "የIህAደግ መንግሥት የዴሞክራሲ ሂደት ውስጥ ተቃዋሚ ፓርቲዎች የሥርዓቱ Aካል",
+          "source_file": "text/Shahan-amat-25-hilqee-1-Final-April-23-201011.txt",
+          "target_lang": "am",
+          "target_lang_confidence": 0.65
+        }
+      ]
+    },
+    "note": "A disagreement is a review flag, not proof: the original lang label may describe a bilingual source.  Examples are shown for confidence >= 0.6; 0.6-0.75 is a review flag, not proof."
+  }
+}
