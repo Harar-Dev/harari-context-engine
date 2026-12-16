@@ -12,7 +12,7 @@
     "build": "31,745 entries, 0 duplicate ids, index coverage 0.929959, 35 engine tests OK",
     "not_pushed_not_deployed": true
   },
-  "next": "nothing independent left in the queue: the remaining backlog needs Ash's decisions",
+  "next": "sentalign result pending; retrieval baseline merged (top-1 98.1% / top-5 100% on covered words vs NLLB chrF 7.57) - the neural word-glosser is not worth more GPU until sentence pairs exist",
   "blocked_on_ash": [
     "which lexicon is canonical for corpus.harar.dev (23,293-cluster seed vs 19,131 export) + 7 more integration questions",
     "whether to work the 1,035-item script review queue (tool ready: docs/script_review.html)",
