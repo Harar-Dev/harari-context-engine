@@ -19,8 +19,12 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+# The script normally lives at scripts/mt/evaluate.py inside the repo, but it
+# also runs standalone on a Colab VM (flat /content). Fall back to the cwd so
+# the default paths never crash the import.
+_HERE = Path(__file__).resolve()
+ROOT = _HERE.parents[2] if len(_HERE.parents) > 2 else Path.cwd()
+sys.path.insert(0, str(_HERE.parent))
 
 from chrf import add_stats, chrf_score, chrf_stats  # noqa: E402
 
