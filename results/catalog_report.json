@@ -1,0 +1,275 @@
+{
+  "source_root": "/home/hash/projects/harari/external_sources/catalog_2026",
+  "files": {
+    "riddles_hibiri_wa_gibery": {
+      "chars": 57073,
+      "lines": 2533,
+      "scripts": {
+        "fidel": 20686,
+        "latin": 12082
+      },
+      "languages": [
+        "har"
+      ],
+      "parallel_structure": "Fidel riddle line(s) immediately followed by Latin transliteration line(s); later sections are Latin-only word lists.",
+      "pairs_aligned": {
+        "translit": 572
+      },
+      "confidence": {
+        "high": 523,
+        "medium": 49
+      },
+      "examples": [
+        {
+          "harari": "1. ዚሕጠኝማ አሲር ዘይኹን ?",
+          "parallel": "Zihtagh ma assir zaykhun ?",
+          "lang": "translit",
+          "locator": "riddles:L455-456",
+          "confidence": "high"
+        },
+        {
+          "harari": "2. ዪሰቺ ዪሰቺ ዘይጢፍ ?",
+          "parallel": "Yisachi yisachi z-aytif ?",
+          "lang": "translit",
+          "locator": "riddles:L458-459",
+          "confidence": "high"
+        },
+        {
+          "harari": "3. ዪጠርጎ ዪጠርጎ ዘይቲቦረድ ?",
+          "parallel": "Yitargo yitargo z-aytiborad ?",
+          "lang": "translit",
+          "locator": "riddles:L461-462",
+          "confidence": "high"
+        },
+        {
+          "harari": "4. ቢላ ሚጋጅ ዚዜገዳ ቢላፈጥ ዚቃነና ?",
+          "parallel": "Bila migaj zi zegada bila fatt ziqanana ?",
+          "lang": "translit",
+          "locator": "riddles:L464-465",
+          "confidence": "high"
+        },
+        {
+          "harari": "5. ዘይቲፈጅ ፊራሽ አልላሁ ዘበቀሌዉ ?",
+          "parallel": "Z-aytifag firash Allahu z-abaqalew ?",
+          "lang": "translit",
+          "locator": "riddles:L467-468",
+          "confidence": "high"
+        }
+      ]
+    },
+    "harfi_kitab": {
+      "chars": 101345,
+      "lines": 3507,
+      "scripts": {
+        "fidel": 4544,
+        "arabic": 8410,
+        "latin": 8551
+      },
+      "languages": [
+        "har"
+      ],
+      "parallel_structure": "Sectioned, not interleaved: Latin primer (p.1-38), Fidel primer (p.39-111), Arabic-script primer (p.112+); the alphabet chart maps Latin letter rows to Fidel syllable rows.",
+      "pairs_aligned": {},
+      "confidence": {},
+      "examples": [],
+      "note": "No line-level translation parallel: the three script sections teach the same primer but are laid out separately."
+    },
+    "2010_literature_of_harar": {
+      "chars": 65491,
+      "lines": 1275,
+      "scripts": {
+        "arabic": 2536,
+        "latin": 40060
+      },
+      "languages": [
+        "har",
+        "ar",
+        "en",
+        "it"
+      ],
+      "parallel_structure": "Embedded parallel blocks: Masnoy stanza (6 Harari lines + 6 English), Song of the Four Caliphs (2+2), Kitab al-Fara'id (4 anchored Harari groups + 4 English paragraphs, plus colophon).",
+      "pairs_aligned": {
+        "en": 13
+      },
+      "confidence": {
+        "high": 8,
+        "medium": 5
+      },
+      "examples": [
+        {
+          "harari": "Aw ḫaš yanbarlašā, awbe āyu yatmālḥaš<z>āla",
+          "parallel": "“May your father live for you, making you choose between your father and your mother,",
+          "lang": "en",
+          "locator": "Masnoy p.165:1",
+          "confidence": "high"
+        },
+        {
+          "harari": "Ay ḫaš tanbarlašā, sirri ḫašu tafārḥašin zāta",
+          "parallel": "May your mother live for you, satisfying you with regard to your secret,",
+          "lang": "en",
+          "locator": "Masnoy p.165:2",
+          "confidence": "high"
+        },
+        {
+          "harari": "Aw ḫaš yanbarlašā, masnu bu<ḫ>ra yatmā<l>ḥašin zāla",
+          "parallel": "May your father live for you, making you choose between the wet and the dry field,",
+          "lang": "en",
+          "locator": "Masnoy p.165:3",
+          "confidence": "high"
+        },
+        {
+          "harari": "Iḥ ḫaš yanbarlašā, ittāttaybe alīd yamāšl<a>šāla",
+          "parallel": "May your brother live for you, he will strew flowers in this place for you,",
+          "lang": "en",
+          "locator": "Masnoy p.165:4",
+          "confidence": "high"
+        },
+        {
+          "harari": "Iḥit ḫaš tanbarlašā, titfēqarma tatfēqarlašā<t> wā",
+          "parallel": "May your younger sister live for you, she will play and amuse you,",
+          "lang": "en",
+          "locator": "Masnoy p.165:5",
+          "confidence": "high"
+        }
+      ]
+    },
+    "history_of_harar_and_harari": {
+      "chars": 676920,
+      "lines": 15713,
+      "scripts": {
+        "latin": 459112
+      },
+      "languages": [
+        "en",
+        "har"
+      ],
+      "parallel_structure": "Two-column Harari/English song table (printed p.181, PDF p.194); the rest is English prose.",
+      "pairs_aligned": {
+        "en": 5
+      },
+      "confidence": {
+        "high": 5
+      },
+      "examples": [
+        {
+          "harari": "Aye Fatuma Liji",
+          "parallel": "Oh the son of my mother, Fatuma",
+          "lang": "en",
+          "locator": "history:L1",
+          "confidence": "high"
+        },
+        {
+          "harari": "Tay Rahan qutti",
+          "parallel": "an aroma of rahan flowers",
+          "lang": "en",
+          "locator": "history:L3",
+          "confidence": "high"
+        },
+        {
+          "harari": "Satti gar zibo’khulo",
+          "parallel": "looking for him at seven houses",
+          "lang": "en",
+          "locator": "history:L4",
+          "confidence": "high"
+        },
+        {
+          "harari": "Satti tuf-tuf zashkhulo",
+          "parallel": "baking for him seven breads",
+          "lang": "en",
+          "locator": "history:L6",
+          "confidence": "high"
+        },
+        {
+          "harari": "hakaafa wa nuguy zitorkhulo",
+          "parallel": "I carry for him the farm tools",
+          "lang": "en",
+          "locator": "history:L7",
+          "confidence": "high"
+        }
+      ]
+    },
+    "garad_wagner_1998_excerpt": {
+      "chars": 1019,
+      "lines": 45,
+      "scripts": {
+        "latin": 491
+      },
+      "languages": [
+        "har",
+        "de"
+      ],
+      "parallel_structure": "Intended as Harari texts with German translation, but the PDF is an image-only reading sample: no text layer.",
+      "pairs_aligned": {},
+      "confidence": {},
+      "examples": []
+    },
+    "hamzazafer_old_harari": {
+      "chars": 1309,
+      "lines": 22,
+      "scripts": {
+        "arabic": 61,
+        "latin": 948
+      },
+      "languages": [
+        "har",
+        "en"
+      ],
+      "parallel_structure": "Three stacked blocks: Arabic-script Harari, Latin transliteration, English translation.",
+      "pairs_aligned": {
+        "en": 2,
+        "translit": 2
+      },
+      "confidence": {
+        "high": 4
+      },
+      "examples": [
+        {
+          "harari": "raḥmat z-ālaḫ mulūʾ allo zi-lamadeḫ at-ḫalʾa",
+          "parallel": "O Allah, you who are full of compassion, reject not the one who [seeks to] learn about you,",
+          "lang": "en",
+          "locator": "hamzazafer:Fara'id:1",
+          "confidence": "high"
+        },
+        {
+          "harari": "رحمت زالخ ملؤ اللو زلمديخ اتخلئا",
+          "parallel": "raḥmat z-ālaḫ mulūʾ allo zi-lamadeḫ at-ḫalʾa",
+          "lang": "translit",
+          "locator": "hamzazafer:Fara'id:1",
+          "confidence": "high"
+        },
+        {
+          "harari": "zi-ṭoqaseḫ gāfī at-ṭalʿa allo kifat-lana zi-raḥmat barʾa",
+          "parallel": "O Allah, despise not the slave who calls upon you, open for us the door of [your] compassion.",
+          "lang": "en",
+          "locator": "hamzazafer:Fara'id:2",
+          "confidence": "high"
+        },
+        {
+          "harari": "زطوقسيخ جافى اتطلعا اللو كفت لن زرحمت برأ",
+          "parallel": "zi-ṭoqaseḫ gāfī at-ṭalʿa allo kifat-lana zi-raḥmat barʾa",
+          "lang": "translit",
+          "locator": "hamzazafer:Fara'id:2",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  "total": {
+    "chars": 903157,
+    "lines": 23095,
+    "scripts": {
+      "fidel": 25230,
+      "latin": 521244,
+      "arabic": 11007
+    },
+    "pairs_aligned": {
+      "en": 20,
+      "translit": 574
+    },
+    "confidence": {
+      "high": 540,
+      "medium": 54
+    },
+    "files": 6
+  }
+}
