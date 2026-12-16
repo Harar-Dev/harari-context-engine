@@ -1,0 +1,319 @@
+{
+  "source_root": "/home/hash/projects/harari/external_sources/catalog_2026_more",
+  "files": {
+    "harari_vocab_analysis_leslau": {
+      "chars": 78818,
+      "lines": 1170,
+      "scripts": {
+        "latin": 52752
+      },
+      "languages": [
+        "har",
+        "en"
+      ],
+      "parallel_structure": "Prose analysis with lists of Harari forms, each followed by a quoted English gloss; no running parallel text.",
+      "pairs_aligned": {
+        "en": 2108
+      },
+      "confidence": {
+        "high": 1988,
+        "medium": 120
+      },
+      "examples": [
+        {
+          "harari": "gë sinân",
+          "parallel": "the language of the city",
+          "lang": "en",
+          "locator": "L37",
+          "confidence": "high"
+        },
+        {
+          "harari": "gë",
+          "parallel": "city",
+          "lang": "en",
+          "locator": "L38",
+          "confidence": "high"
+        },
+        {
+          "harari": "qdr",
+          "parallel": "horn",
+          "lang": "en",
+          "locator": "L66",
+          "confidence": "medium"
+        },
+        {
+          "harari": "buci",
+          "parallel": "dog",
+          "lang": "en",
+          "locator": "L71",
+          "confidence": "medium"
+        },
+        {
+          "harari": "mdlta",
+          "parallel": "twin",
+          "lang": "en",
+          "locator": "L75",
+          "confidence": "medium"
+        }
+      ],
+      "note": "Only explicit `form «gloss»` statements are extracted; the comparative prose and etymologies are left as reading corpus.",
+      "line_tags": {
+        "latin_plain": 524,
+        "latin_academic": 524
+      }
+    },
+    "asas_latin": {
+      "chars": 99529,
+      "lines": 2694,
+      "scripts": {
+        "arabic": 111,
+        "latin": 44396
+      },
+      "languages": [
+        "har"
+      ],
+      "parallel_structure": "Latin-transliterated primer; twin of asas_sabi (the same book in Fidel). The TOC and numbered headings correspond in order.",
+      "pairs_aligned": {},
+      "confidence": {},
+      "examples": [],
+      "note": "Parallel side of asas_sabi; cross-file pairs are counted under asas_sabi (see aligned/asas_latin__asas_sabi.jsonl).",
+      "line_tags": {
+        "latin_plain": 196,
+        "latin_academic": 1269,
+        "arabic": 2
+      }
+    },
+    "asas_sabi": {
+      "chars": 97078,
+      "lines": 3213,
+      "scripts": {
+        "fidel": 26460,
+        "arabic": 104,
+        "latin": 613
+      },
+      "languages": [
+        "har"
+      ],
+      "parallel_structure": "Fidel primer; twin of asas_latin. Cross-file pairs are recorded here because the Fidel side is the `harari` field.",
+      "pairs_aligned": {
+        "translit": 99
+      },
+      "confidence": {
+        "high": 98,
+        "medium": 1
+      },
+      "examples": [
+        {
+          "harari": "ሐረሪ ሲናን ጩቅቲ",
+          "parallel": "Harari Sinân Cuqti",
+          "lang": "translit",
+          "locator": "asas:TOC:1",
+          "confidence": "high"
+        },
+        {
+          "harari": "ሱም",
+          "parallel": "Sum",
+          "lang": "translit",
+          "locator": "asas:TOC:2",
+          "confidence": "high"
+        },
+        {
+          "harari": "ኢሾ́ት",
+          "parallel": "Ishôt",
+          "lang": "translit",
+          "locator": "asas:TOC:3",
+          "confidence": "high"
+        },
+        {
+          "harari": "አሳስ ሐርፊ",
+          "parallel": "Asâs Harfi",
+          "lang": "translit",
+          "locator": "asas:TOC:4",
+          "confidence": "high"
+        },
+        {
+          "harari": "ሙልሉእ ሲናን",
+          "parallel": "Mullu’ Sinân",
+          "lang": "translit",
+          "locator": "asas:TOC:5",
+          "confidence": "high"
+        }
+      ],
+      "line_tags": {
+        "fidel": 1927,
+        "latin_plain": 19,
+        "arabic": 9
+      }
+    },
+    "salat_latin": {
+      "chars": 145590,
+      "lines": 3200,
+      "scripts": {
+        "fidel": 44,
+        "arabic": 16008,
+        "latin": 67576
+      },
+      "languages": [
+        "har",
+        "ar"
+      ],
+      "parallel_structure": "Latin-transliterated prayer/law book; twin of salat_sabai, with Arabic quotations quoted inline. Pairs are recorded under salat_sabai.",
+      "pairs_aligned": {},
+      "confidence": {},
+      "examples": [],
+      "note": "Parallel side of salat_sabai; cross-file pairs are counted under salat_sabai (see aligned/salat_latin__salat_sabai.jsonl).",
+      "line_tags": {
+        "latin_academic": 1368,
+        "latin_plain": 58,
+        "arabic": 336,
+        "fidel": 7
+      }
+    },
+    "salat_sabai": {
+      "chars": 143950,
+      "lines": 3425,
+      "scripts": {
+        "fidel": 40506,
+        "arabic": 17778,
+        "latin": 433
+      },
+      "languages": [
+        "har",
+        "ar"
+      ],
+      "parallel_structure": "Fidel prayer/law book; twin of salat_latin. TOC and 406 numbered items correspond one-to-one.",
+      "pairs_aligned": {
+        "translit": 439
+      },
+      "confidence": {
+        "high": 437,
+        "medium": 2
+      },
+      "examples": [
+        {
+          "harari": "ጣሒርነት",
+          "parallel": "Xâhirnat",
+          "lang": "translit",
+          "locator": "salat:TOC:1",
+          "confidence": "high"
+        },
+        {
+          "harari": "ሚይ",
+          "parallel": "Miy",
+          "lang": "translit",
+          "locator": "salat:TOC:2",
+          "confidence": "high"
+        },
+        {
+          "harari": "ነጂስ",
+          "parallel": "Najis",
+          "lang": "translit",
+          "locator": "salat:TOC:3",
+          "confidence": "high"
+        },
+        {
+          "harari": "ኢስቲንጃእ",
+          "parallel": "Istinjâʼ",
+          "lang": "translit",
+          "locator": "salat:TOC:4",
+          "confidence": "high"
+        },
+        {
+          "harari": "ሩኹብቲ",
+          "parallel": "Rukhubti",
+          "lang": "translit",
+          "locator": "salat:TOC:5",
+          "confidence": "high"
+        }
+      ],
+      "line_tags": {
+        "latin_plain": 15,
+        "fidel": 1973,
+        "arabic": 379,
+        "latin_academic": 8
+      }
+    },
+    "tajwid_sabai": {
+      "chars": 38269,
+      "lines": 980,
+      "scripts": {
+        "fidel": 7733,
+        "arabic": 5167,
+        "latin": 274
+      },
+      "languages": [
+        "har",
+        "ar"
+      ],
+      "parallel_structure": "Fidel tajwid with embedded Arabic hadith quotations and Arabic letter tables; each hadith is followed by its Fidel translation.",
+      "pairs_aligned": {
+        "ar": 6
+      },
+      "confidence": {
+        "medium": 6
+      },
+      "examples": [
+        {
+          "harari": "ዑሥማን ቢኒ ዐፍፋን (አልለ ሐንጄ የለዩ) ረሱ́ ል (ሰላት ዋ ሰላመት የንበርበዩ) ኡክኩ ባዩ ባዩ “ሙሉሕኾ ቁራን ዚለመደ ዋ ዘትሌ́መደንተ።” ቡኻሪ ወር ኣሾ",
+          "parallel": "‫ َخ ُيرك ُْم َم ْن تَ َع َّل َم‬: )‫ قَا َل َر ُسو ُل ال َّل ِه (صلّى اللّه عليه وسلّم‬: ‫َع ْن ُعثمان بن َعفَّان َر ِض َي ال َّل ُه َع ْن ُه قَا َل‬ ‫ٱلق ُْرا َن َو َع َّل َم ُه‬ ‫رواه البخاري‬",
+          "lang": "ar",
+          "locator": "tajwid:A1:L126+L129",
+          "confidence": "medium"
+        },
+        {
+          "harari": "ኣኣኢሸ (አልለ ሐንጄ የለዩ) ረሱ́ ል (ሰላት ዋ ሰላመት የንበርበዩ) ኡክኩ ባዩ ባዩ “ቁራን አማንቤ ዪቀርዛል አትታይዞ ዚገደሩመ አልለ ፈሪ ዚተያችመ ዛዬ́ዉው ያሹዛላችበሒንተ (መላይከታች)፣ተአብ ዩኹንባመ ደገእ ደገእ ኪላሸ ዪቀሪዛል ኮኦት አጅሪ ሐለ።” ዚትካሐሉቦንተ",
+          "parallel": "‫ قَا َل َر ُسو ُل ال َّل ِه (صلّى اللّه عليه وسلّم) ٱلذي يَق َْر ُا ٱلق ُْرا َن َو ُه َو َما ِه ٌر‬: ‫َو َع ْن َعا ِئ َش َة َر ِض َي ال َّل ُه َع ْن َها قَا َل ْت‬ ٌ ‫الذي ي َ ْق َر ُا ٱلق ُْرا َن َويَتَ ْعتَ ُع ِفي ِه َو ُه َو َعلَي ِه َش‬ ‫اق َل ُه َا ْج َرا ِن‬ ِ ‫ َو‬،‫ٱلسف ََر ِة ٱل ِك َرا ِم ٱل َب َر َر ِة‬ َّ ‫ِب ِه َم َع‬ ‫متفق عليه‬",
+          "lang": "ar",
+          "locator": "tajwid:A2:L136+L141",
+          "confidence": "medium"
+        },
+        {
+          "harari": "ኢብኒ መስዑ́ድ (አልለ ሐንጄ የለዩ) ረሱ́ ል (ሰላት ዋ ሰላመት የንበርበዩ) ኡክኩ ባዩ ባዩ “አልለ ኪታብዞቤ́ አሐድ ሐርፊ ዚቀረአ አሐድ ሐሰናት ሐለ፣ አሐድ ሐሰናቱም አስሲር ኢጂቤ ዪበዝሓል፣ አሊፍ ላም ሚ́ም አሐድ ሐርፊንታም ́ ኢሌ́ኽ፣ አሊፉም ሐርፊ፣ላሙም ሐርፊ ሚ́ሙም ሐርፊንተ።” ́ ቲርሚፂ ወር ኣሾ፣ ቆ ́ርራምመ ሰሕ ዚታንተ ባዩ",
+          "parallel": "‫ َم ْن قَ َر َا َح ْرفًا ِم ْن‬: )‫ قَا َل َر ُسو ُل ال َّل ِه (صلّى اللّه عليه وسلّم‬: ‫َو َع ْن اب ِن َم ْس ُعو ٍد َر ِض َي ال َّل ُه َع ْن ُه قَا َل‬ ‫ الم َح ْر ٌف َو َل ِك ْن َا ِل ٌف َح ْر ٌف َول َ ٌام‬: ‫ لَا اقُو ُل‬،‫ َوال َح َسنَ ُة ِب َع ْش ِر َا ْمثَا ِل َها‬،‫ب ال َّل ِه فَلَ ُه َح َسنَ ٌة‬ ِ ‫ِك َتا‬ ،‫َح ْر ٌف َو ِم ٌيم َح ْر ٌف‬ ‫ حسن صحيح‬: ‫رواه الترمذي وقال‬",
+          "lang": "ar",
+          "locator": "tajwid:A3:L151+L155",
+          "confidence": "medium"
+        },
+        {
+          "harari": "‫́‪ዑመር ቢኒ ልኸጥጣብ (አልለ ሐንጄ የለዩ) ነቢ (ሰላት ዋ ሰላመት የንበርበዩ) ባዩ ባዩ “ አልለ ዪ‬‬ ‫”‪ኪታብቤ ቀውሚያቹው ኪልላይ ሐፍ ዛሸቤ́ዉሰ አላያቹኡም ኪልተሐይ ያርዲበሐል።‬‬ ‫‪ሙስሊም ወር ኣሾ‬‬",
+          "parallel": "‫ب َر ِض َي ال َّل ُه َع ْن ُه َا َّن ٱلنَب َِّي (صلّى اللّه عليه وسلّم) قَا َل ‪ِ :‬ا َّن ال َّل َه ي َ ْرفَ ُع ِب َه َذا‬ ‫َو َع ْن ُع َمر ب ِن ال َخ َّطا ِ‬ ‫ب َا ْق َوا ًما َوي َ َض ُع ِب ِه ا َخ ِري َن‬ ‫ٱل ِك َتا ِ‬ ‫رواه مسلم‬",
+          "lang": "ar",
+          "locator": "tajwid:A4:L165+L169",
+          "confidence": "medium"
+        },
+        {
+          "harari": "‫‪አቢ́ ኡማመ (አልለ ሐንጄ የለዩ) ረሱ́ ል (ሰላት ዋ ሰላመት የንበርበዩ) ኡክኩ ዪሉዛሉ ሰመእኹ ባዩ‬‬ ‫‪“ቁራን ቂሩኡ፣ሳሒባችዞሌ‬‬ ‫”‪́ ቂያመ አያም ሸፋአ ዪዲ́ጅለዮሐለ።‬‬ ‫‪ሙስሊም ወር ኣሾ‬‬",
+          "parallel": "‫َو َع ْن اَبِي ُا َما َم َة َر ِض َي ال َّل ُه َع ْن ُه قَا َل ‪َ :‬س ِم ْع ُت َر ُسولَال َّله (صلّى اللّه عليه وسلّم) يَقُو ُل ‪ :‬ٱ ْق َر ُاوا ٱلق ُْرا َن‪،‬‬ ‫ف َِانَّ ُه ي َ ْا ِتي ي َ ْو َم ٱل ِق َيا َم ِة َش ِفي ًعا ِلا َ ْص َحا ِب ِه‬ ‫رواه مسلم‬",
+          "lang": "ar",
+          "locator": "tajwid:A5:L176+L179",
+          "confidence": "medium"
+        }
+      ],
+      "note": "Letter tables mix Arabic glyphs with Fidel descriptions; they are script-mapping material but are not line-aligned.",
+      "line_tags": {
+        "fidel": 440,
+        "latin_plain": 14,
+        "arabic": 198
+      }
+    }
+  },
+  "total": {
+    "chars": 603234,
+    "lines": 14682,
+    "scripts": {
+      "latin": 166044,
+      "arabic": 39168,
+      "fidel": 74743
+    },
+    "pairs_aligned": {
+      "ar": 6,
+      "en": 2108,
+      "translit": 538
+    },
+    "confidence": {
+      "high": 2523,
+      "medium": 129
+    },
+    "files": 6
+  }
+}
