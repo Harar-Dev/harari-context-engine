@@ -17,7 +17,9 @@ Starting from 31,756 merged entries across eight source families it produces a
 19,131-lexeme unified lexicon, a derived dataset v2 and a set of usable exports
 (JSONL, JSON-LD, reproducible splits and a read-only API). Measured components
 include a whole-book audit of 152 page extractions at 834,647 prompt tokens, a
-cross-source agreement evaluation on a 400-pair sample, a Ge'ez-to-Arabic
+page-completeness check that marks 18 of 152 pages suspicious, a two-pass
+cross-source agreement evaluation on a 400-pair sample (87.75% exact verdict
+agreement, 97.92% at the compatible-vs-conflict boundary), a Ge'ez-to-Arabic
 derivation holdout at 86.0% consonant-skeleton accuracy, and the adjudication of
 all 1,288 script-conflict lexemes, consolidated into 153 automatic decisions and
 a 1,035-item human review queue. A 248-artifact reproducibility audit finds 209
@@ -442,7 +444,90 @@ page extractions, external sources, the teaching chat), so they are records of
 a run rather than computed output; the 4 no-generator files include
 `results/grammar_reference.json` and `results/script_alignment_v2.json`. At the
 audited commit only 6 of the 44 files in `results/` regenerate from the repo
-alone, while the whole `exports/` pack (203 files) does.
+alone, while the whole `exports/` pack (203 files) does. That audit was taken at
+`988fcb9` and predates the night wave below.
+
+### 5.23 Page completeness and re-extraction
+
+Across the 152 Leslau page extractions (3,391 entries, median 22 entries per
+page), **18 pages are suspicious, 29 are for review and 105 are clean**
+(`results/page_completeness.json`). The hard flags are 7 truncated last entries,
+9 pages at least 2 headwords below the printed index and 4 headword mismatches;
+7 pages end with a repeated entry. No page is empty and no entry lacks a
+headword or a sense.
+
+The 18 suspicious pages were then re-extracted: **69 vision jobs** (4
+half-column crops for 17 pages, a full page for 143) (`docs/repage.md`). The
+result was mostly negative: **3 pages improved (55, 65, 107), 13 got worse and 2
+stayed the same**; index-matched rows fell from **345 to 284**, **139 old
+headwords** have no counterpart in the new extraction against **95 recovered**,
+and the net entry change is **-42** (`results/repage_report.json`). The crops
+lose headwords at the top/bottom seams and lump several headwords into one
+entry, so a count closer to the index is not a cleaner page. Only pages 55, 65
+and 107 should be adopted; 118 and 142 are neutral.
+
+### 5.24 Index gap
+
+The printed index has 3,142 lines, which collapse to **3,020 distinct
+normalized headwords**; **231 are missing** from the dataset
+(`results/index_gap.json`). Whole-book search classifies them as **156 spelling
+variants, 10 index errors, 1 truly missing and 64 uncertain** (70 high, 78
+medium, 83 low confidence). The single truly missing word is `kāngi`, page 101,
+"an s-shaped hook of iron"; the closest dataset entry is `kāŋi` at 0.89, and a
+proposed entry is recorded. The 64 uncertain rows are the review queue: each
+keeps its best book and dataset candidates, and most look like OCR noise on one
+or both sides. Nothing in the dataset was edited.
+
+### 5.25 Backup diff and dataset gaps
+
+The 89 pre-missing backup pages hold **1,953 entries** against **2,108** in the
+current extractions. Every backup entry still exists in the current page
+(**in_backup_only 0**), and 155 occurrences were added after the backup was
+taken, so the backups are strict subsets and can restore nothing
+(`results/backup_diff.json`, `docs/backup_diff.md`).
+
+The 177 records that do not line up one-to-one with the dataset were then
+reconciled against the whole 31,756-entry book: **12 absent headwords**, all
+`merged_under_variant`, and **165 sense mismatches**, classified **117
+superset, 47 reword (notation only), 1 subset and 0 contradictions**
+(`results/dataset_gaps.json`, `docs/dataset_gaps.md`). Every absent headword
+resolves to an existing entry, so nothing was lost; **12 `add_alias`
+corrections are proposed (3 high, 9 medium confidence)** and none was applied.
+Two records deserve a human look: `mäčča` has its senses duplicated under
+`(ta)mäčča` and `mēča`, and `wəy` "hot" was appended to the homonym `wāy`
+"woe!, misery".
+
+### 5.26 Live dictionary drift
+
+The live payload at `dictionary.harar.dev` was fetched on 2026-12-15 and diffed
+by id against the local dataset: **31,756 entries on both sides, 31,756 shared
+ids, 0 only live, 0 only local, 0 headwords changed and 0 definitions changed**
+(`results/live_dictionary_drift.json`). The files are not byte-identical
+(different sha256, the same 13,775,097 bytes) only because JSON object key order
+inside `indexes` differs; parsed content is equal (`docs/live_drift.md`). The
+handoff figure of 31,628 entries is not reproducible from any current artifact
+and is most likely a stale count. Nothing needs redeploying for entry content.
+
+### 5.27 Parallel-pair review and flagcheck
+
+The old audit flagged **604 rows = 302 unique pairs**. The review kept **16**,
+dropped **286**, and proposed **0 fixes** and **0 uncertain** verdicts
+(`results/pairs_review.json`). All **15 no-vowel flags were false** (`y` is a
+vowel, or the gloss mixes Ethiopic with Latin) and the **1 single-char flag was
+false** (`i` "yes" is a real headword). The **284 identical-sides** pairs are
+genuine shared forms (loans or cognates), but they are dropped because an
+identity pair carries no translation signal.
+
+The stricter checker then examined the full pair universe: **155,580 seed rows**,
+**80,436 pair rows**, **9,531 corpus rows** and **30,331 unique pairs** (13,320
+Amharic, 10,358 Oromo, 6,653 English targets) (`results/flagcheck_report.json`).
+It still flags 286 of the old 302, agrees that the other 16 are clean, and finds
+**54 new suspicious pairs** the old audit missed: 12 identical sides, 11
+unbalanced parentheses, 10 translation fragments, 5 garbled Harari sides, 4
+mixed-script glosses, 4 extreme length ratios, 3 parenthetical identities, 3
+markup glosses, 2 unattested Harari sides, 2 language-tag conflicts and 1
+placeholder. A flag is a suspicion, not a verdict; no native speaker was
+consulted and no model was used.
 
 ---
 
@@ -465,6 +550,20 @@ and the Leslau entry for the same normalized headword were judged
 | Gey Sinan | 101 | 0.7525 | **0.8119** | 0.1782 |
 | Glosbe | 89 | 0.5393 | **0.809** | 0.1685 |
 | Corpus-attested | 9 | 0.1111 | 0.5556 | 0.4444 |
+
+The same 400 pairs were judged a second time from an evidence-only view
+(`results/cross_source_eval_consolidated.json`, `docs/eval_consistency.md`).
+The two passes agree exactly on **351 of 400 (87.75%)**, agree on
+compatible-versus-conflict for **377 of 385 (97.92%)** comparable pairs, and
+agree when collapsed to compatible/conflict/insufficient for **380 of 400
+(95.00%)**. The consolidated verdicts are **260 agree, 77 partial, 49 conflict,
+14 insufficient**, with a compatible rate of **0.8731** - lower than either pass
+(0.8814, 0.8909) because disagreements are pushed to the stricter verdict. Per
+source, exact stability is 0.9604 Gey Sinan, 0.8539 Glosbe, 0.8416 Ritma,
+0.8500 Harari-Amharic and 0.8889 corpus-attested (9 pairs, too small to quote).
+The agree/partial boundary is the noisy one: 29 of the 49 flips (59%) are there,
+so per-source `agree` versus `partial` should not be quoted. Five rows were
+briefly previewed during setup; the other 395 were judged blind.
 
 Caveat, recorded by the worker: this is a **model judge, not a human gold
 standard**, with no inter-annotator agreement; headword pairing is
@@ -572,7 +671,21 @@ This is a machine-built resource with real gaps. The honest list:
 - **Reproducibility is partial.** 35 of 248 artifacts need the SubQ API,
   network or data outside the repo, so they are records of a run rather than
   computed output; at the audited commit only 6 of the 44 `results/` files
-  regenerate from the repo alone.
+  regenerate from the repo alone. The audit predates the night-wave artifacts in
+  Section 5.23-5.27.
+- **Re-extraction is judged against the index, not the scan.** The repage check
+  compares counts and index coverage, and only 3 of 18 pages improved
+  (`results/repage_report.json`); a page can score better while losing real
+  headwords at a crop seam.
+- **Index-gap verdicts are heuristic.** 64 of the 231 missing index headwords
+  are uncertain, because OCR noise on both the index and the page can make one
+  word look like two (`results/index_gap.json`).
+- **Pair flags are suspicions.** The parallel-pair review and flagcheck use
+  dictionary attestation, script and string rules, not a native speaker
+  (`results/pairs_review.json`, `results/flagcheck_report.json`).
+- **Live drift is a snapshot.** It compares the live payload with the local file
+  on 2026-12-15; it says nothing about later deployments
+  (`results/live_dictionary_drift.json`).
 - **Script keying is lossy.** Lexemes are keyed by normalized spelling, so a
   Latin and a Ge'ez spelling of one word remain different lexemes; the Ge'ez
   fidel are homographic and short forms are shared by many lexemes.
@@ -640,17 +753,33 @@ script forms and conflict flags.
 
 ### 9.3 Contest submission
 
-`SUBMISSION.md` records the Contextmaxxing entry: deadline Dec 15, 11:59 PM PT,
-with a public repo, an X post and a form. The post and form are blocked on Ash
-(credentials) according to `STATE.json`; draft post and form text are in
-`SUBMISSION.md`. The project's priority note says the contest is optional and
-must not steer engineering decisions.
+The Contextmaxxing entry is done. `SUBMISSION.md` records the public repo
+(github.com/axialhash/harari-context-engine), the X post published from Ash's
+account on 2026-12-15, and the entry form submitted the same day; `STATE.json`
+lists it under `done_recently`. The project's priority note still says the
+contest is optional and must not steer engineering decisions.
 
 ### 9.4 Human gold sample
 
 The 200-entry hand check from Phase 7 is still owed. Without it there is no
 headword-canonicalization accuracy, duplicate-merge precision or
 morphology-agreement number against human labels (Section 6.1-bis, Section 8).
+
+### 9.5 Archive restore
+
+`STATE.json` records an archive restore in the harari project as blocked on
+Ash: **8,483 archived rows** were judged Harari or mixed, and whether to restore
+them is the owner's call. Nothing in this worktree changed.
+
+### 9.6 Night-wave adoptions
+
+The night wave produced proposals, not changes. Open decisions: adopt the
+re-extracted pages 55, 65 and 107 and leave the other 15
+(`results/repage_report.json`); apply or reject the 286 parallel-pair drops and
+the 12 `add_alias` corrections (`results/pairs_review.json`,
+`results/dataset_gaps.json`); accept the 153 automatic script decisions or work
+the 1,035-item queue (`results/script_conflict_final.json`); and review the 64
+uncertain index-gap rows (`results/index_gap.json`).
 
 ## 10. Future work
 
@@ -671,13 +800,17 @@ The plan still owes, from `GRANDPLAN.md` and `QUEUE.md`:
 5. **Corpus integration.** The design is written; applying it needs Ash's
    go-ahead for the Harar project and answers to the 8 questions in Section 9.1
    (`STATE.json`).
-6. **Contest submission.** X post and entry form, blocked on Ash (credentials);
-   deadline Dec 15.
+6. **Page re-extraction.** Adopt the three improved pages (55, 65, 107) and
+   leave the other 15; overlapping crops are the productive fix if more coverage
+   is wanted (`results/repage_report.json`).
 7. **Spectrogram round** on the mined `hararibooks` output once the mining
    lands.
 8. **More parallel and community data**, since the corpus is lexicographic and
    example-based rather than narrative-aligned, and the community material is
    colloquial chat.
+9. **Index-gap review.** 64 missing index headwords are uncertain; each has
+   candidates and often a book quote, so a human can decide them faster than by
+   re-reading the book (`results/index_gap.json`).
 
 The project's own yardstick, recorded in `STATE.json`, is not the contest but
 whether the Harari lexicon becomes "more correct, more complete, more usable".
@@ -723,6 +856,15 @@ Artifact → what it measures → headline number.
 | `results/community_forms_report.json` | community intake | 88 attested, 16 agree / 71 new / 1 conflict |
 | `results/gey_sinan_script_eval.json` | Gey Sinan diff and gold test | 54 missing headwords; Ethiopic exact 1/30 |
 | `results/cross_source_eval.json` | cross-source agreement | 400 pairs: 284 agree, 58 partial, 46 conflict |
+| `results/cross_source_eval_consolidated.json` | two-pass verdict stability | 87.75% exact (351/400), 97.92% compatible-vs-conflict (377/385) |
+| `results/page_completeness.json` | page extraction completeness | 152 pages: 18 suspicious, 29 review, 105 ok |
+| `results/repage_report.json` | re-extraction of the 18 suspicious pages | 3 improved, 13 worse, 2 same; adopt 55, 65, 107 |
+| `results/index_gap.json` | printed index vs dataset | 231 missing: 156 variants, 10 errors, 1 truly missing, 64 uncertain |
+| `results/backup_diff.json` | backup pages vs current extractions | 89 pages; 1,953 backup entries all in current; 0 backup-only |
+| `results/dataset_gaps.json` | absent headwords and sense mismatches | 12 variants; 165 mismatches, 0 contradictions; 12 alias proposals |
+| `results/live_dictionary_drift.json` | live vs local dataset | 31,756 entries, 0 drift |
+| `results/pairs_review.json` | flagged parallel-pair review | 302 pairs: 16 keep, 286 drop, 0 fix |
+| `results/flagcheck_report.json` | stricter pair checker | 30,331 pairs; 54 new suspicious pairs |
 | `exports/dataset_card.md` | export products | 19,131 lexemes; 10,026 lemma links; 196 API chunks |
 | `results/reproducibility.json` | artifact audit | 248 artifacts: 209 identical, 35 not reproducible offline, 4 no generator, 0 different |
 | `proposals/corpus-integration/DESIGN.md` | corpus.harar.dev integration | design only; 8 open questions |
