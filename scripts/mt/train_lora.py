@@ -298,7 +298,12 @@ def predict(args) -> None:
     adapter_dir = Path(args.adapter_dir)
     meta_path = adapter_dir / "training_meta.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
-    base_model = args.model or meta.get("base_model", DEFAULT_MODEL)
+    base_model = args.model or meta.get("base_model")
+    if not base_model:
+        raise SystemExit(
+            "predict needs --model or base_model in training_meta.json: "
+            "loading an adapter into the wrong base model fails confusingly"
+        )
 
     tokenizer_kwargs = {}
     if is_nllb(base_model):
