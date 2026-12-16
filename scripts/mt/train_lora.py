@@ -141,6 +141,24 @@ def lora_target_modules(model_name: str) -> list[str]:
     return ["q", "v"]
 
 
+def _target_modules(model, args) -> list[str]:
+    """All linear layers when asked - a new language needs more room than q/v.
+
+    Keeps lm_head out: it maps to the shared vocabulary and adapting it would
+    fight the tokenizer.
+    """
+    if not args.lora_all_linear:
+        return lora_target_modules(args.model)
+    import torch
+
+    names = {
+        name.split(".")[-1]
+        for name, mod in model.named_modules()
+        if isinstance(mod, torch.nn.Linear) and "lm_head" not in name
+    }
+    return sorted(names)
+
+
 def build_training_arguments(cls, kwargs: dict):
     """Support both the old ``evaluation_strategy`` and new ``eval_strategy``.
 
@@ -199,7 +217,7 @@ def train(args) -> None:
         r=args.lora_r,
         lora_alpha=args.lora_alpha,
         lora_dropout=args.lora_dropout,
-        target_modules=lora_target_modules(args.model),
+        target_modules=_target_modules(model, args),
         bias="none",
     )
     model = get_peft_model(model, lora_config)
@@ -373,6 +391,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--learning-rate", type=float, default=1e-3,
                         help="LoRA tolerates a higher LR than full fine-tuning")
     parser.add_argument("--lora-r", type=int, default=16)
+    parser.add_argument("--lora-all-linear", action=argparse.BooleanOptionalAction, default=False)
     parser.add_argument("--lora-alpha", type=int, default=32)
     parser.add_argument("--lora-dropout", type=float, default=0.05)
     parser.add_argument("--max-source-length", type=int, default=128)
