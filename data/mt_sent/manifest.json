@@ -1,0 +1,248 @@
+{
+  "generated_by": "scripts/mt/prepare_sent_data.py",
+  "group_targets": {
+    "dev": 301,
+    "eval": 301,
+    "train": 5416
+  },
+  "leak_check": {
+    "cross_split_normalized_harari": 0,
+    "cross_split_normalized_pairs": 0,
+    "groups_in_multiple_splits": 0,
+    "passed": true
+  },
+  "normalization": "output: NFC, remove zero-width/control characters, collapse whitespace; matching: harari_ctx.normalize.normalize(to_canonical(text)) for Harari, normalize(text) for the translation",
+  "pipeline": [
+    {
+      "by_language": {
+        "am": 15735,
+        "en": 426,
+        "om": 10481
+      },
+      "rows": 26642,
+      "step": "input"
+    },
+    {
+      "by_language": {
+        "am": 15730,
+        "en": 424,
+        "om": 10481
+      },
+      "dropped": {
+        "confidence:low": 7
+      },
+      "rows": 26635,
+      "step": "confidence"
+    },
+    {
+      "by_language": {
+        "am": 6689,
+        "en": 346,
+        "om": 2205
+      },
+      "dropped": {
+        "too_long": 14,
+        "too_short": 17381
+      },
+      "rows": 9240,
+      "step": "length"
+    },
+    {
+      "by_language": {
+        "am": 6689,
+        "en": 346,
+        "om": 2205
+      },
+      "dropped": {
+        "duplicate_pair": 0
+      },
+      "rows": 9240,
+      "step": "dedupe"
+    },
+    {
+      "by_language": {
+        "am": 6614,
+        "en": 346,
+        "om": 2164
+      },
+      "dropped": {
+        "contained_harari": 116
+      },
+      "rows": 9124,
+      "step": "containment"
+    }
+  ],
+  "rules": {
+    "confidence": [
+      "high",
+      "medium"
+    ],
+    "containment": "drop a pair whose normalized Harari token sequence is a contiguous subsequence of a longer kept pair",
+    "dedupe": "normalized (harari, parallel); keep the highest confidence copy",
+    "group_key": "normalized first 5 Harari tokens",
+    "length_tokens": {
+      "counted_on": "whitespace tokens, each side, after cleaning",
+      "max": 40,
+      "min": 2,
+      "why": "the floor removes one-token dictionary headwords so this is a sentence split; raise --min-tokens 1 to keep them"
+    },
+    "split": {
+      "method": "groups ordered by sha256('<seed>\\0<group>'); dev then eval then train; dev/eval get at least one group when there are >= 3",
+      "ratios": {
+        "dev": 5,
+        "eval": 5,
+        "train": 90
+      },
+      "seed": 1729
+    }
+  },
+  "source": {
+    "path": "results/sentence_pairs.jsonl",
+    "rows": 26642
+  },
+  "splits": {
+    "dev": {
+      "by_confidence": {
+        "high": 290,
+        "medium": 172
+      },
+      "by_direction": {
+        "har-am": 344,
+        "har-en": 14,
+        "har-om": 104
+      },
+      "by_language": {
+        "am": 344,
+        "en": 14,
+        "om": 104
+      },
+      "by_source_script": {
+        "ethiopic": 457,
+        "latin": 5
+      },
+      "files": {
+        "direction": {
+          "lines": 462,
+          "name": "dev.direction",
+          "sha256": "b7577c5069e4c1e6eb7368dc9fc8b64f07dd6df8417d089b5c4d87fd8179fda9"
+        },
+        "src": {
+          "lines": 462,
+          "name": "dev.src",
+          "sha256": "4c3004aa8233f945b6f402cac20e01a4569cd013e403e64aa20f7ab52482cf2d"
+        },
+        "tgt": {
+          "lines": 462,
+          "name": "dev.tgt",
+          "sha256": "cc7616cfa16a018ee57c55ddfa49790a79487ab22bfb3158a85786f55442e234"
+        }
+      },
+      "groups": 301,
+      "rows": 462
+    },
+    "eval": {
+      "by_confidence": {
+        "high": 308,
+        "medium": 152
+      },
+      "by_direction": {
+        "har-am": 328,
+        "har-en": 20,
+        "har-om": 112
+      },
+      "by_language": {
+        "am": 328,
+        "en": 20,
+        "om": 112
+      },
+      "by_source_script": {
+        "ethiopic": 454,
+        "latin": 4,
+        "mixed": 2
+      },
+      "files": {
+        "direction": {
+          "lines": 460,
+          "name": "eval.direction",
+          "sha256": "6a50db4020dfa343f601fb26cd9d1950a9d3dea2abdf962ce672495544ff3d03"
+        },
+        "src": {
+          "lines": 460,
+          "name": "eval.src",
+          "sha256": "a76cbaa01f4032d788105515e3103df9fcf6e996f2c1713de466725439d60fbb"
+        },
+        "tgt": {
+          "lines": 460,
+          "name": "eval.tgt",
+          "sha256": "fc8b134296e32b78e7a364484834633b3d93d73cf72b5c4da267e3dfefe7446d"
+        }
+      },
+      "groups": 301,
+      "rows": 460
+    },
+    "train": {
+      "by_confidence": {
+        "high": 5519,
+        "medium": 2683
+      },
+      "by_direction": {
+        "har-am": 5942,
+        "har-en": 312,
+        "har-om": 1948
+      },
+      "by_language": {
+        "am": 5942,
+        "en": 312,
+        "om": 1948
+      },
+      "by_source_script": {
+        "ethiopic": 8096,
+        "latin": 75,
+        "mixed": 31
+      },
+      "files": {
+        "direction": {
+          "lines": 8202,
+          "name": "train.direction",
+          "sha256": "7a594067eebc79c93a7a8b8696c95ef001fe34502d0f3c848229366cf5f4739e"
+        },
+        "src": {
+          "lines": 8202,
+          "name": "train.src",
+          "sha256": "56e55aba1291531f144c5627e1db03dc3513dfc6bebb5cfd3f02ac990268023b"
+        },
+        "tgt": {
+          "lines": 8202,
+          "name": "train.tgt",
+          "sha256": "d447db21d832aa38ac0de4d54225e99f764c17f335eb646c0fb51e7a0d7de960"
+        }
+      },
+      "groups": 5416,
+      "rows": 8202
+    }
+  },
+  "totals": {
+    "by_confidence": {
+      "high": 6117,
+      "medium": 3007
+    },
+    "by_direction": {
+      "har-am": 6614,
+      "har-en": 346,
+      "har-om": 2164
+    },
+    "by_language": {
+      "am": 6614,
+      "en": 346,
+      "om": 2164
+    },
+    "by_source_script": {
+      "ethiopic": 9007,
+      "latin": 84,
+      "mixed": 33
+    },
+    "groups": 6018,
+    "rows": 9124
+  },
+  "version": 1
+}
