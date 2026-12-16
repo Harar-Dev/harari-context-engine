@@ -1,7 +1,7 @@
 {
   "entries": [
     {
-      "headword": "[continuation]",
+      "headword": "dämäsa",
       "headword_geez": null,
       "headword_arabic": null,
       "part_of_speech": null,
@@ -9,57 +9,22 @@
       "senses": [
         {
           "sense_number": null,
-          "definition": "[continuation of previous entry or etymological note]",
-          "part_of_speech": null,
-          "usage_notes": null,
-          "examples": []
-        }
-      ],
-      "etymology": {
-        "loanword_source": null,
-        "cognates": [],
-        "notes": "Littmann ZA 25 (1911), 321-322 compares Amh. Tna. dnq 'be marvelous' with Acc. damāqu. Since mq in contact becomes nq as in Acc. dunqu for dumqu, A. yidänqu (imperfect) for yidämqu, it is possible that the root dnq 'be surprising, be marvelous, be splendid' that occurs in all the Ethiopic languages (except in Geez and Tigre) is formed from a form such as yidänqu (for yidämqu) so that dnq is to be identified with dmq of Accadian, Harari and Aymellel; see also dänäqa, below."
-      },
-      "derived_forms": [],
-      "cross_references": [
-        {
-          "type": "see_also",
-          "target": "dänäqa"
-        }
-      ],
-      "source": {
-        "page": 65,
-        "column": "left",
-        "raw_text": "Littmann ZA 25 (1911), 321-322 compares Amh. Tna. dnq 'be marvelous' with Acc. damāqu. Since mq in contact becomes nq as in Acc. dunqu for dumqu, A. yidänqu (imperfect) for yidämqu, it is possible that the root dnq 'be surprising, be marvelous, be splendid' that occurs in all the Ethiopic languages (except in Geez and Tigre) is formed from a form such as yidänqu (for yidämqu) so that dnq is to be identified with dmq of Accadian, Harari and Aymellel; see also dänäqa, below.",
-        "confidence": 0.95,
-        "method": "vision"
-      }
-    },
-    {
-      "headword": "(a)dämäsa",
-      "headword_geez": null,
-      "headword_arabic": null,
-      "part_of_speech": "verb",
-      "phonetic_notes": null,
-      "senses": [
-        {
-          "sense_number": null,
           "definition": "demolish, destroy, annul, violate",
           "part_of_speech": null,
-          "usage_notes": null,
+          "usage_notes": "Printed as (a)dämäsa in the dictionary.",
           "examples": [
             {
               "type": "phrase",
-              "text": "wa'di adämäsa",
+              "text": "waʾdi adāmāsa",
               "translation": "annul the promise",
               "literal_translation": null,
               "cross_references": [
-                "wa'di"
+                "waʾdi"
               ]
             },
             {
               "type": "phrase",
-              "text": "kihli adämäsa",
+              "text": "kihli adāmāsa",
               "translation": "violate an agreement",
               "literal_translation": null,
               "cross_references": [
@@ -68,11 +33,11 @@
             },
             {
               "type": "phrase",
-              "text": "qänūn adämäsa",
+              "text": "qānūn adāmāsa",
               "translation": "violate the regulation",
               "literal_translation": null,
               "cross_references": [
-                "qänūn"
+                "qānūn"
               ]
             }
           ]
@@ -86,48 +51,43 @@
             "forms": [
               {
                 "language": "G.",
-                "word": "ተደምሰ (tädämsä)",
+                "word": "tädämsä",
                 "meaning": "be destroyed"
               },
               {
                 "language": "G.",
-                "word": "ደምሰሰ (dämsäsä)",
+                "word": "dämsäsä",
                 "meaning": "spoil"
               },
               {
                 "language": "Tna.",
-                "word": "dämšäsä",
+                "word": "dämsäsä",
                 "meaning": null
               },
               {
                 "language": "Te.",
-                "word": "dämšäsa",
+                "word": "dämsäsa",
                 "meaning": null
               },
               {
                 "language": "Amh.",
-                "word": "dämsassä",
+                "word": "dämässäsä",
                 "meaning": null
-              }
-            ]
-          },
-          {
-            "language_family": "Gurage",
-            "forms": [
+              },
               {
                 "language": "Gur.",
-                "word": "*däsä(m)",
+                "word": "*dasä(m)",
                 "meaning": null
               }
             ]
           }
         ],
-        "notes": "is perhaps to be compared with Gur. *däsä(m) with weakening of m (Cerulli 244)"
+        "notes": "Comparison per Cerulli 244. Gur. *dasä(m) is compared 'with weakening of m'. The Geez-script forms accompanying the G. cognates are [unclear] in this crop; only their transliterations are given here."
       },
       "derived_forms": [
         {
-          "type": "passive",
-          "form": "tädämäsa",
+          "type": null,
+          "form": "tādāmāsa",
           "definition": "be demolished"
         },
         {
@@ -139,7 +99,7 @@
       "cross_references": [
         {
           "type": "see",
-          "target": "wa'di"
+          "target": "waʾdi"
         },
         {
           "type": "see",
@@ -147,14 +107,14 @@
         },
         {
           "type": "see",
-          "target": "qänūn"
+          "target": "qānūn"
         }
       ],
       "source": {
         "page": 65,
         "column": "left",
-        "raw_text": "(a)dämäsa 'demolish, destroy, annul, violate'; tädämäsa 'be demolished'; wa'di adämäsa 'annul the promise' (see wa'di); kihli adämäsa 'violate an agreement' (see kihli); qänūn adämäsa 'violate the regulation' (see qänūn); dumus 'destroyed'; G. ተደምሰ tädämsä 'be destroyed', G. ደምሰሰ dämsäsä 'spoil', Tna. dämšäsä, Te. dämšäsa, Amh. dämsassä (Cerulli 244); is perhaps to be compared with Gur. *däsä(m) with weakening of m",
-        "confidence": 0.95,
+        "raw_text": "(a)dämäsa 'demolish, destroy, annul, violate'; tādāmāsa 'be demolished'; waʾdi adāmāsa 'annul the promise' (see waʾdi); kihli adāmāsa 'violate an agreement' (see kihli); qānūn adāmāsa 'violate the regulation' (see qānūn); dumus 'destroyed'; G. [Geez script unclear] tädämsä 'be destroyed', G. [Geez script unclear] dämsäsä 'spoil', Tna. dämsäsä, Te. dämsäsa, Amh. dämässäsä (Cerulli 244); is perhaps to be compared with Gur. *dasä(m) with weakening of m",
+        "confidence": 0.9,
         "method": "ocr+vision"
       }
     }

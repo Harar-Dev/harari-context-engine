@@ -1,0 +1,1186 @@
+{
+ "page": 108,
+ "entries": [
+  {
+   "headword": "lāḥasa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "lick",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "gäbätä laḥḥāsa",
+       "translation": "ring finger",
+       "literal_translation": "that which licks the table",
+       "cross_references": [
+        "gäbätä"
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "Som. far murdiso",
+       "translation": "index",
+       "literal_translation": "the finger of the licking",
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ar.",
+        "word": "laḥisa",
+        "meaning": "lick"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ላሐሳ lāḥasä",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "lāḥasä",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "lāḥasa",
+        "meaning": null
+       },
+       {
+        "language": "Arg.",
+        "word": "lāḥasa",
+        "meaning": null
+       },
+       {
+        "language": "Amh. Gur.",
+        "word": "*lasä",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "for the meaning, cf. Som. far murdiso 'index', lit. 'the finger of the licking'"
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "gäbätä"
+    }
+   ],
+   "source": {
+    "page": 108,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_108_left_top"
+   }
+  },
+  {
+   "headword": "lēḥaṭa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "peel off the tender bark of the branch or of the tree (usually with an instrument)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "inč̣i laḥiṭ",
+       "translation": "thin bark of tree",
+       "literal_translation": null,
+       "cross_references": [
+        "inč̣i"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ላሐሣ lāḥaṣä",
+        "meaning": "peel off"
+       },
+       {
+        "language": "Tna.",
+        "word": "lāḥasä",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "lāḥaṣa",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "laṭä",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "lēṭätä",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "leṭätä",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "liṭätä",
+        "meaning": null
+       },
+       {
+        "language": "En. Ed.",
+        "word": "nēṭä",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "luḥuṭ",
+     "definition": "peeled off"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "inč̣i"
+    }
+   ],
+   "source": {
+    "page": 108,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_108_left_top"
+   }
+  },
+  {
+   "headword": "lākäm",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "near",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "läkkämä",
+        "meaning": "carry, transport"
+       },
+       {
+        "language": "Te.",
+        "word": "läkkämä",
+        "meaning": "take along"
+       }
+      ]
+     }
+    ],
+    "notes": "perhaps ... that is 'make come close'"
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "lākäm bāya",
+     "definition": "be near, be close, come close, approach"
+    },
+    {
+     "type": null,
+     "form": "lākäm āša",
+     "definition": "bring near"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 108,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_108_left_top"
+   }
+  },
+  {
+   "headword": "lākin",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "but",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "lākin",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 108,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_108_left_top"
+   }
+  },
+  {
+   "headword": "likiskis",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "who mingles in trifling matters",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 108,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_108_left_top"
+   }
+  },
+  {
+   "headword": "lāxa, lēxa, laʾaxa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "send",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    },
+    {
+     "sense_number": null,
+     "definition": "messenger, envoy, message",
+     "part_of_speech": null,
+     "usage_notes": "derived form lūx",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "ūn lūx",
+       "translation": "messenger who does not come back or who does not deliver his message",
+       "literal_translation": "messenger of stone",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "ūn"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "lūxā turuḥ",
+       "translation": "errands",
+       "literal_translation": "sent and called",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "tāraḥa"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "lūxā turuḥ āša",
+       "translation": "run errands",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "noun",
+     "form": "lūx",
+     "definition": "messenger, envoy, message"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "laʾaxa"
+    }
+   ],
+   "source": {
+    "page": 108,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_108_left_bottom"
+   }
+  },
+  {
+   "headword": "-lēl-",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "is not",
+     "part_of_speech": null,
+     "usage_notes": "is used in a subordinate clause; is the relative negative of the verb 'to be' (see hal).",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "zā-lēl-um",
+       "translation": "that which is not",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "phrase",
+       "text": "zālēla",
+       "translation": "who has not",
+       "literal_translation": "he who is not to him",
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "hal"
+    }
+   ],
+   "source": {
+    "page": 108,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_108_left_bottom"
+   }
+  },
+  {
+   "headword": "lēli, läyli",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "night",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "läyli"
+    }
+   ],
+   "source": {
+    "page": 108,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_108_left_bottom"
+   }
+  },
+  {
+   "headword": "lulluqäčča",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "the rinsing of the mouth after each course of čāt",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 108,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_108_left_bottom"
+   }
+  },
+  {
+   "headword": "läm gäf",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "dung of cow",
+     "part_of_speech": null,
+     "usage_notes": "continuation of an entry from the preceding column (line begins with 'qulullu);')",
+     "examples": [],
+     "cross_references": [
+      {
+       "type": "see",
+       "target": "gäf"
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "gäf"
+    }
+   ],
+   "source": {
+    "page": 108,
+    "column": "right",
+    "raw_text": "qulullu); läm gäf 'dung of cow' (see gäf);",
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_108_right_top"
+   }
+  },
+  {
+   "headword": "lahm",
+   "headword_geez": "ላህም",
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "cow",
+     "part_of_speech": null,
+     "usage_notes": "G. (Gurage) form; the Harari headword above this line is cut off in the crop",
+     "examples": [],
+     "cross_references": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "lahmi",
+        "meaning": null
+       },
+       {
+        "language": "Heb.",
+        "word": "leḥem",
+        "meaning": "bread"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "lam",
+        "meaning": null
+       },
+       {
+        "language": "Arg.",
+        "word": "lam",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "lam",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "lam",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "lām",
+        "meaning": null
+       },
+       {
+        "language": "A.",
+        "word": "älam",
+        "meaning": null
+       },
+       {
+        "language": "Č.",
+        "word": "äram",
+        "meaning": null
+       },
+       {
+        "language": "E.",
+        "word": "äram",
+        "meaning": null
+       },
+       {
+        "language": "Gt.",
+        "word": "äram",
+        "meaning": null
+       },
+       {
+        "language": "Ms.",
+        "word": "äram",
+        "meaning": null
+       },
+       {
+        "language": "En.",
+        "word": "arām",
+        "meaning": null
+       },
+       {
+        "language": "Ed.",
+        "word": "anaw",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "annam",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "annam",
+        "meaning": null
+       },
+       {
+        "language": "Gaf.",
+        "word": "älamʷä",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "The connection with Heb. leḥem 'bread' proposed by E. Ullendorff in Vetus Testamentum 6 (1956), 192, is doubtful. [unclear] grouping of Amh. with Arg. W. Z. lam"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 108,
+    "column": "right",
+    "raw_text": "G. ላህም lahm 'cow', Tna. lahmi, Amh. Arg. W. Z. lam, S. lām, A. älam, Č. E. Gt. Ms. äram, En. arām, Ed. anaw, M. Go. annam, Gaf. älamʷä. The connection with Heb. leḥem 'bread' proposed by E. Ullendorff in Vetus Testamentum 6 (1956), 192, is doubtful.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_108_right_top"
+   }
+  },
+  {
+   "headword": "limi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "only in compounds; 'origin' (in limi-wä näsäb); 'kind of pearl' (in limi murğān)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "limi-wä näsäb",
+       "translation": "origin",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "näsäb"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "limi murğān",
+       "translation": "kind of pearl",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "murğān"
+        }
+       ]
+      }
+     ],
+     "cross_references": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "for näsäb, see above"
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "näsäb"
+    },
+    {
+     "type": "see",
+     "target": "murğān"
+    }
+   ],
+   "source": {
+    "page": 108,
+    "column": "right",
+    "raw_text": "limi, in limi-wä näsäb 'origin'; for näsäb, see above; limi murğān 'kind of pearl' (see murğān).",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_108_right_top"
+   }
+  },
+  {
+   "headword": "läma'a",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be extinguished (light)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [],
+     "cross_references": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "causative",
+     "form": "(a)läma'a",
+     "definition": "extinguish"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 108,
+    "column": "right",
+    "raw_text": "läma'a 'be extinguished (light)'; (a)läma'a 'extinguish'.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_108_right_top"
+   }
+  },
+  {
+   "headword": "lämba",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "lamp",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [],
+     "cross_references": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "lämba",
+     "meaning": null,
+     "notes": "of Italian origin (lampa)"
+    },
+    "cognates": [],
+    "notes": "from Ar. lämba, of Italian origin (lampa)"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 108,
+    "column": "right",
+    "raw_text": "lämba 'lamp'; from Ar. lämba, of Italian origin (lampa).",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_108_right_top"
+   }
+  },
+  {
+   "headword": "lämäda",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "study, learn",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [],
+     "cross_references": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "lāmad",
+        "meaning": "study"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "[unclear]",
+        "meaning": "[unclear] text cut off at bottom of crop"
+       }
+      ]
+     }
+    ],
+    "notes": "[unclear] bottom line cut off: 'Sem. Heb. lāmad 'study'; Ethiopic: G.'"
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "tälämäda",
+     "definition": "be known, be customary"
+    },
+    {
+     "type": null,
+     "form": "tälämäda",
+     "definition": "be accustomed, be acquainted"
+    },
+    {
+     "type": "causative",
+     "form": "atlemäda",
+     "definition": "teach"
+    },
+    {
+     "type": "noun",
+     "form": "limäd",
+     "definition": "custom, experience"
+    },
+    {
+     "type": "noun",
+     "form": "limdi",
+     "definition": "custom"
+    },
+    {
+     "type": "adjective",
+     "form": "lämäd",
+     "definition": "naturalized"
+    },
+    {
+     "type": "phrase",
+     "form": "gē lämäd",
+     "definition": "a person assimilated to the way of life of the inhabitants of Harar"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 108,
+    "column": "right",
+    "raw_text": "lämäda 'study, learn'; tälämäda 'be known, be customary'; tälämäda 'be accustomed, be acquainted'; atlemäda 'teach'; limäd 'custom, experience'; limdi 'custom'; lämäd 'naturalized'; gē lämäd 'a person assimilated to the way of life of the inhabitants of Harar'; Sem. Heb. lāmad 'study'; Ethiopic: G.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_108_right_top"
+   }
+  },
+  {
+   "headword": "ləmām",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "cream, skin of boiled milk",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "lahmät",
+        "meaning": "skin of curdled milk"
+       },
+       {
+        "language": "Te.",
+        "word": "ləhamät",
+        "meaning": "skin of curdled milk"
+       },
+       {
+        "language": "Te.",
+        "word": "ləmet",
+        "meaning": "skin of curdled milk"
+       },
+       {
+        "language": "Amh.",
+        "word": "lamät",
+        "meaning": "skin of curdled milk"
+       }
+      ]
+     }
+    ],
+    "notes": "Tna. lahmät (from lhm 'become thick'); Te. ləhamät, ləmet; Amh. lamät 'skin of curdled milk'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 108,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_108_right_bottom"
+   }
+  },
+  {
+   "headword": "lamūna",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "sample",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "namūna",
+     "meaning": "sample",
+     "notes": "Omān; from Persian namūna, numūna 'sample, specimen' > Turkish nümune"
+    },
+    "cognates": [],
+    "notes": "through Arabic (Omān) namūna from Persian namūna, numūna 'sample, specimen' > Turkish nümune."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 108,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_108_right_bottom"
+   }
+  },
+  {
+   "headword": "lēmāt",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "large basket",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "lemat",
+        "meaning": "large basket"
+       },
+       {
+        "language": "M.",
+        "word": "lemat",
+        "meaning": "large basket"
+       },
+       {
+        "language": "Ms.",
+        "word": "lemat",
+        "meaning": "large basket"
+       },
+       {
+        "language": "Go.",
+        "word": "lemat",
+        "meaning": "large basket"
+       },
+       {
+        "language": "A.",
+        "word": "lemat",
+        "meaning": "large basket"
+       },
+       {
+        "language": "Z.",
+        "word": "lemat",
+        "meaning": "large basket"
+       },
+       {
+        "language": "Ed.",
+        "word": "lēmāt",
+        "meaning": "large basket"
+       },
+       {
+        "language": "Gaf.",
+        "word": "ləmätā",
+        "meaning": "large basket"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "lemata",
+        "meaning": "large basket"
+       },
+       {
+        "language": "Kham.",
+        "word": "limat",
+        "meaning": "large basket"
+       },
+       {
+        "language": "Sidamo",
+        "word": "*lema-ta",
+        "meaning": "large basket"
+       }
+      ]
+     }
+    ],
+    "notes": "Amh. M. Ms. Go. A. Z. lemat, Ed. lēmāt, Gaf. ləmätā; from Cushitic: Ga. lemata, Kham. limat, Sidamo *lema-ta."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 108,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_108_right_bottom"
+   }
+  },
+  {
+   "headword": "limay",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "success, relief, something that is better",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "limay",
+        "meaning": "success, relief, something that is better"
+       }
+      ]
+     }
+    ],
+    "notes": "also Ga. limay."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 108,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_108_right_bottom"
+   }
+  },
+  {
+   "headword": "lāqi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "senior in scholastic degree in relation to alēf",
+     "part_of_speech": null,
+     "usage_notes": "see lēqa, below",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "lēqa"
+    }
+   ],
+   "source": {
+    "page": 108,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_108_right_bottom"
+   }
+  }
+ ],
+ "merge_notes": []
+}

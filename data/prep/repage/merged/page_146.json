@@ -1,0 +1,1461 @@
+{
+ "page": 146,
+ "entries": [
+  {
+   "headword": "sūf",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "sunflower",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "suf",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "suf",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "suf",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Som.",
+        "word": "sūfi",
+        "meaning": null
+       },
+       {
+        "language": "Sa.",
+        "word": "šūf",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Ga. is listed in the Cushitic group but no form is visible in this crop."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_146_left_top"
+   }
+  },
+  {
+   "headword": "səfāl",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "round mat of grass placed on the floor and used as a tablecloth",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Som.",
+        "word": "safal",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Te.",
+        "word": "safal",
+        "meaning": "vessel made of palm-wattle for collecting the flour while grinding"
+       }
+      ]
+     }
+    ],
+    "notes": "Som. safal is given without a gloss."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_146_left_top"
+   }
+  },
+  {
+   "headword": "säfär",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "name of month",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ṣafar",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_146_left_top"
+   }
+  },
+  {
+   "headword": "säfärä",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "measure with a cup",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "sāpar",
+        "meaning": "count"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ሰፈረ (säfärä)",
+        "meaning": "measure"
+       },
+       {
+        "language": "Tna.",
+        "word": "säfärä",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "säfra",
+        "meaning": null
+       },
+       {
+        "language": "SE.",
+        "word": "sfr",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_146_left_top"
+   }
+  },
+  {
+   "headword": "säfärä",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "v.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "camp",
+     "part_of_speech": "v.",
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ሰፈረ (säfärä)",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "säfärä",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "säfra",
+        "meaning": null
+       },
+       {
+        "language": "SE.",
+        "word": "säf(f)ärä",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Som.",
+        "word": "safar",
+        "meaning": "caravan"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "noun",
+     "form": "säfär",
+     "definition": "section of town"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_146_left_top"
+   }
+  },
+  {
+   "headword": "säfärä",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "depart for a journey",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "säfär lēta",
+       "translation": "practice trade",
+       "literal_translation": "go on a journey",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "lēta"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": null,
+     "meaning": null,
+     "notes": "[unclear: source word cut off at bottom of crop]"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "verb",
+     "form": "täsäfärä",
+     "definition": "depart for a journey"
+    },
+    {
+     "type": "noun",
+     "form": "musāfir",
+     "definition": "traveller"
+    },
+    {
+     "type": "noun",
+     "form": "säfär",
+     "definition": "trip, journey"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "lēta"
+    }
+   ],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.85,
+    "method": "vision",
+    "crop": "page_146_left_top"
+   }
+  },
+  {
+   "headword": "säfärgēn",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "citrus fruit",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "safarğal",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": "for its Persian origin, see Siddiqi 64."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_left_bottom"
+   }
+  },
+  {
+   "headword": "sifät",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "feature, quality, shape, form",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ṣifa",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_left_bottom"
+   }
+  },
+  {
+   "headword": "safāṭa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "joke",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar. (Yemen)",
+     "word": "ṣafāṭ",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_left_bottom"
+   }
+  },
+  {
+   "headword": "sägädä",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "prostrate oneself, pray",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "sağada",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ሰገደ sägädä",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "sägädä",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "sägda",
+        "meaning": null
+       },
+       {
+        "language": "SE.",
+        "word": "säg(g)ädä",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "for its Aramaic origin, see Noeldeke, NBsS 36."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_left_bottom"
+   }
+  },
+  {
+   "headword": "(a)sägädä",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "fall asleep",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "perhaps in relation with suguldum āša, below."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "compare",
+     "target": "suguldum āša"
+    }
+   ],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_left_bottom"
+   }
+  },
+  {
+   "headword": "sugud",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "measure for wheat",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "200 tān = 1200 sugud",
+       "translation": null,
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ga.",
+     "word": "suguda",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_left_bottom"
+   }
+  },
+  {
+   "headword": "sägäla",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "n.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "sound",
+     "part_of_speech": "n.",
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Gaf.",
+        "word": "sägälä",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "sägäle",
+        "meaning": null
+       },
+       {
+        "language": "Had.",
+        "word": "sagára",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_left_bottom"
+   }
+  },
+  {
+   "headword": "suguldum āša",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "doze",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "(a)sägädä"
+    }
+   ],
+   "source": {
+    "page": 146,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_left_bottom"
+   }
+  },
+  {
+   "headword": "agara",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "toilet",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "sägära",
+        "meaning": null
+       },
+       {
+        "language": "Ga.",
+        "word": "sagara",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "[unclear] headword is cut off at the left edge; entry is partial"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "agara toilet ;\nAmh. sägära; also in Ga. sagara.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_146_right_top"
+   }
+  },
+  {
+   "headword": "ägäri",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "antelope, gazelle",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Som.",
+     "word": "sagāro",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "ägäri 'antelope, gazelle';\nfrom Som. sagāro.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_right_top"
+   }
+  },
+  {
+   "headword": "ägäri",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "plaited basket serving as decoration of house, cover for small basket",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "ägäri 'plaited basket serving as decoration of house, cover for small basket'.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_right_top"
+   }
+  },
+  {
+   "headword": "ügiya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "butcher",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "sūgiya dukkān",
+       "translation": "butcher's shop",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "dukkān"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "səguyya",
+        "meaning": null
+       },
+       {
+        "language": "Ga.",
+        "word": "suguwya",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Amh. used in Harar səguyya; also in Ga. suguwya."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "dukkān"
+    }
+   ],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "ügiya 'butcher';\nsūgiya dukkān 'butcher's shop' (see dukkān);\nAmh. used in Harar səguyya; also in Ga. suguwya.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_146_right_top"
+   }
+  },
+  {
+   "headword": "īga",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "part, share",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "S.",
+        "word": "sīga",
+        "meaning": "part"
+       },
+       {
+        "language": "Č.",
+        "word": "šäd",
+        "meaning": null
+       },
+       {
+        "language": "E.",
+        "word": "šäd",
+        "meaning": null
+       },
+       {
+        "language": "Gt.",
+        "word": "šäd",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "šäd",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "sēʾada"
+    }
+   ],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "īga 'part, share';\nS. sīga 'part', Č. E. Gt. M. šäd; see sēʾada 'distribute', above.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_right_top"
+   }
+  },
+  {
+   "headword": "aĝĝā",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "brave, bold, courageous",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "šaĝĝā"
+    }
+   ],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "aĝĝā 'brave, bold, courageous';\nsee šaĝĝā, below.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_right_top"
+   }
+  },
+  {
+   "headword": "säĝĝāĝa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "fly-swatter",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "[unclear] preceded by the fragment 'zämbi)' in the crop"
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "sädäda"
+    }
+   ],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "zämbi) säĝĝāĝa 'fly-swatter';\nsee sädäda 'chase away', above.",
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_146_right_top"
+   }
+  },
+  {
+   "headword": "iĝāĝa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "prayer mat made of skin",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "saĝĝāda",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": "on the various forms of this noun in Arabic, see W. Marçais, Textes arabes de Tanger, p. 331, under sdǧ."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "iĝāĝa 'prayer mat made of skin';\nfrom Ar. saĝĝāda; on the various forms of this noun in Arabic, see W. Marçais, Textes arabes de Tanger, p. 331, under sdǧ.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_right_top"
+   }
+  },
+  {
+   "headword": "āhib",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "friend",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "sāhibu salāt",
+       "translation": "a man who strictly observes the prayers",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "salāt"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "sāhib",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "salāt"
+    }
+   ],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "āhib 'friend';\nsāhibu salāt 'a man who strictly observes the prayers' (see salāt);\nfrom Ar. sāhib.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_146_right_top"
+   }
+  },
+  {
+   "headword": "ahəma",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "boat",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Somali",
+     "word": "sahīmad",
+     "meaning": null,
+     "notes": "probably originating from South Arabic za‘īma"
+    },
+    "cognates": [],
+    "notes": "probably originating from South Arabic za‘īma"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "ahəma ‘boat’; from Somali sahīmad, probably originating from South Arabic za‘īma.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_146_right_bottom"
+   }
+  },
+  {
+   "headword": "āḥna",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "dish, plate",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ṣaḥna",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "āḥna ‘dish, plate’; from Ar. ṣaḥna.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_146_right_bottom"
+   }
+  },
+  {
+   "headword": "ēḥaqa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "laugh",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "ṣāḥaq",
+        "meaning": "laugh"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ሳሕቀ sāḥaqā",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "sāḥaqā",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "sāḥaqa",
+        "meaning": null
+       },
+       {
+        "language": "Arg.",
+        "word": "sāḥaqa",
+        "meaning": null
+       },
+       {
+        "language": "Gaf.",
+        "word": "ṣaqā",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "saqā",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "saqā",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "sāqā",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "sāqā",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Gurage",
+      "forms": [
+       {
+        "language": "Č.",
+        "word": "daqā(m)",
+        "meaning": null
+       },
+       {
+        "language": "E.",
+        "word": "daqā(m)",
+        "meaning": null
+       },
+       {
+        "language": "Gt.",
+        "word": "daqā(m)",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "daqā(m)",
+        "meaning": null
+       },
+       {
+        "language": "Ms.",
+        "word": "daqā(m)",
+        "meaning": null
+       },
+       {
+        "language": "A.",
+        "word": "daqā(m)",
+        "meaning": null
+       },
+       {
+        "language": "En.",
+        "word": "dā’ā",
+        "meaning": null
+       },
+       {
+        "language": "Ed.",
+        "word": "dā’ā",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "da’a-m",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Sem. Heb. ṣāḥaq 'laugh'. In most of the Ethiopic languages ṣ is dissimilated into s because of the following q. The other Gurage dialects have d as first radical."
+   },
+   "derived_forms": [
+    {
+     "type": "noun",
+     "form": "saḥaq",
+     "definition": "laughter, smile"
+    },
+    {
+     "type": "noun",
+     "form": "māṣqa",
+     "definition": "mockery"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "ēḥaqa ‘laugh’; saḥaq ‘laughter, smile’; māṣqa ‘mockery’; Sem. Heb. ṣāḥaq ‘laugh’. In most of the Ethiopic languages ṣ is dissimilated into s because of the following q: G. ሳሕቀ sāḥaqā, Tna. sāḥaqā, Te. sāḥaqa, Arg. sāḥaqa, Gaf. ṣaqā, Amh. W. saqā, S. Z. sāqā. The other Gurage dialects have d as first radical: Č. E. Gt. M. Ms. A. daqā(m), En. Ed. dā’ā, Go. da’a-m.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_146_right_bottom"
+   }
+  },
+  {
+   "headword": "ahhār, sāhir",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "magician, sorcerer",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "saḥḥār",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "ahhār, sāhir ‘magician, sorcerer’; from Ar. saḥḥār.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_146_right_bottom"
+   }
+  },
+  {
+   "headword": "ahhāra",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "wooden plank",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "sahhāra",
+     "meaning": "chest",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "ahhāra ‘wooden plank’; from Ar. sahhāra ‘chest’.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_146_right_bottom"
+   }
+  },
+  {
+   "headword": "ēḥaṭa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "insert by forcing, fit",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ሳሕጠ sāḥaṭā",
+        "meaning": "treat with violence"
+       }
+      ]
+     }
+    ],
+    "notes": "Entry is truncated in the crop; the G. gloss is partial: 'treat with violence,'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 146,
+    "column": "right",
+    "raw_text": "ēḥaṭa ‘insert by forcing, fit’; G. ሳሕጠ sāḥaṭā ‘treat with violence,",
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_146_right_bottom"
+   }
+  }
+ ],
+ "merge_notes": []
+}

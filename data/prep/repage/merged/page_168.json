@@ -1,0 +1,1048 @@
+{
+ "page": 168,
+ "entries": [
+  {
+   "headword": "wallälä",
+   "headword_geez": "ተዋልዋለ",
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be agitated, roam",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "wallälä",
+        "meaning": "be agitated, roam"
+       },
+       {
+        "language": "G.",
+        "word": "tä-wälwälä",
+        "meaning": "be agitated"
+       },
+       {
+        "language": "Te.",
+        "word": "ʾa-whala",
+        "meaning": "wander about"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "walallu",
+        "meaning": null
+       },
+       {
+        "language": "Som.",
+        "word": "wal",
+        "meaning": "aberration"
+       }
+      ]
+     }
+    ],
+    "notes": "probably also Te. ʾa-whala 'wander about'; also in Cushitic"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "left",
+    "raw_text": "Amh. wallälä 'be agitated, roam', G. ተዋልዋለ tä-wälwälä 'be agitated', probably also Te. ʾa-whala 'wander about'; also in Cushitic: Ga. walallu, Som. wal 'aberration'.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_left_top"
+   }
+  },
+  {
+   "headword": "waläldo, waländo",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "kite",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "below",
+     "target": "waländo"
+    }
+   ],
+   "source": {
+    "page": 168,
+    "column": "left",
+    "raw_text": "waläldo, waländo 'kite'; see waländo, below.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_left_top"
+   }
+  },
+  {
+   "headword": "wäläm bäya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "remove oneself",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "wäläm äša",
+       "translation": "remove",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "wälämm alä",
+        "meaning": "appear and disappear"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "left",
+    "raw_text": "wäläm bäya 'remove oneself'; wäläm äša 'remove'; Amh. wälämm alä 'appear and disappear'.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_left_top"
+   }
+  },
+  {
+   "headword": "wälämäṭ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "big intestine",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Som.",
+     "word": "wolämmäd",
+     "meaning": null,
+     "notes": "from Som."
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "left",
+    "raw_text": "wälämäṭ 'big intestine'; from Som. wolämmäd.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_left_top"
+   }
+  },
+  {
+   "headword": "walän, walänin",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "or",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "immän . . . walänin",
+       "translation": "either . . . or",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "immän"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "perhaps composed of Ar. wa 'and' and lä 'not', with the particle of insistence -n."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "immän"
+    }
+   ],
+   "source": {
+    "page": 168,
+    "column": "left",
+    "raw_text": "walän, walänin 'or'; immän . . . walänin 'either . . . or' (see immän); perhaps composed of Ar. wa 'and' and lä 'not', with the particle of insistence -n.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_left_top"
+   }
+  },
+  {
+   "headword": "waländo",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "kite",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Italian",
+     "word": "volante",
+     "meaning": "kite",
+     "notes": "in cervo volante 'kite'"
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "wolando",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "most probably from Italian volante in cervo volante 'kite'"
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "waläldo"
+    }
+   ],
+   "source": {
+    "page": 168,
+    "column": "left",
+    "raw_text": "waländo 'kite'; Amh. wolando; most probably from Italian volante in cervo volante 'kite'; see also waläldo.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_left_top"
+   }
+  },
+  {
+   "headword": "walāt",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "thing (general term for an object whose name is not given)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ʾāla(t)",
+     "meaning": "instrument",
+     "notes": "perhaps from Ar. ʾāla(t) 'instrument' (so also Cerulli 435)"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "left",
+    "raw_text": "walāt 'thing' (general term for an object whose name is not given); perhaps from Ar. ʾāla(t) 'instrument' (so also Cerulli 435).",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_left_top"
+   }
+  },
+  {
+   "headword": "williṭa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "the part of the pick with which one digs",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ga.",
+     "word": "williṭa",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_left_bottom"
+   }
+  },
+  {
+   "headword": "wâmbār",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "stool, section of cloth added to enlarge the seat of the trousers",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "wâmbār",
+        "meaning": null
+       },
+       {
+        "language": "Gaf.",
+        "word": "wâmbār",
+        "meaning": null
+       },
+       {
+        "language": "A.",
+        "word": "wâmbār",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "wâmbār",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "wâmbār",
+        "meaning": null
+       },
+       {
+        "language": "Arg.",
+        "word": "əmbʷar",
+        "meaning": null
+       },
+       {
+        "language": "G.",
+        "word": "ምንባር mänbär",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "mänbär",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "from the Ethiopic root nbr 'sit down'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_left_bottom"
+   }
+  },
+  {
+   "headword": "wândäl bāya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "change direction to the side and walk, turn (intr.)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "awdäläddälä",
+        "meaning": "roam, go everywhere"
+       }
+      ]
+     }
+    ],
+    "notes": "Cerulli 278 compares Amh. awdäläddälä 'roam, go everywhere', and derives it from Ga. wandallo 'vagabond'."
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "wândäl āša",
+     "definition": "turn (tr.)"
+    },
+    {
+     "type": null,
+     "form": "wândälla",
+     "definition": "bent, crooked, not straight"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_left_bottom"
+   }
+  },
+  {
+   "headword": "wândäq",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "hired servant",
+     "part_of_speech": null,
+     "usage_notes": "fem. wândäqit",
+     "examples": [
+      {
+       "type": "compound",
+       "text": "gār wândäq",
+       "translation": "servant hired for house service",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "gār"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "ḥarši wândäq",
+       "translation": "servant hired for field work",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "ḥarši"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "dukkān wândäq",
+       "translation": "servant hired for the shop",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "dukkān"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "noun",
+     "form": "wândäqit",
+     "definition": "hired servant (fem.)"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "gār"
+    },
+    {
+     "type": "see",
+     "target": "ḥarši"
+    },
+    {
+     "type": "see",
+     "target": "dukkān"
+    }
+   ],
+   "source": {
+    "page": 168,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_left_bottom"
+   }
+  },
+  {
+   "headword": "wänfit",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "sieve",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "šibo wänfit",
+       "translation": "gauze wire",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "šibo"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": null,
+     "word": null,
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "mänfe",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "mänfit",
+        "meaning": null
+       },
+       {
+        "language": "Gt.",
+        "word": "wänfit",
+        "meaning": "filter for beer"
+       },
+       {
+        "language": "Arg.",
+        "word": "wänfitä",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "wäfit",
+        "meaning": null
+       },
+       {
+        "language": "En.",
+        "word": "wēft",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Instrumental from the Semitic root nfy 'sift' (see näfä-tti, above). The crop also shows the abbreviations Amh., Č., and E. before Gt.; their forms are not legible in this crop."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "näfä-tti"
+    }
+   ],
+   "source": {
+    "page": 168,
+    "column": "right",
+    "raw_text": "wänfit 'sieve'; šibo wänfit 'gauze wire' (see šibo); instrumental from the Semitic root nfy 'sift' (see näfä-tti, above); Ethiopic: G. mänfe, Tna. mänfit, Amh. Č. E. Gt. wänfit 'filter for beer', Arg. wänfitä, Z. wäfit, En. wēft.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_168_right_top"
+   }
+  },
+  {
+   "headword": "wänäg",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "lion, hero",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "afär wänäg",
+       "translation": "strong but lazy",
+       "literal_translation": "a lion of earth",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "afär"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": null,
+     "word": null,
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": "On wänäg 'lion' in proper nouns, see Cerulli 278."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "right",
+    "raw_text": "wänäg 'lion, hero'; afär wänäg 'strong but lazy', lit. 'a lion of earth' (see afär); on wänäg 'lion' in proper nouns, see Cerulli 278.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_168_right_top"
+   }
+  },
+  {
+   "headword": "wäntäf",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "mat of grass",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "wäri wäntäf",
+       "translation": "threshold",
+       "literal_translation": "mat of grass of the doorframe",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "wäri"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "wäntäf inči",
+       "translation": "board of wood above the upper doorframe where the mat of grass is kept",
+       "literal_translation": "the wood of the mat of grass",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "inči"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": null,
+     "word": null,
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "mänsäf",
+        "meaning": "mat"
+       },
+       {
+        "language": "Tna.",
+        "word": "mänsaf",
+        "meaning": "mat"
+       },
+       {
+        "language": "Amh.",
+        "word": "mäntaf",
+        "meaning": "mat"
+       }
+      ]
+     }
+    ],
+    "notes": "From the Ethiopic root [unclear] 'spread out, a carpet' (see [unclear])."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "right",
+    "raw_text": "wäntäf 'mat of grass'; wäri wäntäf 'threshold', lit. 'mat of grass of the doorframe' (see wäri); wäntäf inči 'board of wood above the upper doorframe where the mat of grass is kept', lit. 'the wood of the mat of grass' (see inči); G. mänsäf 'mat', Tna. mänsaf, Amh. mäntaf; from the Ethiopic root [unclear] 'spread out, a carpet' (see [unclear]).",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_168_right_top"
+   }
+  },
+  {
+   "headword": "wāq-wa wiq",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "imitation of the cry of children",
+     "part_of_speech": null,
+     "usage_notes": "lit. 'wāq and wiq', onomatopoeic sounds.",
+     "examples": []
+    }
+   ],
+   "etymology": null,
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "right",
+    "raw_text": "āq-wa wiq 'imitation of the cry of children'; lit. 'wāq and wiq', onomatopoeic sounds.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_right_bottom"
+   }
+  },
+  {
+   "headword": "wāqfi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "religious endowment",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "waqf",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "right",
+    "raw_text": "āqfi 'religious endowment'; from Ar. waqf.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_right_bottom"
+   }
+  },
+  {
+   "headword": "waqālim",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "sausage",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "waqālima",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "qʷalima",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "for its preparation, see BES 7 (1957), 85-87."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "right",
+    "raw_text": "aqālim 'sausage'; also in Ga. waqālima; Amh. qʷalima; for its preparation, see BES 7 (1957), 85-87.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_right_bottom"
+   }
+  },
+  {
+   "headword": "wāqāra",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "engrave, punch holes in the millstone to roughen it",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ar.",
+        "word": "waqara",
+        "meaning": "break, split"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ወቀረ wäqärä",
+        "meaning": "engrave"
+       },
+       {
+        "language": "Tna.",
+        "word": "wäqärä",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "wäqqära",
+        "meaning": null
+       },
+       {
+        "language": "SE.",
+        "word": "wqr",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "right",
+    "raw_text": "āqāra 'engrave, punch holes in the millstone to roughen it'; Sem. Ar. waqara 'break, split'; Ethiopic: G. ወቀረ wäqärä 'engrave', Tna. wäqärä, Te. wäqqära, SE. wqr.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_right_bottom"
+   }
+  },
+  {
+   "headword": "wāqri",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "beehive, necklace in the form of a beehive given to the girl by the bridegroom before the wedding",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": null,
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "right",
+    "raw_text": "āqri 'beehive, necklace in the form of a beehive given to the girl by the bridegroom before the wedding'.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_right_bottom"
+   }
+  },
+  {
+   "headword": "wāqti",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "time",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": null,
+   "derived_forms": [
+    {
+     "type": "compound",
+     "form": "wāqti-zo",
+     "definition": "immediately"
+    },
+    {
+     "type": "compound",
+     "form": "wāqti wāqti-be",
+     "definition": "occasionally, from time to time"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 168,
+    "column": "right",
+    "raw_text": "āqti 'time'; wāqti-zo 'immediately'; wāqti wāqti-be 'occasionally, from time to time';",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_168_right_bottom"
+   }
+  }
+ ],
+ "merge_notes": []
+}

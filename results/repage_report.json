@@ -1,0 +1,647 @@
+{
+ "method": {
+  "merge": "crops joined in reading order; [continuation] pseudo-entries attached to the preceding entry; only a headword repeated at a crop seam with overlapping raw text is deduplicated",
+  "matching": "headwords compared after splitting comma-separated fields, expanding optional parenthetical affixes, and stripping diacritics",
+  "score": "matched printed-index rows - |entries - index rows| - 0.5 per lumped or truncated headword (capped at 3); improved/worse at +/-1.5",
+  "verdict_rule": "failed if any crop output is missing/empty; otherwise the score rule above, with artifacts reported per page",
+  "index": "/home/hash/projects/harari/headwords/headwords_index.txt",
+  "old_extraction": "/home/hash/projects/harari/extracted/dictionary"
+ },
+ "pages": [
+  {
+   "page": 26,
+   "old_entries": 25,
+   "old_distinct_headwords": 23,
+   "new_entries": 16,
+   "new_distinct_headwords": 12,
+   "index_rows": 17,
+   "index_unique_headwords": 17,
+   "old_index_matched": 15,
+   "new_index_matched": 7,
+   "old_index_coverage": 0.882,
+   "new_index_coverage": 0.412,
+   "old_score": 7,
+   "new_score": 3.0,
+   "artifact_penalty": 3.0,
+   "multi_headword_entries": [],
+   "fragment_headwords": [
+    "č̣ača",
+    "da",
+    "da",
+    "du",
+    "da",
+    "d",
+    "da",
+    "dē"
+   ],
+   "verdict": "worse",
+   "notes": "score 7.0->3.0 (index 15->7, count 25->16 vs 17); 8 truncated headwords",
+   "flags": [
+    "truncated_last_entry",
+    "above_index",
+    "quality_stale"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": [
+    "page_026_right_top: continuation pseudo-entry attached"
+   ]
+  },
+  {
+   "page": 48,
+   "old_entries": 26,
+   "old_distinct_headwords": 26,
+   "new_entries": 24,
+   "new_distinct_headwords": 24,
+   "index_rows": 26,
+   "index_unique_headwords": 26,
+   "old_index_matched": 14,
+   "new_index_matched": 12,
+   "old_index_coverage": 0.538,
+   "new_index_coverage": 0.462,
+   "old_score": 14,
+   "new_score": 9.5,
+   "artifact_penalty": 0.5,
+   "multi_headword_entries": [
+    "bädäwi, bädwi"
+   ],
+   "fragment_headwords": [],
+   "verdict": "worse",
+   "notes": "score 14.0->9.5 (index 14->12, count 26->24 vs 26); 1 lumped headword",
+   "flags": [
+    "headword_mismatch"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": [
+    "page_048_left_bottom: continuation pseudo-entry attached"
+   ]
+  },
+  {
+   "page": 55,
+   "old_entries": 27,
+   "old_distinct_headwords": 24,
+   "new_entries": 21,
+   "new_distinct_headwords": 20,
+   "index_rows": 20,
+   "index_unique_headwords": 19,
+   "old_index_matched": 16,
+   "new_index_matched": 16,
+   "old_index_coverage": 0.8,
+   "new_index_coverage": 0.8,
+   "old_score": 9,
+   "new_score": 15.0,
+   "artifact_penalty": 0.0,
+   "multi_headword_entries": [],
+   "fragment_headwords": [],
+   "verdict": "improved",
+   "notes": "score 9.0->15.0 (index 16->16, count 27->21 vs 20)",
+   "flags": [
+    "truncated_last_entry",
+    "above_index",
+    "headword_mismatch_stale",
+    "quality_stale"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": [
+    "page_055_left_bottom: continuation pseudo-entry attached"
+   ]
+  },
+  {
+   "page": 65,
+   "old_entries": 16,
+   "old_distinct_headwords": 16,
+   "new_entries": 18,
+   "new_distinct_headwords": 16,
+   "index_rows": 19,
+   "index_unique_headwords": 17,
+   "old_index_matched": 16,
+   "new_index_matched": 16,
+   "old_index_coverage": 0.842,
+   "new_index_coverage": 0.842,
+   "old_score": 13,
+   "new_score": 15.0,
+   "artifact_penalty": 0.0,
+   "multi_headword_entries": [],
+   "fragment_headwords": [],
+   "verdict": "improved",
+   "notes": "score 13.0->15.0 (index 16->16, count 16->18 vs 19)",
+   "flags": [
+    "below_index"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": [
+    "page_065_right_top: continuation pseudo-entry attached",
+    "page_065_right_top: continuation pseudo-entry attached"
+   ]
+  },
+  {
+   "page": 74,
+   "old_entries": 28,
+   "old_distinct_headwords": 28,
+   "new_entries": 23,
+   "new_distinct_headwords": 22,
+   "index_rows": 29,
+   "index_unique_headwords": 29,
+   "old_index_matched": 27,
+   "new_index_matched": 20,
+   "old_index_coverage": 0.931,
+   "new_index_coverage": 0.69,
+   "old_score": 26,
+   "new_score": 14.0,
+   "artifact_penalty": 0.0,
+   "multi_headword_entries": [],
+   "fragment_headwords": [],
+   "verdict": "worse",
+   "notes": "score 26.0->14.0 (index 27->20, count 28->23 vs 29)",
+   "flags": [
+    "truncated_last_entry",
+    "headword_mismatch_stale",
+    "quality_stale"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": [
+    "page_074_left_top: continuation pseudo-entry attached"
+   ]
+  },
+  {
+   "page": 98,
+   "old_entries": 17,
+   "old_distinct_headwords": 17,
+   "new_entries": 15,
+   "new_distinct_headwords": 15,
+   "index_rows": 19,
+   "index_unique_headwords": 19,
+   "old_index_matched": 17,
+   "new_index_matched": 9,
+   "old_index_coverage": 0.895,
+   "new_index_coverage": 0.474,
+   "old_score": 15,
+   "new_score": 2.0,
+   "artifact_penalty": 3.0,
+   "multi_headword_entries": [
+    "kaʾaba, kāba, kēba",
+    "koʾot, kōt",
+    "kāba, kēba"
+   ],
+   "fragment_headwords": [
+    "abälla",
+    "äbändärän",
+    "abir",
+    "ibri",
+    "ubbayya",
+    "ič bāya",
+    "äddi",
+    "ūd"
+   ],
+   "verdict": "worse",
+   "notes": "score 15.0->2.0 (index 17->9, count 17->15 vs 19); 8 truncated headwords; 3 lumped headwords",
+   "flags": [
+    "below_index"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": [
+    "page_098_right_top: continuation pseudo-entry attached"
+   ]
+  },
+  {
+   "page": 107,
+   "old_entries": 28,
+   "old_distinct_headwords": 27,
+   "new_entries": 18,
+   "new_distinct_headwords": 18,
+   "index_rows": 17,
+   "index_unique_headwords": 17,
+   "old_index_matched": 15,
+   "new_index_matched": 15,
+   "old_index_coverage": 0.882,
+   "new_index_coverage": 0.882,
+   "old_score": 4,
+   "new_score": 14.0,
+   "artifact_penalty": 0.0,
+   "multi_headword_entries": [],
+   "fragment_headwords": [],
+   "verdict": "improved",
+   "notes": "score 4.0->14.0 (index 15->15, count 28->18 vs 17)",
+   "flags": [
+    "truncated_last_entry",
+    "above_index",
+    "headword_mismatch_stale",
+    "quality_stale",
+    "duplicate_last_entry",
+    "repeated_entry_run",
+    "hyphen_headword_run"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": []
+  },
+  {
+   "page": 108,
+   "old_entries": 22,
+   "old_distinct_headwords": 22,
+   "new_entries": 20,
+   "new_distinct_headwords": 20,
+   "index_rows": 24,
+   "index_unique_headwords": 24,
+   "old_index_matched": 20,
+   "new_index_matched": 19,
+   "old_index_coverage": 0.833,
+   "new_index_coverage": 0.792,
+   "old_score": 18,
+   "new_score": 14.0,
+   "artifact_penalty": 1.0,
+   "multi_headword_entries": [
+    "lāxa, lēxa, laʾaxa",
+    "lēli, läyli"
+   ],
+   "fragment_headwords": [],
+   "verdict": "worse",
+   "notes": "score 18.0->14.0 (index 20->19, count 22->20 vs 24); 2 lumped headwords",
+   "flags": [
+    "below_index",
+    "headword_mismatch"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": []
+  },
+  {
+   "page": 110,
+   "old_entries": 19,
+   "old_distinct_headwords": 19,
+   "new_entries": 16,
+   "new_distinct_headwords": 15,
+   "index_rows": 20,
+   "index_unique_headwords": 20,
+   "old_index_matched": 17,
+   "new_index_matched": 17,
+   "old_index_coverage": 0.85,
+   "new_index_coverage": 0.85,
+   "old_score": 16,
+   "new_score": 12.0,
+   "artifact_penalty": 1.0,
+   "multi_headword_entries": [
+    "lāzəm, lāzim",
+    "mäʾaltu, mältu"
+   ],
+   "fragment_headwords": [],
+   "verdict": "worse",
+   "notes": "score 16.0->12.0 (index 17->17, count 19->16 vs 20); 2 lumped headwords",
+   "flags": [
+    "truncated_last_entry"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": []
+  },
+  {
+   "page": 118,
+   "old_entries": 24,
+   "old_distinct_headwords": 24,
+   "new_entries": 24,
+   "new_distinct_headwords": 24,
+   "index_rows": 26,
+   "index_unique_headwords": 26,
+   "old_index_matched": 21,
+   "new_index_matched": 21,
+   "old_index_coverage": 0.808,
+   "new_index_coverage": 0.808,
+   "old_score": 19,
+   "new_score": 18.0,
+   "artifact_penalty": 1.0,
+   "multi_headword_entries": [
+    "märäbräba, märbäräba",
+    "murād, murāda"
+   ],
+   "fragment_headwords": [],
+   "verdict": "same",
+   "notes": "score 19.0->18.0 (index 21->21, count 24->24 vs 26); 2 lumped headwords",
+   "flags": [
+    "below_index"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": []
+  },
+  {
+   "page": 120,
+   "old_entries": 25,
+   "old_distinct_headwords": 25,
+   "new_entries": 23,
+   "new_distinct_headwords": 23,
+   "index_rows": 25,
+   "index_unique_headwords": 25,
+   "old_index_matched": 21,
+   "new_index_matched": 19,
+   "old_index_coverage": 0.84,
+   "new_index_coverage": 0.76,
+   "old_score": 21,
+   "new_score": 16.5,
+   "artifact_penalty": 0.5,
+   "multi_headword_entries": [
+    "mäsēna, mäsina"
+   ],
+   "fragment_headwords": [],
+   "verdict": "worse",
+   "notes": "score 21.0->16.5 (index 21->19, count 25->23 vs 25); 1 lumped headword",
+   "flags": [
+    "headword_mismatch"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": []
+  },
+  {
+   "page": 142,
+   "old_entries": 21,
+   "old_distinct_headwords": 21,
+   "new_entries": 21,
+   "new_distinct_headwords": 21,
+   "index_rows": 23,
+   "index_unique_headwords": 23,
+   "old_index_matched": 20,
+   "new_index_matched": 20,
+   "old_index_coverage": 0.87,
+   "new_index_coverage": 0.87,
+   "old_score": 18,
+   "new_score": 18.0,
+   "artifact_penalty": 0.0,
+   "multi_headword_entries": [],
+   "fragment_headwords": [],
+   "verdict": "same",
+   "notes": "score 18.0->18.0 (index 20->20, count 21->21 vs 23)",
+   "flags": [
+    "below_index"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": [
+    "page_142_left_bottom: continuation pseudo-entry attached"
+   ]
+  },
+  {
+   "page": 143,
+   "old_entries": 29,
+   "old_distinct_headwords": 29,
+   "new_entries": 28,
+   "new_distinct_headwords": 28,
+   "index_rows": 28,
+   "index_unique_headwords": 28,
+   "old_index_matched": 19,
+   "new_index_matched": 17,
+   "old_index_coverage": 0.679,
+   "new_index_coverage": 0.607,
+   "old_score": 18,
+   "new_score": 16.0,
+   "artifact_penalty": 1.0,
+   "multi_headword_entries": [
+    "rätta, räʾta",
+    "rätāsa, rätäsa"
+   ],
+   "fragment_headwords": [],
+   "verdict": "worse",
+   "notes": "score 18.0->16.0 (index 19->17, count 29->28 vs 28); 2 lumped headwords",
+   "flags": [
+    "headword_mismatch"
+   ],
+   "crops_expected": 1,
+   "crops_failed": [],
+   "merge_notes": []
+  },
+  {
+   "page": 146,
+   "old_entries": 30,
+   "old_distinct_headwords": 30,
+   "new_entries": 29,
+   "new_distinct_headwords": 26,
+   "index_rows": 32,
+   "index_unique_headwords": 27,
+   "old_index_matched": 25,
+   "new_index_matched": 16,
+   "old_index_coverage": 0.781,
+   "new_index_coverage": 0.5,
+   "old_score": 23,
+   "new_score": 10.0,
+   "artifact_penalty": 3.0,
+   "multi_headword_entries": [
+    "ahhār, sāhir"
+   ],
+   "fragment_headwords": [
+    "agara",
+    "ägäri",
+    "ägäri",
+    "ügiya",
+    "īga",
+    "aĝĝā",
+    "iĝāĝa",
+    "āhib",
+    "āḥna",
+    "ēḥaqa",
+    "ahhāra",
+    "ēḥaṭa"
+   ],
+   "verdict": "worse",
+   "notes": "score 23.0->10.0 (index 25->16, count 30->29 vs 32); 12 truncated headwords; 1 lumped headword",
+   "flags": [
+    "below_index",
+    "headword_mismatch_stale",
+    "quality_stale"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": []
+  },
+  {
+   "page": 148,
+   "old_entries": 23,
+   "old_distinct_headwords": 23,
+   "new_entries": 20,
+   "new_distinct_headwords": 20,
+   "index_rows": 23,
+   "index_unique_headwords": 23,
+   "old_index_matched": 21,
+   "new_index_matched": 13,
+   "old_index_coverage": 0.913,
+   "new_index_coverage": 0.565,
+   "old_score": 21,
+   "new_score": 7.0,
+   "artifact_penalty": 3.0,
+   "multi_headword_entries": [],
+   "fragment_headwords": [
+    "mbūsa",
+    "māk",
+    "māna",
+    "minto",
+    "mär",
+    "mäta",
+    "mäwi"
+   ],
+   "verdict": "worse",
+   "notes": "score 21.0->7.0 (index 21->13, count 23->20 vs 23); 7 truncated headwords",
+   "flags": [
+    "truncated_last_entry",
+    "duplicate_last_entry"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": [
+    "page_148_left_top: continuation pseudo-entry attached",
+    "page_148_right_top: continuation pseudo-entry attached"
+   ]
+  },
+  {
+   "page": 162,
+   "old_entries": 15,
+   "old_distinct_headwords": 15,
+   "new_entries": 21,
+   "new_distinct_headwords": 21,
+   "index_rows": 19,
+   "index_unique_headwords": 19,
+   "old_index_matched": 15,
+   "new_index_matched": 10,
+   "old_index_coverage": 0.789,
+   "new_index_coverage": 0.526,
+   "old_score": 11,
+   "new_score": 5.0,
+   "artifact_penalty": 3.0,
+   "multi_headword_entries": [
+    "ṭāma, ṭēma",
+    "ṭāna, ṭēna"
+   ],
+   "fragment_headwords": [
+    "māda",
+    "mur",
+    "māsa",
+    "mṭum",
+    "n"
+   ],
+   "verdict": "worse",
+   "notes": "score 11.0->5.0 (index 15->10, count 15->21 vs 19); 5 truncated headwords; 2 lumped headwords",
+   "flags": [
+    "below_index",
+    "headword_mismatch_stale",
+    "quality_stale",
+    "short_text"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": [
+    "page_162_right_top: continuation pseudo-entry attached"
+   ]
+  },
+  {
+   "page": 168,
+   "old_entries": 23,
+   "old_distinct_headwords": 23,
+   "new_entries": 20,
+   "new_distinct_headwords": 20,
+   "index_rows": 26,
+   "index_unique_headwords": 24,
+   "old_index_matched": 23,
+   "new_index_matched": 21,
+   "old_index_coverage": 0.885,
+   "new_index_coverage": 0.808,
+   "old_score": 20,
+   "new_score": 14.0,
+   "artifact_penalty": 1.0,
+   "multi_headword_entries": [
+    "waläldo, waländo",
+    "walän, walänin"
+   ],
+   "fragment_headwords": [],
+   "verdict": "worse",
+   "notes": "score 20.0->14.0 (index 23->21, count 23->20 vs 26); 2 lumped headwords",
+   "flags": [
+    "below_index"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": []
+  },
+  {
+   "page": 174,
+   "old_entries": 22,
+   "old_distinct_headwords": 22,
+   "new_entries": 21,
+   "new_distinct_headwords": 20,
+   "index_rows": 25,
+   "index_unique_headwords": 23,
+   "old_index_matched": 23,
+   "new_index_matched": 16,
+   "old_index_coverage": 0.92,
+   "new_index_coverage": 0.64,
+   "old_score": 20,
+   "new_score": 9.0,
+   "artifact_penalty": 3.0,
+   "multi_headword_entries": [
+    "zalta, zältā-m",
+    "-zom, -zozom"
+   ],
+   "fragment_headwords": [
+    "ämbil",
+    "ämän",
+    "änna",
+    "ina",
+    "ənāb"
+   ],
+   "verdict": "worse",
+   "notes": "score 20.0->9.0 (index 23->16, count 22->21 vs 25); 5 truncated headwords; 2 lumped headwords",
+   "flags": [
+    "truncated_last_entry",
+    "below_index"
+   ],
+   "crops_expected": 4,
+   "crops_failed": [],
+   "merge_notes": [
+    "page_174_left_bottom: continuation pseudo-entry attached",
+    "page_174_right_top: continuation pseudo-entry attached"
+   ]
+  }
+ ],
+ "summary": {
+  "pages": 18,
+  "verdicts": {
+   "worse": 13,
+   "improved": 3,
+   "same": 2
+  },
+  "total_old_entries": 420,
+  "total_new_entries": 378,
+  "total_index_rows": 418,
+  "total_old_index_matched": 345,
+  "total_new_index_matched": 284,
+  "recovered_headwords": 95,
+  "lost_headwords": 139,
+  "net_entry_change": -42,
+  "improved_pages": [
+   55,
+   65,
+   107
+  ],
+  "worse_pages": [
+   26,
+   48,
+   74,
+   98,
+   108,
+   110,
+   120,
+   143,
+   146,
+   148,
+   162,
+   168,
+   174
+  ],
+  "same_pages": [
+   118,
+   142
+  ],
+  "failed_pages": []
+ }
+}

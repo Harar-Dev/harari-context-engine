@@ -1,0 +1,270 @@
+{
+  "entries": [
+    {
+      "headword": "kōʾa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": "Printed as (a)kōʾa.",
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "spill, leak through",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "sentence",
+              "text": "gār yākūʾinäl",
+              "translation": "does he understand the language that we are speaking?",
+              "literal_translation": "does the house leak?",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "gār"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "hǝw kǝʾawǝ",
+                "meaning": "spill"
+              },
+              {
+                "language": "Tna.",
+                "word": "kǝʾawǝ",
+                "meaning": null
+              },
+              {
+                "language": "Te.",
+                "word": "kǝʾa",
+                "meaning": null
+              },
+              {
+                "language": "Č. E.",
+                "word": "xʷǝ-m",
+                "meaning": null
+              },
+              {
+                "language": "En.",
+                "word": "xʷǝʾǝ",
+                "meaning": null
+              },
+              {
+                "language": "Ed.",
+                "word": "hoʾyǝ",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": "passive",
+          "form": "täkōʾa",
+          "definition": "be spilled"
+        },
+        {
+          "type": "causative",
+          "form": "atkōʾa",
+          "definition": "make spill"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "gār"
+        }
+      ],
+      "source": {
+        "page": 98,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.92,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "kaʾaba, kāba, kēba",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "testify",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ga.",
+          "word": "qābu, kābu",
+          "meaning": "guarantee",
+          "notes": "Possible source; the text says 'It is also possible that the root is taken from Ga. qābu, kābu'."
+        },
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "hǝw kǝʾabǝ",
+                "meaning": "be double"
+              },
+              {
+                "language": "Te.",
+                "word": "kāʾaba",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "kaʾbāt",
+                "meaning": "double"
+              },
+              {
+                "language": "Ancient Har.",
+                "word": "kaʾab",
+                "meaning": "second"
+              },
+              {
+                "language": "Č. M.",
+                "word": "xabā-m",
+                "meaning": "used adverbially"
+              }
+            ]
+          }
+        ],
+        "notes": "Perhaps from the Ethiopic root kʾb 'double' with the developed meaning of 'repeat'. For kʾb, cf. G. hǝw kǝʾabǝ 'be double', Te. kāʾaba, Tna. kaʾbāt 'double', Ancient Har. kaʾab 'second', Č. M. xabā-m used adverbially: xabā-m čännä-m 'he came again', lit. 'repeating he came'. See also kāb, below."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see_also",
+          "target": "kāb"
+        }
+      ],
+      "source": {
+        "page": 98,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.92,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "koʾot, kōt",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "two, both, pair",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "asra kōt",
+              "translation": "twelve",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "assir"
+                }
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "aḥadā koʾot",
+              "translation": "argument back and forth",
+              "literal_translation": "one and two",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "aḥad"
+                }
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "koʾot gatti",
+              "translation": "centre, middle",
+              "literal_translation": "the middle of two",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "gutti"
+                }
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "koʾot gir",
+              "translation": "twice",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "gir"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": "adjective",
+          "form": "koʾottāñ",
+          "definition": "second"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "assir"
+        },
+        {
+          "type": "see",
+          "target": "aḥad"
+        },
+        {
+          "type": "see",
+          "target": "gutti"
+        },
+        {
+          "type": "see",
+          "target": "gir"
+        }
+      ],
+      "source": {
+        "page": 98,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

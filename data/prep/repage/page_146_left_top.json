@@ -1,0 +1,363 @@
+{
+  "entries": [
+    {
+      "headword": "sūf",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "sunflower",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Amh.",
+                "word": "suf",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "suf",
+                "meaning": null
+              },
+              {
+                "language": "Te.",
+                "word": "suf",
+                "meaning": null
+              }
+            ]
+          },
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {
+                "language": "Som.",
+                "word": "sūfi",
+                "meaning": null
+              },
+              {
+                "language": "Sa.",
+                "word": "šūf",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "Ga. is listed in the Cushitic group but no form is visible in this crop."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "səfāl",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "round mat of grass placed on the floor and used as a tablecloth",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {
+                "language": "Som.",
+                "word": "safal",
+                "meaning": null
+              }
+            ]
+          },
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Te.",
+                "word": "safal",
+                "meaning": "vessel made of palm-wattle for collecting the flour while grinding"
+              }
+            ]
+          }
+        ],
+        "notes": "Som. safal is given without a gloss."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "säfär",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "name of month",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "ṣafar",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "säfärä",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "measure with a cup",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Heb.",
+                "word": "sāpar",
+                "meaning": "count"
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "ሰፈረ (säfärä)",
+                "meaning": "measure"
+              },
+              {
+                "language": "Tna.",
+                "word": "säfärä",
+                "meaning": null
+              },
+              {
+                "language": "Te.",
+                "word": "säfra",
+                "meaning": null
+              },
+              {
+                "language": "SE.",
+                "word": "sfr",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "säfärä",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "v.",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "camp",
+          "part_of_speech": "v.",
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "ሰፈረ (säfärä)",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "säfärä",
+                "meaning": null
+              },
+              {
+                "language": "Te.",
+                "word": "säfra",
+                "meaning": null
+              },
+              {
+                "language": "SE.",
+                "word": "säf(f)ärä",
+                "meaning": null
+              }
+            ]
+          },
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {
+                "language": "Som.",
+                "word": "safar",
+                "meaning": "caravan"
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": "noun",
+          "form": "säfär",
+          "definition": "section of town"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "säfärä",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "depart for a journey",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "compound",
+              "text": "säfär lēta",
+              "translation": "practice trade",
+              "literal_translation": "go on a journey",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "lēta"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": null,
+          "meaning": null,
+          "notes": "[unclear: source word cut off at bottom of crop]"
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": "verb",
+          "form": "täsäfärä",
+          "definition": "depart for a journey"
+        },
+        {
+          "type": "noun",
+          "form": "musāfir",
+          "definition": "traveller"
+        },
+        {
+          "type": "noun",
+          "form": "säfär",
+          "definition": "trip, journey"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "lēta"
+        }
+      ],
+      "source": {
+        "page": 146,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.85,
+        "method": "vision"
+      }
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "entries": [
+    {
+      "headword": "gē",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": 1,
+          "definition": "'side of'; also used in compounds with the meanings given in the examples",
+          "part_of_speech": null,
+          "usage_notes": "[unclear] The crop begins mid-entry with the fragment 'lower of the city of Harar (see elād)'.",
+          "examples": [
+            {
+              "type": "compound",
+              "text": "gē mūz",
+              "translation": "banana",
+              "literal_translation": "banana of Harar",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "mūz"
+                }
+              ]
+            },
+            {
+              "type": "compound",
+              "text": "abba gē",
+              "translation": "boss",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "abba"
+                }
+              ]
+            },
+            {
+              "type": "compound",
+              "text": "ḥamāči gē",
+              "translation": "relatives through marriage",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "ḥamāči"
+                }
+              ]
+            },
+            {
+              "type": "compound",
+              "text": "urūs gē",
+              "translation": "head of the bed",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "urūs"
+                }
+              ]
+            },
+            {
+              "type": "compound",
+              "text": "urūs gē aḥli",
+              "translation": "relatives on the father's side",
+              "literal_translation": "relatives of the side of the head",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "urūs aḥli"
+                }
+              ]
+            },
+            {
+              "type": "compound",
+              "text": "ingir gē aḥli",
+              "translation": "relatives on the mother's side",
+              "literal_translation": "relatives on the side of the foot",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "ingir"
+                },
+                {
+                  "type": "see",
+                  "target": "aḥli"
+                }
+              ]
+            },
+            {
+              "type": "compound",
+              "text": "qurʾān gē",
+              "translation": "school",
+              "literal_translation": "place of the Koran",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "qurʾān"
+                }
+              ]
+            },
+            {
+              "type": "compound",
+              "text": "gē qurʾān gē",
+              "translation": "Koran school",
+              "literal_translation": "school of Harar",
+              "cross_references": []
+            },
+            {
+              "type": "compound",
+              "text": "igī-gē",
+              "translation": "sleeve",
+              "literal_translation": "side of the hand",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "igī"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "W.",
+                "word": "ge",
+                "meaning": "country"
+              },
+              {
+                "language": "Arg.",
+                "word": "ge",
+                "meaning": "country"
+              },
+              {
+                "language": "S.",
+                "word": "ge",
+                "meaning": "village"
+              },
+              {
+                "language": "Gaf.",
+                "word": "-gā",
+                "meaning": "at"
+              },
+              {
+                "language": "A.",
+                "word": "gunnān-ge",
+                "meaning": "head of the bed"
+              },
+              {
+                "language": "Amh.",
+                "word": "ras-ge",
+                "meaning": "head of the bed"
+              },
+              {
+                "language": "S.",
+                "word": "dəmi-ge",
+                "meaning": "head of the bed"
+              },
+              {
+                "language": "W.",
+                "word": "dəmi-ge",
+                "meaning": "head of the bed"
+              },
+              {
+                "language": "Z.",
+                "word": "dəmə-gi",
+                "meaning": "head of the bed"
+              }
+            ]
+          }
+        ],
+        "notes": "For the meaning of gē 'side of', cf. Gaf. -gā 'at' and A. Amh. S. W. Z. -ge in expressions for 'head of the bed'."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 74,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "entries": [
+    {
+      "headword": "murād, murāda",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "expectation, marriage",
+          "part_of_speech": null,
+          "usage_notes": "murād originally 'wish, expectation' came to mean 'marriage' since marriage is the expectation and hope of the parents",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "murād",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": "Headword partly cut off at the left edge of the crop; read from the visible 'urād, murāda'."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 118,
+        "column": "right",
+        "raw_text": "urād, murāda 'expectation, marriage'; murād originally 'wish, expectation' came to mean 'marriage' since marriage is the expectation and hope of the parents; from Ar. murād.",
+        "confidence": 0.6,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "murīd",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "who is in charge of the holy shrine",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "murīd",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": "Headword partly cut off at the left edge of the crop; read from the visible 'urīd'."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 118,
+        "column": "right",
+        "raw_text": "urīd 'who is in charge of the holy shrine'; from Ar. murīd.",
+        "confidence": 0.6,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "mardūf",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "folded, double",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "radafa",
+          "meaning": "follow, appear one after another",
+          "notes": "probably from"
+        },
+        "cognates": [],
+        "notes": "Headword partly cut off at the left edge of the crop; read from the visible 'ardūf'."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 118,
+        "column": "right",
+        "raw_text": "ardūf 'folded, double'; probably from Ar. radafa 'follow, appear one after another'.",
+        "confidence": 0.6,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "märfi",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "needle",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": null,
+          "word": null,
+          "meaning": null,
+          "notes": "from the Semitic root r-f-' 'sew' (Ar. rafa'a, rafā)"
+        },
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {"language": "[unclear]", "word": "märfə", "meaning": null},
+              {"language": "Tna.", "word": "märfə", "meaning": null},
+              {"language": "Go. (W.)", "word": "märfe", "meaning": null},
+              {"language": "Gaf.", "word": "mirfā", "meaning": null},
+              {"language": "Arg.", "word": "wārfa", "meaning": null},
+              {"language": "Č.", "word": "märfi", "meaning": null},
+              {"language": "M.", "word": "[unclear]arf", "meaning": null},
+              {"language": "Ms.", "word": "mäwəf", "meaning": null}
+            ]
+          },
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {"language": "Qua.", "word": "merfa", "meaning": "needle"},
+              {"language": "Som.", "word": "marfi", "meaning": null},
+              {"language": "Sidamo", "word": "*marfe", "meaning": null}
+            ]
+          }
+        ],
+        "notes": "Several abbreviated language sigla on this line are cut off at the left edge; Amh. and other sigla appear but their forms are partially lost."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 118,
+        "column": "right",
+        "raw_text": "arfi 'needle'; [...] märfə, Tna. märfə, Amh. [...] W. Go. märfe, Gaf. mirfā, Arg. wārfa, [...] märfi, Č. E. En. Ed. Gt. A. märf, M. [...]arf, Ms. mäwəf; from the Semitic root [...]f' 'sew' (Ar. rafa'a, rafā); also in Cushitic: Qua. merfa 'needle', Som. marfi, [...]idamo *marfe.",
+        "confidence": 0.5,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "mä'rifa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "miracle",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "ma'rifa",
+          "meaning": "knowledge",
+          "notes": null
+        },
+        "cognates": [],
+        "notes": "Headword partly cut off at the left edge of the crop; read from the visible 'rifa'."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 118,
+        "column": "right",
+        "raw_text": "rifa 'miracle'; from Ar. ma'rifa 'knowledge'.",
+        "confidence": 0.6,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "märägä",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "v.",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "plaster",
+          "part_of_speech": "v.",
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": null,
+          "word": null,
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {"language": "[unclear]", "word": "märägä", "meaning": null},
+              {"language": "Tna.", "word": "märägä", "meaning": null},
+              {"language": "Te.", "word": "märräga", "meaning": null},
+              {"language": "Amh.", "word": "märrägä", "meaning": null}
+            ]
+          }
+        ],
+        "notes": "Text continues: 'for the related Semitic root mrh, mrġ, mrq, see Arm-' (cross-reference cut off). The Ge'ez-script form preceding Tna. is partly cut."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {"type": "see", "target": "Arm- [unclear]"}
+      ],
+      "source": {
+        "page": 118,
+        "column": "right",
+        "raw_text": "rāga 'plaster' (v.); [...] märägä, Tna. märägä, Te. märräga, Amh. märrägä; for the related Semitic root mrh, mrġ, mrq, see Arm-",
+        "confidence": 0.5,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

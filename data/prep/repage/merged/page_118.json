@@ -1,0 +1,1144 @@
+{
+ "page": 118,
+ "entries": [
+  {
+   "headword": "maqwräčč",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": null,
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "from the Semitic and Ethiopic root qrs, qrt 'cut'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "maqwräčč; from the Semitic and Ethiopic root qrs, qrt 'cut'.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_118_left_top"
+   }
+  },
+  {
+   "headword": "mäqōrahti",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "long piece of wood laid across the entrance on the inside and serving as a lock",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "(a)qōḫara, below"
+    }
+   ],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "mäqōrahti 'long piece of wood laid across the entrance on the inside and serving as a lock'; see (a)qōḫara, below.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_118_left_top"
+   }
+  },
+  {
+   "headword": "mäqäs",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "big scissors",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "miqaṣṣ",
+     "meaning": null,
+     "notes": "spoken Arabic maqaṣṣ"
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "maqasa",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "mäqäs 'big scissors'; from Ar. miqaṣṣ, spoken Arabic maqaṣṣ; also Ga. maqasa.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_118_left_top"
+   }
+  },
+  {
+   "headword": "muqišiš",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "butter that is processed and kept for cooking purposes",
+     "part_of_speech": null,
+     "usage_notes": "lit. 'hot butter'",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "mōqa"
+    },
+    {
+     "type": "see",
+     "target": "ištiš"
+    }
+   ],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "muqišiš 'butter that is processed and kept for cooking purposes'; lit. 'hot butter'; see mōqa, ištiš.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_118_left_top"
+   }
+  },
+  {
+   "headword": "mäqōštima",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "pot for dough",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "instrumental from the root (a)qōša 'knead', see below; for the ending -tima, see mämäštima, above."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "(a)qōša, below"
+    },
+    {
+     "type": "see",
+     "target": "mämäštima, above"
+    }
+   ],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "mäqōštima 'pot for dough'; instrumental from the root (a)qōša 'knead', see below; for the ending -tima, see mämäštima, above.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_118_left_top"
+   }
+  },
+  {
+   "headword": "mäqšaṭ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "penknife",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "miqšaṭ",
+     "meaning": "knife",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "mäšqäṭ"
+    }
+   ],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "mäqšaṭ 'penknife'; from Ar. miqšaṭ 'knife'; see also mäšqäṭ.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_118_left_top"
+   }
+  },
+  {
+   "headword": "mäqätu",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "pot of clay",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "mäqätu äša",
+       "translation": "cook",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "phrase",
+       "text": "mäqätu säqäla",
+       "translation": "place the pot on the fire",
+       "literal_translation": "suspend the pot",
+       "cross_references": [
+        "säqäla"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ምቅዱት mäqdut",
+        "meaning": "pot"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "mäqätu 'pot of clay'; mäqätu äša 'cook'; mäqätu säqäla 'place the pot on the fire', lit. 'suspend the pot' (see säqäla); G. ምቅዱት mäqdut 'pot'.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_118_left_top"
+   }
+  },
+  {
+   "headword": "märra",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "time",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "marra",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "märra 'time'; from Ar. marra.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_118_left_top"
+   }
+  },
+  {
+   "headword": "mär",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "earwax",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "mär 'earwax';",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_118_left_top"
+   }
+  },
+  {
+   "headword": "mār",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "[unclear] The beginning of the entry is cut off above this crop; visible material: mār āča 'clean the ears', lit. 'take out the wax'.",
+     "part_of_speech": null,
+     "usage_notes": "Partial entry; the main gloss of the headword is not visible.",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "mār āča",
+       "translation": "clean the ears",
+       "literal_translation": "take out the wax",
+       "cross_references": [
+        "āča"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "mäʿar",
+        "meaning": "honey"
+       },
+       {
+        "language": "Te.",
+        "word": "mäʿar",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "mäʿar",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "mar",
+        "meaning": null
+       },
+       {
+        "language": "Č.",
+        "word": "mar",
+        "meaning": "beeswax"
+       },
+       {
+        "language": "En.",
+        "word": "maʾar",
+        "meaning": null
+       },
+       {
+        "language": "Ed.",
+        "word": "maʾar",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "mwär",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "The Gəʿəz form is printed in Ethiopic script and is not reliably legible in this crop; only G. ('honey') and Č. ('beeswax') carry glosses in the visible text."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "āča"
+    }
+   ],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "mār āča 'clean the ears', lit. 'take out the wax' (see āča); G. mäʿar 'honey', Te. Tna. mäʿar, Amh. mar, Č. mar 'beeswax', En. Ed. maʾar, Go. mwär.",
+    "confidence": 0.55,
+    "method": "ocr+vision",
+    "crop": "page_118_left_bottom"
+   }
+  },
+  {
+   "headword": "mīri",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "taxes, dues, custom duties",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Turkish",
+     "word": "mīri",
+     "meaning": null,
+     "notes": "through Arabic mīri, going back to Ar. ʾamīriyy 'tax due to the sovereign'"
+    },
+    "cognates": [],
+    "notes": "also in Som. mīri"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "mīri 'taxes, dues, custom duties'; from Turkish mīri through Arabic mīri going back to Ar. ʾamīriyy 'tax due to the sovereign'; also in Som. mīri.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_118_left_bottom"
+   }
+  },
+  {
+   "headword": "märäbräba, märbäräba",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "loft to the right of the entrance where objects are stored",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "räbärräbä",
+        "meaning": "stack up piles of wood"
+       },
+       {
+        "language": "Tna.",
+        "word": "räbäbä",
+        "meaning": "place in a row (f. in. pieces of wood)"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "märäbräba, märbäräba 'loft to the right of the entrance where objects are stored'; Amh. räbärräbä 'stack up piles of wood', Tna. räbäbä 'place in a row (f. in. pieces of wood)'.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_118_left_bottom"
+   }
+  },
+  {
+   "headword": "(ūd) märbäräb",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "light rain during the rainy season",
+     "part_of_speech": null,
+     "usage_notes": "literally 'that which waters the threshing field'",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "from (a)rbäräba 'to water, sprinkle' (see below), and ūd 'threshing field' (see above)"
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "(a)rbäräba"
+    },
+    {
+     "type": "see",
+     "target": "ūd"
+    }
+   ],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "(ūd) märbäräb 'light rain during the rainy season'; lit. 'that which waters the threshing field', from (a)rbäräba 'to water, sprinkle' (see below), and ūd 'threshing field' (see above).",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_118_left_bottom"
+   }
+  },
+  {
+   "headword": "märäči",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "bowels, intestines",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "S.",
+        "word": "märäčče",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "märäčče",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "märäč",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "The source prints 'S. W. märäčče, Z. märäč'; the continuation ('probably from ...') is cut off at the bottom of the crop."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "left",
+    "raw_text": "märäči 'bowels, intestines'; S. W. märäčče, Z. märäč; probably from",
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_118_left_bottom"
+   }
+  },
+  {
+   "headword": "murād, murāda",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "expectation, marriage",
+     "part_of_speech": null,
+     "usage_notes": "murād originally 'wish, expectation' came to mean 'marriage' since marriage is the expectation and hope of the parents",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "murād",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": "Headword partly cut off at the left edge of the crop; read from the visible 'urād, murāda'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "right",
+    "raw_text": "urād, murāda 'expectation, marriage'; murād originally 'wish, expectation' came to mean 'marriage' since marriage is the expectation and hope of the parents; from Ar. murād.",
+    "confidence": 0.6,
+    "method": "ocr+vision",
+    "crop": "page_118_right_top"
+   }
+  },
+  {
+   "headword": "murīd",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "who is in charge of the holy shrine",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "murīd",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": "Headword partly cut off at the left edge of the crop; read from the visible 'urīd'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "right",
+    "raw_text": "urīd 'who is in charge of the holy shrine'; from Ar. murīd.",
+    "confidence": 0.6,
+    "method": "ocr+vision",
+    "crop": "page_118_right_top"
+   }
+  },
+  {
+   "headword": "mardūf",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "folded, double",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "radafa",
+     "meaning": "follow, appear one after another",
+     "notes": "probably from"
+    },
+    "cognates": [],
+    "notes": "Headword partly cut off at the left edge of the crop; read from the visible 'ardūf'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "right",
+    "raw_text": "ardūf 'folded, double'; probably from Ar. radafa 'follow, appear one after another'.",
+    "confidence": 0.6,
+    "method": "ocr+vision",
+    "crop": "page_118_right_top"
+   }
+  },
+  {
+   "headword": "märfi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "needle",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": null,
+     "word": null,
+     "meaning": null,
+     "notes": "from the Semitic root r-f-' 'sew' (Ar. rafa'a, rafā)"
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "[unclear]",
+        "word": "märfə",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "märfə",
+        "meaning": null
+       },
+       {
+        "language": "Go. (W.)",
+        "word": "märfe",
+        "meaning": null
+       },
+       {
+        "language": "Gaf.",
+        "word": "mirfā",
+        "meaning": null
+       },
+       {
+        "language": "Arg.",
+        "word": "wārfa",
+        "meaning": null
+       },
+       {
+        "language": "Č.",
+        "word": "märfi",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "[unclear]arf",
+        "meaning": null
+       },
+       {
+        "language": "Ms.",
+        "word": "mäwəf",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Qua.",
+        "word": "merfa",
+        "meaning": "needle"
+       },
+       {
+        "language": "Som.",
+        "word": "marfi",
+        "meaning": null
+       },
+       {
+        "language": "Sidamo",
+        "word": "*marfe",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Several abbreviated language sigla on this line are cut off at the left edge; Amh. and other sigla appear but their forms are partially lost."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "right",
+    "raw_text": "arfi 'needle'; [...] märfə, Tna. märfə, Amh. [...] W. Go. märfe, Gaf. mirfā, Arg. wārfa, [...] märfi, Č. E. En. Ed. Gt. A. märf, M. [...]arf, Ms. mäwəf; from the Semitic root [...]f' 'sew' (Ar. rafa'a, rafā); also in Cushitic: Qua. merfa 'needle', Som. marfi, [...]idamo *marfe.",
+    "confidence": 0.5,
+    "method": "ocr+vision",
+    "crop": "page_118_right_top"
+   }
+  },
+  {
+   "headword": "mä'rifa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "miracle",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ma'rifa",
+     "meaning": "knowledge",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": "Headword partly cut off at the left edge of the crop; read from the visible 'rifa'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "right",
+    "raw_text": "rifa 'miracle'; from Ar. ma'rifa 'knowledge'.",
+    "confidence": 0.6,
+    "method": "ocr+vision",
+    "crop": "page_118_right_top"
+   }
+  },
+  {
+   "headword": "märägä",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "v.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "plaster",
+     "part_of_speech": "v.",
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": null,
+     "word": null,
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "[unclear]",
+        "word": "märägä",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "märägä",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "märräga",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "märrägä",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Text continues: 'for the related Semitic root mrh, mrġ, mrq, see Arm-' (cross-reference cut off). The Ge'ez-script form preceding Tna. is partly cut."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "Arm- [unclear]"
+    }
+   ],
+   "source": {
+    "page": 118,
+    "column": "right",
+    "raw_text": "rāga 'plaster' (v.); [...] märägä, Tna. märägä, Te. märräga, Amh. märrägä; for the related Semitic root mrh, mrġ, mrq, see Arm-",
+    "confidence": 0.5,
+    "method": "ocr+vision",
+    "crop": "page_118_right_top"
+   }
+  },
+  {
+   "headword": "mōräga",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "place where one puts things",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "bärti mōräga",
+       "translation": "place in the house where one puts the stick",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "bärti"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "wäräm mōräga",
+       "translation": "place in the house where one puts the spear",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "wäräm"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "läʾay mōräga",
+       "translation": "small basket lying on top of a large one",
+       "literal_translation": "the place of above",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "läʾay"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "cognates": [],
+    "notes": "noun of place from the root wäräda 'go down'; äräda 'place' (see äräda, wäräda)."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "äräda"
+    },
+    {
+     "type": "see",
+     "target": "wäräda"
+    }
+   ],
+   "source": {
+    "page": 118,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_118_right_bottom"
+   }
+  },
+  {
+   "headword": "murgān",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "kind of ornaments",
+     "part_of_speech": null,
+     "usage_notes": "[unclear] the first element of the phrase 'mi murgān' may be truncated by the crop.",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "mi murgān",
+       "translation": "kind of pearl",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "murgān",
+     "meaning": "pearl",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_118_right_bottom"
+   }
+  },
+  {
+   "headword": "marḥabba-be tägēbāla",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "sit with crossed legs, sit restfully",
+     "part_of_speech": null,
+     "usage_notes": "literally 'sit in a way of welcome' (see ...-gēbāla).",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "marḥaba",
+     "meaning": "welcome",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "gēbāla"
+    }
+   ],
+   "source": {
+    "page": 118,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_118_right_bottom"
+   }
+  },
+  {
+   "headword": "markāb",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "boat",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "markab",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 118,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_118_right_bottom"
+   }
+  }
+ ],
+ "merge_notes": []
+}

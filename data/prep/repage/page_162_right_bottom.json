@@ -1,0 +1,213 @@
+{
+  "entries": [
+    {
+      "headword": "(a)tmāmāta",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": "[partial] left margin cut; preceded by truncated text 'mt,'",
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "provide livelihood",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {"type": "see_also", "target": "(a)trāmāta"}
+      ],
+      "source": {
+        "page": 162,
+        "column": "right",
+        "raw_text": "mt, (a)tmāmāta 'provide livelihood'; see also (a)trāmāta.",
+        "confidence": 0.85,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "mṭum",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": "[partial] left margin cut; the full headword is likely ṭumṭum, as shown by the example ṭumṭum-be",
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "armband on the upper part of arm",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "ṭumṭum-be čiqāy āša",
+              "translation": "he splits hair",
+              "literal_translation": "he takes out the eggs of a louse from the armband",
+              "cross_references": [
+                {"type": "see", "target": "čiqāy"},
+                {"type": "see", "target": "āša"}
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {"language": "Arg.", "word": "ṭamṭammo", "meaning": null},
+              {"language": "Tna.", "word": "ṭämtämä", "meaning": null},
+              {"language": "Te.", "word": "ṭämtäma", "meaning": null},
+              {"language": "Amh.", "word": "ṭämäṭṭämä", "meaning": null}
+            ]
+          }
+        ],
+        "notes": "perhaps from the Ethiopic root ṭmṭm 'wrap around'"
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {"type": "see", "target": "čiqāy"},
+        {"type": "see", "target": "āša"}
+      ],
+      "source": {
+        "page": 162,
+        "column": "right",
+        "raw_text": "mṭum 'armband on the upper part of arm'; ṭumṭum-be čiqāy āša 'he splits hair', lit. 'he takes out the eggs of a louse from the armband' (a thing that is difficult to do); see čiqāy, āša; Arg. ṭamṭammo; perhaps from the Ethiopic root ṭmṭm 'wrap around': Tna. ṭämtämä, Te. ṭämtäma, Amh. ṭämäṭṭämä.",
+        "confidence": 0.9,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "n",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "noun",
+      "phonetic_notes": "[partial] headword cut at left margin; only final 'n' visible",
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "quintal",
+          "part_of_speech": "noun",
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {"language": "Amh.", "word": "č̣ān", "meaning": "280 liters"},
+              {"language": "Amh.", "word": "č̣anä", "meaning": "load"}
+            ]
+          }
+        ],
+        "notes": "probably from ṭāna 'load' (see below)"
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {"type": "see", "target": "ṭāna"}
+      ],
+      "source": {
+        "page": 162,
+        "column": "right",
+        "raw_text": "n 'quintal'; probably from ṭāna 'load' (see below); cf. Amh. č̣ān '280 liters', from č̣anä 'load'.",
+        "confidence": 0.8,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "ṭāna, ṭēna",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "verb",
+      "phonetic_notes": "[partial] first word cut at left margin ('...na,'); read as ṭāna, ṭēna",
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "load",
+          "part_of_speech": "verb",
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [
+        {"type": "noun", "form": "ṭūn", "definition": "load, burden"}
+      ],
+      "cross_references": [
+        {"type": "see", "target": "taʾana"}
+      ],
+      "source": {
+        "page": 162,
+        "column": "right",
+        "raw_text": "na, ṭēna 'load' (v.); ṭūn 'load, burden' (n.); see taʾana, above.",
+        "confidence": 0.85,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "(a)tēnāba",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": "[partial] left margin cut",
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "listen attentively",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Sid.",
+          "word": null,
+          "meaning": null,
+          "notes": "perhaps borrowed from Sidamo; cf. Qam. Al. ṭambīššo"
+        },
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {"language": "S.", "word": "aṭnābe", "meaning": null},
+              {"language": "Z.", "word": "aqnābā", "meaning": null}
+            ]
+          },
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {"language": "W.", "word": "aṭnabā", "meaning": null}
+            ]
+          }
+        ],
+        "notes": "with alternance of the glottalized q : ṭ"
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 162,
+        "column": "right",
+        "raw_text": "(a)tēnāba 'listen attentively'; S. aṭnābe, W. aṭnabā, Z. aqnābā (with alternance of the glottalized q : ṭ); perhaps borrowed from Sidamo: Qam. Al. ṭambīššo.",
+        "confidence": 0.85,
+        "method": "vision"
+      }
+    }
+  ]
+}

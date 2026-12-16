@@ -1,0 +1,1228 @@
+{
+ "page": 48,
+ "entries": [
+  {
+   "headword": "(at)bādaha",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "mix two liquids in two different cups",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "Is perhaps the root of Amh. bädda 'have intercourse'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "left",
+    "raw_text": "(at)bādaha ‘mix two liquids in two different cups’; is perhaps the root of Amh. bädda ‘have intercourse’.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_048_left_top"
+   }
+  },
+  {
+   "headword": "bädäl",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "a group of boys who are friends of a group of girls, a mugād of boys who are in friendly relations with a mugād of girls",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "left",
+    "raw_text": "bädäl ‘a group of boys who are friends of a group of girls, a mugād of boys who are in friendly relations with a mugād of girls’.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_048_left_top"
+   }
+  },
+  {
+   "headword": "bädäni",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "man's coat",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "badan",
+     "meaning": "body, garment without sleeves",
+     "notes": "For which see Dozy, Vêtements 56-58."
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "left",
+    "raw_text": "bädäni ‘man's coat’; from Ar. badan ‘body, garment without sleeves’ for which see Dozy, Vêtements 56-58.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_048_left_top"
+   }
+  },
+  {
+   "headword": "bädri",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "kind of woman's black dress (ṭay irāz) worn over the ordinary dress",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "left",
+    "raw_text": "bädri ‘kind of woman's black dress (ṭay irāz) worn over the ordinary dress’.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_048_left_top"
+   }
+  },
+  {
+   "headword": "bädäwi, bädwi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "countryman, rustic",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "badawī(y)",
+     "meaning": "Bedouin, nomad",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "left",
+    "raw_text": "bädäwi, bädwi ‘countryman, rustic’; from Ar. badawī(y) ‘Bedouin, nomad’.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_048_left_top"
+   }
+  },
+  {
+   "headword": "bädiya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "countryside",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "bādiya",
+     "meaning": "desert",
+     "notes": "probably"
+    },
+    "cognates": [],
+    "notes": "Probably from Ar. bādiya 'desert'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "left",
+    "raw_text": "bädiya ‘countryside’; probably from Ar. bādiya ‘desert’.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_048_left_top"
+   }
+  },
+  {
+   "headword": "buf bāya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be blown up, sulk",
+     "part_of_speech": null,
+     "usage_notes": "The meaning of 'sulk' is derived from that of 'be blown up'.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "būfa"
+    },
+    {
+     "type": "see",
+     "target": "bufḥāñ"
+    }
+   ],
+   "source": {
+    "page": 48,
+    "column": "left",
+    "raw_text": "buf bāya ‘be blown up, sulk’; the meaning of ‘sulk’ is derived from that of ‘be blown up’; see būfa, bufḥāñ, below.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_048_left_top"
+   }
+  },
+  {
+   "headword": "būfa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "bellows",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "būfa āša",
+       "translation": "fan the fire with bellows",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Cushitic",
+     "word": null,
+     "meaning": null,
+     "notes": "The text says 'from Cushitic' and lists Ga. buta, Had. būtá, Sid. būtta, Som. bot."
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Z.",
+        "word": "būfa",
+        "meaning": "bellows"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "buta",
+        "meaning": null
+       },
+       {
+        "language": "Had.",
+        "word": "būtá",
+        "meaning": null
+       },
+       {
+        "language": "Sid.",
+        "word": "būtta",
+        "meaning": null
+       },
+       {
+        "language": "Som.",
+        "word": "bot",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "The Cushitic forms are listed without glosses in the visible text."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "left",
+    "raw_text": "būfa ‘bellows’; būfa āša ‘fan the fire with bellows’; Z. būfa ‘bellows’; from Cushitic: Ga. buta, Had. būtá, Sid. būtta, Som. bot",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_048_left_top",
+    "merged_crops": [
+     "page_048_left_top",
+     "page_048_left_bottom"
+    ]
+   },
+   "continuations": [
+    {
+     "crop": "page_048_left_bottom",
+     "raw_text": "‘blow’; see buf bāya."
+    }
+   ]
+  },
+  {
+   "headword": "buṭhān",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "bladder, a piece of broken gourd made into a circular or rectangular shape with two holes in the middle (a thread passes through the holes, is tied and when pulled it makes noise against the gourd)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "probably in relation with Har. buf bāya ‘be blown up’; see also buṭhān."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "buf bāya"
+    },
+    {
+     "type": "see_also",
+     "target": "buṭhān"
+    }
+   ],
+   "source": {
+    "page": 48,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_048_left_bottom"
+   }
+  },
+  {
+   "headword": "bäg bāya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "rise abruptly (flame), flare up",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "bäg āša",
+       "translation": "keep awake all night",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "phrase",
+       "text": "isāt bäg āša",
+       "translation": "keep up the fire, revive the fire",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "bäg bälä",
+        "meaning": "shine, flare up"
+       },
+       {
+        "language": "Te.",
+        "word": "bäg‘a",
+        "meaning": "fan the flame"
+       },
+       {
+        "language": "Amh.",
+        "word": "bug alä",
+        "meaning": "flare up"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "bägbäg bāya"
+    }
+   ],
+   "source": {
+    "page": 48,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_048_left_bottom"
+   }
+  },
+  {
+   "headword": "bug bāya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "ferment",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "SE",
+        "word": "*bäkka",
+        "meaning": "ferment"
+       },
+       {
+        "language": "SE",
+        "word": "bok(k)a",
+        "meaning": "ferment"
+       },
+       {
+        "language": "G.",
+        "word": "ባሕ bāḥaʾa",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "bäxʷce",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "probably in connection with SE *bäkka, bok(k)a ‘ferment’"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_048_left_bottom"
+   }
+  },
+  {
+   "headword": "bägbäg bāya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "rise abruptly (fire), be bright (color), be dazzling (color)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "bäg bāya"
+    }
+   ],
+   "source": {
+    "page": 48,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_048_left_bottom"
+   }
+  },
+  {
+   "headword": "bäġiḥ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "[unclear] partial entry at top of column; only compounds and etymology are visible",
+     "part_of_speech": null,
+     "usage_notes": "from bäzäḥa 'be abundant', see below",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "bäġiḥ ayna",
+       "translation": "various",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "ayna"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "sinān bäġiḥ",
+       "translation": "talkative",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "sinān"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "notes": "from bäzäḥa 'be abundant', see below."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "below",
+     "target": "bäzäḥa"
+    }
+   ],
+   "source": {
+    "page": 48,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.75,
+    "method": "ocr+vision",
+    "crop": "page_048_right_top"
+   }
+  },
+  {
+   "headword": "-baḥ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "with, together with",
+     "part_of_speech": null,
+     "usage_notes": "composed of -be 'with' and the element ḥ, probably identified with the object-suffixed pronoun of the 3rd person",
+     "examples": [
+      {
+       "type": "sentence",
+       "text": "yigädla-ḥ-al",
+       "translation": "he kills him",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "notes": "composed of -be 'with' (see above) and of the element ḥ which is probably to be identified with the object suffixed pronoun of the 3rd person."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "-be"
+    }
+   ],
+   "source": {
+    "page": 48,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_048_right_top"
+   }
+  },
+  {
+   "headword": "buḥ bāya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": "[unclear] first letter is clipped in the crop; headword inferred as buḥ bāya",
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "flow",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ʾanbaḥbaḥa",
+        "meaning": "make noise"
+       },
+       {
+        "language": "Tna.",
+        "word": "baḥbaḥe",
+        "meaning": "spill"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Qem.",
+        "word": "baḥ y",
+        "meaning": null
+       },
+       {
+        "language": "Qua.",
+        "word": "bogū",
+        "meaning": null
+       }
+      ]
+     }
+    ]
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_048_right_top"
+   }
+  },
+  {
+   "headword": "buḥfān",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": "[unclear] headword is clipped in the crop; read as buḥfān",
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "bladder",
+     "part_of_speech": null,
+     "usage_notes": "see bufḥān, above",
+     "examples": []
+    }
+   ],
+   "etymology": null,
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "above",
+     "target": "bufḥān"
+    }
+   ],
+   "source": {
+    "page": 48,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_048_right_top"
+   }
+  },
+  {
+   "headword": "bāhar",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "sea, abroad, overseas",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "bāhar zāf",
+       "translation": "eucalyptus",
+       "literal_translation": "tree that comes from the other side of the ocean",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "zāf"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ar.",
+        "word": "baḥr",
+        "meaning": "sea"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "baḥər",
+        "meaning": "sea"
+       },
+       {
+        "language": "Tna.",
+        "word": "baḥri",
+        "meaning": "sea"
+       },
+       {
+        "language": "Te.",
+        "word": "bāḥar",
+        "meaning": "sea"
+       },
+       {
+        "language": "Amh.",
+        "word": "bahər",
+        "meaning": "sea"
+       },
+       {
+        "language": "Amh.",
+        "word": "bar",
+        "meaning": "sea"
+       },
+       {
+        "language": "Č.",
+        "word": "bar",
+        "meaning": "sea"
+       },
+       {
+        "language": "E.",
+        "word": "bar",
+        "meaning": "sea"
+       },
+       {
+        "language": "M.",
+        "word": "bar",
+        "meaning": "sea"
+       },
+       {
+        "language": "Gt.",
+        "word": "bar",
+        "meaning": "sea"
+       },
+       {
+        "language": "Go.",
+        "word": "bar",
+        "meaning": "sea"
+       },
+       {
+        "language": "A.",
+        "word": "bar",
+        "meaning": "sea"
+       },
+       {
+        "language": "S.",
+        "word": "bar",
+        "meaning": "sea"
+       },
+       {
+        "language": "En.",
+        "word": "bār",
+        "meaning": "sea"
+       },
+       {
+        "language": "Ed.",
+        "word": "bahar",
+        "meaning": "sea"
+       },
+       {
+        "language": "Ms.",
+        "word": "bahər",
+        "meaning": "sea"
+       }
+      ]
+     }
+    ],
+    "notes": "For bāhar zāf 'eucalyptus', literally 'tree that comes from the other side of the ocean'; cf. Amh. yäbahər zaf."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "zāf"
+    }
+   ],
+   "source": {
+    "page": 48,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_048_right_top"
+   }
+  },
+  {
+   "headword": "bāhār",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "after, since",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": null,
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "bāhār-lē",
+     "definition": "after, since"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_048_right_top"
+   }
+  },
+  {
+   "headword": "bähär",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "after; used in bähär-le 'after' (conjunction), gīš bähär-le 'after tomorrow', and sälät bähär 'afternoon'",
+     "part_of_speech": null,
+     "usage_notes": "Continuation of an entry whose headword appears above this crop. The visible text says: from the preposition b+ äḥär (see above) + the postposition -le; is + perfect + bähär-le 'after' (conj.).",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "bähär-le",
+       "translation": "after",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "phrase",
+       "text": "gīš bähär-le",
+       "translation": "after tomorrow",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "gīš"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "sälät bähär",
+       "translation": "afternoon",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "sälät"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "From the preposition b+ äḥär (see above) + the postposition -le."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "äḥär"
+    },
+    {
+     "type": "see",
+     "target": "gīš"
+    },
+    {
+     "type": "see",
+     "target": "sälät"
+    }
+   ],
+   "source": {
+    "page": 48,
+    "column": "right",
+    "raw_text": "from the preposition b+ äḥär (see above) + the postposition -le; is + perfect + bähär-le 'after' (conj.); gīš bähär-le 'after tomorrow' (see gīš); sälät bähär 'afternoon' (see sälät).",
+    "confidence": 0.55,
+    "method": "ocr+vision",
+    "crop": "page_048_right_bottom"
+   }
+  },
+  {
+   "headword": "bäḥara",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "verb",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "stop struggling (cattle) after it is slaughtered; stop being in convulsions (cattle) having been slaughtered",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "right",
+    "raw_text": "a)bäḥara 'stop struggling (cattle) after it is slaughtered, stop being in convulsions (cattle) having been slaughtered'.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_048_right_bottom"
+   }
+  },
+  {
+   "headword": "baḥaro",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "kind of onion",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "baharo",
+        "meaning": "kind of onion"
+       }
+      ]
+     }
+    ],
+    "notes": "Also in Ga. baharo."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "right",
+    "raw_text": "baḥaro 'kind of onion'; also in Ga. baharo.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_048_right_bottom"
+   }
+  },
+  {
+   "headword": "baḥsi äša",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "investigate",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "baḥata",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "right",
+    "raw_text": "baḥsi äša 'investigate'; from Ar. baḥata.",
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_048_right_bottom"
+   }
+  },
+  {
+   "headword": "bäka",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "verb",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "cry, weep",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ar.",
+        "word": "bakā (bky)",
+        "meaning": "weep"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "bäkayä",
+        "meaning": "weep"
+       },
+       {
+        "language": "Tna.",
+        "word": "bäxäyä",
+        "meaning": "weep"
+       },
+       {
+        "language": "Te.",
+        "word": "bäka",
+        "meaning": "weep"
+       },
+       {
+        "language": "Ed.",
+        "word": "bekkä",
+        "meaning": "weep"
+       },
+       {
+        "language": "Gaf. A.",
+        "word": "bäššä(m)",
+        "meaning": "weep"
+       },
+       {
+        "language": "Č. En. Gt.",
+        "word": "bäk'ä(m)",
+        "meaning": "weep"
+       },
+       {
+        "language": "E. M. Ms. Go.",
+        "word": "bäkk'ä(m)",
+        "meaning": "weep"
+       },
+       {
+        "language": "S. W.",
+        "word": "bäče",
+        "meaning": "weep"
+       },
+       {
+        "language": "Z.",
+        "word": "bäčī",
+        "meaning": "weep"
+       }
+      ]
+     }
+    ],
+    "notes": "Semitic; Ethiopic forms are prepalatalized into k', š, č in several languages. [unclear] Ge'ez characters precede G. bäkayä in the source."
+   },
+   "derived_forms": [
+    {
+     "type": "noun",
+     "form": "bäkīt",
+     "definition": "mourning"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "right",
+    "raw_text": "bäka 'cry, weep'; bäkīt 'mourning'; Semitic, Ar. bakā (bky) 'weep'; Ethiopic: G. bäkayä, Tna. bäxäyä, Te. bäka, Ed. bekkä; prepalatalized into k', š, č in Gaf. A. bäššä(m), Č. En. Gt. bäk'ä(m), E. M. Ms. Go. bäkk'ä(m), S. W. bäče, Z. bäčī.",
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_048_right_bottom"
+   }
+  },
+  {
+   "headword": "buksumāt",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "bread of millet",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "buqsumāt",
+     "meaning": null,
+     "notes": "from Turkish; the Turkish source word is not visible in this crop"
+    },
+    "cognates": [],
+    "notes": "Through Ar. buqsumāt, from Turkish."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 48,
+    "column": "right",
+    "raw_text": "buksumāt 'bread of millet'; through Ar. buqsumāt, from Turkish",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_048_right_bottom"
+   }
+  }
+ ],
+ "merge_notes": [
+  "page_048_left_bottom: continuation pseudo-entry attached"
+ ]
+}

@@ -1,0 +1,994 @@
+{
+ "page": 107,
+ "entries": [
+  {
+   "headword": "libānāt",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "incense",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "libānāt läfu",
+       "translation": "incense-growing tree",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "lubān",
+     "meaning": "incense",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": "Also in Ga. libānata."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "läfu"
+    }
+   ],
+   "source": {
+    "page": 107,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_left_top"
+   }
+  },
+  {
+   "headword": "läbäqa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "verb",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "lash",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "läbbäqä",
+        "meaning": "lash"
+       },
+       {
+        "language": "Z.",
+        "word": "läbäqä",
+        "meaning": "lash"
+       }
+      ]
+     },
+     {
+      "language_family": "Omotic",
+      "forms": [
+       {
+        "language": "W.",
+        "word": "läbäqä",
+        "meaning": "lash"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 107,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_left_top"
+   }
+  },
+  {
+   "headword": "läbäq bäya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "verb phrase",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "wrap oneself in the toga, throw a cloth over the shoulder",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "cognates": [],
+    "notes": "Perhaps connected with Amh. läbbäqä 'bend'."
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "läbäq bäy",
+     "definition": "cloth thrown over the shoulder, shawl"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 107,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_left_top"
+   }
+  },
+  {
+   "headword": "läbäsa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "verb",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "dress",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "imäyläbso zitfäga",
+       "translation": "lazy",
+       "literal_translation": "which is destroyed before one puts it on (that is, 'he who is tired before working')",
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "cognates": [],
+    "notes": "Semitic and Ethiopic lbs."
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "läbäbäsa",
+     "definition": "dress completely"
+    },
+    {
+     "type": "noun",
+     "form": "läbäša",
+     "definition": "dress (n.)"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "fäga"
+    }
+   ],
+   "source": {
+    "page": 107,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_left_top"
+   }
+  },
+  {
+   "headword": "läfu",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "tree",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "läfu inäy",
+       "translation": "log",
+       "literal_translation": "the matron of the tree",
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "cognates": [],
+    "notes": "Perhaps Tna. läfläf bälä 'begin to grow'."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "inäy"
+    }
+   ],
+   "source": {
+    "page": 107,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_left_top"
+   }
+  },
+  {
+   "headword": "läfaʾa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "become flexible because of being rubbed, exert oneself, toil, be exhausted",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "läfʾe",
+        "meaning": "become soft (hide)"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "lafa",
+        "meaning": "soft"
+       }
+      ]
+     }
+    ],
+    "notes": "Amh. Arg. läffa; also Kam. Qab. läfá."
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "aläfaʾa",
+     "definition": "soften hide, knead"
+    },
+    {
+     "type": null,
+     "form": "lifaʾōt",
+     "definition": "help, fatigue"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 107,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_left_bottom"
+   }
+  },
+  {
+   "headword": "läfläf",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "lip",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "W. Z. läfläf; perhaps in connection with lflf (Tna. Amh. Arg. Gur.) 'talk nonsense'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 107,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_left_bottom"
+   }
+  },
+  {
+   "headword": "lägädä",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "have intercourse",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Gur.",
+        "word": "lgd",
+        "meaning": "touch"
+       }
+      ]
+     }
+    ],
+    "notes": "Connected with Gur. lgd 'touch': M. Ms. Go. A. läggädä-m, Č. nägädä-m, E. näggädä-m, Ed. näkkädä, En. Gt. näkädä."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 107,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_left_bottom"
+   }
+  },
+  {
+   "headword": "läggalägga",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "hockey",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "lägga",
+        "meaning": "hit the ball in the hockey game"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 107,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_left_bottom"
+   }
+  },
+  {
+   "headword": "lägläg bāya-",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "feel shaky in the legs due to fatigue",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Te.",
+        "word": "lägläg bela",
+        "meaning": "be uncertain"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 107,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_left_bottom"
+   }
+  },
+  {
+   "headword": "līgi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "boy, son",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "līgi wäldi",
+       "translation": "boy",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "wäldi"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "wäldi"
+    }
+   ],
+   "source": {
+    "page": 107,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_left_bottom"
+   }
+  },
+  {
+   "headword": "liǧ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "son",
+     "part_of_speech": null,
+     "usage_notes": "[unclear] main entry cut off at top of column; gloss inferred from the visible sub-entries liǧ mišti 'daughter-in-law' (lit. 'the wife of the son') and liǧi aböräda 'give the son in marriage'",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "ləǧ",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "liǧi",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "liǧi",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "from wld 'engender'; cf. also Amh. ləǧ, S. W. liǧi. For 'boy' in the various Ethiopic languages, see Leslau, Mut. roots 275."
+   },
+   "derived_forms": [
+    {
+     "type": "phrase",
+     "form": "liǧ mišti",
+     "definition": "daughter-in-law, lit. 'the wife of the son'"
+    },
+    {
+     "type": "phrase",
+     "form": "liǧi aböräda",
+     "definition": "give the son in marriage"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "mišti"
+    },
+    {
+     "type": "see",
+     "target": "a-böräda"
+    },
+    {
+     "type": "see",
+     "target": "wäläda"
+    }
+   ],
+   "source": {
+    "page": 107,
+    "column": "right",
+    "raw_text": "liǧ mišti 'daughter-in-law', lit. 'the wife of the son' (see mišti); liǧi aböräda 'give the son in marriage', (see a-böräda); from wld 'engender' (see wäläda, below); cf. also Amh. ləǧ, S. W. liǧi. For 'boy' in the various Ethiopic languages, see Leslau, Mut. roots 275.",
+    "confidence": 0.6,
+    "method": "ocr+vision",
+    "crop": "page_107_right_top"
+   }
+  },
+  {
+   "headword": "laḥ bāya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be loose",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "adverb",
+     "form": "laḥ-be",
+     "definition": "loosely"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "laḥlaḥ bāya"
+    }
+   ],
+   "source": {
+    "page": 107,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_right_top"
+   }
+  },
+  {
+   "headword": "lūḥ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "plank, board, wooden writing tablet",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "lawḥ",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 107,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_right_top"
+   }
+  },
+  {
+   "headword": "lāḥada",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "hold, seize, catch",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "isāt tālāḥada",
+       "translation": "start to burn (fire)",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "phrase",
+       "text": "isāt atlāḥada",
+       "translation": "start a fire, kindle",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "phrase",
+       "text": "ūf lāḥada",
+       "translation": "become rich",
+       "literal_translation": "hold the nose (out of pride)",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "ūf"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "lākad",
+        "meaning": "seize"
+       }
+      ]
+     }
+    ],
+    "notes": "Littmann, ZS I, 47 compares it with Heb. lākad 'seize', but the correspondence is not regular unless one admits the process of k becoming ḥ in Ethiopic, pronounced ḥ in Harari. For the passage of meanings ('catch' and 'start a fire') [unclear: text cut off]."
+   },
+   "derived_forms": [
+    {
+     "type": "verb",
+     "form": "atlāḥada",
+     "definition": "connect, attach to one another"
+    },
+    {
+     "type": "preposition",
+     "form": "-be mālḥad",
+     "definition": "starting from, beginning from"
+    },
+    {
+     "type": "noun",
+     "form": "mālḥāǧ, milḥāǧ",
+     "definition": "pledge, security, handle"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "ūf"
+    }
+   ],
+   "source": {
+    "page": 107,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_107_right_top"
+   }
+  },
+  {
+   "headword": "ləḥdi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "niche in the grave to lay the corpse",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "laḥd",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "S.",
+        "word": "loda",
+        "meaning": null
+       },
+       {
+        "language": "Ga.",
+        "word": "liddi",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 107,
+    "column": "right",
+    "raw_text": "ləḥdi ‘niche in the grave to lay the corpse’; from Ar. laḥd; also in S. loda, and in Ga. liddi.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_107_right_bottom"
+   }
+  },
+  {
+   "headword": "lahlaḥ bāya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be loose",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "lahlaḥ āša",
+       "translation": "loosen",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "phrase",
+       "text": "laḥ bāya",
+       "translation": "be loose",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "läḥläḥa",
+        "meaning": "be lax"
+       },
+       {
+        "language": "Te.",
+        "word": "läḥ bela",
+        "meaning": "relent"
+       },
+       {
+        "language": "Tna.",
+        "word": "lahloḥe",
+        "meaning": "be loose"
+       },
+       {
+        "language": "Arg.",
+        "word": "lähalläha",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "lalla",
+        "meaning": null
+       },
+       {
+        "language": "Gur.",
+        "word": "*lal(l)a",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "lāʾā(h)",
+        "meaning": "become weary, weak"
+       }
+      ]
+     }
+    ],
+    "notes": "On a possible connection with Sem. lʾy (Heb. lāʾā(h)) ‘become weary, weak’, see Leslau, Eth. Contributions 28 under lāʾā(h)."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "lāʾā(h)"
+    }
+   ],
+   "source": {
+    "page": 107,
+    "column": "right",
+    "raw_text": "lahlaḥ bāya ‘be loose’; lahlaḥ āša ‘loosen’; laḥ bāya ‘be loose’; G. ላሕላሕ läḥläḥa ‘be lax’, Te. läḥ bela ‘relent’, Tna. lahloḥe ‘be loose’, Arg. lähalläha, Amh. lalla, Gur. *lal(l)a. On a possible connection with Sem. lʾy (Heb. lāʾā(h)) ‘become weary, weak’, see Leslau, Eth. Contributions 28 under lāʾā(h).",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_107_right_bottom"
+   }
+  },
+  {
+   "headword": "lēḥama",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "become soft (skin, cloth), be tender (meat), be easy (test)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ləḥamä",
+        "meaning": "be soft"
+       },
+       {
+        "language": "Tna.",
+        "word": "ləḥamä",
+        "meaning": null
+       },
+       {
+        "language": "Arg.",
+        "word": "lāḥim",
+        "meaning": "soft"
+       },
+       {
+        "language": "Amh.",
+        "word": "ləm",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "lōm",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "lumlum",
+        "meaning": null
+       },
+       {
+        "language": "Gaf.",
+        "word": "lämlämä",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "unless the root lm(lm) of the above mentioned languages is to be connected with lmlm (G. Te. Tna. Amh.) ‘become green, soft’."
+   },
+   "derived_forms": [
+    {
+     "type": "adjective",
+     "form": "liḥim",
+     "definition": "soft (skin, cloth), tender (meat), easy (test), of weak character (person)"
+    },
+    {
+     "type": "adverb",
+     "form": "liḥim-be",
+     "definition": "easily"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "compare",
+     "target": "lmlm"
+    }
+   ],
+   "source": {
+    "page": 107,
+    "column": "right",
+    "raw_text": "lēḥama ‘become soft (skin, cloth), be tender (meat), be easy (test)’; liḥim ‘soft (skin, cloth), tender (meat), easy (test), of weak character (person)’; liḥim-be ‘easily’; G. ለሓመ ləḥamä ‘be soft’, Tna. ləḥamä, Arg. lāḥim ‘soft’, Amh. ləm, Z. lōm, S. lumlum, Gaf. lämlämä, unless the root lm(lm) of the above mentioned languages is to be connected with lmlm (G. Te. Tna. Amh.) ‘become green, soft’.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_107_right_bottom"
+   }
+  }
+ ],
+ "merge_notes": []
+}

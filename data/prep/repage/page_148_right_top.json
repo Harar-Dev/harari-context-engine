@@ -1,0 +1,269 @@
+{
+  "entries": [
+    {
+      "headword": "[unclear]",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": "[unclear] continuation of an entry from the previous column; headword not visible in this crop",
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "[unclear] only the etymology portion of the entry is visible",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Heb.",
+                "word": "šāmaʿ",
+                "meaning": "hear"
+              },
+              {
+                "language": "Ar.",
+                "word": "samiʿa",
+                "meaning": null
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "ሰምዐ sāmʿa",
+                "meaning": null
+              },
+              {
+                "language": "Te.",
+                "word": "sāmʿa",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "sāmʿe",
+                "meaning": null
+              },
+              {
+                "language": "South Ethiopic",
+                "word": "sām(m)a",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "[unclear] entry fragment; the headword and definition are cut off above this crop"
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 148,
+        "column": "right",
+        "raw_text": "Sem. Heb. šāmaʿ 'hear', Ar. samiʿa; Ethiopic: G. ሰምዐ sāmʿa, Te. sāmʿa, Tna. sāmʿe, South Ethiopic sām(m)a.",
+        "confidence": 0.7,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "mbūsa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "kind of dish made with meat wrapped in flour",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Persian",
+          "word": "sāmbuse",
+          "meaning": "kind of triangular pastry",
+          "notes": "through Ar. (Egypt, Aden) sambūsa"
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 148,
+        "column": "right",
+        "raw_text": "mbūsa 'kind of dish made with meat wrapped in flour'; through Ar. (Egypt, Aden) sambūsa from Persian sāmbuse 'kind of triangular pastry'.",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "māk",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "the second period of the zīrāt-season",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "ʾas-sumāḥ",
+          "meaning": null,
+          "notes": "see Hommel 604, and manzil, above"
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "manzil"
+        }
+      ],
+      "source": {
+        "page": 148,
+        "column": "right",
+        "raw_text": "māk 'the second period of the zīrāt-season'; from Ar. ʾas-sumāḥ (see Hommel 604, and manzil, above).",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "māna",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "v.",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "fast (v.)",
+          "part_of_speech": "verb",
+          "usage_notes": "The phrase dēva sōmān āša means literally 'make the fast of the storage room' (eating there so that no one can see it).",
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "dēva sōmān āša",
+              "translation": "pretend to fast",
+              "literal_translation": "make the fast of the storage room",
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Cushitic",
+          "word": null,
+          "meaning": null,
+          "notes": "Cushitic root; cf. Qab. sōmmǝnño, Had. sōmmanā-kko, Ga. sōmmane"
+        },
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Ms.",
+                "word": "sommānā",
+                "meaning": "fast (v.)"
+              },
+              {
+                "language": "S.",
+                "word": "sōmmānā",
+                "meaning": "fast (v.)"
+              },
+              {
+                "language": "W.",
+                "word": "somānā",
+                "meaning": "fast (v.)"
+              },
+              {
+                "language": "Z.",
+                "word": "sūmānā",
+                "meaning": "fast (v.)"
+              }
+            ]
+          }
+        ],
+        "notes": "This Cushitic root is probably related to Sem. ṣwm (Heb. ṣām) 'fast'. See also Fleisch 361."
+      },
+      "derived_forms": [
+        {
+          "type": "noun",
+          "form": "sōmān",
+          "definition": "fast (n.), name of the month of Ramadan"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see_also",
+          "target": "rāga sōman"
+        },
+        {
+          "type": "see",
+          "target": "dēva"
+        }
+      ],
+      "source": {
+        "page": 148,
+        "column": "right",
+        "raw_text": "māna 'fast' (v.); sōmān 'fast' (n.), name of the month of Ramadan; see also rāga sōman, above; dēva sōmān āša 'pretend to fast', lit. 'make the fast of the storage room' (eating there so that no one can see it), see dēva. Ms. sommānā 'fast' (v.), S. sōmmānā, W. somānā, Z. sūmānā; from Cushitic: Qab. sōmmǝnño, Had. sōmmanā-kko, Ga. sōmmane. This Cushitic root is probably related to Sem. ṣwm (Heb. ṣām) 'fast'. See also Fleisch 361.",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "minto",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "cement",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "French",
+          "word": "c…",
+          "meaning": null,
+          "notes": "[unclear] the source word is cut off at the bottom of the crop"
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 148,
+        "column": "right",
+        "raw_text": "minto 'cement'; from French c…",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

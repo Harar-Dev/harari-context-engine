@@ -1,0 +1,1246 @@
+{
+ "page": 142,
+ "entries": [
+  {
+   "headword": "arāgāha",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "tend toward something",
+     "part_of_speech": null,
+     "usage_notes": "Entry is cut off at the top of the crop; headword reconstructed from the visible line 'fōñ arāgāha'.",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "fōñ arāgāha",
+       "translation": "tend toward something",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "fōñ"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "raġaḥa",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "fōñ"
+    }
+   ],
+   "source": {
+    "page": 142,
+    "column": "left",
+    "raw_text": "fōñ arāgāha 'tend toward something' (see fōñ); from Ar. raġaḥa.",
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_142_left_top"
+   }
+  },
+  {
+   "headword": "rāḥa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "comfort, ease",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "rāḥa",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "left",
+    "raw_text": "rāḥa 'comfort, ease'; from Ar. rāḥa.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_142_left_top"
+   }
+  },
+  {
+   "headword": "ruḥ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "soul",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "ruḥ-",
+       "translation": "oneself",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "compound",
+       "text": "ruḥ-zō-le",
+       "translation": "by itself, by his own accord",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "phrase",
+       "text": "ruḥ-zo āqa",
+       "translation": "become conscious",
+       "literal_translation": "he knew his soul",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "āqa"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "ruḥ-zo āča",
+       "translation": "withdraw oneself",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "āča"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "ruḥ mōqa",
+       "translation": "consciousness",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "āqa"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "ruḥā qalbi xāna",
+       "translation": "be mad",
+       "literal_translation": "be soul and heart",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "qalbi"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "ruḥ-zo tāḫsāsāba",
+       "translation": "search the soul",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "ḫēsāba"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "rūḥ",
+     "meaning": "soul",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "ruḥ-",
+     "definition": "oneself"
+    },
+    {
+     "type": null,
+     "form": "ruḥ-zō-le",
+     "definition": "by itself, by his own accord"
+    },
+    {
+     "type": null,
+     "form": "ruḥ-zo āqa",
+     "definition": "become conscious (lit. 'he knew his soul')"
+    },
+    {
+     "type": null,
+     "form": "ruḥ-zo āča",
+     "definition": "withdraw oneself"
+    },
+    {
+     "type": null,
+     "form": "ruḥ mōqa",
+     "definition": "consciousness"
+    },
+    {
+     "type": null,
+     "form": "ruḥā qalbi xāna",
+     "definition": "be mad (lit. 'be soul and heart')"
+    },
+    {
+     "type": null,
+     "form": "ruḥ-zo tāḫsāsāba",
+     "definition": "search the soul"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "ruḥwāy"
+    }
+   ],
+   "source": {
+    "page": 142,
+    "column": "left",
+    "raw_text": "ruḥ 'soul'; ruḥ- 'oneself'; ruḥ-zō-le 'by itself, by his own accord'; ruḥ-zo āqa 'become conscious', lit. 'he knew his soul' (see āqa); ruḥ-zo āča 'withdraw oneself' (see āča); ruḥ mōqa 'consciousness' (see āqa); ruḥā qalbi xāna 'be mad', lit. 'be soul and heart' (see qalbi); ruḥ-zo tāḫsāsāba 'search the soul' (see ḫēsāba); from Ar. rūḥ 'soul'; see also ruḥwāy.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_142_left_top"
+   }
+  },
+  {
+   "headword": "rāḥaba-",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be hungry, starve",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "rāʿāb",
+        "meaning": "hunger"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "raḥbä",
+        "meaning": "be hungry"
+       },
+       {
+        "language": "Tna.",
+        "word": "räḥabä",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "rab",
+        "meaning": "hunger"
+       },
+       {
+        "language": "W.",
+        "word": "rab",
+        "meaning": "hunger"
+       },
+       {
+        "language": "Z.",
+        "word": "rəb",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "ärab",
+        "meaning": null
+       },
+       {
+        "language": "A.",
+        "word": "ärab",
+        "meaning": null
+       },
+       {
+        "language": "Arg.",
+        "word": "rähaw",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "The Gurage form is preceded by Geez script [unclear]; 'Go. A. ärab' has been split into Go. ärab and A. ärab."
+   },
+   "derived_forms": [
+    {
+     "type": "noun",
+     "form": "raḥab",
+     "definition": "hunger"
+    },
+    {
+     "type": "adjective",
+     "form": "raḥabām",
+     "definition": "always hungry"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "left",
+    "raw_text": "rāḥaba- 'be hungry, starve'; raḥab 'hunger'; raḥabām 'always hungry'; Sem. Heb. rāʿāb 'hunger'; Ethiopic: G. [Geez script] raḥbä 'be hungry', Tna. räḥabä, Amh. W. rab 'hunger', Z. rəb, Go. A. ärab, Arg. rähaw.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_142_left_top"
+   }
+  },
+  {
+   "headword": "(tä)rāḥama",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "give charity",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "noun",
+     "form": "raḥmät",
+     "definition": "mercy, compassion"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "left",
+    "raw_text": "(tä)rāḥama 'give charity'; raḥmät 'mercy, compassion';",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_142_left_top",
+    "merged_crops": [
+     "page_142_left_top",
+     "page_142_left_bottom"
+    ]
+   },
+   "continuations": [
+    {
+     "crop": "page_142_left_bottom",
+     "raw_text": "raḥmät āša 'be lenient'; rāḥmatāñña 'merciful'; təvāḥama 'be kind to one another'; from Ar. raḥima 'be merciful'."
+    }
+   ]
+  },
+  {
+   "headword": "raḥan",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "kind of fragrant plant",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "rayḥān",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "left",
+    "raw_text": "raḥan 'kind of fragrant plant'; from Ar. rayḥān.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_142_left_bottom"
+   }
+  },
+  {
+   "headword": "rōḥaqa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be far, keep at a distance",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "rāḥaq",
+        "meaning": "be far"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ርሑቅ rəḥqä",
+        "meaning": "be far"
+       },
+       {
+        "language": "Tna.",
+        "word": "rāḥaqä",
+        "meaning": "be far"
+       },
+       {
+        "language": "Te.",
+        "word": "rāḥqa",
+        "meaning": "be far"
+       },
+       {
+        "language": "Arg.",
+        "word": "rāḥaqa",
+        "meaning": "be far"
+       },
+       {
+        "language": "Amh.",
+        "word": "raqä(m)",
+        "meaning": "be far"
+       },
+       {
+        "language": "Ms.",
+        "word": "raqä(m)",
+        "meaning": "be far"
+       },
+       {
+        "language": "W.",
+        "word": "raqä(m)",
+        "meaning": "be far"
+       },
+       {
+        "language": "Gaf.",
+        "word": "raqä(m)",
+        "meaning": "be far"
+       },
+       {
+        "language": "Č.",
+        "word": "arāqä(m)",
+        "meaning": "be far"
+       },
+       {
+        "language": "Gt.",
+        "word": "arāqä(m)",
+        "meaning": "be far"
+       },
+       {
+        "language": "E.",
+        "word": "arāqä-m",
+        "meaning": "be far"
+       },
+       {
+        "language": "M.",
+        "word": "äräqä-m",
+        "meaning": "be far"
+       },
+       {
+        "language": "A.",
+        "word": "äräqä-m",
+        "meaning": "be far"
+       },
+       {
+        "language": "En.",
+        "word": "arā'ä",
+        "meaning": "be far"
+       },
+       {
+        "language": "Ed.",
+        "word": "ana'ä",
+        "meaning": "be far"
+       },
+       {
+        "language": "Go.",
+        "word": "ra'a-m",
+        "meaning": "be far"
+       },
+       {
+        "language": "S.",
+        "word": "rāqä",
+        "meaning": "be far"
+       },
+       {
+        "language": "Z.",
+        "word": "rāqä",
+        "meaning": "be far"
+       }
+      ]
+     }
+    ],
+    "notes": "The Ge'ez entry under G. is printed in Ethiopic script as ርሑቅ."
+   },
+   "derived_forms": [
+    {
+     "type": "causative",
+     "form": "arōḥaqa",
+     "definition": "remove far"
+    },
+    {
+     "type": "adjective",
+     "form": "ruḥuq",
+     "definition": "far, distant"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "left",
+    "raw_text": "rōḥaqa 'be far, keep at a distance'; arōḥaqa 'remove far'; ruḥuq 'far, distant'; Sem. Heb. rāḥaq 'be far'; Ethiopic: G. ርሑቅ rəḥqä 'be far', Tna. rāḥaqä, Te. rāḥqa, Arg. rāḥaqa, Amh. Ms. W. Gaf. raqä(m), Č. Gt. arāqä(m), E. arāqä-m, M. A. äräqä-m, En. arā'ä, Ed. ana'ä, Go. ra'a-m, S. Z. rāqä.",
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_142_left_bottom"
+   }
+  },
+  {
+   "headword": "raḥas",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "bull calf",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ancient Har.",
+        "word": "raḥas",
+        "meaning": "male"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "left",
+    "raw_text": "raḥas 'bull calf'; Ancient Har. raḥas 'male'.",
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_142_left_bottom"
+   }
+  },
+  {
+   "headword": "rēḥasa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be wet",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "qōša arēḥasa",
+       "translation": "mix the dough",
+       "literal_translation": "wet the dough",
+       "cross_references": [
+        "qōša"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "causative",
+     "form": "arēḥasa",
+     "definition": "make wet"
+    },
+    {
+     "type": "adjective",
+     "form": "ruḥus",
+     "definition": "wet, humid"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "qōša"
+    }
+   ],
+   "source": {
+    "page": 142,
+    "column": "left",
+    "raw_text": "rēḥasa 'be wet'; arēḥasa 'make wet'; qōša arēḥasa 'mix the dough', lit. 'wet the dough' (see qōša); ruḥus 'wet, humid';",
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_142_left_bottom"
+   }
+  },
+  {
+   "headword": "ruhwāy",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "apprehension, fear",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "ruhwāy āša",
+       "translation": "be apprehensive thinking of the consequences, fear",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "seems to be connected with rukh ‘spirit’ (see above)."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "above",
+     "target": "rukh"
+    }
+   ],
+   "source": {
+    "page": 142,
+    "column": "right",
+    "raw_text": "ruhwāy ‘apprehension, fear’; ruhwāy āša ‘be apprehensive thinking of the consequences, fear’; seems to be connected with rukh ‘spirit’ (see above).",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_142_right_top"
+   }
+  },
+  {
+   "headword": "räkko",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "narrow",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "väkko",
+        "meaning": "narrow passage"
+       },
+       {
+        "language": "Sid.",
+        "word": "väkki",
+        "meaning": "be narrow"
+       },
+       {
+        "language": "Qab.",
+        "word": "rukki-yo'",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "from Cushitic"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "right",
+    "raw_text": "räkko ‘narrow’; from Cushitic: Ga. väkko ‘narrow passage’, Sid. väkki ‘be narrow’, Qab. rukki-yo’.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_142_right_top"
+   }
+  },
+  {
+   "headword": "räk'a",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "a bending of the torso from an upright position, followed by two prostrations (in Moslem prayer ritual)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "rak'a",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "right",
+    "raw_text": "räk'a ‘a bending of the torso from an upright position, followed by two prostrations (in Moslem prayer ritual)’; from Ar. rak'a.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_142_right_top"
+   }
+  },
+  {
+   "headword": "rukmi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "corner",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "rukn",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "right",
+    "raw_text": "rukmi ‘corner’; from Ar. rukn.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_142_right_top"
+   }
+  },
+  {
+   "headword": "rukni",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "pillar",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "rukn",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "right",
+    "raw_text": "rukni ‘pillar’; from Ar. rukn.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_142_right_top"
+   }
+  },
+  {
+   "headword": "räxäba",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "obtain",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "räkabä",
+        "meaning": "find, obtain"
+       },
+       {
+        "language": "Tna.",
+        "word": "växäbä",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "räkba",
+        "meaning": null
+       },
+       {
+        "language": "Ms.",
+        "word": "räkkäbä",
+        "meaning": null
+       },
+       {
+        "language": "S. W. Z.",
+        "word": "rähäbä",
+        "meaning": null
+       },
+       {
+        "language": "Č. En.",
+        "word": "näkäbä(m)",
+        "meaning": null
+       },
+       {
+        "language": "E.",
+        "word": "näkkäbä-m",
+        "meaning": null
+       },
+       {
+        "language": "Ed.",
+        "word": "näkkäwä",
+        "meaning": null
+       },
+       {
+        "language": "Gt.",
+        "word": "näkämä",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "asräk-",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "täväxäba",
+     "definition": "be found, be present"
+    },
+    {
+     "type": null,
+     "form": "aträxäba",
+     "definition": "hand over"
+    },
+    {
+     "type": null,
+     "form": "täväxäbu",
+     "definition": "find one another, be available to one another"
+    },
+    {
+     "type": "noun",
+     "form": "rixäb",
+     "definition": "possession"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "right",
+    "raw_text": "räxäba ‘obtain’; täväxäba ‘be found, be present’; aträxäba ‘hand over’; täväxäbu ‘find one another, be available to one another’; rixäb ‘possession’; G. ረኸበ räkabä ‘find, obtain’, Tna. växäbä, Te. räkba, Ms. räkkäbä, S. W. Z. rähäbä, Č. En. näkäbä(m), E. näkkäbä-m, Ed. näkkäwä, Gt. näkämä, Amh. asräk-",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_142_right_top"
+   }
+  },
+  {
+   "headword": "kābā",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "hand over",
+     "part_of_speech": null,
+     "usage_notes": "Partial entry at top of crop; preceding context is cut off.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "right",
+    "raw_text": "kābā 'hand over'.",
+    "confidence": 0.7,
+    "method": "ocr+vision",
+    "crop": "page_142_right_bottom"
+   }
+  },
+  {
+   "headword": "raxrax",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "abundance",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "raḫā",
+     "meaning": "abundance",
+     "notes": "probably from"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "right",
+    "raw_text": "raxrax 'abundance'; probably from Ar. raḫā 'abundance'.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_142_right_bottom"
+   }
+  },
+  {
+   "headword": "rāxrāx",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "coffee grounds",
+     "part_of_speech": null,
+     "usage_notes": "Also rixrāx; occurs in bun rāxrāx and bun rixrāx.",
+     "examples": [
+      {
+       "type": "compound",
+       "text": "bun rāxrāx, bun rixrāx",
+       "translation": "coffee grounds",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ga.",
+     "word": "rakrāka",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "right",
+    "raw_text": "rāxrāx, rixrāx, in bun rāxrāx, bun rixrāx 'coffee grounds'; from Ga. rakrāka.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_142_right_bottom"
+   }
+  },
+  {
+   "headword": "rāxāsa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "be cheap",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "sāsa rāxis",
+       "translation": "a person who always laughs",
+       "literal_translation": "cheap of teeth (he shows them to everybody)",
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "raḫīṣ",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "adjective",
+     "form": "rāxis",
+     "definition": "cheap"
+    },
+    {
+     "type": "adjective",
+     "form": "zi-rāxāsa",
+     "definition": "cheap; literally 'what is cheap'"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "sāsa"
+    }
+   ],
+   "source": {
+    "page": 142,
+    "column": "right",
+    "raw_text": "rāxāsa 'be cheap'; rāxis 'cheap'; sāsa rāxis 'a person who always laughs', lit. 'cheap of teeth' (he shows them to everybody); see sāsa; zi-rāxāsa 'cheap', lit. 'what is cheap'; from Ar. raḫīṣ.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_142_right_bottom"
+   }
+  },
+  {
+   "headword": "ruxsa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "permission",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    },
+    {
+     "sense_number": 2,
+     "definition": "pile properly arranged",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ruḫṣa",
+     "meaning": "permission",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": "The meaning 'pile properly arranged' probably comes from another root."
+   },
+   "derived_forms": [
+    {
+     "type": "phrase",
+     "form": "ruxsa āša",
+     "definition": "permit, allow, heap up in proper arrangement"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 142,
+    "column": "right",
+    "raw_text": "ruxsa 'permission, pile properly arranged'; ruxsa āša 'permit, allow, heap up in proper arrangement'; the meaning of 'permission' is taken from Ar. ruḫṣa; the meaning of 'pile properly arranged' probably comes from another root.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_142_right_bottom"
+   }
+  },
+  {
+   "headword": "rāma",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "massage",
+     "part_of_speech": null,
+     "usage_notes": "Also rēma.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "raʾama"
+    }
+   ],
+   "source": {
+    "page": 142,
+    "column": "right",
+    "raw_text": "rāma, rēma 'massage'; see raʾama, above.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_142_right_bottom"
+   }
+  }
+ ],
+ "merge_notes": [
+  "page_142_left_bottom: continuation pseudo-entry attached"
+ ]
+}

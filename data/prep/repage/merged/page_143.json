@@ -1,0 +1,1491 @@
+{
+ "page": 143,
+ "entries": [
+  {
+   "headword": "rämāda",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "line up in a row small piles of spices or grain",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ga.",
+     "word": "rämäde",
+     "meaning": null,
+     "notes": "probably from"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "marmāg"
+    }
+   ],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "rämāda 'line up in a row small piles of spices or grain'; probably from Ga. rämäde; see also marmāg, above.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "rummān",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "pomegranate",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "rummān",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "rummān 'pomegranate'; from Ar. rummān.",
+    "confidence": 0.97,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "rammāt",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "hair waves",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "rammāt 'hair waves'.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "rängi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "n.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "paint",
+     "part_of_speech": "noun",
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Som.",
+        "word": "rangi",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ar. (Oman)",
+        "word": "reng",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Soq.",
+        "word": "reng",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "of Persian origin (Vollers, ZDMG 50, 64 f)"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "rängi 'paint' (n.); also Som. rangi, Ar. (Oman) reng, Soq. reng, of Persian origin (Vollers, ZDMG 50, 64 f).",
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "räqqa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "stupid",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ga.",
+     "word": "rakko",
+     "meaning": "perplexed",
+     "notes": "perhaps from"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "räqqa 'stupid'; perhaps from Ga. rakko 'perplexed'.",
+    "confidence": 0.92,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "räqqu",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "kind of eatable berry",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "räqqu 'kind of eatable berry'.",
+    "confidence": 0.93,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "(a)rəqa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "allure, attract",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "(a)rəqa 'allure, attract'.",
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "riq",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "granary of clay",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "riq",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Som.",
+        "word": "riq",
+        "meaning": null
+       },
+       {
+        "language": "Ga.",
+        "word": "rəqa",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "probably from Cushitic"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "riq 'granary of clay'; Amh. riq; probably from Cushitic: Som. riq, Ga. rəqa.",
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "rōqqe",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "mud",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "ḍoqqe",
+        "meaning": null
+       },
+       {
+        "language": "Som.",
+        "word": "ḍäqo",
+        "meaning": null
+       },
+       {
+        "language": "Dar.",
+        "word": "doqqe",
+        "meaning": null
+       },
+       {
+        "language": "Kham.",
+        "word": "roqwa",
+        "meaning": null
+       },
+       {
+        "language": "Af.",
+        "word": "rügā",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "from Cushitic"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "rōqqe 'mud'; from Cushitic: Ga. ḍoqqe, Som. ḍäqo, Dar. doqqe, Kham. roqwa, Af. rügā.",
+    "confidence": 0.88,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "räsaʾa",
+   "headword_geez": "ረሰዐ",
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "forget",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ረሰዐ räsʿa",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "rässəʾe",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "tä-rässəʾa",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "rässa(m)",
+        "meaning": null
+       },
+       {
+        "language": "Arg.",
+        "word": "rässa(m)",
+        "meaning": null
+       },
+       {
+        "language": "Ms.",
+        "word": "rässa(m)",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "rässa(m)",
+        "meaning": null
+       },
+       {
+        "language": "A.",
+        "word": "ärässa-m",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "räsa",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "räsä",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "räsä",
+        "meaning": null
+       },
+       {
+        "language": "C.",
+        "word": "tä-räsa-",
+        "meaning": null
+       },
+       {
+        "language": "Gt.",
+        "word": "tä-räsa-",
+        "meaning": null
+       },
+       {
+        "language": "E. M.",
+        "word": "tärässa-",
+        "meaning": null
+       },
+       {
+        "language": "En.",
+        "word": "täränsa-",
+        "meaning": null
+       },
+       {
+        "language": "Ed.",
+        "word": "tänässaʾa-",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ar.",
+        "word": "rasaʿa",
+        "meaning": "be slack"
+       },
+       {
+        "language": "Heb.",
+        "word": "rāsaʿ",
+        "meaning": "err wilfully"
+       }
+      ]
+     }
+    ],
+    "notes": "For Ar. rasaʿa 'be slack', Heb. rāsaʿ 'err wilfully', see Armbruster 286."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "räsaʾa 'forget'; G. ረሰዐ räsʿa, Tna. rässəʾe, Te. tä-rässəʾa, Amh. Arg. Ms. Go. rässa(m), A. ärässa-m, S. räsa, W. Z. räsä, C. Gt. tä-räsa-, E. M. tärässa-, En. täränsa-, Ed. tänässaʾa-. For Ar. rasaʿa 'be slack', Heb. rāsaʿ 'err wilfully', see Armbruster 286.",
+    "confidence": 0.85,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "risāla",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "letter",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "risāla",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "risāla 'letter'; from Ar. risāla.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "räsmi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "official",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "rasmiyy",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "räsmi 'official'; from Ar. rasmiyy.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "räsās",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "n.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "lead (n.), bullet",
+     "part_of_speech": "noun",
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "raṣāṣ",
+     "meaning": null,
+     "notes": "for its Persian origin, see Siddiqi 38, 39"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "räsās 'lead (n.), bullet'; from Ar. raṣāṣ; for its Persian origin, see Siddiqi 38, 39.",
+    "confidence": 0.93,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "rēsāda",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be mature, serious",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "rašada",
+     "meaning": "follow the right path, be mature",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "rēsāda 'be mature, serious'; from Ar. rašada 'follow the right path, be mature'.",
+    "confidence": 0.93,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "räta",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "remains of food between the teeth",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "räta 'remains of food between the teeth'.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "rätta, räʾta",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "the fourth day from today",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "M. A.",
+        "word": "äräbättä",
+        "meaning": "the fourth day from today"
+       },
+       {
+        "language": "S.",
+        "word": "raʾabt",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "rabt",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "from the root harät 'four' (see above); likewise from the root 'four'"
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "harät"
+    },
+    {
+     "type": "see_also",
+     "target": "raʾina"
+    }
+   ],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "rätta, räʾta 'the fourth day from today'; from the root harät 'four' (see above); cf. also M. A. äräbättä 'the fourth day from today', S. raʾabt, W. rabt, likewise from the root 'four'; see also raʾina, above.",
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "rätaʾa",
+   "headword_geez": "ራትዓ",
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "win in a lawsuit",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Acc.",
+        "word": "retā",
+        "meaning": "be fortified"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ራትዓ rātʿa",
+        "meaning": "be straight"
+       },
+       {
+        "language": "Tna.",
+        "word": "rātʿe",
+        "meaning": "win"
+       },
+       {
+        "language": "Te.",
+        "word": "rātʿa",
+        "meaning": "succeed, become wealthy"
+       },
+       {
+        "language": "Amh.",
+        "word": "rātta(m)",
+        "meaning": "win"
+       },
+       {
+        "language": "Arg.",
+        "word": "rātta(m)",
+        "meaning": "win"
+       },
+       {
+        "language": "Ms.",
+        "word": "rātta(m)",
+        "meaning": "win"
+       },
+       {
+        "language": "Go.",
+        "word": "rātta(m)",
+        "meaning": "win"
+       },
+       {
+        "language": "M. A.",
+        "word": "ärātta-m",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "rātā",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "rātā",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "rāta",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "tārdtaʾa",
+     "definition": "lose in a lawsuit"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "left",
+    "raw_text": "rätaʾa 'win in a lawsuit'; tārdtaʾa 'lose in a lawsuit'; Sem. Acc. retā 'be fortified'; Ethiopic: G. ራትዓ rātʿa 'be straight', Tna. rātʿe 'win', Te. rātʿa 'succeed, become wealthy', Amh. Arg. Ms. Go. rātta(m) 'win', M. A. ärātta-m, W. Z. rātā, S. rāta.",
+    "confidence": 0.85,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "raṭ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "spark, the red hot pieces of wood that detach themselves from the fire",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "rämāṣ",
+        "meaning": "cinders"
+       },
+       {
+        "language": "Amh.",
+        "word": "rəmaṭ",
+        "meaning": null
+       },
+       {
+        "language": "A.",
+        "word": "ärämäṭat",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "perhaps from the root rmṭ with loss of m (see p. 4)"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "right",
+    "raw_text": "raṭ 'spark, the red hot pieces of wood that detach themselves from the fire'; perhaps from the root rmṭ with loss of m (see p. 4): Tna. rämäṣ 'cinders', Amh. rəmaṭ, A. ärämäṭat.",
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "rōṭa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "run",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "rāṣ (rwṣ)",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ርጎሳ rosā",
+        "meaning": "[unclear]"
+       },
+       {
+        "language": "Amh.",
+        "word": "roṭā",
+        "meaning": null
+       },
+       {
+        "language": "Gaf.",
+        "word": "räsā",
+        "meaning": null
+       },
+       {
+        "language": "Arg.",
+        "word": "roṭa",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "ärōṭä-m",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "äroṭä(m)",
+        "meaning": null
+       },
+       {
+        "language": "Ms.",
+        "word": "äroṭä(m)",
+        "meaning": null
+       },
+       {
+        "language": "A.",
+        "word": "äroṭä(m)",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "räwWätä",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "räwäṭä",
+        "meaning": null
+       },
+       {
+        "language": "Gt.",
+        "word": "tärawäṭä",
+        "meaning": null
+       },
+       {
+        "language": "En.",
+        "word": "tärawəṭä",
+        "meaning": null
+       },
+       {
+        "language": "C. E.",
+        "word": "roṭä-m",
+        "meaning": null
+       },
+       {
+        "language": "Ed.",
+        "word": "näwWädä",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Gəʿəz form in script is unclear in the printed text"
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "tārawāṭa",
+     "definition": "run"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "right",
+    "raw_text": "rōṭa 'run'; tārawāṭa 'run'; Sem. Heb. rāṣ (rwṣ); Ethiopic: G. ርጎሳ rosā, Amh. roṭā, Gaf. räsā, Arg. roṭa, M. ärōṭä-m, Go. Ms. A. äroṭä(m), S. räwWätä, W. räwäṭä, Gt. tärawäṭä, En. tärawəṭä, C. E. roṭä-m, Ed. näwWädä.",
+    "confidence": 0.85,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "ruṭṭa",
+   "headword_geez": "ርጠብ",
+   "headword_arabic": null,
+   "part_of_speech": "adj.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "wet, humid",
+     "part_of_speech": "adjective",
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "ḥarda ruṭṭa",
+       "translation": "who brings good luck",
+       "literal_translation": "of wet (fresh) footprint",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "ḥarda"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "raṭōb",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ርጠብ rəṭb",
+        "meaning": "be wet"
+       },
+       {
+        "language": "Tna.",
+        "word": "räṭäbä",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "räṭäbä",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "rättäbä",
+        "meaning": null
+       },
+       {
+        "language": "Arg.",
+        "word": "räṭṭäba",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "from the Semitic and Ethiopic root rṭb; for the Harari form without b, see p. 4"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "right",
+    "raw_text": "ruṭṭa 'wet, humid' (adj.); ḥarda ruṭṭa 'who brings good luck', lit. 'of wet (fresh) footprint' (see ḥarda); from the Semitic and Ethiopic root rṭb: Heb. raṭōb; Ethiopic: G. ርጠብ rəṭb 'be wet', Tna. Z. räṭäbä, Amh. rättäbä, Arg. räṭṭäba. For the Harari form without b, see p. 4.",
+    "confidence": 0.88,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "räṭl",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "n.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "pound (n.)",
+     "part_of_speech": "noun",
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "raṭl",
+     "meaning": null,
+     "notes": "of Greek origin (Fraenkel 200)"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "right",
+    "raw_text": "räṭl 'pound' (n.); from Ar. raṭl, of Greek origin (Fraenkel 200).",
+    "confidence": 0.93,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "rätāsa, rätäsa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be moist, be fresh",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "is a contamination of the roots rṭb (see ruṭṭa) and rṭs (see räṭasa)"
+   },
+   "derived_forms": [
+    {
+     "type": "adjective",
+     "form": "rutus",
+     "definition": "moist, fresh"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "ruṭṭa"
+    },
+    {
+     "type": "see",
+     "target": "räṭasa"
+    }
+   ],
+   "source": {
+    "page": 143,
+    "column": "right",
+    "raw_text": "rätāsa, rätäsa 'be moist, be fresh'; rutus 'moist, fresh'; is a contamination of the roots rṭb (see ruṭṭa) and rṭs (see räṭasa).",
+    "confidence": 0.88,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "razza",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "bolt",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "razza",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "right",
+    "raw_text": "razza 'bolt'; from Ar. razza.",
+    "confidence": 0.94,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "rūz",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "rice",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ruzz",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "right",
+    "raw_text": "rūz 'rice'; from Ar. ruzz.",
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "rēzāna",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be heavy, be serious",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ar.",
+        "word": "razuna",
+        "meaning": "be weighty, be firm of judgment"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "räzänä",
+        "meaning": "exceed the measure, be heavy"
+       },
+       {
+        "language": "Te.",
+        "word": "räzna",
+        "meaning": "be heavy"
+       },
+       {
+        "language": "Te.",
+        "word": "räzma",
+        "meaning": "load heavily"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "adjective",
+     "form": "rēzin",
+     "definition": "heavy"
+    },
+    {
+     "type": "noun",
+     "form": "rizma",
+     "definition": "heaviness"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "right",
+    "raw_text": "rēzāna 'be heavy, be serious'; rēzin 'heavy'; rizma 'heaviness'; Semitic: Ar. razuna 'be weighty, be firm of judgment'; Ethiopic: Tna räzänä 'exceed the measure, be heavy', Te. räzna 'be heavy' and räzma 'load heavily'.",
+    "confidence": 0.88,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "rāzāqa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "bless someone with means of subsistence",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "razaqa",
+     "meaning": "provide with the means of subsistence",
+     "notes": "of Persian origin (see Siddiqi 56); also Ar. rizq 'subsistence'"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "noun",
+     "form": "rizqi",
+     "definition": "sustenance, subsistence"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 143,
+    "column": "right",
+    "raw_text": "rāzāqa 'bless someone with means of subsistence'; rizqi 'sustenance, subsistence'; from Ar. razaqa 'provide with the means of subsistence', rizq 'subsistence'; of Persian origin (see Siddiqi 56).",
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "sa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "time, at the time of",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "zi + perfect + sa",
+       "translation": "when",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "below",
+     "target": "saʾa"
+    }
+   ],
+   "source": {
+    "page": 143,
+    "column": "right",
+    "raw_text": "sa 'time, at the time of'; zi + perfect + sa 'when'; for saʾa, below.",
+    "confidence": 0.93,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  },
+  {
+   "headword": "saʾa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "hour, watch, time",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "zi + perfect + saʾa",
+       "translation": "when",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "zi"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "zi"
+    }
+   ],
+   "source": {
+    "page": 143,
+    "column": "right",
+    "raw_text": "saʾa 'hour, watch, time'; zi + perfect + saʾa 'when' (see zi);",
+    "confidence": 0.93,
+    "method": "vision",
+    "crop": "page_143_full"
+   }
+  }
+ ],
+ "merge_notes": []
+}

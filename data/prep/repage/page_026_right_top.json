@@ -1,0 +1,303 @@
+{
+  "entries": [
+    {
+      "headword": "[unclear]",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": "Partial entry at top of crop; the headword and main gloss are above the visible area.",
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "[unclear] continuation of an entry; visible subentries and etymological note only",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "mattāča",
+              "translation": "contribution in money to celebrate the festivities, party organized with contributed money",
+              "literal_translation": null,
+              "cross_references": []
+            },
+            {
+              "type": "compound",
+              "text": "bäsär mōča",
+              "translation": "spatula for meat",
+              "literal_translation": "an instrument serving to take out the meat",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "bäsär"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "is to be derived from *awātaʾa (causative of wātaʾa 'go out') > ātaʾa > āča; see wātaʾa, below, and Leslau, Verb, p. 39"
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "bäsär"
+        },
+        {
+          "type": "see",
+          "target": "wātaʾa"
+        },
+        {
+          "type": "see_also",
+          "target": "ačāča"
+        },
+        {
+          "type": "see_also",
+          "target": "(a)wčāča"
+        }
+      ],
+      "source": {
+        "page": 26,
+        "column": "right",
+        "raw_text": "mattāča 'contribution in money to celebrate the festivities, party organized with contributed money'; bäsär mōča 'spatula for meat', lit. 'an instrument serving to take out the meat' (see bäsär); is to be derived from *awātaʾa (causative of wātaʾa 'go out') > ātaʾa > āča; see wātaʾa, below, and Leslau, Verb, p. 39; see also ačāča and (a)wčāča, below.",
+        "confidence": 0.8,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "č̣ača",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "hatch, produce many children (man or cattle)",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "comes from āča 'take off' with the repeated last consonant; for āča, see above."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "āča"
+        }
+      ],
+      "source": {
+        "page": 26,
+        "column": "right",
+        "raw_text": "č̣ača 'hatch, produce many children (man or cattle)'; comes from āča 'take off' with the repeated last consonant; for āča, see above.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "da",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "pass",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Ar.",
+                "word": "ʿadā (ʿdy)",
+                "meaning": "pass"
+              },
+              {
+                "language": "Heb.",
+                "word": "ʿāḏā(h)",
+                "meaning": "stride"
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "ʿadäwä",
+                "meaning": null
+              },
+              {
+                "language": "Te.",
+                "word": "ʿadda",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "(tä)ʿadda",
+                "meaning": null
+              },
+              {
+                "language": "S.",
+                "word": "ode",
+                "meaning": "cross"
+              },
+              {
+                "language": "W.",
+                "word": "ode",
+                "meaning": "cross"
+              },
+              {
+                "language": "Amh.",
+                "word": "mado",
+                "meaning": "beyond, across"
+              },
+              {
+                "language": "Tna.",
+                "word": "maʿdo",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "Amh. mado is given with root ʿdw."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see_also",
+          "target": "mādu"
+        }
+      ],
+      "source": {
+        "page": 26,
+        "column": "right",
+        "raw_text": "da 'pass'; Sem. Ar. ʿadā (ʿdy) 'pass', Heb. ʿāḏā(h) 'stride'; Ethiopic: G. ʿadäwä, Te. ʿadda, Tna. (tä)ʿadda, S. W. ode 'cross', Amh. mado 'beyond, across' (root ʿdw), Tna. maʿdo; see also mādu, below.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "da",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "custom",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "ʿāda",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 26,
+        "column": "right",
+        "raw_text": "da 'custom'; from Ar. ʿāda.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "du",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "manure",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "ʾadäwä",
+                "meaning": "sweep"
+              },
+              {
+                "language": "G.",
+                "word": "ʾədäw",
+                "meaning": "dirt, dung"
+              },
+              {
+                "language": "Č.",
+                "word": "aɣä-m",
+                "meaning": "sweep"
+              },
+              {
+                "language": "E.",
+                "word": "aɣɣä(m)",
+                "meaning": null
+              },
+              {
+                "language": "M.",
+                "word": "aɣɣä(m)",
+                "meaning": null
+              },
+              {
+                "language": "Ms.",
+                "word": "aɣɣä(m)",
+                "meaning": null
+              },
+              {
+                "language": "Go.",
+                "word": "aɣɣä(m)",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "Polotsky, JAOS 69, 39."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 26,
+        "column": "right",
+        "raw_text": "du 'manure'; G. ʾadäwä 'sweep', ʾədäw 'dirt, dung', Č. aɣä-m 'sweep', E. M. Ms. Go. aɣɣä(m) (Polotsky, JAOS 69, 39).",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

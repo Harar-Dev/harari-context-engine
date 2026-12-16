@@ -1,0 +1,290 @@
+{
+  "entries": [
+    {
+      "headword": "ənāb",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "n.",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "rain",
+          "part_of_speech": "n.",
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "zənāb bāra",
+              "translation": "the rain has stopped",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "bāra"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Heb.",
+                "word": "zereṃ",
+                "meaning": null
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "zənam",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "zənab",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "zənam",
+                "meaning": null
+              },
+              {
+                "language": "Te.",
+                "word": "zəlam",
+                "meaning": null
+              },
+              {
+                "language": "Amh.",
+                "word": "zənam",
+                "meaning": null
+              },
+              {
+                "language": "Amh.",
+                "word": "zənab",
+                "meaning": null
+              },
+              {
+                "language": "Gaf.",
+                "word": "zənabʷä",
+                "meaning": null
+              },
+              {
+                "language": "Arg. M. Ms. Go. A. Z.",
+                "word": "zənab",
+                "meaning": null
+              },
+              {
+                "language": "Č. E.",
+                "word": "zərab",
+                "meaning": null
+              },
+              {
+                "language": "Gt.",
+                "word": "zəram",
+                "meaning": null
+              },
+              {
+                "language": "W.",
+                "word": "zəlam",
+                "meaning": null
+              },
+              {
+                "language": "S.",
+                "word": "zənāb",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "For G. an Ethiopic script form is printed before the transliteration zənam; [unclear] exact script characters. Preceded on the page by the tail of the preceding entry: 'from Ar. zina.' See zälämä, above."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "bāra"
+        },
+        {
+          "type": "see",
+          "target": "zälämä"
+        }
+      ],
+      "source": {
+        "page": 174,
+        "column": "right",
+        "raw_text": "ənāb 'rain' (n.); zənāb bāra 'the rain has stopped' (see bāra); Sem. Heb. zereṃ: Ethiopic: G. [script] zənam, Tna. zənab, zənam, Te. zəlam, Amh. zənam, zənab, Gaf. zənabʷä, Arg. M. Ms. Go. A. Z. zənab, Č. E. zərab, Gt. zəram, W. zəlam, S. zənāb; see zälämä, above.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "zänga",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "kind of sorghum of inferior quality; is used for beer",
+          "part_of_speech": null,
+          "usage_notes": "is used for beer",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Cushitic (Makan)",
+          "word": "zanga",
+          "meaning": null,
+          "notes": "from Cushitic: Makan zanga"
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 174,
+        "column": "right",
+        "raw_text": "zänga 'kind of sorghum of inferior quality'; is used for beer; from Cushitic: Makan zanga.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "zingo",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "zinc",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "zingō gār",
+              "translation": "a house built with a roof of corrugated iron",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "gār"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "French",
+          "word": "zinc",
+          "meaning": null,
+          "notes": "or from Italian zinco"
+        },
+        "cognates": [],
+        "notes": "from French zinc, or Italian zinco."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "gār"
+        }
+      ],
+      "source": {
+        "page": 174,
+        "column": "right",
+        "raw_text": "zingo 'zinc'; zingō gār 'a house built with a roof of corrugated iron' (see gār); from French zinc, or Italian zinco.",
+        "confidence": 0.92,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "zängäbil",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "ginger",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "zangäbīl",
+          "meaning": null,
+          "notes": "through Persian from Sanskrit (Jeffery 154)"
+        },
+        "cognates": [],
+        "notes": "from Ar. zangäbīl, through Persian from Sanskrit (Jeffery 154)."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 174,
+        "column": "right",
+        "raw_text": "zängäbil 'ginger'; from Ar. zangäbīl, through Persian from Sanskrit (Jeffery 154).",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "zännār",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "cartridge pouch",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "zunnār",
+          "meaning": null,
+          "notes": "for which see Dozy, [text truncated at end of crop]"
+        },
+        "cognates": [],
+        "notes": "from Ar. zunnār, for which see Dozy, [unclear] entry continues beyond this crop."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 174,
+        "column": "right",
+        "raw_text": "zännār 'cartridge pouch'; from Ar. zunnār, for which see Dozy,",
+        "confidence": 0.88,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "entries": [
+    {
+      "headword": "mōräga",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "noun",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "place where one puts things",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "compound",
+              "text": "bärti mōräga",
+              "translation": "place in the house where one puts the stick",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "bärti"
+                }
+              ]
+            },
+            {
+              "type": "compound",
+              "text": "wäräm mōräga",
+              "translation": "place in the house where one puts the spear",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "wäräm"
+                }
+              ]
+            },
+            {
+              "type": "compound",
+              "text": "läʾay mōräga",
+              "translation": "small basket lying on top of a large one",
+              "literal_translation": "the place of above",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "läʾay"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "cognates": [],
+        "notes": "noun of place from the root wäräda 'go down'; äräda 'place' (see äräda, wäräda)."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "äräda"
+        },
+        {
+          "type": "see",
+          "target": "wäräda"
+        }
+      ],
+      "source": {
+        "page": 118,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "murgān",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "noun",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "kind of ornaments",
+          "part_of_speech": null,
+          "usage_notes": "[unclear] the first element of the phrase 'mi murgān' may be truncated by the crop.",
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "mi murgān",
+              "translation": "kind of pearl",
+              "literal_translation": null,
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "murgān",
+          "meaning": "pearl",
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 118,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.8,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "marḥabba-be tägēbāla",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "sit with crossed legs, sit restfully",
+          "part_of_speech": null,
+          "usage_notes": "literally 'sit in a way of welcome' (see ...-gēbāla).",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "marḥaba",
+          "meaning": "welcome",
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "gēbāla"
+        }
+      ],
+      "source": {
+        "page": 118,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "markāb",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "noun",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "boat",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "markab",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 118,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

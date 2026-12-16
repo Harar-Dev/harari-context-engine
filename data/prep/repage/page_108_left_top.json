@@ -1,0 +1,316 @@
+{
+  "entries": [
+    {
+      "headword": "lāḥasa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "lick",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "gäbätä laḥḥāsa",
+              "translation": "ring finger",
+              "literal_translation": "that which licks the table",
+              "cross_references": [
+                "gäbätä"
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "Som. far murdiso",
+              "translation": "index",
+              "literal_translation": "the finger of the licking",
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Ar.",
+                "word": "laḥisa",
+                "meaning": "lick"
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "ላሐሳ lāḥasä",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "lāḥasä",
+                "meaning": null
+              },
+              {
+                "language": "Te.",
+                "word": "lāḥasa",
+                "meaning": null
+              },
+              {
+                "language": "Arg.",
+                "word": "lāḥasa",
+                "meaning": null
+              },
+              {
+                "language": "Amh. Gur.",
+                "word": "*lasä",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "for the meaning, cf. Som. far murdiso 'index', lit. 'the finger of the licking'"
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "gäbätä"
+        }
+      ],
+      "source": {
+        "page": 108,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "lēḥaṭa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "peel off the tender bark of the branch or of the tree (usually with an instrument)",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "inč̣i laḥiṭ",
+              "translation": "thin bark of tree",
+              "literal_translation": null,
+              "cross_references": [
+                "inč̣i"
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "ላሐሣ lāḥaṣä",
+                "meaning": "peel off"
+              },
+              {
+                "language": "Tna.",
+                "word": "lāḥasä",
+                "meaning": null
+              },
+              {
+                "language": "Te.",
+                "word": "lāḥaṣa",
+                "meaning": null
+              },
+              {
+                "language": "Amh.",
+                "word": "laṭä",
+                "meaning": null
+              },
+              {
+                "language": "S.",
+                "word": "lēṭätä",
+                "meaning": null
+              },
+              {
+                "language": "W.",
+                "word": "leṭätä",
+                "meaning": null
+              },
+              {
+                "language": "Z.",
+                "word": "liṭätä",
+                "meaning": null
+              },
+              {
+                "language": "En. Ed.",
+                "word": "nēṭä",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "luḥuṭ",
+          "definition": "peeled off"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "inč̣i"
+        }
+      ],
+      "source": {
+        "page": 108,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "lākäm",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "near",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Tna.",
+                "word": "läkkämä",
+                "meaning": "carry, transport"
+              },
+              {
+                "language": "Te.",
+                "word": "läkkämä",
+                "meaning": "take along"
+              }
+            ]
+          }
+        ],
+        "notes": "perhaps ... that is 'make come close'"
+      },
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "lākäm bāya",
+          "definition": "be near, be close, come close, approach"
+        },
+        {
+          "type": null,
+          "form": "lākäm āša",
+          "definition": "bring near"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 108,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "lākin",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "but",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "lākin",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 108,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "likiskis",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "who mingles in trifling matters",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 108,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    }
+  ]
+}

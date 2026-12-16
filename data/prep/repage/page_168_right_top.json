@@ -1,0 +1,222 @@
+{
+  "entries": [
+    {
+      "headword": "wänfit",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "sieve",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "compound",
+              "text": "šibo wänfit",
+              "translation": "gauze wire",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "šibo"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": null,
+          "word": null,
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "mänfe",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "mänfit",
+                "meaning": null
+              },
+              {
+                "language": "Gt.",
+                "word": "wänfit",
+                "meaning": "filter for beer"
+              },
+              {
+                "language": "Arg.",
+                "word": "wänfitä",
+                "meaning": null
+              },
+              {
+                "language": "Z.",
+                "word": "wäfit",
+                "meaning": null
+              },
+              {
+                "language": "En.",
+                "word": "wēft",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "Instrumental from the Semitic root nfy 'sift' (see näfä-tti, above). The crop also shows the abbreviations Amh., Č., and E. before Gt.; their forms are not legible in this crop."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "näfä-tti"
+        }
+      ],
+      "source": {
+        "page": 168,
+        "column": "right",
+        "raw_text": "wänfit 'sieve'; šibo wänfit 'gauze wire' (see šibo); instrumental from the Semitic root nfy 'sift' (see näfä-tti, above); Ethiopic: G. mänfe, Tna. mänfit, Amh. Č. E. Gt. wänfit 'filter for beer', Arg. wänfitä, Z. wäfit, En. wēft.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "wänäg",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "lion, hero",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "afär wänäg",
+              "translation": "strong but lazy",
+              "literal_translation": "a lion of earth",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "afär"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": null,
+          "word": null,
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": "On wänäg 'lion' in proper nouns, see Cerulli 278."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 168,
+        "column": "right",
+        "raw_text": "wänäg 'lion, hero'; afär wänäg 'strong but lazy', lit. 'a lion of earth' (see afär); on wänäg 'lion' in proper nouns, see Cerulli 278.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "wäntäf",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "mat of grass",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "wäri wäntäf",
+              "translation": "threshold",
+              "literal_translation": "mat of grass of the doorframe",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "wäri"
+                }
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "wäntäf inči",
+              "translation": "board of wood above the upper doorframe where the mat of grass is kept",
+              "literal_translation": "the wood of the mat of grass",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "inči"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": null,
+          "word": null,
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "mänsäf",
+                "meaning": "mat"
+              },
+              {
+                "language": "Tna.",
+                "word": "mänsaf",
+                "meaning": "mat"
+              },
+              {
+                "language": "Amh.",
+                "word": "mäntaf",
+                "meaning": "mat"
+              }
+            ]
+          }
+        ],
+        "notes": "From the Ethiopic root [unclear] 'spread out, a carpet' (see [unclear])."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 168,
+        "column": "right",
+        "raw_text": "wäntäf 'mat of grass'; wäri wäntäf 'threshold', lit. 'mat of grass of the doorframe' (see wäri); wäntäf inči 'board of wood above the upper doorframe where the mat of grass is kept', lit. 'the wood of the mat of grass' (see inči); G. mänsäf 'mat', Tna. mänsaf, Amh. mäntaf; from the Ethiopic root [unclear] 'spread out, a carpet' (see [unclear]).",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "entries": [
+    {
+      "headword": "mī",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "water",
+          "part_of_speech": null,
+          "usage_notes": "[unclear] headword gloss not visible in this crop; inferred from the water cognates and the phrases mī qala / mīy zäfäğubo",
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "mī qala",
+              "translation": "be shrewd and do impossible things",
+              "literal_translation": "roast water (which is impossible)",
+              "cross_references": []
+            },
+            {
+              "type": "phrase",
+              "text": "mīy zäfäğubo",
+              "translation": "dirty",
+              "literal_translation": "a person on whom one uses up water",
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Heb.",
+                "word": "may-im",
+                "meaning": "water"
+              },
+              {
+                "language": "Ar.",
+                "word": "māʾ",
+                "meaning": "water"
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "may",
+                "meaning": "water"
+              },
+              {
+                "language": "Te.",
+                "word": "may",
+                "meaning": "water"
+              },
+              {
+                "language": "Tna.",
+                "word": "may",
+                "meaning": "water"
+              },
+              {
+                "language": "S.",
+                "word": "mäy",
+                "meaning": "water"
+              },
+              {
+                "language": "W.",
+                "word": "mäy",
+                "meaning": "water"
+              },
+              {
+                "language": "Z.",
+                "word": "may",
+                "meaning": "water"
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "qala"
+        },
+        {
+          "type": "see",
+          "target": "fäğa"
+        }
+      ],
+      "source": {
+        "page": 110,
+        "column": "right",
+        "raw_text": "mī qala ‘be shrewd and do impossible things’, lit. ‘roast water’ (which is impossible), see qala; mīy zäfäğubo ‘dirty’, lit. ‘a person on whom one uses up water’ (see fäğa); Sem. Heb. may-im ‘water’, Ar. mā’; Ethiopic: G. ማይ may, Te. Tna. may, S. W. mäy, Z. may.",
+        "confidence": 0.75,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "mō",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "or (in a question)",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "mō-wa",
+              "translation": "or",
+              "literal_translation": null,
+              "cross_references": []
+            },
+            {
+              "type": "phrase",
+              "text": "mōwa ... mōwa",
+              "translation": "either ... or",
+              "literal_translation": null,
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Ar.",
+                "word": "ʾam",
+                "meaning": "or"
+              },
+              {
+                "language": "Heb.",
+                "word": "ʾim",
+                "meaning": "or"
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "(wä)mima",
+                "meaning": "or"
+              },
+              {
+                "language": "Te.",
+                "word": "ma",
+                "meaning": "or"
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 110,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "mēʾ",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "no!",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 110,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "muʾaxxar",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "the first period of the bäyäg-season",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "muʾaxxar",
+          "meaning": "the belated",
+          "notes": "(name of star) called in the Arabic calendar ʾal-farğ ʾattānī (see Landberg 1904)"
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see_also",
+          "target": "muqaddam"
+        }
+      ],
+      "source": {
+        "page": 110,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "mäʾaltu, mältu",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "day (in daytime)",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "mäʾalt",
+                "meaning": "day"
+              },
+              {
+                "language": "Tna.",
+                "word": "mäʾalti",
+                "meaning": "day"
+              },
+              {
+                "language": "Te.",
+                "word": "mäʿal",
+                "meaning": "day"
+              },
+              {
+                "language": "S.",
+                "word": "mält",
+                "meaning": "day"
+              },
+              {
+                "language": "W.",
+                "word": "mʷalt",
+                "meaning": "day"
+              },
+              {
+                "language": "Z.",
+                "word": "mäya",
+                "meaning": "day"
+              },
+              {
+                "language": "A.",
+                "word": "may",
+                "meaning": "day"
+              }
+            ]
+          }
+        ],
+        "notes": "from the Ethiopic root wʾl ‘spend the day’ with the morpheme m-"
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "wäʾala"
+        },
+        {
+          "type": "see",
+          "target": "mōy"
+        }
+      ],
+      "source": {
+        "page": 110,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}
