@@ -1,0 +1,1034 @@
+{
+  "biggest_overlaps": [
+    {
+      "a": "results/example_bank.jsonl",
+      "b": "results/parallel_corpus.jsonl",
+      "shared": 20866
+    },
+    {
+      "a": "results/parallel_corpus.jsonl",
+      "b": "results/sentence_pairs.jsonl",
+      "shared": 9435
+    },
+    {
+      "a": "results/example_bank.jsonl",
+      "b": "results/sentence_pairs.jsonl",
+      "shared": 9416
+    },
+    {
+      "a": "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl",
+      "b": "results/parallel_corpus.jsonl",
+      "shared": 658
+    },
+    {
+      "a": "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl",
+      "b": "results/example_bank.jsonl",
+      "shared": 630
+    },
+    {
+      "a": "catalog_2026_more/aligned/salat_latin__salat_sabai.jsonl",
+      "b": "catalog_2026_more/aligned/salat_sabai.jsonl",
+      "shared": 436
+    },
+    {
+      "a": "catalog_2026_more/aligned/asas_latin__asas_sabi.jsonl",
+      "b": "catalog_2026_more/aligned/asas_sabi.jsonl",
+      "shared": 95
+    },
+    {
+      "a": "catalog_2026_more/aligned/asas_latin__asas_sabi.jsonl",
+      "b": "catalog_2026_more/aligned/salat_latin__salat_sabai.jsonl",
+      "shared": 1
+    },
+    {
+      "a": "catalog_2026_more/aligned/asas_latin__asas_sabi.jsonl",
+      "b": "catalog_2026_more/aligned/salat_sabai.jsonl",
+      "shared": 1
+    },
+    {
+      "a": "catalog_2026_more/aligned/asas_sabi.jsonl",
+      "b": "catalog_2026_more/aligned/salat_latin__salat_sabai.jsonl",
+      "shared": 1
+    },
+    {
+      "a": "catalog_2026_more/aligned/asas_sabi.jsonl",
+      "b": "catalog_2026_more/aligned/salat_sabai.jsonl",
+      "shared": 1
+    },
+    {
+      "a": "results/hararibooks_harari.jsonl",
+      "b": "results/sentence_pairs.jsonl",
+      "shared": 1
+    }
+  ],
+  "by_confidence": {
+    "high": 22586,
+    "low": 7,
+    "medium": 14011
+  },
+  "by_lang": {
+    "am": 15912,
+    "ar": 6,
+    "en": 11062,
+    "om": 8594,
+    "other": 1030
+  },
+  "by_origin": {
+    "catalog_2026/aligned/2010_literature_of_harar.jsonl": {
+      "containment_dropped": 0,
+      "exact_merged_away": 0,
+      "input_rows": 13,
+      "kept_records_containing_origin": 13,
+      "kept_records_primary_origin": 13,
+      "mapped_records": 13,
+      "provenance_entries": 13,
+      "skipped_rows": 0
+    },
+    "catalog_2026/aligned/hamzazafer_old_harari.jsonl": {
+      "containment_dropped": 0,
+      "exact_merged_away": 0,
+      "input_rows": 4,
+      "kept_records_containing_origin": 4,
+      "kept_records_primary_origin": 4,
+      "mapped_records": 4,
+      "provenance_entries": 4,
+      "skipped_rows": 0
+    },
+    "catalog_2026/aligned/history_of_harar_and_harari.jsonl": {
+      "containment_dropped": 0,
+      "exact_merged_away": 0,
+      "input_rows": 5,
+      "kept_records_containing_origin": 5,
+      "kept_records_primary_origin": 5,
+      "mapped_records": 5,
+      "provenance_entries": 5,
+      "skipped_rows": 0
+    },
+    "catalog_2026/aligned/riddles_hibiri_wa_gibery.jsonl": {
+      "containment_dropped": 3,
+      "exact_merged_away": 0,
+      "input_rows": 572,
+      "kept_records_containing_origin": 569,
+      "kept_records_primary_origin": 569,
+      "mapped_records": 572,
+      "provenance_entries": 569,
+      "skipped_rows": 0
+    },
+    "catalog_2026_more/aligned/asas_latin__asas_sabi.jsonl": {
+      "containment_dropped": 42,
+      "exact_merged_away": 4,
+      "input_rows": 99,
+      "kept_records_containing_origin": 53,
+      "kept_records_primary_origin": 53,
+      "mapped_records": 99,
+      "provenance_entries": 53,
+      "skipped_rows": 0
+    },
+    "catalog_2026_more/aligned/asas_sabi.jsonl": {
+      "containment_dropped": 0,
+      "exact_merged_away": 99,
+      "input_rows": 99,
+      "kept_records_containing_origin": 53,
+      "kept_records_primary_origin": 0,
+      "mapped_records": 99,
+      "provenance_entries": 53,
+      "skipped_rows": 0
+    },
+    "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": {
+      "containment_dropped": 634,
+      "exact_merged_away": 110,
+      "input_rows": 2108,
+      "kept_records_containing_origin": 1403,
+      "kept_records_primary_origin": 1364,
+      "mapped_records": 2108,
+      "provenance_entries": 1408,
+      "skipped_rows": 0
+    },
+    "catalog_2026_more/aligned/salat_latin__salat_sabai.jsonl": {
+      "containment_dropped": 29,
+      "exact_merged_away": 4,
+      "input_rows": 439,
+      "kept_records_containing_origin": 406,
+      "kept_records_primary_origin": 406,
+      "mapped_records": 439,
+      "provenance_entries": 409,
+      "skipped_rows": 0
+    },
+    "catalog_2026_more/aligned/salat_sabai.jsonl": {
+      "containment_dropped": 0,
+      "exact_merged_away": 439,
+      "input_rows": 439,
+      "kept_records_containing_origin": 406,
+      "kept_records_primary_origin": 0,
+      "mapped_records": 439,
+      "provenance_entries": 409,
+      "skipped_rows": 0
+    },
+    "catalog_2026_more/aligned/tajwid_sabai.jsonl": {
+      "containment_dropped": 0,
+      "exact_merged_away": 0,
+      "input_rows": 6,
+      "kept_records_containing_origin": 6,
+      "kept_records_primary_origin": 6,
+      "mapped_records": 6,
+      "provenance_entries": 6,
+      "skipped_rows": 0
+    },
+    "results/example_bank.jsonl": {
+      "containment_dropped": 1392,
+      "exact_merged_away": 17310,
+      "input_rows": 22248,
+      "kept_records_containing_origin": 15708,
+      "kept_records_primary_origin": 3537,
+      "mapped_records": 22239,
+      "provenance_entries": 21159,
+      "skipped_rows": 9
+    },
+    "results/hararibooks_harari.jsonl": {
+      "containment_dropped": 3,
+      "exact_merged_away": 1,
+      "input_rows": 25251,
+      "kept_records_containing_origin": 430,
+      "kept_records_primary_origin": 429,
+      "mapped_records": 433,
+      "provenance_entries": 430,
+      "skipped_rows": 24818
+    },
+    "results/parallel_corpus.jsonl": {
+      "containment_dropped": 5159,
+      "exact_merged_away": 7004,
+      "input_rows": 27483,
+      "kept_records_containing_origin": 19140,
+      "kept_records_primary_origin": 15319,
+      "mapped_records": 27482,
+      "provenance_entries": 20176,
+      "skipped_rows": 1
+    },
+    "results/sentence_pairs.jsonl": {
+      "containment_dropped": 2315,
+      "exact_merged_away": 9428,
+      "input_rows": 26642,
+      "kept_records_containing_origin": 22125,
+      "kept_records_primary_origin": 14899,
+      "mapped_records": 26642,
+      "provenance_entries": 22125,
+      "skipped_rows": 0
+    }
+  },
+  "by_script_style": {
+    "arabic": 2,
+    "fidel": 28154,
+    "latin_academic": 3952,
+    "latin_plain": 4343,
+    "mixed": 153
+  },
+  "containment_by_lang": {
+    "am": 3812,
+    "en": 3795,
+    "om": 1896,
+    "other": 74
+  },
+  "examples": {
+    "classifier_filled": [],
+    "containment_dropped": [
+      {
+        "confidence": "medium",
+        "harari": "ከዛቄው ኡሱዕሌ ሱት አልፊ ደረጃ፡፡",
+        "lang": "am",
+        "locator": "text/wlxWui.txt line 3058",
+        "origin": "results/hararibooks_harari.jsonl",
+        "parallel": "(ጋብቻ ማለት ደስታ - ባለስድስት ደረጃ",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "high",
+        "harari": "ላአይ ተሐይ ባይቲ",
+        "lang": "am",
+        "locator": "text/ECM__.txt lines 2771-2773",
+        "origin": "results/sentence_pairs.jsonl",
+        "parallel": "ወዲያን ወዲሕ ማለት",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "high",
+        "harari": "ሐንጉርቤ መቃነን",
+        "lang": "am",
+        "locator": "text/HarariDictionary-quraseh.txt line 2244",
+        "origin": "results/parallel_corpus.jsonl",
+        "parallel": "የሰውን እንጀራ መዝጋት",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "high",
+        "harari": "ሲናን ፈተቅ ሞሻ",
+        "lang": "am",
+        "locator": "text/ECM__.txt lines 5341-5343",
+        "origin": "results/sentence_pairs.jsonl",
+        "parallel": "ነገሩን ችላ ማለት",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "high",
+        "harari": "ኡሱእቤ መትሬገዝ",
+        "lang": "am",
+        "locator": "text/HarariDictionary-quraseh.txt line 28797",
+        "origin": "results/parallel_corpus.jsonl",
+        "parallel": "በሰው መመካት",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "medium",
+        "harari": "ኢን ገለባ ከፈት",
+        "lang": "am",
+        "locator": "text/YVr241.txt lines 17909-17912",
+        "origin": "results/sentence_pairs.jsonl",
+        "parallel": "በፍጥነት",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "high",
+        "harari": "ኢን ገለባ ከፈት",
+        "lang": "am",
+        "locator": "text/ECM__.txt lines 14417-14427",
+        "origin": "results/sentence_pairs.jsonl",
+        "parallel": "እጅግ በፈጠነ አኳሐን ኢንዶች ሴት",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "medium",
+        "harari": "ኢን ገለባ ከፈት",
+        "lang": "am",
+        "locator": "dataset.slim.json entry har:ina-galaba-kafata sense 1",
+        "origin": "results/parallel_corpus.jsonl",
+        "parallel": "ከመቅፅበት ፥ በፍጥነት",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "high",
+        "harari": "ኢን ገለባ ከፈት",
+        "lang": "am",
+        "locator": "entry har:ina-galaba-kafata sense 1",
+        "origin": "results/example_bank.jsonl",
+        "parallel": "ከመቅፅበት/ በፍጥነት",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "medium",
+        "harari": "ኣይዞ ዞለታኩትቤ",
+        "lang": "am",
+        "locator": "text/ECM__.txt lines 15219-15222",
+        "origin": "results/sentence_pairs.jsonl",
+        "parallel": "ራቁቱን",
+        "script_style": "fidel"
+      }
+    ],
+    "exact_merged": [
+      {
+        "confidence": "high",
+        "harari": "ሐለስ",
+        "lang": "am",
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 775",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 1150-1157",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "entry har:halasa sense 1",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "entry har:halasa-67efc0 sense 1",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "line 775",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "ዘፋኝ የሆኑ ወንዶች ሲዘፍኑ መሃከላቸው የሚያስቀምጧት ሴት",
+        "records": 3
+      },
+      {
+        "confidence": "high",
+        "harari": "ሐለስ ሞረድ",
+        "lang": "am",
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 782",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 1158-1166",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "entry har:halasa-morada sense 1",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "line 782",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "ማወደስ (አንድን ሴት ዘፋኝ ወንዶች መሃከላቸው በማስቀመጥ)",
+        "records": 3
+      },
+      {
+        "confidence": "high",
+        "harari": "ሐለስ አረዴ",
+        "lang": "am",
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 790",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 1167-1172",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "page 2",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "entry har:halasa-arade sense 1",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "line 790",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "1.አወደሷት 2.ሰደቧት (ዘይቤያዊ አባባል)",
+        "records": 3
+      },
+      {
+        "confidence": "high",
+        "harari": "ሐለባ",
+        "lang": "am",
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 795",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 1173-1176",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "line 795",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "አለበ",
+        "records": 3
+      },
+      {
+        "confidence": "high",
+        "harari": "ሐለብ",
+        "lang": "am",
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 799",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 1177-1181",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "line 799",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "ሉጫ",
+        "records": 3
+      },
+      {
+        "confidence": "high",
+        "harari": "ሐለብ ረግጋጣ",
+        "lang": "am",
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 803",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 1182-1185",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "line 803",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "ከርዳዳ ፀጉር",
+        "records": 3
+      },
+      {
+        "confidence": "high",
+        "harari": "ሓለት",
+        "lang": "am",
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 807",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 1186-1190",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "line 807",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "ሁኔታ",
+        "records": 3
+      },
+      {
+        "confidence": "high",
+        "harari": "ሐለንጋ",
+        "lang": "am",
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 811",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 1191-1194",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "line 811",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "አለንጋ",
+        "records": 3
+      },
+      {
+        "confidence": "high",
+        "harari": "ሐለኝ",
+        "lang": "am",
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 815",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 1195-1198",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "line 815",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "አለኝ",
+        "records": 3
+      },
+      {
+        "confidence": "high",
+        "harari": "ሐለው ባያ",
+        "lang": "am",
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 819",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 1199-1203",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "line 819",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "ሹልክ አለ",
+        "records": 3
+      }
+    ],
+    "lang_conflicts": [
+      {
+        "harari": "ረሐባ",
+        "kept": "am",
+        "languages": [
+          "am",
+          "en"
+        ],
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 13271",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "dataset.slim.json entry har:rahaba-03d167 sense 2",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 15870-15873",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "entry har:rahaba-03d167 sense 1",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "entry har:rahaba-03d167 sense 2",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "line 13271",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "ራበ"
+      },
+      {
+        "harari": "ረገፋ",
+        "kept": "am",
+        "languages": [
+          "am",
+          "en"
+        ],
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 13572",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "dataset.slim.json entry har:ragafa-d2e837 sense 1",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 16221-16224",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "entry har:ragafa-d2e837 sense 1",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "entry har:ragafa-d2e837 sense 2",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "line 13572",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "ረገፈ"
+      },
+      {
+        "harari": "ረፈዳ",
+        "kept": "am",
+        "languages": [
+          "am",
+          "en"
+        ],
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 13612",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "dataset.slim.json entry har:rafada sense 1",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 16269-16273",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "entry har:rafada sense 1",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "entry har:rafada sense 2",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "line 13612",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "ረፈደ"
+      },
+      {
+        "harari": "ሩቡእ",
+        "kept": "am",
+        "languages": [
+          "am",
+          "en"
+        ],
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 13810",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "dataset.slim.json entry har:rubua sense 2",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 16503-16507",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "entry har:rubua sense 1",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "entry har:rubua sense 2",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "line 13810",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "ሩብ"
+      },
+      {
+        "harari": "ራጥ",
+        "kept": "am",
+        "languages": [
+          "am",
+          "en"
+        ],
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 14252",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "dataset.slim.json entry har:rata-21c6b4 sense 1",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/HarariDictionary-quraseh.txt lines 14252-14255",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "entry har:rata-21c6b4 sense 1",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "entry har:rata-21c6b4 sense 2",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "line 14252",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "ረመጥ"
+      },
+      {
+        "harari": "ሮሐቃ",
+        "kept": "am",
+        "languages": [
+          "am",
+          "en"
+        ],
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 14314",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "dataset.slim.json entry har:rohaqa-0f2d2b sense 2",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/HarariDictionary-quraseh.txt lines 14314-14317",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "entry har:rohaqa-0f2d2b sense 1",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "entry har:rohaqa-0f2d2b sense 2",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "line 14314",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "ራቀ"
+      },
+      {
+        "harari": "ጉዶር",
+        "kept": "am",
+        "languages": [
+          "am",
+          "en"
+        ],
+        "origins": [
+          {
+            "locator": "text/HarariDictionary-quraseh.txt line 41042",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "dataset.slim.json entry har:gudora sense 1",
+            "origin": "results/parallel_corpus.jsonl"
+          },
+          {
+            "locator": "text/Jv7msq.txt lines 48758-48761",
+            "origin": "results/sentence_pairs.jsonl"
+          },
+          {
+            "locator": "entry har:gudora sense 1",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "entry har:gudora sense 2",
+            "origin": "results/example_bank.jsonl"
+          },
+          {
+            "locator": "line 41042",
+            "origin": "results/example_bank.jsonl"
+          }
+        ],
+        "parallel": "ረጅም"
+      }
+    ],
+    "source_label_overrode_classifier": [
+      {
+        "confidence": "medium",
+        "harari": "ሀ. አትኺትሉማ __________________ ኮኦታኝ ሚጋጅ ኮኦታኝ ለኽ ሞረዴ",
+        "lang": "am",
+        "locator": "files/4ZAVH4.pdf line 4026",
+        "origin": "results/hararibooks_harari.jsonl",
+        "parallel": "አሉ ናጂ ዋ አሚር አሉ Page 118",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "medium",
+        "harari": "ለጋ ለጋ አሻ",
+        "lang": "am",
+        "locator": "text/ECM__.txt lines 2471-2474",
+        "origin": "results/sentence_pairs.jsonl",
+        "parallel": "ገና ጨዋታ",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "medium",
+        "harari": "ላሕ አሼወ",
+        "lang": "am",
+        "locator": "text/YVr241.txt lines 3188-3192",
+        "origin": "results/sentence_pairs.jsonl",
+        "parallel": "ላሕቤ ተረኸባ",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "medium",
+        "harari": "ሐለዉ ኣሻ",
+        "lang": "am",
+        "locator": "text/YVr241.txt lines 303-308",
+        "origin": "results/sentence_pairs.jsonl",
+        "parallel": "ይዞ አፈተለከ",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "high",
+        "harari": "ሐንጉልላ መብለእ",
+        "lang": "am",
+        "locator": "entry har:hanagulala-mabalaa sense 1",
+        "origin": "results/example_bank.jsonl",
+        "parallel": "አንጎል ማሰጨነቅ",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "medium",
+        "harari": "ሐንጉልላ መብለእ",
+        "lang": "am",
+        "locator": "dataset.slim.json entry har:hanagulala-mabalaa sense 1",
+        "origin": "results/parallel_corpus.jsonl",
+        "parallel": "አንጎል ማስጨነቅ",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "high",
+        "harari": "ሐጪ ቁማይ",
+        "lang": "am",
+        "locator": "entry har:haci-qumaya sense 1",
+        "origin": "results/example_bank.jsonl",
+        "parallel": "አስናቂ/ ጨቅጫቃ",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "high",
+        "harari": "ሐጬው",
+        "lang": "am",
+        "locator": "corpus/harari_oromo_amharic.jsonl page 29",
+        "origin": "results/parallel_corpus.jsonl",
+        "parallel": "ቆጨው",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "high",
+        "harari": "ሑባብ ሼልዲ",
+        "lang": "am",
+        "locator": "text/HarariDictionary-quraseh.txt line 3133",
+        "origin": "results/parallel_corpus.jsonl",
+        "parallel": "አባ ጨጓሬ",
+        "script_style": "fidel"
+      },
+      {
+        "confidence": "high",
+        "harari": "ሒላል (ጨረቃ)",
+        "lang": "am",
+        "locator": "text/HarariDictionary-quraseh.txt line 3332",
+        "origin": "results/parallel_corpus.jsonl",
+        "parallel": "ጨረቃ",
+        "script_style": "fidel"
+      }
+    ]
+  },
+  "generated_by": "harari_ctx.master_parallel",
+  "lang_tag_source": {
+    "source_label": 66819
+  },
+  "limits": [
+    "Translation languages are partly heuristic: a source label wins when it has one, otherwise harari_ctx.langtag fills the tag and the origins entry records which cue fired.",
+    "'translit' labels are mapped to 'other': they are Harari transliterations, not a translation language.",
+    "Containment can drop a legitimate short pair: a Harari fragment that is a strict substring of a longer kept pair in the same language is removed even when it is a real independent example.",
+    "Containment compares normalized Harari text literally, not token boundaries, so a short word inside a longer word also counts.",
+    "harari_norm is a matching key (diacritics and case folded); the original harari field is what should be displayed.",
+    "example_bank rows without a translation are skipped, not invented.",
+    "hararibooks rows are included only when paired_translation is present; the source provides no alignment confidence, so those pairs are 'medium'.",
+    "Catalog origins are read-only external paths; only their aligned pairs enter this corpus, never the raw book text."
+  ],
+  "overlap_matrix": {
+    "catalog_2026/aligned/2010_literature_of_harar.jsonl": {
+      "catalog_2026/aligned/2010_literature_of_harar.jsonl": 13
+    },
+    "catalog_2026/aligned/hamzazafer_old_harari.jsonl": {
+      "catalog_2026/aligned/hamzazafer_old_harari.jsonl": 4
+    },
+    "catalog_2026/aligned/history_of_harar_and_harari.jsonl": {
+      "catalog_2026/aligned/history_of_harar_and_harari.jsonl": 5
+    },
+    "catalog_2026/aligned/riddles_hibiri_wa_gibery.jsonl": {
+      "catalog_2026/aligned/riddles_hibiri_wa_gibery.jsonl": 572
+    },
+    "catalog_2026_more/aligned/asas_latin__asas_sabi.jsonl": {
+      "catalog_2026_more/aligned/asas_latin__asas_sabi.jsonl": 95,
+      "catalog_2026_more/aligned/asas_sabi.jsonl": 95,
+      "catalog_2026_more/aligned/salat_latin__salat_sabai.jsonl": 1,
+      "catalog_2026_more/aligned/salat_sabai.jsonl": 1
+    },
+    "catalog_2026_more/aligned/asas_sabi.jsonl": {
+      "catalog_2026_more/aligned/asas_latin__asas_sabi.jsonl": 95,
+      "catalog_2026_more/aligned/asas_sabi.jsonl": 95,
+      "catalog_2026_more/aligned/salat_latin__salat_sabai.jsonl": 1,
+      "catalog_2026_more/aligned/salat_sabai.jsonl": 1
+    },
+    "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": {
+      "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": 2093,
+      "results/example_bank.jsonl": 630,
+      "results/parallel_corpus.jsonl": 658
+    },
+    "catalog_2026_more/aligned/salat_latin__salat_sabai.jsonl": {
+      "catalog_2026_more/aligned/asas_latin__asas_sabi.jsonl": 1,
+      "catalog_2026_more/aligned/asas_sabi.jsonl": 1,
+      "catalog_2026_more/aligned/salat_latin__salat_sabai.jsonl": 436,
+      "catalog_2026_more/aligned/salat_sabai.jsonl": 436
+    },
+    "catalog_2026_more/aligned/salat_sabai.jsonl": {
+      "catalog_2026_more/aligned/asas_latin__asas_sabi.jsonl": 1,
+      "catalog_2026_more/aligned/asas_sabi.jsonl": 1,
+      "catalog_2026_more/aligned/salat_latin__salat_sabai.jsonl": 436,
+      "catalog_2026_more/aligned/salat_sabai.jsonl": 436
+    },
+    "catalog_2026_more/aligned/tajwid_sabai.jsonl": {
+      "catalog_2026_more/aligned/tajwid_sabai.jsonl": 6
+    },
+    "results/example_bank.jsonl": {
+      "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": 630,
+      "results/example_bank.jsonl": 20866,
+      "results/parallel_corpus.jsonl": 20866,
+      "results/sentence_pairs.jsonl": 9416
+    },
+    "results/hararibooks_harari.jsonl": {
+      "results/hararibooks_harari.jsonl": 433,
+      "results/sentence_pairs.jsonl": 1
+    },
+    "results/parallel_corpus.jsonl": {
+      "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": 658,
+      "results/example_bank.jsonl": 20866,
+      "results/parallel_corpus.jsonl": 25977,
+      "results/sentence_pairs.jsonl": 9435
+    },
+    "results/sentence_pairs.jsonl": {
+      "results/example_bank.jsonl": 9416,
+      "results/hararibooks_harari.jsonl": 1,
+      "results/parallel_corpus.jsonl": 9435,
+      "results/sentence_pairs.jsonl": 26642
+    }
+  },
+  "schema": [
+    "harari",
+    "parallel",
+    "lang",
+    "origin",
+    "locator",
+    "confidence",
+    "script_style",
+    "harari_norm",
+    "origins"
+  ],
+  "skipped_by_reason": {
+    "results/example_bank.jsonl": {
+      "empty_normalized_side": 1,
+      "no_translation": 8
+    },
+    "results/hararibooks_harari.jsonl": {
+      "no_paired_translation": 24818
+    },
+    "results/parallel_corpus.jsonl": {
+      "empty_normalized_side": 1
+    }
+  },
+  "sources": [
+    "catalog_2026/aligned/2010_literature_of_harar.jsonl",
+    "catalog_2026/aligned/hamzazafer_old_harari.jsonl",
+    "catalog_2026/aligned/history_of_harar_and_harari.jsonl",
+    "catalog_2026/aligned/riddles_hibiri_wa_gibery.jsonl",
+    "catalog_2026_more/aligned/asas_latin__asas_sabi.jsonl",
+    "catalog_2026_more/aligned/asas_sabi.jsonl",
+    "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl",
+    "catalog_2026_more/aligned/salat_latin__salat_sabai.jsonl",
+    "catalog_2026_more/aligned/salat_sabai.jsonl",
+    "catalog_2026_more/aligned/tajwid_sabai.jsonl",
+    "results/example_bank.jsonl",
+    "results/hararibooks_harari.jsonl",
+    "results/parallel_corpus.jsonl",
+    "results/sentence_pairs.jsonl"
+  ],
+  "totals": {
+    "after_exact_dedupe": 46181,
+    "containment_dropped": 9577,
+    "exact_groups": 46181,
+    "exact_merged_away": 34399,
+    "identity_pairs": 0,
+    "input_rows": 105408,
+    "label_vs_classifier_disagreements": 23280,
+    "mapped_records": 80580,
+    "provenance_entries": 66819,
+    "reconcile_note": "unique_pairs + exact_merged_away + containment_dropped == mapped_records",
+    "reconciles": true,
+    "records_with_classifier_filled_tag": 0,
+    "skipped_rows": 24828,
+    "unique_pairs": 36604
+  }
+}
