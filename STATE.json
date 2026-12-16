@@ -1,21 +1,30 @@
 {
-  "updated": "2026-12-16T01:30Z",
+  "updated": "2026-12-16T04:35Z",
   "mode": "handoff sessions + parallel worker pool (AX is the PM)",
   "running": {},
   "long_running_jobs": {
-    "scanned_books_language_check": "harari project, external_sources/language_check.py --batch 10 --workers 1, persisted, ~3 rows/min, ~5,500 rows to go, appends to external_sources/check/scanned_books.jsonl"
+    "scanned_books_language_check": "harari project, external_sources/language_check.py --batch 10 --workers 1, persisted, ~3 rows/min, ~4,700 rows to go, appends to external_sources/check/scanned_books.jsonl"
   },
-  "merged_state": "all deliverables merged up to 9c39274; 796 unit tests green; docs/night_report.md has the one-screen summary, docs/report.md the full technical report",
-  "next": "awaiting Ash's decisions - the worker queue has nothing independent and valuable left",
+  "merged_state": "all deliverables merged up to 5d497c5; 796 unit tests green; docs/night_report.md = one-screen summary, docs/report.md = full technical report",
+  "applied_to_harari_project": {
+    "harari": "783e131 adopt: pages 55/65/107 + parallel pair drops (572 positions)",
+    "dictionary-engine": "ae72e43 adopt: reconciled pages 55/65/107 + alias index",
+    "build": "31,745 entries, 0 duplicate ids, index coverage 0.929959, 35 engine tests OK",
+    "not_pushed_not_deployed": true
+  },
+  "next": "nothing independent left in the queue: the remaining backlog needs Ash's decisions",
   "blocked_on_ash": [
     "which lexicon is canonical for corpus.harar.dev (23,293-cluster seed vs 19,131 export) + 7 more integration questions",
     "whether to work the 1,035-item script review queue (tool ready: docs/script_review.html)",
     "a 200-entry human gold sample",
     "archive restore in the harari project (8,483 archived rows judged Harari/mixed - owner's call)",
-    "adopting re-extracted pages 55/65/107; applying the 286 pair drops and 12 alias corrections; reviewing the 64 uncertain index rows",
+    "push/deploy the adopted harari changes when ready",
+    "reviewing the 64 uncertain index rows",
     "ingesting the friends' teaching chat into the harari project"
   ],
   "done_recently": [
+    "adoption applied to the harari project: 3 reconciled pages, 12 aliases + by_alias index, 572 bad pair positions removed; dataset rebuilt at 31,745 entries with 0 duplicate ids",
+    "adoption proven first by a real build in a throwaway copy (index coverage 0.928685 -> 0.929959)",
     "night wave: eval stability, pair review + better checker, backup/dataset-gap reconciliation, live drift, page completeness, 69-job re-extraction, index-gap classification - all merged with artifacts",
     "Contextmaxxing entry submitted by Ash (repo public, X post, form) - recorded in SUBMISSION.md",
     "corpus.harar.dev: Amharic/English rows archived - 3,026 in the seed files, 1,502 in the live DB (nothing deleted)",
@@ -26,9 +35,10 @@
     "temperature must be omitted or 1; reasoning burns max_tokens - use >= 16000 for long-context tasks; batch items when one request would reason too long",
     "whole dataset compact view = 2.33M chars = 1,536,188 prompt tokens, one request",
     "subagents write into the main tree uncommitted - never judge the suite from a half-written child's files; commit only after the completion message",
-    "opencode workers commit in their own worktree (detached HEAD) - merge by sha",
+    "opencode workers commit in their own worktree (detached HEAD) - merge by sha; when a task explicitly targets another repo they can run there directly",
     "run 1-3 opencode workers + 1-2 subagents; more thrashes the laptop and the free model",
     "single model passes are unreliable on script choices (45.5% agreement between passes): prefer deterministic evidence, send the rest to review",
-    "pkill self-matches: kill background jobs by explicit PID (process listing first), never pkill -f with a pattern that appears in your own command line"
+    "pkill self-matches: kill background jobs by explicit PID (process listing first), never pkill -f with a pattern that appears in your own command line",
+    "the alias index is a post-build data patch for now: the next scripts/build.py overwrites it until by_alias_normalized becomes a build-time index"
   ]
 }
