@@ -1,0 +1,266 @@
+{
+  "entries": [
+    {
+      "headword": "mār",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "[unclear] The beginning of the entry is cut off above this crop; visible material: mār āča 'clean the ears', lit. 'take out the wax'.",
+          "part_of_speech": null,
+          "usage_notes": "Partial entry; the main gloss of the headword is not visible.",
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "mār āča",
+              "translation": "clean the ears",
+              "literal_translation": "take out the wax",
+              "cross_references": [
+                "āča"
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "mäʿar",
+                "meaning": "honey"
+              },
+              {
+                "language": "Te.",
+                "word": "mäʿar",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "mäʿar",
+                "meaning": null
+              },
+              {
+                "language": "Amh.",
+                "word": "mar",
+                "meaning": null
+              },
+              {
+                "language": "Č.",
+                "word": "mar",
+                "meaning": "beeswax"
+              },
+              {
+                "language": "En.",
+                "word": "maʾar",
+                "meaning": null
+              },
+              {
+                "language": "Ed.",
+                "word": "maʾar",
+                "meaning": null
+              },
+              {
+                "language": "Go.",
+                "word": "mwär",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "The Gəʿəz form is printed in Ethiopic script and is not reliably legible in this crop; only G. ('honey') and Č. ('beeswax') carry glosses in the visible text."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "āča"
+        }
+      ],
+      "source": {
+        "page": 118,
+        "column": "left",
+        "raw_text": "mār āča 'clean the ears', lit. 'take out the wax' (see āča); G. mäʿar 'honey', Te. Tna. mäʿar, Amh. mar, Č. mar 'beeswax', En. Ed. maʾar, Go. mwär.",
+        "confidence": 0.55,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "mīri",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "taxes, dues, custom duties",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Turkish",
+          "word": "mīri",
+          "meaning": null,
+          "notes": "through Arabic mīri, going back to Ar. ʾamīriyy 'tax due to the sovereign'"
+        },
+        "cognates": [],
+        "notes": "also in Som. mīri"
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 118,
+        "column": "left",
+        "raw_text": "mīri 'taxes, dues, custom duties'; from Turkish mīri through Arabic mīri going back to Ar. ʾamīriyy 'tax due to the sovereign'; also in Som. mīri.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "märäbräba, märbäräba",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "loft to the right of the entrance where objects are stored",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Amh.",
+                "word": "räbärräbä",
+                "meaning": "stack up piles of wood"
+              },
+              {
+                "language": "Tna.",
+                "word": "räbäbä",
+                "meaning": "place in a row (f. in. pieces of wood)"
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 118,
+        "column": "left",
+        "raw_text": "märäbräba, märbäräba 'loft to the right of the entrance where objects are stored'; Amh. räbärräbä 'stack up piles of wood', Tna. räbäbä 'place in a row (f. in. pieces of wood)'.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "(ūd) märbäräb",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "light rain during the rainy season",
+          "part_of_speech": null,
+          "usage_notes": "literally 'that which waters the threshing field'",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "from (a)rbäräba 'to water, sprinkle' (see below), and ūd 'threshing field' (see above)"
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "(a)rbäräba"
+        },
+        {
+          "type": "see",
+          "target": "ūd"
+        }
+      ],
+      "source": {
+        "page": 118,
+        "column": "left",
+        "raw_text": "(ūd) märbäräb 'light rain during the rainy season'; lit. 'that which waters the threshing field', from (a)rbäräba 'to water, sprinkle' (see below), and ūd 'threshing field' (see above).",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "märäči",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "bowels, intestines",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "S.",
+                "word": "märäčče",
+                "meaning": null
+              },
+              {
+                "language": "W.",
+                "word": "märäčče",
+                "meaning": null
+              },
+              {
+                "language": "Z.",
+                "word": "märäč",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "The source prints 'S. W. märäčče, Z. märäč'; the continuation ('probably from ...') is cut off at the bottom of the crop."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 118,
+        "column": "left",
+        "raw_text": "märäči 'bowels, intestines'; S. W. märäčče, Z. märäč; probably from",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

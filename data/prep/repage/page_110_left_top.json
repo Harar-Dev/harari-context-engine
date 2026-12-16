@@ -1,0 +1,181 @@
+{
+  "entries": [
+    {
+      "headword": "läyli",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "night",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "nisfi läyli",
+              "translation": "midnight",
+              "literal_translation": "middle of night",
+              "cross_references": [
+                "nisfi"
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Ar.",
+                "word": "layl",
+                "meaning": null
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "ለሊት lelit",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "läyti",
+                "meaning": null
+              },
+              {
+                "language": "Te.",
+                "word": "lali",
+                "meaning": null
+              },
+              {
+                "language": "Amh.",
+                "word": "let",
+                "meaning": null
+              },
+              {
+                "language": "Gaf.",
+                "word": "litä",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "nisfi"
+        }
+      ],
+      "source": {
+        "page": 110,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "lōz",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "ground nut",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "lawz",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 110,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "lāzəm, lāzim",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "head of a locality, who is in charge of the mosque, caller to prayer",
+          "part_of_speech": null,
+          "usage_notes": "the 'caller to prayer' is called lāzəm because the head of the locality is often the caller",
+          "examples": [
+            {
+              "type": "compound",
+              "text": "lāzəm atäwāq",
+              "translation": "cock who crows and wakes up people",
+              "literal_translation": null,
+              "cross_references": [
+                "atäwāq"
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "lāzim",
+          "meaning": "who sticks to something, does something continuously",
+          "notes": "lazzama 'hold responsible', mulāzim 'lieutenant'"
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": "noun",
+          "form": "lāzimmät",
+          "definition": "function of the lāzim"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "atäwāq"
+        }
+      ],
+      "source": {
+        "page": 110,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    }
+  ]
+}

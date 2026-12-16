@@ -1,0 +1,1270 @@
+{
+ "page": 120,
+ "entries": [
+  {
+   "headword": "mäṭärä(m)",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "[unclear] continuation of the preceding entry; only comparative forms are visible in this crop",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "E.",
+        "word": "mättärä-m",
+        "meaning": null
+       },
+       {
+        "language": "En.",
+        "word": "mäʾärä",
+        "meaning": null
+       },
+       {
+        "language": "Gt.",
+        "word": "mäyatärä",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Crop begins mid-entry; the headword form mäṭärä(m) is followed only by comparative forms."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": "mäṭärä(m), E. mättärä-m, En. mä'ärä, Gt. mäyatärä.",
+    "confidence": 0.6,
+    "method": "ocr+vision",
+    "crop": "page_120_left_top"
+   }
+  },
+  {
+   "headword": "märṭo",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "loincloth reaching the knees",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "märṭo",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Te.",
+        "word": "mäharot",
+        "meaning": "girdle"
+       }
+      ]
+     }
+    ],
+    "notes": "From Ga. märṭo; perhaps also Te. mäharot 'girdle'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": "märṭo 'loincloth reaching the knees'; from Ga. märṭo; perhaps also Te. mäharot 'girdle'.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_left_top"
+   }
+  },
+  {
+   "headword": "(a)mrāṭāsa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "tear off with force",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "From the root mṭs with lengthened r."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "bāṭāsa"
+    }
+   ],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": "(a)mrāṭāsa 'tear off with force'; from the root mṭs with lengthened r; for mṭs, see bāṭāsa, above.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_left_top"
+   }
+  },
+  {
+   "headword": "marawaḥa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "fan",
+     "part_of_speech": "noun",
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "mirwaḥa",
+     "meaning": null,
+     "notes": "plural marāwīḥ"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": "marawaḥa 'fan' (n.); from Ar. mirwaḥa, pl. marāwīḥ.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_left_top"
+   }
+  },
+  {
+   "headword": "murāyāt",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "mirror",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "mirʾā(t)",
+     "meaning": null,
+     "notes": "also marāya"
+    },
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Som.",
+        "word": "murriyad",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Also in Som. murriyad."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": "murāyāt 'mirror'; from Ar. mir'ā(t), marāya; also in Som. murriyad.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_left_top"
+   }
+  },
+  {
+   "headword": "mässä",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "equal, together",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "mässä mässä",
+       "translation": "even, equal",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "compound",
+       "text": "mässä-be",
+       "translation": "together",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "phrase",
+       "text": "mässä mässä xāna",
+       "translation": "become equal",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "phrase",
+       "text": "mässä mässä āša",
+       "translation": "flatten, make equal, level off",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ethiopic",
+        "word": "msl",
+        "meaning": "be like"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Som.",
+        "word": "mas-o",
+        "meaning": "resemblance"
+       },
+       {
+        "language": "Bil",
+        "word": "masī",
+        "meaning": null
+       },
+       {
+        "language": "Af.",
+        "word": "misswi",
+        "meaning": "like, equal"
+       }
+      ]
+     }
+    ],
+    "notes": "Represents a biradical root of Ethiopic msl 'be like'. Possibly Har. mässä is borrowed from Som. mas-o 'resemblance', Bil masī, Af. misswi 'like, equal'; the Cushitic root would then be a biradical form of the Semitic triradical msl."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "mäsäla"
+    }
+   ],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": "mässä 'equal, together'; mässä mässä 'even, equal'; mässä-be 'together'; mässä mässä xāna 'become equal'; mässä mässä āša 'flatten, make equal, level off'; represents a biradical root of Ethiopic msl 'be like' (see mäsäla, below). Possibly Har. mässä is borrowed from Som. mas-o 'resemblance', Bil masī, Af. misswi 'like, equal'. The Cushitic root would then be a biradical form of the Semitic triradical msl.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_left_top"
+   }
+  },
+  {
+   "headword": "mās",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "tanned hide",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ga.",
+     "word": "māsi",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": "A. mas, Z. mās."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_left_bottom"
+   }
+  },
+  {
+   "headword": "(a)mōsa-",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be sick, be unable, miss, fail to find, fail to do something",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Kam.",
+        "word": "mōššo",
+        "meaning": "be sick"
+       }
+      ]
+     }
+    ],
+    "notes": "from Cushitic; Tem. mōšše."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_left_bottom"
+   }
+  },
+  {
+   "headword": "mūs",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "pregnant",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "a connection with Te. ‘amsä(t) ‘be pregnant’ is tempting."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_left_bottom"
+   }
+  },
+  {
+   "headword": "misbār",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "nail",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "for mismār, below; also Som. misbār."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "mismār"
+    }
+   ],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_left_bottom"
+   }
+  },
+  {
+   "headword": "mäsča",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "beverage, (at present) strong drink",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "from säča ‘drink’, see below."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "säča"
+    }
+   ],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_left_bottom"
+   }
+  },
+  {
+   "headword": "musāfir",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "traveller, ambulant merchant",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "see (tä)sāfāra, below."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "(tä)sāfāra"
+    }
+   ],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_left_bottom"
+   }
+  },
+  {
+   "headword": "masgid",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "mosque",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "masgid",
+     "meaning": "mosque",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_left_bottom"
+   }
+  },
+  {
+   "headword": "mäškaba",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "funnel",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "maskaba",
+     "meaning": "basin",
+     "notes": "from sakaba ‘pour’."
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 120,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_left_bottom"
+   }
+  },
+  {
+   "headword": "miskāt",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "buttocks, anus",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "W.",
+        "word": "məskät",
+        "meaning": "back of body"
+       },
+       {
+        "language": "Z.",
+        "word": "məskit",
+        "meaning": "back of body"
+       },
+       {
+        "language": "S.",
+        "word": "məskät",
+        "meaning": "female genital organ"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 120,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_right_top"
+   }
+  },
+  {
+   "headword": "mäsäl",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "climbing",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "qala mäsäl",
+       "translation": "staircase",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "qala"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "qala"
+    },
+    {
+     "type": "see",
+     "target": "asäla"
+    }
+   ],
+   "source": {
+    "page": 120,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_right_top"
+   }
+  },
+  {
+   "headword": "mäsäla",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "appear, be like, resemble, seem",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ar.",
+        "word": "mat̲ala",
+        "meaning": "be like"
+       },
+       {
+        "language": "Heb.",
+        "word": "māšal",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "mäsälä",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "mäsälä",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "mäsälä",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "mäsälä",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "mäsälä",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "mäsla",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "mässälä(m)",
+        "meaning": null
+       },
+       {
+        "language": "Gaf.",
+        "word": "mässälä(m)",
+        "meaning": null
+       },
+       {
+        "language": "A.",
+        "word": "mässälä(m)",
+        "meaning": null
+       },
+       {
+        "language": "Arg.",
+        "word": "mässäla",
+        "meaning": null
+       },
+       {
+        "language": "Č.",
+        "word": "mäsärä(m)",
+        "meaning": null
+       },
+       {
+        "language": "En.",
+        "word": "mäsärä(m)",
+        "meaning": null
+       },
+       {
+        "language": "Gt.",
+        "word": "mäsärä(m)",
+        "meaning": null
+       },
+       {
+        "language": "E.",
+        "word": "mässärä(m)",
+        "meaning": null
+       },
+       {
+        "language": "Ed.",
+        "word": "mässärä(m)",
+        "meaning": null
+       },
+       {
+        "language": "Ms.",
+        "word": "mässärä(m)",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "mässäjä-m",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "mässäjä-m",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "For məsäl 'example', cf. Amh. məsal 'example'."
+   },
+   "derived_forms": [
+    {
+     "type": "causative",
+     "form": "atmēsälä",
+     "definition": "pretend, cause to be like"
+    },
+    {
+     "type": "reciprocal",
+     "form": "tämsāsälä",
+     "definition": "look similar, look like one another"
+    },
+    {
+     "type": "noun",
+     "form": "məsäl",
+     "definition": "example"
+    },
+    {
+     "type": "phrase",
+     "form": "məsäl-le",
+     "definition": "for example, for instance"
+    },
+    {
+     "type": "noun",
+     "form": "misli",
+     "definition": "likeness"
+    },
+    {
+     "type": "phrase",
+     "form": "mäsöy",
+     "definition": "kind of"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "mässä"
+    }
+   ],
+   "source": {
+    "page": 120,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_120_right_top"
+   }
+  },
+  {
+   "headword": "maslüf",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "idle, peniless due to idleness",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Cushitic",
+     "word": null,
+     "meaning": null,
+     "notes": "from Cushitic"
+    },
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "maslüf",
+        "meaning": "idle"
+       },
+       {
+        "language": "Som.",
+        "word": "masluf",
+        "meaning": "indolence"
+       }
+      ]
+     }
+    ],
+    "notes": "[unclear] perhaps related to Amh. and Gur..."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 120,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_120_right_top"
+   }
+  },
+  {
+   "headword": "mäslōlahti",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "pot of clay for coffee",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "mäslōlahti af",
+       "translation": "spout of the coffee pot",
+       "literal_translation": "the mouth of the coffee pot",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "af"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "mäslōle",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "af"
+    }
+   ],
+   "source": {
+    "page": 120,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_120_right_bottom"
+   }
+  },
+  {
+   "headword": "mismār",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "nail",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "mismār",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": "for its Aramaic origin, see Fraenkel 89"
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "misbār"
+    }
+   ],
+   "source": {
+    "page": 120,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_120_right_bottom"
+   }
+  },
+  {
+   "headword": "mäsēna, mäsina",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "barren",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Amh.",
+        "word": "mäsina",
+        "meaning": "barren"
+       },
+       {
+        "language": "Č.",
+        "word": "mäsina",
+        "meaning": "barren"
+       },
+       {
+        "language": "En.",
+        "word": "mäsina",
+        "meaning": "barren"
+       },
+       {
+        "language": "E.",
+        "word": "mäsena",
+        "meaning": "barren"
+       },
+       {
+        "language": "Ms.",
+        "word": "mäsena",
+        "meaning": "barren"
+       },
+       {
+        "language": "Go.",
+        "word": "mäsena",
+        "meaning": "barren"
+       },
+       {
+        "language": "Gt.",
+        "word": "mäsena",
+        "meaning": "barren"
+       },
+       {
+        "language": "M.",
+        "word": "mäsena",
+        "meaning": "barren"
+       },
+       {
+        "language": "A.",
+        "word": "mäsena",
+        "meaning": "barren"
+       },
+       {
+        "language": "W.",
+        "word": "mäsena",
+        "meaning": "barren"
+       },
+       {
+        "language": "S.",
+        "word": "mäsēna",
+        "meaning": "barren"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "masena",
+        "meaning": "barren"
+       },
+       {
+        "language": "Qab.",
+        "word": "mäsēnā-ta",
+        "meaning": "barren"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "mäsēna"
+    }
+   ],
+   "source": {
+    "page": 120,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_120_right_bottom"
+   }
+  },
+  {
+   "headword": "mäsnu",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "field or garden that is accessible for irrigation",
+     "part_of_speech": null,
+     "usage_notes": "originally 'irrigation canal'",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "masnuww",
+     "meaning": "watered field",
+     "notes": "probably"
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "mäsno",
+        "meaning": "irrigation canal"
+       },
+       {
+        "language": "Amh.",
+        "word": "mäsno",
+        "meaning": "irrigation canal"
+       },
+       {
+        "language": "Ms.",
+        "word": "mäsno",
+        "meaning": "irrigation canal"
+       }
+      ]
+     },
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Som.",
+        "word": "masno",
+        "meaning": null
+       },
+       {
+        "language": "Ga.",
+        "word": "mäsnu",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 120,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_120_right_bottom"
+   }
+  },
+  {
+   "headword": "mäsqa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "mockery",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "from sēḥaqa 'laugh'"
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "sēḥaqa"
+    }
+   ],
+   "source": {
+    "page": 120,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_120_right_bottom"
+   }
+  }
+ ],
+ "merge_notes": []
+}

@@ -1,0 +1,359 @@
+{
+  "entries": [
+    {
+      "headword": "zälbänät",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "duty",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "from zälba 'he upon whom it is incumbent' (see zäl) and the element of abstraction -nät."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "zäl"
+        }
+      ],
+      "source": {
+        "page": 174,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "zälhabi",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "unusual",
+          "part_of_speech": null,
+          "usage_notes": "lit. 'who (z) is without (al) work (ḥabi)'.",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 174,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "zilḥič bäya",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "v.",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "slip",
+          "part_of_speech": "v.",
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "(tä)zläḥaṭa"
+        }
+      ],
+      "source": {
+        "page": 174,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "(tä)zläḥaṭa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "v.",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "slip",
+          "part_of_speech": "v.",
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Tna.",
+                "word": "zälḥat bälä",
+                "meaning": "stagger"
+              },
+              {
+                "language": "S.",
+                "word": "azlätä-",
+                "meaning": null
+              },
+              {
+                "language": "W.",
+                "word": "azlatä-",
+                "meaning": "slip, slide"
+              },
+              {
+                "language": "Z.",
+                "word": "anzälälätä",
+                "meaning": null
+              }
+            ]
+          },
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Ar. of Lebanon",
+                "word": "tzaḥlaṭ",
+                "meaning": null
+              },
+              {
+                "language": "classical Ar.",
+                "word": "zalaṭa",
+                "meaning": "walk fast"
+              }
+            ]
+          }
+        ],
+        "notes": "(Fleisch 380)."
+      },
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "azläḥata-",
+          "definition": "slip (v.)"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see_also",
+          "target": "zilḥič bäya"
+        }
+      ],
+      "source": {
+        "page": 174,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "zäläla",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "jump over an obstacle, jump in high jumps",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Tna.",
+                "word": "zälälä",
+                "meaning": null
+              },
+              {
+                "language": "Amh., Go., Ms., A.",
+                "word": "zällälä(m)",
+                "meaning": null
+              },
+              {
+                "language": "M.",
+                "word": "zällejä-m",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see_also",
+          "target": "zäläla"
+        }
+      ],
+      "source": {
+        "page": 174,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "zäläla",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "v.",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "float",
+          "part_of_speech": "v.",
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "A.",
+                "word": "azalälä-m",
+                "meaning": "float"
+              },
+              {
+                "language": "W.",
+                "word": "tänzalälä",
+                "meaning": null
+              },
+              {
+                "language": "Go.",
+                "word": "anžallälä-m",
+                "meaning": null
+              },
+              {
+                "language": "M.",
+                "word": "anžallejä-m",
+                "meaning": null
+              },
+              {
+                "language": "Č., Gt.",
+                "word": "anžanärä(m)",
+                "meaning": null
+              },
+              {
+                "language": "E.",
+                "word": "anžannärä-m",
+                "meaning": null
+              },
+              {
+                "language": "En.",
+                "word": "anžänärä",
+                "meaning": null
+              },
+              {
+                "language": "Ed.",
+                "word": "ažannärä",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "is perhaps related to the Ethiopic root zll 'jump', see above."
+      },
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "(az)zäläla",
+          "definition": "rotate (tr.)"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see_above",
+          "target": "zäläla"
+        }
+      ],
+      "source": {
+        "page": 174,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "zälämä",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "v.",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "rain",
+          "part_of_speech": "v.",
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 174,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

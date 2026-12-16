@@ -1,0 +1,403 @@
+{
+  "entries": [
+    {
+      "headword": "agara",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "toilet",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Amh.",
+                "word": "sägära",
+                "meaning": null
+              },
+              {
+                "language": "Ga.",
+                "word": "sagara",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "[unclear] headword is cut off at the left edge; entry is partial"
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "agara toilet ;\nAmh. sägära; also in Ga. sagara.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "ägäri",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "antelope, gazelle",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Som.",
+          "word": "sagāro",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "ägäri 'antelope, gazelle';\nfrom Som. sagāro.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "ägäri",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "plaited basket serving as decoration of house, cover for small basket",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "ägäri 'plaited basket serving as decoration of house, cover for small basket'.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "ügiya",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "butcher",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "compound",
+              "text": "sūgiya dukkān",
+              "translation": "butcher's shop",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "dukkān"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Amh.",
+                "word": "səguyya",
+                "meaning": null
+              },
+              {
+                "language": "Ga.",
+                "word": "suguwya",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "Amh. used in Harar səguyya; also in Ga. suguwya."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "dukkān"
+        }
+      ],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "ügiya 'butcher';\nsūgiya dukkān 'butcher's shop' (see dukkān);\nAmh. used in Harar səguyya; also in Ga. suguwya.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "īga",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "part, share",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "S.",
+                "word": "sīga",
+                "meaning": "part"
+              },
+              {
+                "language": "Č.",
+                "word": "šäd",
+                "meaning": null
+              },
+              {
+                "language": "E.",
+                "word": "šäd",
+                "meaning": null
+              },
+              {
+                "language": "Gt.",
+                "word": "šäd",
+                "meaning": null
+              },
+              {
+                "language": "M.",
+                "word": "šäd",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "sēʾada"
+        }
+      ],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "īga 'part, share';\nS. sīga 'part', Č. E. Gt. M. šäd; see sēʾada 'distribute', above.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "aĝĝā",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "brave, bold, courageous",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "šaĝĝā"
+        }
+      ],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "aĝĝā 'brave, bold, courageous';\nsee šaĝĝā, below.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "säĝĝāĝa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "fly-swatter",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "[unclear] preceded by the fragment 'zämbi)' in the crop"
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "sädäda"
+        }
+      ],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "zämbi) säĝĝāĝa 'fly-swatter';\nsee sädäda 'chase away', above.",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "iĝāĝa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "prayer mat made of skin",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "saĝĝāda",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": "on the various forms of this noun in Arabic, see W. Marçais, Textes arabes de Tanger, p. 331, under sdǧ."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "iĝāĝa 'prayer mat made of skin';\nfrom Ar. saĝĝāda; on the various forms of this noun in Arabic, see W. Marçais, Textes arabes de Tanger, p. 331, under sdǧ.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "āhib",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "friend",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "sāhibu salāt",
+              "translation": "a man who strictly observes the prayers",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "salāt"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "sāhib",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "salāt"
+        }
+      ],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "āhib 'friend';\nsāhibu salāt 'a man who strictly observes the prayers' (see salāt);\nfrom Ar. sāhib.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

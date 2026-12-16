@@ -1,0 +1,240 @@
+{
+  "entries": [
+    {
+      "headword": "wāq-wa wiq",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "imitation of the cry of children",
+          "part_of_speech": null,
+          "usage_notes": "lit. 'wāq and wiq', onomatopoeic sounds.",
+          "examples": []
+        }
+      ],
+      "etymology": null,
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 168,
+        "column": "right",
+        "raw_text": "āq-wa wiq 'imitation of the cry of children'; lit. 'wāq and wiq', onomatopoeic sounds.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "wāqfi",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "religious endowment",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "waqf",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 168,
+        "column": "right",
+        "raw_text": "āqfi 'religious endowment'; from Ar. waqf.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "waqālim",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "sausage",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Ga.",
+                "word": "waqālima",
+                "meaning": null
+              },
+              {
+                "language": "Amh.",
+                "word": "qʷalima",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "for its preparation, see BES 7 (1957), 85-87."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 168,
+        "column": "right",
+        "raw_text": "aqālim 'sausage'; also in Ga. waqālima; Amh. qʷalima; for its preparation, see BES 7 (1957), 85-87.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "wāqāra",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "engrave, punch holes in the millstone to roughen it",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Ar.",
+                "word": "waqara",
+                "meaning": "break, split"
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "ወቀረ wäqärä",
+                "meaning": "engrave"
+              },
+              {
+                "language": "Tna.",
+                "word": "wäqärä",
+                "meaning": null
+              },
+              {
+                "language": "Te.",
+                "word": "wäqqära",
+                "meaning": null
+              },
+              {
+                "language": "SE.",
+                "word": "wqr",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 168,
+        "column": "right",
+        "raw_text": "āqāra 'engrave, punch holes in the millstone to roughen it'; Sem. Ar. waqara 'break, split'; Ethiopic: G. ወቀረ wäqärä 'engrave', Tna. wäqärä, Te. wäqqära, SE. wqr.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "wāqri",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "beehive, necklace in the form of a beehive given to the girl by the bridegroom before the wedding",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": null,
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 168,
+        "column": "right",
+        "raw_text": "āqri 'beehive, necklace in the form of a beehive given to the girl by the bridegroom before the wedding'.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "wāqti",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "time",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": null,
+      "derived_forms": [
+        {
+          "type": "compound",
+          "form": "wāqti-zo",
+          "definition": "immediately"
+        },
+        {
+          "type": "compound",
+          "form": "wāqti wāqti-be",
+          "definition": "occasionally, from time to time"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 168,
+        "column": "right",
+        "raw_text": "āqti 'time'; wāqti-zo 'immediately'; wāqti wāqti-be 'occasionally, from time to time';",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

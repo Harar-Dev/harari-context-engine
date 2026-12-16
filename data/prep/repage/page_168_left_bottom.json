@@ -1,0 +1,253 @@
+{
+  "entries": [
+    {
+      "headword": "williṭa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "the part of the pick with which one digs",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ga.",
+          "word": "williṭa",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 168,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "wâmbār",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "stool, section of cloth added to enlarge the seat of the trousers",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Amh.",
+                "word": "wâmbār",
+                "meaning": null
+              },
+              {
+                "language": "Gaf.",
+                "word": "wâmbār",
+                "meaning": null
+              },
+              {
+                "language": "A.",
+                "word": "wâmbār",
+                "meaning": null
+              },
+              {
+                "language": "W.",
+                "word": "wâmbār",
+                "meaning": null
+              },
+              {
+                "language": "Z.",
+                "word": "wâmbār",
+                "meaning": null
+              },
+              {
+                "language": "Arg.",
+                "word": "əmbʷar",
+                "meaning": null
+              },
+              {
+                "language": "G.",
+                "word": "ምንባር mänbär",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "mänbär",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "from the Ethiopic root nbr 'sit down'."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 168,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "wândäl bāya",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "change direction to the side and walk, turn (intr.)",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Amh.",
+                "word": "awdäläddälä",
+                "meaning": "roam, go everywhere"
+              }
+            ]
+          }
+        ],
+        "notes": "Cerulli 278 compares Amh. awdäläddälä 'roam, go everywhere', and derives it from Ga. wandallo 'vagabond'."
+      },
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "wândäl āša",
+          "definition": "turn (tr.)"
+        },
+        {
+          "type": null,
+          "form": "wândälla",
+          "definition": "bent, crooked, not straight"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 168,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "wândäq",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "hired servant",
+          "part_of_speech": null,
+          "usage_notes": "fem. wândäqit",
+          "examples": [
+            {
+              "type": "compound",
+              "text": "gār wândäq",
+              "translation": "servant hired for house service",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "gār"
+                }
+              ]
+            },
+            {
+              "type": "compound",
+              "text": "ḥarši wândäq",
+              "translation": "servant hired for field work",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "ḥarši"
+                }
+              ]
+            },
+            {
+              "type": "compound",
+              "text": "dukkān wândäq",
+              "translation": "servant hired for the shop",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "dukkān"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": "noun",
+          "form": "wândäqit",
+          "definition": "hired servant (fem.)"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "gār"
+        },
+        {
+          "type": "see",
+          "target": "ḥarši"
+        },
+        {
+          "type": "see",
+          "target": "dukkān"
+        }
+      ],
+      "source": {
+        "page": 168,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

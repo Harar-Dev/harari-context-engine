@@ -1,0 +1,254 @@
+{
+  "entries": [
+    {
+      "headword": "kābā",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "hand over",
+          "part_of_speech": null,
+          "usage_notes": "Partial entry at top of crop; preceding context is cut off.",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 142,
+        "column": "right",
+        "raw_text": "kābā 'hand over'.",
+        "confidence": 0.7,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "raxrax",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": 1,
+          "definition": "abundance",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "raḫā",
+          "meaning": "abundance",
+          "notes": "probably from"
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 142,
+        "column": "right",
+        "raw_text": "raxrax 'abundance'; probably from Ar. raḫā 'abundance'.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "rāxrāx",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": 1,
+          "definition": "coffee grounds",
+          "part_of_speech": null,
+          "usage_notes": "Also rixrāx; occurs in bun rāxrāx and bun rixrāx.",
+          "examples": [
+            {
+              "type": "compound",
+              "text": "bun rāxrāx, bun rixrāx",
+              "translation": "coffee grounds",
+              "literal_translation": null,
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ga.",
+          "word": "rakrāka",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 142,
+        "column": "right",
+        "raw_text": "rāxrāx, rixrāx, in bun rāxrāx, bun rixrāx 'coffee grounds'; from Ga. rakrāka.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "rāxāsa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": 1,
+          "definition": "be cheap",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "sāsa rāxis",
+              "translation": "a person who always laughs",
+              "literal_translation": "cheap of teeth (he shows them to everybody)",
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "raḫīṣ",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": "adjective",
+          "form": "rāxis",
+          "definition": "cheap"
+        },
+        {
+          "type": "adjective",
+          "form": "zi-rāxāsa",
+          "definition": "cheap; literally 'what is cheap'"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "sāsa"
+        }
+      ],
+      "source": {
+        "page": 142,
+        "column": "right",
+        "raw_text": "rāxāsa 'be cheap'; rāxis 'cheap'; sāsa rāxis 'a person who always laughs', lit. 'cheap of teeth' (he shows them to everybody); see sāsa; zi-rāxāsa 'cheap', lit. 'what is cheap'; from Ar. raḫīṣ.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "ruxsa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": 1,
+          "definition": "permission",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        },
+        {
+          "sense_number": 2,
+          "definition": "pile properly arranged",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "ruḫṣa",
+          "meaning": "permission",
+          "notes": null
+        },
+        "cognates": [],
+        "notes": "The meaning 'pile properly arranged' probably comes from another root."
+      },
+      "derived_forms": [
+        {
+          "type": "phrase",
+          "form": "ruxsa āša",
+          "definition": "permit, allow, heap up in proper arrangement"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 142,
+        "column": "right",
+        "raw_text": "ruxsa 'permission, pile properly arranged'; ruxsa āša 'permit, allow, heap up in proper arrangement'; the meaning of 'permission' is taken from Ar. ruḫṣa; the meaning of 'pile properly arranged' probably comes from another root.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "rāma",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": 1,
+          "definition": "massage",
+          "part_of_speech": null,
+          "usage_notes": "Also rēma.",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "raʾama"
+        }
+      ],
+      "source": {
+        "page": 142,
+        "column": "right",
+        "raw_text": "rāma, rēma 'massage'; see raʾama, above.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "entries": [
+    {
+      "headword": "arāgāha",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "tend toward something",
+          "part_of_speech": null,
+          "usage_notes": "Entry is cut off at the top of the crop; headword reconstructed from the visible line 'fōñ arāgāha'.",
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "fōñ arāgāha",
+              "translation": "tend toward something",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "fōñ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "raġaḥa",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "fōñ"
+        }
+      ],
+      "source": {
+        "page": 142,
+        "column": "left",
+        "raw_text": "fōñ arāgāha 'tend toward something' (see fōñ); from Ar. raġaḥa.",
+        "confidence": 0.8,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "rāḥa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "comfort, ease",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "rāḥa",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 142,
+        "column": "left",
+        "raw_text": "rāḥa 'comfort, ease'; from Ar. rāḥa.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "ruḥ",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "soul",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "compound",
+              "text": "ruḥ-",
+              "translation": "oneself",
+              "literal_translation": null,
+              "cross_references": []
+            },
+            {
+              "type": "compound",
+              "text": "ruḥ-zō-le",
+              "translation": "by itself, by his own accord",
+              "literal_translation": null,
+              "cross_references": []
+            },
+            {
+              "type": "phrase",
+              "text": "ruḥ-zo āqa",
+              "translation": "become conscious",
+              "literal_translation": "he knew his soul",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "āqa"
+                }
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "ruḥ-zo āča",
+              "translation": "withdraw oneself",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "āča"
+                }
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "ruḥ mōqa",
+              "translation": "consciousness",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "āqa"
+                }
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "ruḥā qalbi xāna",
+              "translation": "be mad",
+              "literal_translation": "be soul and heart",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "qalbi"
+                }
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "ruḥ-zo tāḫsāsāba",
+              "translation": "search the soul",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "ḫēsāba"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "rūḥ",
+          "meaning": "soul",
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "ruḥ-",
+          "definition": "oneself"
+        },
+        {
+          "type": null,
+          "form": "ruḥ-zō-le",
+          "definition": "by itself, by his own accord"
+        },
+        {
+          "type": null,
+          "form": "ruḥ-zo āqa",
+          "definition": "become conscious (lit. 'he knew his soul')"
+        },
+        {
+          "type": null,
+          "form": "ruḥ-zo āča",
+          "definition": "withdraw oneself"
+        },
+        {
+          "type": null,
+          "form": "ruḥ mōqa",
+          "definition": "consciousness"
+        },
+        {
+          "type": null,
+          "form": "ruḥā qalbi xāna",
+          "definition": "be mad (lit. 'be soul and heart')"
+        },
+        {
+          "type": null,
+          "form": "ruḥ-zo tāḫsāsāba",
+          "definition": "search the soul"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see_also",
+          "target": "ruḥwāy"
+        }
+      ],
+      "source": {
+        "page": 142,
+        "column": "left",
+        "raw_text": "ruḥ 'soul'; ruḥ- 'oneself'; ruḥ-zō-le 'by itself, by his own accord'; ruḥ-zo āqa 'become conscious', lit. 'he knew his soul' (see āqa); ruḥ-zo āča 'withdraw oneself' (see āča); ruḥ mōqa 'consciousness' (see āqa); ruḥā qalbi xāna 'be mad', lit. 'be soul and heart' (see qalbi); ruḥ-zo tāḫsāsāba 'search the soul' (see ḫēsāba); from Ar. rūḥ 'soul'; see also ruḥwāy.",
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "rāḥaba-",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "be hungry, starve",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Heb.",
+                "word": "rāʿāb",
+                "meaning": "hunger"
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "raḥbä",
+                "meaning": "be hungry"
+              },
+              {
+                "language": "Tna.",
+                "word": "räḥabä",
+                "meaning": null
+              },
+              {
+                "language": "Amh.",
+                "word": "rab",
+                "meaning": "hunger"
+              },
+              {
+                "language": "W.",
+                "word": "rab",
+                "meaning": "hunger"
+              },
+              {
+                "language": "Z.",
+                "word": "rəb",
+                "meaning": null
+              },
+              {
+                "language": "Go.",
+                "word": "ärab",
+                "meaning": null
+              },
+              {
+                "language": "A.",
+                "word": "ärab",
+                "meaning": null
+              },
+              {
+                "language": "Arg.",
+                "word": "rähaw",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "The Gurage form is preceded by Geez script [unclear]; 'Go. A. ärab' has been split into Go. ärab and A. ärab."
+      },
+      "derived_forms": [
+        {
+          "type": "noun",
+          "form": "raḥab",
+          "definition": "hunger"
+        },
+        {
+          "type": "adjective",
+          "form": "raḥabām",
+          "definition": "always hungry"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 142,
+        "column": "left",
+        "raw_text": "rāḥaba- 'be hungry, starve'; raḥab 'hunger'; raḥabām 'always hungry'; Sem. Heb. rāʿāb 'hunger'; Ethiopic: G. [Geez script] raḥbä 'be hungry', Tna. räḥabä, Amh. W. rab 'hunger', Z. rəb, Go. A. ärab, Arg. rähaw.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "(tä)rāḥama",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "give charity",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": "noun",
+          "form": "raḥmät",
+          "definition": "mercy, compassion"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 142,
+        "column": "left",
+        "raw_text": "(tä)rāḥama 'give charity'; raḥmät 'mercy, compassion';",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

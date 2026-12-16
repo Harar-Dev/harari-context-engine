@@ -1,0 +1,963 @@
+{
+ "page": 26,
+ "entries": [
+  {
+   "headword": "absuma",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": "fem. absumīt",
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "grandchild",
+     "part_of_speech": null,
+     "usage_notes": "feminine form: absumīt",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Cushitic",
+     "word": "Sa. Af. abūsūma",
+     "meaning": null,
+     "notes": "Sa. Af. = Saho-Afar"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 26,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_026_left_top"
+   }
+  },
+  {
+   "headword": "abāt",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "yard, court-yard, compound",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "gārā abāt",
+       "translation": "house and yard",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "gār"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "qala abāt",
+       "translation": "veranda for the upper story",
+       "literal_translation": "the court-yard of the upper story",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "qala"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "abata",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "This root is probably the same as abād 'threshold' of Cerulli 230."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "gār"
+    },
+    {
+     "type": "see",
+     "target": "qala"
+    }
+   ],
+   "source": {
+    "page": 26,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_026_left_top"
+   }
+  },
+  {
+   "headword": "abbāy",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "elder sister, mother",
+     "part_of_speech": null,
+     "usage_notes": "form of address: abbāyā",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "abba"
+    },
+    {
+     "type": "see",
+     "target": "abbāyyo"
+    }
+   ],
+   "source": {
+    "page": 26,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_026_left_top"
+   }
+  },
+  {
+   "headword": "abbāyyo",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "lady",
+     "part_of_speech": null,
+     "usage_notes": "used if one does not know her name or does not want to mention her name",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "gāre abbāyyo",
+       "translation": "wife",
+       "literal_translation": "the lady of my house",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "gār"
+        }
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "abbāʾyoye",
+       "translation": "my wife",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Cushitic",
+      "forms": [
+       {
+        "language": "Som.",
+        "word": "abbaya",
+        "meaning": "lady"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "abba"
+    },
+    {
+     "type": "see",
+     "target": "abbāy"
+    }
+   ],
+   "source": {
+    "page": 26,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_026_left_top"
+   }
+  },
+  {
+   "headword": "abōya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "afterbirth",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ga.",
+     "word": "wobbuati",
+     "meaning": null,
+     "notes": "probably"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 26,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_026_left_top"
+   }
+  },
+  {
+   "headword": "abzaḥ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "most, majority, mostly, the greatest part",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "abzaḥōm",
+     "definition": "most"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 26,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_026_left_top"
+   }
+  },
+  {
+   "headword": "abzaḥ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "elative/superlative of 'abundant': 'most people', 'most often'",
+     "part_of_speech": null,
+     "usage_notes": "[unclear] Only the tail of this entry is visible at the top of the crop; the headword itself is cut off. Visible text: abzaḥ usuʾ 'most people' (see usuʾ); abzaḥ gir(um) 'most often' (see gir); is an elative form (probably influenced by the Arabic form) of the root bäzäḥa 'be abundant' (see below).",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "abzaḥ usuʾ",
+       "translation": "most people",
+       "literal_translation": null,
+       "cross_references": [
+        "usuʾ"
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "abzaḥ gir(um)",
+       "translation": "most often",
+       "literal_translation": null,
+       "cross_references": [
+        "gir"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "Elative form (probably influenced by the Arabic form) of the root bäzäḥa 'be abundant'."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "usuʾ"
+    },
+    {
+     "type": "see",
+     "target": "gir"
+    },
+    {
+     "type": "below",
+     "target": "bäzäḥa"
+    }
+   ],
+   "source": {
+    "page": 26,
+    "column": "left",
+    "raw_text": "abzaḥ usuʾ 'most people' (see usuʾ); abzaḥ gir(um) 'most often' (see gir); is an elative form (probably influenced by the Arabic form) of the root bäzäḥa 'be abundant' (see below).",
+    "confidence": 0.5,
+    "method": "ocr+vision",
+    "crop": "page_026_left_bottom"
+   }
+  },
+  {
+   "headword": "āča",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "verb",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "take off, take out, make go out, bring out, reveal, vomit",
+     "part_of_speech": null,
+     "usage_notes": "āča in its meaning 'make go out' is used as euphemism for 'vomit'.",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "mähallāq āča",
+       "translation": "spend money",
+       "literal_translation": "make go out money",
+       "cross_references": [
+        "mähallāq"
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "qaru āča",
+       "translation": "stretch the members of the body after sleep or to feel relieved from fatigue",
+       "literal_translation": "make go out the shoulder blade",
+       "cross_references": [
+        "qaru"
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "tənfāš āča",
+       "translation": "breathe, take a rest",
+       "literal_translation": "make go out the breath",
+       "cross_references": [
+        "tənfāš"
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "ruḥ-zo āča",
+       "translation": "withdraw oneself",
+       "literal_translation": null,
+       "cross_references": [
+        "ruḥ"
+       ]
+      },
+      {
+       "type": "phrase",
+       "text": "ṭumṭum-be čiqāy āča",
+       "translation": "split hair",
+       "literal_translation": "take out the eggs of a louse from the armband",
+       "cross_references": [
+        "čiqāy",
+        "ṭumṭum"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "causative",
+     "form": "attāča",
+     "definition": "contribute"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "mähallāq"
+    },
+    {
+     "type": "see",
+     "target": "qaru"
+    },
+    {
+     "type": "see",
+     "target": "tənfāš"
+    },
+    {
+     "type": "see",
+     "target": "ruḥ"
+    },
+    {
+     "type": "see",
+     "target": "čiqāy"
+    },
+    {
+     "type": "see",
+     "target": "ṭumṭum"
+    }
+   ],
+   "source": {
+    "page": 26,
+    "column": "left",
+    "raw_text": "āča 'take off, take out, make go out, bring out, reveal, vomit'; āča in its meaning 'make go out' is used as euphemism for 'vomit'; attāča 'contribute'; mähallāq āča 'spend money', lit. 'make go out money' (see mähallāq); qaru āča 'stretch the members of the body after sleep or to feel relieved from fatigue', lit. 'make go out the shoulder blade' (see qaru); tənfāš āča 'breathe, take a rest', lit. 'make go out the breath' (see tənfāš); ruḥ-zo āča 'withdraw oneself' (see ruḥ); ṭumṭum-be čiqāy āča 'split hair', lit. 'take out the eggs of a louse from the armband' (which is a very difficult thing to do), see čiqāy, ṭumṭum;",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_026_left_bottom",
+    "merged_crops": [
+     "page_026_left_bottom",
+     "page_026_right_top"
+    ]
+   },
+   "continuations": [
+    {
+     "crop": "page_026_right_top",
+     "raw_text": "mattāča 'contribution in money to celebrate the festivities, party organized with contributed money'; bäsär mōča 'spatula for meat', lit. 'an instrument serving to take out the meat' (see bäsär); is to be derived from *awātaʾa (causative of wātaʾa 'go out') > ātaʾa > āča; see wātaʾa, below, and Leslau, Verb, p. 39; see also ačāča and (a)wčāča, below."
+    }
+   ]
+  },
+  {
+   "headword": "č̣ača",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "hatch, produce many children (man or cattle)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "comes from āča 'take off' with the repeated last consonant; for āča, see above."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "āča"
+    }
+   ],
+   "source": {
+    "page": 26,
+    "column": "right",
+    "raw_text": "č̣ača 'hatch, produce many children (man or cattle)'; comes from āča 'take off' with the repeated last consonant; for āča, see above.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_026_right_top"
+   }
+  },
+  {
+   "headword": "da",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "pass",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ar.",
+        "word": "ʿadā (ʿdy)",
+        "meaning": "pass"
+       },
+       {
+        "language": "Heb.",
+        "word": "ʿāḏā(h)",
+        "meaning": "stride"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ʿadäwä",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "ʿadda",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "(tä)ʿadda",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "ode",
+        "meaning": "cross"
+       },
+       {
+        "language": "W.",
+        "word": "ode",
+        "meaning": "cross"
+       },
+       {
+        "language": "Amh.",
+        "word": "mado",
+        "meaning": "beyond, across"
+       },
+       {
+        "language": "Tna.",
+        "word": "maʿdo",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Amh. mado is given with root ʿdw."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "mādu"
+    }
+   ],
+   "source": {
+    "page": 26,
+    "column": "right",
+    "raw_text": "da 'pass'; Sem. Ar. ʿadā (ʿdy) 'pass', Heb. ʿāḏā(h) 'stride'; Ethiopic: G. ʿadäwä, Te. ʿadda, Tna. (tä)ʿadda, S. W. ode 'cross', Amh. mado 'beyond, across' (root ʿdw), Tna. maʿdo; see also mādu, below.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_026_right_top"
+   }
+  },
+  {
+   "headword": "da",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "custom",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ʿāda",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 26,
+    "column": "right",
+    "raw_text": "da 'custom'; from Ar. ʿāda.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_026_right_top"
+   }
+  },
+  {
+   "headword": "du",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "manure",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ʾadäwä",
+        "meaning": "sweep"
+       },
+       {
+        "language": "G.",
+        "word": "ʾədäw",
+        "meaning": "dirt, dung"
+       },
+       {
+        "language": "Č.",
+        "word": "aɣä-m",
+        "meaning": "sweep"
+       },
+       {
+        "language": "E.",
+        "word": "aɣɣä(m)",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "aɣɣä(m)",
+        "meaning": null
+       },
+       {
+        "language": "Ms.",
+        "word": "aɣɣä(m)",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "aɣɣä(m)",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "Polotsky, JAOS 69, 39."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 26,
+    "column": "right",
+    "raw_text": "du 'manure'; G. ʾadäwä 'sweep', ʾədäw 'dirt, dung', Č. aɣä-m 'sweep', E. M. Ms. Go. aɣɣä(m) (Polotsky, JAOS 69, 39).",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_026_right_top"
+   }
+  },
+  {
+   "headword": "da",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "tell, inform",
+     "part_of_speech": null,
+     "usage_notes": "[unclear] Entry is truncated at the left edge of this crop; only the final 'da' of the headword is visible.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Gaf.",
+        "word": "äwädä",
+        "meaning": "speak"
+       },
+       {
+        "language": "Arg.",
+        "word": "aweda",
+        "meaning": "tell"
+       },
+       {
+        "language": "Č.",
+        "word": "odä-m",
+        "meaning": null
+       },
+       {
+        "language": "E.",
+        "word": "odä-m",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "odä-m",
+        "meaning": null
+       },
+       {
+        "language": "A.",
+        "word": "odä-m",
+        "meaning": null
+       },
+       {
+        "language": "Gt.",
+        "word": "ōdä",
+        "meaning": null
+       },
+       {
+        "language": "En.",
+        "word": "eʾädä",
+        "meaning": null
+       },
+       {
+        "language": "Ed.",
+        "word": "eʾedä",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "ēdä-m",
+        "meaning": null
+       },
+       {
+        "language": "Ms.",
+        "word": "ewwädä",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "ēwädä",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "ewädä",
+        "meaning": null
+       },
+       {
+        "language": "Z.",
+        "word": "īdä",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "awaǧ",
+        "meaning": "proclamation (in the phrase in awaǧ; described as an active participle of *ʿwd)"
+       },
+       {
+        "language": "Ga.",
+        "word": "odu",
+        "meaning": "tidings"
+       }
+      ]
+     }
+    ],
+    "notes": "For an attempt at a Semitic origin of this root (Ar. G. *ʿwd 'turn'), see M. Cohen, Études 183-184; F. Rundgren, Intensiv und Aspektkorrelation, p. 250-252. For a Cushitic etymology, see M. Cohen, ib. and Cerulli 406."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 26,
+    "column": "right",
+    "raw_text": "da 'tell, inform'; Gaf. äwädä 'speak', Arg. aweda 'tell', Č. E. Go. A. odä-m, Gt. ōdä, En. eʾädä, Ed. eʾedä, M. ēdä-m, Ms. ewwädä, S. ēwädä, W. ewädä, Z. īdä; Amh. in awaǧ 'proclamation', an active participle of *ʿwd. For an attempt at a Semitic origin of this root (Ar. G. *ʿwd 'turn'), see M. Cohen, Études 183-184; F. Rundgren, Intensiv und Aspektkorrelation, p. 250-252. For a Cushitic etymology, see M. Cohen, ib. and Cerulli 406; also in Ga. odu 'tidings'.",
+    "confidence": 0.6,
+    "method": "ocr+vision",
+    "crop": "page_026_right_bottom"
+   }
+  },
+  {
+   "headword": "d",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "holiday of ʿīd al-fiṭr after Ramadan",
+     "part_of_speech": null,
+     "usage_notes": "[unclear] Entry is truncated at the left edge of this crop; only the final 'd' of the headword is visible.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ʿīd",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 26,
+    "column": "right",
+    "raw_text": "d 'holiday of ʿīd al-fiṭr after Ramadan'; from Ar. ʿīd.",
+    "confidence": 0.6,
+    "method": "ocr+vision",
+    "crop": "page_026_right_bottom"
+   }
+  },
+  {
+   "headword": "da",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "instruments",
+     "part_of_speech": null,
+     "usage_notes": "[unclear] Entry is truncated at the left edge of this crop; only the final 'da' of the headword is visible.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ʿidda",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 26,
+    "column": "right",
+    "raw_text": "da 'instruments'; from Ar. ʿidda.",
+    "confidence": 0.6,
+    "method": "ocr+vision",
+    "crop": "page_026_right_bottom"
+   }
+  },
+  {
+   "headword": "dē",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "here",
+     "part_of_speech": null,
+     "usage_notes": "[unclear] Entry is truncated at the left edge of this crop; only the final 'dē' of the headword is visible.",
+     "examples": [
+      {
+       "type": "compound",
+       "text": "iddā-be",
+       "translation": "there",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "Perhaps from yiddē; composed of the demonstrative element yī 'this' (see below) and -dē 'to, toward'."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "yī"
+    },
+    {
+     "type": "see_also",
+     "target": "dē"
+    },
+    {
+     "type": "see_also",
+     "target": "yäddē"
+    }
+   ],
+   "source": {
+    "page": 26,
+    "column": "right",
+    "raw_text": "dē 'here'; iddā-be 'there'; perhaps from yiddē; composed of the demonstrative element yī 'this' (see below) and -dē 'to, toward'; see also dē, yäddē.",
+    "confidence": 0.6,
+    "method": "ocr+vision",
+    "crop": "page_026_right_bottom"
+   }
+  }
+ ],
+ "merge_notes": [
+  "page_026_right_top: continuation pseudo-entry attached"
+ ]
+}

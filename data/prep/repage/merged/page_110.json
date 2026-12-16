@@ -1,0 +1,1029 @@
+{
+ "page": 110,
+ "entries": [
+  {
+   "headword": "läyli",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "night",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "nisfi läyli",
+       "translation": "midnight",
+       "literal_translation": "middle of night",
+       "cross_references": [
+        "nisfi"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ar.",
+        "word": "layl",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "ለሊት lelit",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "läyti",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "lali",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "let",
+        "meaning": null
+       },
+       {
+        "language": "Gaf.",
+        "word": "litä",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "nisfi"
+    }
+   ],
+   "source": {
+    "page": 110,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_110_left_top"
+   }
+  },
+  {
+   "headword": "lōz",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "ground nut",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "lawz",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 110,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_110_left_top"
+   }
+  },
+  {
+   "headword": "lāzəm, lāzim",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "head of a locality, who is in charge of the mosque, caller to prayer",
+     "part_of_speech": null,
+     "usage_notes": "the 'caller to prayer' is called lāzəm because the head of the locality is often the caller",
+     "examples": [
+      {
+       "type": "compound",
+       "text": "lāzəm atäwāq",
+       "translation": "cock who crows and wakes up people",
+       "literal_translation": null,
+       "cross_references": [
+        "atäwāq"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "lāzim",
+     "meaning": "who sticks to something, does something continuously",
+     "notes": "lazzama 'hold responsible', mulāzim 'lieutenant'"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "noun",
+     "form": "lāzimmät",
+     "definition": "function of the lāzim"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "atäwāq"
+    }
+   ],
+   "source": {
+    "page": 110,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_110_left_top"
+   }
+  },
+  {
+   "headword": "-ma",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "suffix",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "suffixed to a verb and followed by another verb in the same form, it is most often used for the expression of an incidental action",
+     "part_of_speech": "suffix",
+     "usage_notes": "[unclear] The crop opens mid-entry with a fragment of a preceding entry: '...ni as to, indeed; Ethiopic -m.' Comparison with Littmann, ZA 33 [1921], 103-127.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "[unclear] Fragmentary preceding line mentions 'Ethiopic -m.'"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 110,
+    "column": "left",
+    "raw_text": "ni as to, indeed ; Ethiopic -m. —ma, suffixed to a verb and followed by another verb in the same form is most often used for the expression of an incidental action (see Littmann, ZA 33 [1921], 103-127).",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_110_left_bottom"
+   }
+  },
+  {
+   "headword": "mī",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "noun",
+   "phonetic_notes": "given as 'mī, mīy'",
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "water",
+     "part_of_speech": "noun",
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "mī māgāt",
+       "translation": "irrigation canal",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "māgāt"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "mī gädu",
+       "translation": "well",
+       "literal_translation": "pit (for) water",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "gädu"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "mī mästi",
+       "translation": "gourd with a hole in the middle serving to draw water",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "mästi"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "mī qulu",
+       "translation": "gourd for water",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "qulu"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "mī mäläq",
+       "translation": "he who is in charge of distributing water for irrigation",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "mäläq"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "iǧi mī",
+       "translation": "water served before or after meal for washing hands",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "iǧi"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "düs mī",
+       "translation": "honeyed water",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "düs"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "mäwärdi mī",
+       "translation": "rose-water",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "mäwärdi"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "mīzär",
+       "translation": "kind of drum",
+       "literal_translation": "river of water",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "zär"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "mī ēsāba",
+       "translation": "pour water on something",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "ēsāba"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "māgāt"
+    },
+    {
+     "type": "see",
+     "target": "gädu"
+    },
+    {
+     "type": "see",
+     "target": "mästi"
+    },
+    {
+     "type": "see",
+     "target": "qulu"
+    },
+    {
+     "type": "see",
+     "target": "mäläq"
+    },
+    {
+     "type": "see",
+     "target": "iǧi"
+    },
+    {
+     "type": "see",
+     "target": "düs"
+    },
+    {
+     "type": "see",
+     "target": "mäwärdi"
+    },
+    {
+     "type": "see",
+     "target": "zär"
+    },
+    {
+     "type": "see",
+     "target": "ēsāba"
+    }
+   ],
+   "source": {
+    "page": 110,
+    "column": "left",
+    "raw_text": "mī, mīy 'water'; mī māgāt 'irrigation canal' (see māgāt); mī gädu 'well', lit. 'pit (for) water' (see gädu); mī mästi 'gourd with a hole in the middle serving to draw water' (see mästi); mī qulu 'gourd for water' (see qulu); mī mäläq 'he who is in charge of distributing water for irrigation' (see mäläq); iǧi mī 'water served before or after meal for washing hands' (see iǧi); düs mī 'honeyed water' (see düs); mäwärdi mī 'rose-water' (see mäwärdi); mīzär 'kind of drum', lit. 'river of water' (see zär); mī ēsāba 'pour water on something' (see ēsāba);",
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_110_left_bottom"
+   }
+  },
+  {
+   "headword": "mī",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "water",
+     "part_of_speech": null,
+     "usage_notes": "[unclear] headword gloss not visible in this crop; inferred from the water cognates and the phrases mī qala / mīy zäfäğubo",
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "mī qala",
+       "translation": "be shrewd and do impossible things",
+       "literal_translation": "roast water (which is impossible)",
+       "cross_references": []
+      },
+      {
+       "type": "phrase",
+       "text": "mīy zäfäğubo",
+       "translation": "dirty",
+       "literal_translation": "a person on whom one uses up water",
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "may-im",
+        "meaning": "water"
+       },
+       {
+        "language": "Ar.",
+        "word": "māʾ",
+        "meaning": "water"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "may",
+        "meaning": "water"
+       },
+       {
+        "language": "Te.",
+        "word": "may",
+        "meaning": "water"
+       },
+       {
+        "language": "Tna.",
+        "word": "may",
+        "meaning": "water"
+       },
+       {
+        "language": "S.",
+        "word": "mäy",
+        "meaning": "water"
+       },
+       {
+        "language": "W.",
+        "word": "mäy",
+        "meaning": "water"
+       },
+       {
+        "language": "Z.",
+        "word": "may",
+        "meaning": "water"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "qala"
+    },
+    {
+     "type": "see",
+     "target": "fäğa"
+    }
+   ],
+   "source": {
+    "page": 110,
+    "column": "right",
+    "raw_text": "mī qala ‘be shrewd and do impossible things’, lit. ‘roast water’ (which is impossible), see qala; mīy zäfäğubo ‘dirty’, lit. ‘a person on whom one uses up water’ (see fäğa); Sem. Heb. may-im ‘water’, Ar. mā’; Ethiopic: G. ማይ may, Te. Tna. may, S. W. mäy, Z. may.",
+    "confidence": 0.75,
+    "method": "ocr+vision",
+    "crop": "page_110_right_top"
+   }
+  },
+  {
+   "headword": "mō",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "or (in a question)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "mō-wa",
+       "translation": "or",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "phrase",
+       "text": "mōwa ... mōwa",
+       "translation": "either ... or",
+       "literal_translation": null,
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ar.",
+        "word": "ʾam",
+        "meaning": "or"
+       },
+       {
+        "language": "Heb.",
+        "word": "ʾim",
+        "meaning": "or"
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "(wä)mima",
+        "meaning": "or"
+       },
+       {
+        "language": "Te.",
+        "word": "ma",
+        "meaning": "or"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 110,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_110_right_top"
+   }
+  },
+  {
+   "headword": "mēʾ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "no!",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 110,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_110_right_top"
+   }
+  },
+  {
+   "headword": "muʾaxxar",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "the first period of the bäyäg-season",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "muʾaxxar",
+     "meaning": "the belated",
+     "notes": "(name of star) called in the Arabic calendar ʾal-farğ ʾattānī (see Landberg 1904)"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "muqaddam"
+    }
+   ],
+   "source": {
+    "page": 110,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_110_right_top"
+   }
+  },
+  {
+   "headword": "mäʾaltu, mältu",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "day (in daytime)",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "mäʾalt",
+        "meaning": "day"
+       },
+       {
+        "language": "Tna.",
+        "word": "mäʾalti",
+        "meaning": "day"
+       },
+       {
+        "language": "Te.",
+        "word": "mäʿal",
+        "meaning": "day"
+       },
+       {
+        "language": "S.",
+        "word": "mält",
+        "meaning": "day"
+       },
+       {
+        "language": "W.",
+        "word": "mʷalt",
+        "meaning": "day"
+       },
+       {
+        "language": "Z.",
+        "word": "mäya",
+        "meaning": "day"
+       },
+       {
+        "language": "A.",
+        "word": "may",
+        "meaning": "day"
+       }
+      ]
+     }
+    ],
+    "notes": "from the Ethiopic root wʾl ‘spend the day’ with the morpheme m-"
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "wäʾala"
+    },
+    {
+     "type": "see",
+     "target": "mōy"
+    }
+   ],
+   "source": {
+    "page": 110,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_110_right_top"
+   }
+  },
+  {
+   "headword": "maʾanā",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "meaning",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "maʿnā",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 110,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_110_right_bottom"
+   }
+  },
+  {
+   "headword": "moʾmīn",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "faithful",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "muʾmin",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 110,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_110_right_bottom"
+   }
+  },
+  {
+   "headword": "maʾrūf",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "favor, please!",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "maʿrūf",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 110,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_110_right_bottom"
+   }
+  },
+  {
+   "headword": "māʾet",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "silver",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "mēt"
+    }
+   ],
+   "source": {
+    "page": 110,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_110_right_bottom"
+   }
+  },
+  {
+   "headword": "moʾot",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "wicker basket",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "gulub moʾot",
+       "translation": "basket covered with leather",
+       "literal_translation": null,
+       "cross_references": [
+        "gōlāba"
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "č̣alāl moʾot",
+       "translation": "kind of basket used as decoration of the house",
+       "literal_translation": null,
+       "cross_references": [
+        "č̣alāl"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "mot",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "S.",
+        "word": "mūt",
+        "meaning": "object"
+       }
+      ]
+     },
+     {
+      "language_family": "Omotic",
+      "forms": [
+       {
+        "language": "W.",
+        "word": "mut",
+        "meaning": "object"
+       }
+      ]
+     }
+    ],
+    "notes": "also in Ga. mot (Paulitschke, Beiträge 53); probably also S. mūt, W. mut 'object'. The derivation from Ethiopic maʿad 'table' proposed by Praetorius 29 is doubtful."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "gōlāba"
+    },
+    {
+     "type": "see",
+     "target": "č̣alāl"
+    },
+    {
+     "type": "see_also",
+     "target": "mōt"
+    }
+   ],
+   "source": {
+    "page": 110,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_110_right_bottom"
+   }
+  },
+  {
+   "headword": "maʾtāra dukkān",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "grocery store",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "miʿtāra",
+     "meaning": null,
+     "notes": "Aden"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "maṭāra"
+    },
+    {
+     "type": "see_also",
+     "target": "dukkān"
+    }
+   ],
+   "source": {
+    "page": 110,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_110_right_bottom"
+   }
+  }
+ ],
+ "merge_notes": []
+}

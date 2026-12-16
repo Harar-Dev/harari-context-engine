@@ -1,0 +1,146 @@
+{
+  "entries": [
+    {
+      "headword": "-ma",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "suffix",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "suffixed to a verb and followed by another verb in the same form, it is most often used for the expression of an incidental action",
+          "part_of_speech": "suffix",
+          "usage_notes": "[unclear] The crop opens mid-entry with a fragment of a preceding entry: '...ni as to, indeed; Ethiopic -m.' Comparison with Littmann, ZA 33 [1921], 103-127.",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "[unclear] Fragmentary preceding line mentions 'Ethiopic -m.'"
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 110,
+        "column": "left",
+        "raw_text": "ni as to, indeed ; Ethiopic -m. \u2014ma, suffixed to a verb and followed by another verb in the same form is most often used for the expression of an incidental action (see Littmann, ZA 33 [1921], 103-127).",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "mī",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "noun",
+      "phonetic_notes": "given as 'mī, mīy'",
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "water",
+          "part_of_speech": "noun",
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "compound",
+              "text": "mī māgāt",
+              "translation": "irrigation canal",
+              "literal_translation": null,
+              "cross_references": [{"type": "see", "target": "māgāt"}]
+            },
+            {
+              "type": "compound",
+              "text": "mī gädu",
+              "translation": "well",
+              "literal_translation": "pit (for) water",
+              "cross_references": [{"type": "see", "target": "gädu"}]
+            },
+            {
+              "type": "compound",
+              "text": "mī mästi",
+              "translation": "gourd with a hole in the middle serving to draw water",
+              "literal_translation": null,
+              "cross_references": [{"type": "see", "target": "mästi"}]
+            },
+            {
+              "type": "compound",
+              "text": "mī qulu",
+              "translation": "gourd for water",
+              "literal_translation": null,
+              "cross_references": [{"type": "see", "target": "qulu"}]
+            },
+            {
+              "type": "compound",
+              "text": "mī mäläq",
+              "translation": "he who is in charge of distributing water for irrigation",
+              "literal_translation": null,
+              "cross_references": [{"type": "see", "target": "mäläq"}]
+            },
+            {
+              "type": "compound",
+              "text": "iǧi mī",
+              "translation": "water served before or after meal for washing hands",
+              "literal_translation": null,
+              "cross_references": [{"type": "see", "target": "iǧi"}]
+            },
+            {
+              "type": "compound",
+              "text": "düs mī",
+              "translation": "honeyed water",
+              "literal_translation": null,
+              "cross_references": [{"type": "see", "target": "düs"}]
+            },
+            {
+              "type": "compound",
+              "text": "mäwärdi mī",
+              "translation": "rose-water",
+              "literal_translation": null,
+              "cross_references": [{"type": "see", "target": "mäwärdi"}]
+            },
+            {
+              "type": "compound",
+              "text": "mīzär",
+              "translation": "kind of drum",
+              "literal_translation": "river of water",
+              "cross_references": [{"type": "see", "target": "zär"}]
+            },
+            {
+              "type": "compound",
+              "text": "mī ēsāba",
+              "translation": "pour water on something",
+              "literal_translation": null,
+              "cross_references": [{"type": "see", "target": "ēsāba"}]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {"type": "see", "target": "māgāt"},
+        {"type": "see", "target": "gädu"},
+        {"type": "see", "target": "mästi"},
+        {"type": "see", "target": "qulu"},
+        {"type": "see", "target": "mäläq"},
+        {"type": "see", "target": "iǧi"},
+        {"type": "see", "target": "düs"},
+        {"type": "see", "target": "mäwärdi"},
+        {"type": "see", "target": "zär"},
+        {"type": "see", "target": "ēsāba"}
+      ],
+      "source": {
+        "page": 110,
+        "column": "left",
+        "raw_text": "mī, mīy 'water'; mī māgāt 'irrigation canal' (see māgāt); mī gädu 'well', lit. 'pit (for) water' (see gädu); mī mästi 'gourd with a hole in the middle serving to draw water' (see mästi); mī qulu 'gourd for water' (see qulu); mī mäläq 'he who is in charge of distributing water for irrigation' (see mäläq); iǧi mī 'water served before or after meal for washing hands' (see iǧi); düs mī 'honeyed water' (see düs); mäwärdi mī 'rose-water' (see mäwärdi); mīzär 'kind of drum', lit. 'river of water' (see zär); mī ēsāba 'pour water on something' (see ēsāba);",
+        "confidence": 0.8,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

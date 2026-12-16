@@ -1,0 +1,320 @@
+{
+  "entries": [
+    {
+      "headword": "mäslōlahti",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "pot of clay for coffee",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "compound",
+              "text": "mäslōlahti af",
+              "translation": "spout of the coffee pot",
+              "literal_translation": "the mouth of the coffee pot",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "af"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Ga.",
+                "word": "mäslōle",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "af"
+        }
+      ],
+      "source": {
+        "page": 120,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "mismār",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "nail",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "mismār",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": "for its Aramaic origin, see Fraenkel 89"
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see_also",
+          "target": "misbār"
+        }
+      ],
+      "source": {
+        "page": 120,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "mäsēna, mäsina",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "barren",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Amh.",
+                "word": "mäsina",
+                "meaning": "barren"
+              },
+              {
+                "language": "Č.",
+                "word": "mäsina",
+                "meaning": "barren"
+              },
+              {
+                "language": "En.",
+                "word": "mäsina",
+                "meaning": "barren"
+              },
+              {
+                "language": "E.",
+                "word": "mäsena",
+                "meaning": "barren"
+              },
+              {
+                "language": "Ms.",
+                "word": "mäsena",
+                "meaning": "barren"
+              },
+              {
+                "language": "Go.",
+                "word": "mäsena",
+                "meaning": "barren"
+              },
+              {
+                "language": "Gt.",
+                "word": "mäsena",
+                "meaning": "barren"
+              },
+              {
+                "language": "M.",
+                "word": "mäsena",
+                "meaning": "barren"
+              },
+              {
+                "language": "A.",
+                "word": "mäsena",
+                "meaning": "barren"
+              },
+              {
+                "language": "W.",
+                "word": "mäsena",
+                "meaning": "barren"
+              },
+              {
+                "language": "S.",
+                "word": "mäsēna",
+                "meaning": "barren"
+              }
+            ]
+          },
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {
+                "language": "Ga.",
+                "word": "masena",
+                "meaning": "barren"
+              },
+              {
+                "language": "Qab.",
+                "word": "mäsēnā-ta",
+                "meaning": "barren"
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see_also",
+          "target": "mäsēna"
+        }
+      ],
+      "source": {
+        "page": 120,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "mäsnu",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "field or garden that is accessible for irrigation",
+          "part_of_speech": null,
+          "usage_notes": "originally 'irrigation canal'",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "masnuww",
+          "meaning": "watered field",
+          "notes": "probably"
+        },
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Tna.",
+                "word": "mäsno",
+                "meaning": "irrigation canal"
+              },
+              {
+                "language": "Amh.",
+                "word": "mäsno",
+                "meaning": "irrigation canal"
+              },
+              {
+                "language": "Ms.",
+                "word": "mäsno",
+                "meaning": "irrigation canal"
+              }
+            ]
+          },
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {
+                "language": "Som.",
+                "word": "masno",
+                "meaning": null
+              },
+              {
+                "language": "Ga.",
+                "word": "mäsnu",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 120,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "mäsqa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "mockery",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "from sēḥaqa 'laugh'"
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "sēḥaqa"
+        }
+      ],
+      "source": {
+        "page": 120,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "vision"
+      }
+    }
+  ]
+}

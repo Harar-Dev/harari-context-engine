@@ -1,0 +1,391 @@
+{
+  "entries": [
+    {
+      "headword": "[unclear]",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "[unclear] headword cut off above the crop; only examples and cognates are visible",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "fātān-be",
+              "translation": "fast, soon, rapidly",
+              "literal_translation": null,
+              "cross_references": []
+            },
+            {
+              "type": "phrase",
+              "text": "fātān fātān-be lēta",
+              "translation": "go fast",
+              "literal_translation": null,
+              "cross_references": [
+                "lēta"
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "fātānā",
+                "meaning": "be rapid, fast"
+              },
+              {
+                "language": "Tna.",
+                "word": "fātānā",
+                "meaning": null
+              },
+              {
+                "language": "S.",
+                "word": "fātānā",
+                "meaning": null
+              },
+              {
+                "language": "W.",
+                "word": "fātānā",
+                "meaning": null
+              },
+              {
+                "language": "Z.",
+                "word": "fātānā",
+                "meaning": null
+              },
+              {
+                "language": "Amh.",
+                "word": "fättänä(m)",
+                "meaning": null
+              },
+              {
+                "language": "M.",
+                "word": "fättänä(m)",
+                "meaning": null
+              },
+              {
+                "language": "Go.",
+                "word": "fättänä(m)",
+                "meaning": null
+              },
+              {
+                "language": "A.",
+                "word": "fättänä(m)",
+                "meaning": null
+              },
+              {
+                "language": "Č.",
+                "word": "afätärä(m)",
+                "meaning": null
+              },
+              {
+                "language": "Gt.",
+                "word": "afätärä(m)",
+                "meaning": null
+              },
+              {
+                "language": "E.",
+                "word": "afättäräm",
+                "meaning": null
+              },
+              {
+                "language": "W.",
+                "word": "aftatänä",
+                "meaning": null
+              },
+              {
+                "language": "En.",
+                "word": "afäʾärä",
+                "meaning": null
+              },
+              {
+                "language": "Ed.",
+                "word": "fäʾänä",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "G. cognate is printed in Ethiopic script as ልምጥ"
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 74,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.85,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "fēṭānā",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "scatter small objects, comb",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Z.",
+                "word": "fənātā",
+                "meaning": "scatter"
+              },
+              {
+                "language": "Go.",
+                "word": "fənäṭṭa(m)",
+                "meaning": null
+              },
+              {
+                "language": "S.",
+                "word": "fənāčē",
+                "meaning": "sprinkle water"
+              },
+              {
+                "language": "W.",
+                "word": "fənāčē",
+                "meaning": "sprinkle water"
+              },
+              {
+                "language": "Tna.",
+                "word": "fānṭəḥe",
+                "meaning": "scatter about"
+              }
+            ]
+          }
+        ],
+        "notes": "perhaps related to fnty"
+      },
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "fitṭiñ āša",
+          "definition": "scatter small objects"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 74,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "fitṭiñ āša",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "scatter small objects",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "fēṭānā"
+        }
+      ],
+      "source": {
+        "page": 74,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "fātāra",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "break the fast",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "af fātāra",
+              "translation": "eat",
+              "literal_translation": "the mouth has broken the fast",
+              "cross_references": [
+                "af"
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "faṭara",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "afātāra",
+          "definition": "feed, give to eat"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see_also",
+          "target": "aṭṭir"
+        },
+        {
+          "type": "see_also",
+          "target": "fuṭūra"
+        }
+      ],
+      "source": {
+        "page": 74,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "fuṭūra",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "light meal in the morning, tasty dish sold during Ramadan",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "fuṭūr",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Ga.",
+                "word": "futura",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "fātāra"
+        }
+      ],
+      "source": {
+        "page": 74,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "(a)fāya",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "be satisfied",
+          "part_of_speech": null,
+          "usage_notes": "[unclear] entry is cut off at the bottom of the crop",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "A.",
+                "word": "tovyä-m",
+                "meaning": null
+              },
+              {
+                "language": "Ed.",
+                "word": "faya",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "perhaps to be connected with the root for 'be healthy'; the remainder of the entry is cut off [unclear]"
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 74,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.85,
+        "method": "vision"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1148 @@
+{
+ "page": 74,
+ "entries": [
+  {
+   "headword": "fēṭānā",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "scatter small objects, comb",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Z.",
+        "word": "fənātā",
+        "meaning": "scatter"
+       },
+       {
+        "language": "Go.",
+        "word": "fənäṭṭa(m)",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "fənāčē",
+        "meaning": "sprinkle water"
+       },
+       {
+        "language": "W.",
+        "word": "fənāčē",
+        "meaning": "sprinkle water"
+       },
+       {
+        "language": "Tna.",
+        "word": "fānṭəḥe",
+        "meaning": "scatter about"
+       }
+      ]
+     }
+    ],
+    "notes": "perhaps related to fnty"
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "fitṭiñ āša",
+     "definition": "scatter small objects"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 74,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_074_left_top"
+   }
+  },
+  {
+   "headword": "fitṭiñ āša",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "scatter small objects",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "fēṭānā"
+    }
+   ],
+   "source": {
+    "page": 74,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_074_left_top"
+   }
+  },
+  {
+   "headword": "fātāra",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "break the fast",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "af fātāra",
+       "translation": "eat",
+       "literal_translation": "the mouth has broken the fast",
+       "cross_references": [
+        "af"
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "faṭara",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "afātāra",
+     "definition": "feed, give to eat"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "aṭṭir"
+    },
+    {
+     "type": "see_also",
+     "target": "fuṭūra"
+    }
+   ],
+   "source": {
+    "page": 74,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.9,
+    "method": "vision",
+    "crop": "page_074_left_top"
+   }
+  },
+  {
+   "headword": "fuṭūra",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "light meal in the morning, tasty dish sold during Ramadan",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "fuṭūr",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "futura",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "fātāra"
+    }
+   ],
+   "source": {
+    "page": 74,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_074_left_top"
+   }
+  },
+  {
+   "headword": "(a)fāya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be satisfied",
+     "part_of_speech": null,
+     "usage_notes": "[unclear] entry is cut off at the bottom of the crop",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "A.",
+        "word": "tovyä-m",
+        "meaning": null
+       },
+       {
+        "language": "Ed.",
+        "word": "faya",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "perhaps to be connected with the root for 'be healthy'; the remainder of the entry is cut off [unclear]"
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 74,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.85,
+    "method": "vision",
+    "crop": "page_074_left_top"
+   }
+  },
+  {
+   "headword": "(a)fōya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be settled down",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 74,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_074_left_bottom"
+   }
+  },
+  {
+   "headword": "fōy",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "pelvic region, lap",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Č.",
+        "word": "fiyä",
+        "meaning": "genitals"
+       },
+       {
+        "language": "Gt.",
+        "word": "fiyä",
+        "meaning": "genitals"
+       },
+       {
+        "language": "M.",
+        "word": "fiyä",
+        "meaning": "genitals"
+       },
+       {
+        "language": "Ms.",
+        "word": "fiyä",
+        "meaning": "genitals"
+       },
+       {
+        "language": "E.",
+        "word": "fiyyä",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "fiyyä",
+        "meaning": null
+       },
+       {
+        "language": "En.",
+        "word": "fiʾä",
+        "meaning": null
+       },
+       {
+        "language": "Ed.",
+        "word": "fiʾä",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 74,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_074_left_bottom"
+   }
+  },
+  {
+   "headword": "fāyda",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "profit, advantage",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "fāyda āša",
+       "translation": "profit (verb)",
+       "literal_translation": null,
+       "cross_references": []
+      },
+      {
+       "type": "compound",
+       "text": "fāyda zāl-ba",
+       "translation": "profitable",
+       "literal_translation": "in which there is profit",
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "fāʾida",
+     "meaning": "profit",
+     "notes": null
+    },
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Ga.",
+        "word": "fayda",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 74,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_074_left_bottom"
+   }
+  },
+  {
+   "headword": "fiz",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "stone of finger ring",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "faṣṣ",
+     "meaning": null,
+     "notes": "for its Greek origin, see Fraenkel 59, and Vollers, ZDMG 51, 299."
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 74,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_074_left_bottom"
+   }
+  },
+  {
+   "headword": "fiz bāya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "be straight, be upright (physically and morally), be straightened out",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "South Arg.",
+        "word": "fisi",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "fiz",
+     "definition": "straight, straightened"
+    },
+    {
+     "type": null,
+     "form": "fiz āša",
+     "definition": "straighten out"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "fiz-be"
+    }
+   ],
+   "source": {
+    "page": 74,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_074_left_bottom"
+   }
+  },
+  {
+   "headword": "fiz-be",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "very, very much, quite, thoroughly",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "probably to be connected with fiz 'straight'."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "compare",
+     "target": "fiz"
+    }
+   ],
+   "source": {
+    "page": 74,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "vision",
+    "crop": "page_074_left_bottom"
+   }
+  },
+  {
+   "headword": "gē",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "[unclear] the city of Harar, city, side of",
+     "part_of_speech": null,
+     "usage_notes": "Crop begins mid-entry; the headword is cut off. The headword gē is inferred from the following gē compounds.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 74,
+    "column": "right",
+    "raw_text": "… the city of Harar, city, side of';",
+    "confidence": 0.55,
+    "method": "ocr+vision",
+    "crop": "page_074_right_top"
+   }
+  },
+  {
+   "headword": "gē sinān",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "the language of Harar",
+     "part_of_speech": null,
+     "usage_notes": "Initial gē is partly cut off by the crop. Cross-reference reads '(see mān)'.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "mān"
+    }
+   ],
+   "source": {
+    "page": 74,
+    "column": "right",
+    "raw_text": "…ē sinān 'the language of Harar' (see mān);",
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_074_right_top"
+   }
+  },
+  {
+   "headword": "gē usuʾ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "inhabitant of Harar, people (in general)",
+     "part_of_speech": null,
+     "usage_notes": "lit. 'man of the city of Harar'. Initial gē is partly cut off by the crop.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "usuʾ"
+    }
+   ],
+   "source": {
+    "page": 74,
+    "column": "right",
+    "raw_text": "…ē usuʾ 'inhabitant of Harar, people (in general)', lit. 'man of the city of Harar' (see usuʾ);",
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_074_right_top"
+   }
+  },
+  {
+   "headword": "gē-usúʾ",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "a Harari (not a Galla nor an Amhara)",
+     "part_of_speech": null,
+     "usage_notes": "The difference of meaning is expressed by the accent. Initial gē is partly cut off by the crop.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 74,
+    "column": "right",
+    "raw_text": "…ē-usúʾ 'a Harari (not a Galla nor an Amhara)', the difference of meaning being expressed by the accent;",
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_074_right_top"
+   }
+  },
+  {
+   "headword": "gē gār",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "house built in the Harari style",
+     "part_of_speech": null,
+     "usage_notes": "Initial gē is partly cut off by the crop.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "gār"
+    }
+   ],
+   "source": {
+    "page": 74,
+    "column": "right",
+    "raw_text": "…ē gār 'house built in the Harari style' (see gār);",
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_074_right_top"
+   }
+  },
+  {
+   "headword": "gē kalōyta",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "cap of Harari style sewn on the machine",
+     "part_of_speech": null,
+     "usage_notes": "Initial gē is partly cut off by the crop.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "kalōyta"
+    }
+   ],
+   "source": {
+    "page": 74,
+    "column": "right",
+    "raw_text": "…ē kalōyta 'cap of Harari style sewn on the machine' (see kalōyta);",
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_074_right_top"
+   }
+  },
+  {
+   "headword": "gē šālda",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "local razor",
+     "part_of_speech": null,
+     "usage_notes": "Initial gē is partly cut off by the crop.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "šēlāda"
+    }
+   ],
+   "source": {
+    "page": 74,
+    "column": "right",
+    "raw_text": "…ē šālda 'local razor' (see šēlāda);",
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_074_right_top"
+   }
+  },
+  {
+   "headword": "gē lāmād",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "a person assimilated to the way of life of the Harari",
+     "part_of_speech": null,
+     "usage_notes": "Initial gē is partly cut off by the crop.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "lāmāda"
+    }
+   ],
+   "source": {
+    "page": 74,
+    "column": "right",
+    "raw_text": "…ē lāmād 'a person assimilated to the way of life of the Harari' (see lāmāda);",
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_074_right_top"
+   }
+  },
+  {
+   "headword": "gē bäläču",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "the period of two or three months preceding the period of Ramadan (it is during this period that most of the marriage festivities take place)",
+     "part_of_speech": null,
+     "usage_notes": "lit. 'the festivities of Harar'. Initial gē is partly cut off by the crop; the source splits 'Rama-/an' across lines.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "bäläču"
+    }
+   ],
+   "source": {
+    "page": 74,
+    "column": "right",
+    "raw_text": "…ē bäläču 'the period of two or three months preceding the period of Ramadan (it is during this period that most of the marriage festivities take place)', lit. 'the festivities of Harar' (see bäläču);",
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_074_right_top"
+   }
+  },
+  {
+   "headword": "gē ivāz",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "black dress worn by women over the ordinary dress when they go out",
+     "part_of_speech": null,
+     "usage_notes": "Initial gē is partly cut off by the crop.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": "variant",
+     "form": "ṭay ivāz",
+     "definition": "alternative name"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "ivāz"
+    }
+   ],
+   "source": {
+    "page": 74,
+    "column": "right",
+    "raw_text": "…ē ivāz 'black dress worn by women over the ordinary dress when they go out' (see ivāz), also called ṭay ivāz;",
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_074_right_top"
+   }
+  },
+  {
+   "headword": "gē ēlād",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "kind of flower",
+     "part_of_speech": null,
+     "usage_notes": "lit. 'the ēlād-…'; the literal translation is cut off in the crop. Initial gē is partly cut off by the crop.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 74,
+    "column": "right",
+    "raw_text": "…ē ēlād 'kind of flower', lit. 'the ēlād-",
+    "confidence": 0.75,
+    "method": "ocr+vision",
+    "crop": "page_074_right_top"
+   }
+  },
+  {
+   "headword": "gē",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": 1,
+     "definition": "'side of'; also used in compounds with the meanings given in the examples",
+     "part_of_speech": null,
+     "usage_notes": "[unclear] The crop begins mid-entry with the fragment 'lower of the city of Harar (see elād)'.",
+     "examples": [
+      {
+       "type": "compound",
+       "text": "gē mūz",
+       "translation": "banana",
+       "literal_translation": "banana of Harar",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "mūz"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "abba gē",
+       "translation": "boss",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "abba"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "ḥamāči gē",
+       "translation": "relatives through marriage",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "ḥamāči"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "urūs gē",
+       "translation": "head of the bed",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "urūs"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "urūs gē aḥli",
+       "translation": "relatives on the father's side",
+       "literal_translation": "relatives of the side of the head",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "urūs aḥli"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "ingir gē aḥli",
+       "translation": "relatives on the mother's side",
+       "literal_translation": "relatives on the side of the foot",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "ingir"
+        },
+        {
+         "type": "see",
+         "target": "aḥli"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "qurʾān gē",
+       "translation": "school",
+       "literal_translation": "place of the Koran",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "qurʾān"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "gē qurʾān gē",
+       "translation": "Koran school",
+       "literal_translation": "school of Harar",
+       "cross_references": []
+      },
+      {
+       "type": "compound",
+       "text": "igī-gē",
+       "translation": "sleeve",
+       "literal_translation": "side of the hand",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "igī"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "W.",
+        "word": "ge",
+        "meaning": "country"
+       },
+       {
+        "language": "Arg.",
+        "word": "ge",
+        "meaning": "country"
+       },
+       {
+        "language": "S.",
+        "word": "ge",
+        "meaning": "village"
+       },
+       {
+        "language": "Gaf.",
+        "word": "-gā",
+        "meaning": "at"
+       },
+       {
+        "language": "A.",
+        "word": "gunnān-ge",
+        "meaning": "head of the bed"
+       },
+       {
+        "language": "Amh.",
+        "word": "ras-ge",
+        "meaning": "head of the bed"
+       },
+       {
+        "language": "S.",
+        "word": "dəmi-ge",
+        "meaning": "head of the bed"
+       },
+       {
+        "language": "W.",
+        "word": "dəmi-ge",
+        "meaning": "head of the bed"
+       },
+       {
+        "language": "Z.",
+        "word": "dəmə-gi",
+        "meaning": "head of the bed"
+       }
+      ]
+     }
+    ],
+    "notes": "For the meaning of gē 'side of', cf. Gaf. -gā 'at' and A. Amh. S. W. Z. -ge in expressions for 'head of the bed'."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 74,
+    "column": "right",
+    "raw_text": null,
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_074_right_bottom"
+   }
+  }
+ ],
+ "merge_notes": [
+  "page_074_left_top: continuation pseudo-entry attached"
+ ]
+}

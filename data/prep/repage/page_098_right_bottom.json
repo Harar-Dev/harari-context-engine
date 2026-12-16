@@ -1,0 +1,276 @@
+{
+  "entries": [
+    {
+      "headword": "kibrit",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "match",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "kibrīt",
+          "meaning": null,
+          "notes": "for its Syriac origin (Fraenkel 153) going back to Accadian, see Zimmern 60"
+        },
+        "cognates": [],
+        "notes": "Entry is cut off at the top of the crop: only 'ibrit' is visible, restored as kibrit from Ar. kibrīt and the cross-reference to kirbīt. [unclear]"
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see_also",
+          "target": "kirbīt"
+        }
+      ],
+      "source": {
+        "page": 98,
+        "column": "right",
+        "raw_text": "ibrit 'match'; from Ar. kibrīt; for its Syriac origin (Fraenkel 153) going back to Accadian, see Zimmern 60; see also kirbīt.",
+        "confidence": 0.7,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "ubbayya",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "cup of metal",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "kubbāya",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 98,
+        "column": "right",
+        "raw_text": "ubbayya 'cup of metal'; from Ar. kubbāya.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "ič bāya",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "shrink",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "A.",
+                "word": "käčäč balä",
+                "meaning": "shrink"
+              },
+              {
+                "language": "S.",
+                "word": "käčäč balä",
+                "meaning": "shrink"
+              },
+              {
+                "language": "W.",
+                "word": "käčäč balä",
+                "meaning": "become stiff (cloth)"
+              }
+            ]
+          }
+        ],
+        "notes": "The text reads 'S. W. käčäč balä'; [unclear] whether this is one combined abbreviation or two separate languages (S. Soddo, W. Wolamo), transcribed here as two."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 98,
+        "column": "right",
+        "raw_text": "ič bāya 'shrink'; A. käčäč balä 'shrink', S. W. käčäč balä 'become stiff (cloth)'.",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "äddi",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "obstinate",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "kadda",
+          "meaning": "be obtrusive, troublesome",
+          "notes": "probably; cf. Egyptian kād 'spite'"
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 98,
+        "column": "right",
+        "raw_text": "äddi 'obstinate'; probably from Ar. kadda 'be obtrusive, troublesome', Egyptian kād 'spite'.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "ūd",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "liver",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "kūd-zō-be qinčīb zibāqāla-bew",
+              "translation": "merciless",
+              "literal_translation": "a person on whose liver a cactus grows",
+              "cross_references": [
+                "bāqāla",
+                "qinčīb"
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Heb.",
+                "word": "kāḇed",
+                "meaning": "liver"
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "käbäd",
+                "meaning": "belly"
+              },
+              {
+                "language": "Te.",
+                "word": "käbäd",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "käbdi",
+                "meaning": null
+              },
+              {
+                "language": "Amh.",
+                "word": "hod",
+                "meaning": "liver"
+              },
+              {
+                "language": "S.",
+                "word": "käbd",
+                "meaning": null
+              },
+              {
+                "language": "W.",
+                "word": "häbd",
+                "meaning": null
+              },
+              {
+                "language": "Ms.",
+                "word": "häbäd",
+                "meaning": null
+              },
+              {
+                "language": "Č.",
+                "word": "häpt",
+                "meaning": null
+              },
+              {
+                "language": "E.",
+                "word": "häbäd",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "from the Semitic root kbd. For the forms without b, see p. 4. The Ge'ez script printed with G. käbäd is [unclear] in this crop; glosses are not given in the text for Te., Tna., S., W., Ms., Č. and E."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "bāqāla"
+        },
+        {
+          "type": "see",
+          "target": "qinčīb"
+        }
+      ],
+      "source": {
+        "page": 98,
+        "column": "right",
+        "raw_text": "ūd 'liver'; kūd-zō-be qinčīb zibāqāla-bew 'merciless', lit. 'a person on whose liver a cactus grows' (see bāqāla, qinčīb); from the Semitic root kbd: Heb. kāḇed 'liver'; Ethiopic: G. käbäd 'belly', Te. käbäd, Tna. käbdi, Amh. hod 'liver', S. käbd, W. häbd, Ms. häbäd, Č. häpt, E. häbäd. For the forms without b, see p. 4.",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

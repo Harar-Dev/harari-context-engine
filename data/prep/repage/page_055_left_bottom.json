@@ -1,0 +1,304 @@
+{
+  "entries": [
+    {
+      "headword": "[unclear]",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "[unclear] and then mixed with butter and water",
+          "part_of_speech": null,
+          "usage_notes": "Continuation of an entry whose headword and initial definition are above this crop.",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {"language": "Amh.", "word": "bässo", "meaning": null},
+              {"language": "Ed.", "word": "bässo", "meaning": null},
+              {"language": "Ms.", "word": "bässo", "meaning": null},
+              {"language": "S.", "word": "bässo", "meaning": null},
+              {"language": "W.", "word": "bässo", "meaning": null},
+              {"language": "Z.", "word": "bässu", "meaning": null},
+              {"language": "Č.", "word": "bäswä", "meaning": null},
+              {"language": "E.", "word": "bässuwä", "meaning": null},
+              {"language": "M.", "word": "bässuwä", "meaning": null},
+              {"language": "Go.", "word": "bässuwä", "meaning": null},
+              {"language": "A.", "word": "bässuwa", "meaning": null},
+              {"language": "En.", "word": "bäsu'ä", "meaning": null},
+              {"language": "Gt.", "word": "bäsuwä", "meaning": null}
+            ]
+          },
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {"language": "Ga.", "word": "basso", "meaning": "barley fried, ground, and then mixed with water"},
+              {"language": "Qab.", "word": "bassí-ta", "meaning": null},
+              {"language": "Ag.", "word": "bessu", "meaning": null}
+            ]
+          }
+        ],
+        "notes": "[unclear] headword not visible; entry begins above the crop."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 55,
+        "column": "left",
+        "raw_text": "and then mixed with butter and water, Amh. Ed. Ms. S. W. bässo, Z. bässu, Č. bäswä, E. M. Go. bässuwä, A. bässuwa, En. bäsu'ä, Gt. bäsuwä; from Cushitic: Ga. basso 'barley fried, ground, and then mixed with water', Qab. bassí-ta, Ag. bessu.",
+        "confidence": 0.5,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "bäs",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "sound used to chase away a cat",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {"language": "Ga.", "word": "baso", "meaning": "cat"}
+            ]
+          }
+        ],
+        "notes": "probably from Ga. baso 'cat'"
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 55,
+        "column": "left",
+        "raw_text": "bäs, sound used to chase away a cat; probably from Ga. baso 'cat'.",
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "bēsa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "ancient coin, penny",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Hindustani",
+          "word": "besa",
+          "meaning": null,
+          "notes": "Reinisch, Somali 92"
+        },
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {"language": "Amh.", "word": "besa", "meaning": null},
+              {"language": "Ga.", "word": "bēssa", "meaning": null}
+            ]
+          },
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {"language": "Som.", "word": "bēsad", "meaning": null}
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 55,
+        "column": "left",
+        "raw_text": "bēsa 'ancient coin, penny'; Amh. besa; also in Ga. bēssa, Som. bēsad; from Hindustani besa (Reinisch, Somali 92).",
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "bēsa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "be preferred",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [
+        {"type": null, "form": "abēsa", "definition": "prefer"}
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 55,
+        "column": "left",
+        "raw_text": "bēsa 'be preferred'; abēsa 'prefer'.",
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "bissi",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "fruit",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "compound",
+              "text": "där bissi",
+              "translation": "lemon",
+              "literal_translation": null,
+              "cross_references": [
+                {"type": "see", "target": "där"}
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "bissi-wā bisāya",
+              "translation": "all kinds of fruit",
+              "literal_translation": null,
+              "cross_references": [
+                {"type": "see", "target": "bisāya"}
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {"language": "Ga.", "word": "bissi", "meaning": "fruit"}
+            ]
+          }
+        ],
+        "notes": "probably goes back to Sem. bsl 'be ripe' (see bäsäla, below)"
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {"type": "see", "target": "bäsäla"}
+      ],
+      "source": {
+        "page": 55,
+        "column": "left",
+        "raw_text": "bissi 'fruit'; där bissi 'lemon' (see där); bissi-wā bisāya 'all kinds of fruit' (see bisāya); from Ga. bissi 'fruit' that probably goes back to Sem. bsl 'be ripe' (see bäsäla, below).",
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "biskilit",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "bicycle",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "French",
+          "word": "bicyclette",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 55,
+        "column": "left",
+        "raw_text": "biskilit 'bicycle'; from French bicyclette.",
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "buskumāt",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "bread of millet",
+          "part_of_speech": null,
+          "usage_notes": "see buksumāt, above",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {"type": "see", "target": "buksumāt"}
+      ],
+      "source": {
+        "page": 55,
+        "column": "left",
+        "raw_text": "buskumāt 'bread of millet'; see buksumāt, above.",
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    }
+  ]
+}

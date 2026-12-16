@@ -1,0 +1,294 @@
+{
+  "entries": [
+    {
+      "headword": "absuma",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": "fem. absumīt",
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "grandchild",
+          "part_of_speech": null,
+          "usage_notes": "feminine form: absumīt",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Cushitic",
+          "word": "Sa. Af. abūsūma",
+          "meaning": null,
+          "notes": "Sa. Af. = Saho-Afar"
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 26,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "abāt",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "yard, court-yard, compound",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "gārā abāt",
+              "translation": "house and yard",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "gār"
+                }
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "qala abāt",
+              "translation": "veranda for the upper story",
+              "literal_translation": "the court-yard of the upper story",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "qala"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {
+                "language": "Ga.",
+                "word": "abata",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "This root is probably the same as abād 'threshold' of Cerulli 230."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "gār"
+        },
+        {
+          "type": "see",
+          "target": "qala"
+        }
+      ],
+      "source": {
+        "page": 26,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "abbāy",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "elder sister, mother",
+          "part_of_speech": null,
+          "usage_notes": "form of address: abbāyā",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "abba"
+        },
+        {
+          "type": "see",
+          "target": "abbāyyo"
+        }
+      ],
+      "source": {
+        "page": 26,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "abbāyyo",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "lady",
+          "part_of_speech": null,
+          "usage_notes": "used if one does not know her name or does not want to mention her name",
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "gāre abbāyyo",
+              "translation": "wife",
+              "literal_translation": "the lady of my house",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "gār"
+                }
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "abbāʾyoye",
+              "translation": "my wife",
+              "literal_translation": null,
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {
+                "language": "Som.",
+                "word": "abbaya",
+                "meaning": "lady"
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "abba"
+        },
+        {
+          "type": "see",
+          "target": "abbāy"
+        }
+      ],
+      "source": {
+        "page": 26,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "abōya",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "afterbirth",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ga.",
+          "word": "wobbuati",
+          "meaning": null,
+          "notes": "probably"
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 26,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "abzaḥ",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "most, majority, mostly, the greatest part",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "abzaḥōm",
+          "definition": "most"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 26,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "entries": [
+    {
+      "headword": "libānāt",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "noun",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "incense",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "compound",
+              "text": "libānāt läfu",
+              "translation": "incense-growing tree",
+              "literal_translation": null,
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "lubān",
+          "meaning": "incense",
+          "notes": null
+        },
+        "cognates": [],
+        "notes": "Also in Ga. libānata."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "läfu"
+        }
+      ],
+      "source": {
+        "page": 107,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "läbäqa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "verb",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "lash",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Amh.",
+                "word": "läbbäqä",
+                "meaning": "lash"
+              },
+              {
+                "language": "Z.",
+                "word": "läbäqä",
+                "meaning": "lash"
+              }
+            ]
+          },
+          {
+            "language_family": "Omotic",
+            "forms": [
+              {
+                "language": "W.",
+                "word": "läbäqä",
+                "meaning": "lash"
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 107,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "läbäq bäya",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "verb phrase",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "wrap oneself in the toga, throw a cloth over the shoulder",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "cognates": [],
+        "notes": "Perhaps connected with Amh. läbbäqä 'bend'."
+      },
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "läbäq bäy",
+          "definition": "cloth thrown over the shoulder, shawl"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 107,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "läbäsa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "verb",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "dress",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "imäyläbso zitfäga",
+              "translation": "lazy",
+              "literal_translation": "which is destroyed before one puts it on (that is, 'he who is tired before working')",
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "cognates": [],
+        "notes": "Semitic and Ethiopic lbs."
+      },
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "läbäbäsa",
+          "definition": "dress completely"
+        },
+        {
+          "type": "noun",
+          "form": "läbäša",
+          "definition": "dress (n.)"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "fäga"
+        }
+      ],
+      "source": {
+        "page": 107,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "läfu",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "noun",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "tree",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "compound",
+              "text": "läfu inäy",
+              "translation": "log",
+              "literal_translation": "the matron of the tree",
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "cognates": [],
+        "notes": "Perhaps Tna. läfläf bälä 'begin to grow'."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "inäy"
+        }
+      ],
+      "source": {
+        "page": 107,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

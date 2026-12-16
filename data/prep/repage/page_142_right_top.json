@@ -1,0 +1,310 @@
+{
+  "entries": [
+    {
+      "headword": "ruhwāy",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "apprehension, fear",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "ruhwāy āša",
+              "translation": "be apprehensive thinking of the consequences, fear",
+              "literal_translation": null,
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "seems to be connected with rukh ‘spirit’ (see above)."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "above",
+          "target": "rukh"
+        }
+      ],
+      "source": {
+        "page": 142,
+        "column": "right",
+        "raw_text": "ruhwāy ‘apprehension, fear’; ruhwāy āša ‘be apprehensive thinking of the consequences, fear’; seems to be connected with rukh ‘spirit’ (see above).",
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "räkko",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "narrow",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {
+                "language": "Ga.",
+                "word": "väkko",
+                "meaning": "narrow passage"
+              },
+              {
+                "language": "Sid.",
+                "word": "väkki",
+                "meaning": "be narrow"
+              },
+              {
+                "language": "Qab.",
+                "word": "rukki-yo'",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "from Cushitic"
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 142,
+        "column": "right",
+        "raw_text": "räkko ‘narrow’; from Cushitic: Ga. väkko ‘narrow passage’, Sid. väkki ‘be narrow’, Qab. rukki-yo’.",
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "räk'a",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "a bending of the torso from an upright position, followed by two prostrations (in Moslem prayer ritual)",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "rak'a",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 142,
+        "column": "right",
+        "raw_text": "räk'a ‘a bending of the torso from an upright position, followed by two prostrations (in Moslem prayer ritual)’; from Ar. rak'a.",
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "rukmi",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "corner",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "rukn",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 142,
+        "column": "right",
+        "raw_text": "rukmi ‘corner’; from Ar. rukn.",
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "rukni",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "pillar",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "rukn",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 142,
+        "column": "right",
+        "raw_text": "rukni ‘pillar’; from Ar. rukn.",
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    },
+    {
+      "headword": "räxäba",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "obtain",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "räkabä",
+                "meaning": "find, obtain"
+              },
+              {
+                "language": "Tna.",
+                "word": "växäbä",
+                "meaning": null
+              },
+              {
+                "language": "Te.",
+                "word": "räkba",
+                "meaning": null
+              },
+              {
+                "language": "Ms.",
+                "word": "räkkäbä",
+                "meaning": null
+              },
+              {
+                "language": "S. W. Z.",
+                "word": "rähäbä",
+                "meaning": null
+              },
+              {
+                "language": "Č. En.",
+                "word": "näkäbä(m)",
+                "meaning": null
+              },
+              {
+                "language": "E.",
+                "word": "näkkäbä-m",
+                "meaning": null
+              },
+              {
+                "language": "Ed.",
+                "word": "näkkäwä",
+                "meaning": null
+              },
+              {
+                "language": "Gt.",
+                "word": "näkämä",
+                "meaning": null
+              },
+              {
+                "language": "Amh.",
+                "word": "asräk-",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "täväxäba",
+          "definition": "be found, be present"
+        },
+        {
+          "type": null,
+          "form": "aträxäba",
+          "definition": "hand over"
+        },
+        {
+          "type": null,
+          "form": "täväxäbu",
+          "definition": "find one another, be available to one another"
+        },
+        {
+          "type": "noun",
+          "form": "rixäb",
+          "definition": "possession"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 142,
+        "column": "right",
+        "raw_text": "räxäba ‘obtain’; täväxäba ‘be found, be present’; aträxäba ‘hand over’; täväxäbu ‘find one another, be available to one another’; rixäb ‘possession’; G. ረኸበ räkabä ‘find, obtain’, Tna. växäbä, Te. räkba, Ms. räkkäbä, S. W. Z. rähäbä, Č. En. näkäbä(m), E. näkkäbä-m, Ed. näkkäwä, Gt. näkämä, Amh. asräk-",
+        "confidence": 0.95,
+        "method": "vision"
+      }
+    }
+  ]
+}

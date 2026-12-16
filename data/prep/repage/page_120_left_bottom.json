@@ -1,0 +1,285 @@
+{
+  "entries": [
+    {
+      "headword": "mās",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "tanned hide",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ga.",
+          "word": "māsi",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": "A. mas, Z. mās."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 120,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "(a)mōsa-",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "be sick, be unable, miss, fail to find, fail to do something",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {
+                "language": "Kam.",
+                "word": "mōššo",
+                "meaning": "be sick"
+              }
+            ]
+          }
+        ],
+        "notes": "from Cushitic; Tem. mōšše."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 120,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "mūs",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "pregnant",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "a connection with Te. ‘amsä(t) ‘be pregnant’ is tempting."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 120,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "misbār",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "nail",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "for mismār, below; also Som. misbār."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see_also",
+          "target": "mismār"
+        }
+      ],
+      "source": {
+        "page": 120,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "mäsča",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "beverage, (at present) strong drink",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "from säča ‘drink’, see below."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "säča"
+        }
+      ],
+      "source": {
+        "page": 120,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "musāfir",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "traveller, ambulant merchant",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "see (tä)sāfāra, below."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "(tä)sāfāra"
+        }
+      ],
+      "source": {
+        "page": 120,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "masgid",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "mosque",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "masgid",
+          "meaning": "mosque",
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 120,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "mäškaba",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "funnel",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "maskaba",
+          "meaning": "basin",
+          "notes": "from sakaba ‘pour’."
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 120,
+        "column": "left",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

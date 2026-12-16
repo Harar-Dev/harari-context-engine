@@ -1,0 +1,317 @@
+{
+  "entries": [
+    {
+      "headword": "bähär",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "after; used in bähär-le 'after' (conjunction), gīš bähär-le 'after tomorrow', and sälät bähär 'afternoon'",
+          "part_of_speech": null,
+          "usage_notes": "Continuation of an entry whose headword appears above this crop. The visible text says: from the preposition b+ äḥär (see above) + the postposition -le; is + perfect + bähär-le 'after' (conj.).",
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "bähär-le",
+              "translation": "after",
+              "literal_translation": null,
+              "cross_references": []
+            },
+            {
+              "type": "phrase",
+              "text": "gīš bähär-le",
+              "translation": "after tomorrow",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "gīš"
+                }
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "sälät bähär",
+              "translation": "afternoon",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "sälät"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "From the preposition b+ äḥär (see above) + the postposition -le."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "äḥär"
+        },
+        {
+          "type": "see",
+          "target": "gīš"
+        },
+        {
+          "type": "see",
+          "target": "sälät"
+        }
+      ],
+      "source": {
+        "page": 48,
+        "column": "right",
+        "raw_text": "from the preposition b+ äḥär (see above) + the postposition -le; is + perfect + bähär-le 'after' (conj.); gīš bähär-le 'after tomorrow' (see gīš); sälät bähär 'afternoon' (see sälät).",
+        "confidence": 0.55,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "bäḥara",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "verb",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "stop struggling (cattle) after it is slaughtered; stop being in convulsions (cattle) having been slaughtered",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 48,
+        "column": "right",
+        "raw_text": "a)bäḥara 'stop struggling (cattle) after it is slaughtered, stop being in convulsions (cattle) having been slaughtered'.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "baḥaro",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "noun",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "kind of onion",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "Ga.",
+                "word": "baharo",
+                "meaning": "kind of onion"
+              }
+            ]
+          }
+        ],
+        "notes": "Also in Ga. baharo."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 48,
+        "column": "right",
+        "raw_text": "baḥaro 'kind of onion'; also in Ga. baharo.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "baḥsi äša",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "investigate",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "baḥata",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 48,
+        "column": "right",
+        "raw_text": "baḥsi äša 'investigate'; from Ar. baḥata.",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "bäka",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "verb",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "cry, weep",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Ar.",
+                "word": "bakā (bky)",
+                "meaning": "weep"
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "bäkayä",
+                "meaning": "weep"
+              },
+              {
+                "language": "Tna.",
+                "word": "bäxäyä",
+                "meaning": "weep"
+              },
+              {
+                "language": "Te.",
+                "word": "bäka",
+                "meaning": "weep"
+              },
+              {
+                "language": "Ed.",
+                "word": "bekkä",
+                "meaning": "weep"
+              },
+              {
+                "language": "Gaf. A.",
+                "word": "bäššä(m)",
+                "meaning": "weep"
+              },
+              {
+                "language": "Č. En. Gt.",
+                "word": "bäk'ä(m)",
+                "meaning": "weep"
+              },
+              {
+                "language": "E. M. Ms. Go.",
+                "word": "bäkk'ä(m)",
+                "meaning": "weep"
+              },
+              {
+                "language": "S. W.",
+                "word": "bäče",
+                "meaning": "weep"
+              },
+              {
+                "language": "Z.",
+                "word": "bäčī",
+                "meaning": "weep"
+              }
+            ]
+          }
+        ],
+        "notes": "Semitic; Ethiopic forms are prepalatalized into k', š, č in several languages. [unclear] Ge'ez characters precede G. bäkayä in the source."
+      },
+      "derived_forms": [
+        {
+          "type": "noun",
+          "form": "bäkīt",
+          "definition": "mourning"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 48,
+        "column": "right",
+        "raw_text": "bäka 'cry, weep'; bäkīt 'mourning'; Semitic, Ar. bakā (bky) 'weep'; Ethiopic: G. bäkayä, Tna. bäxäyä, Te. bäka, Ed. bekkä; prepalatalized into k', š, č in Gaf. A. bäššä(m), Č. En. Gt. bäk'ä(m), E. M. Ms. Go. bäkk'ä(m), S. W. bäče, Z. bäčī.",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "buksumāt",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": "noun",
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "bread of millet",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "buqsumāt",
+          "meaning": null,
+          "notes": "from Turkish; the Turkish source word is not visible in this crop"
+        },
+        "cognates": [],
+        "notes": "Through Ar. buqsumāt, from Turkish."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 48,
+        "column": "right",
+        "raw_text": "buksumāt 'bread of millet'; through Ar. buqsumāt, from Turkish",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

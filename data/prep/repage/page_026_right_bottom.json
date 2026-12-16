@@ -1,0 +1,168 @@
+{
+  "entries": [
+    {
+      "headword": "da",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "tell, inform",
+          "part_of_speech": null,
+          "usage_notes": "[unclear] Entry is truncated at the left edge of this crop; only the final 'da' of the headword is visible.",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {"language": "Gaf.", "word": "äwädä", "meaning": "speak"},
+              {"language": "Arg.", "word": "aweda", "meaning": "tell"},
+              {"language": "Č.", "word": "odä-m", "meaning": null},
+              {"language": "E.", "word": "odä-m", "meaning": null},
+              {"language": "Go.", "word": "odä-m", "meaning": null},
+              {"language": "A.", "word": "odä-m", "meaning": null},
+              {"language": "Gt.", "word": "ōdä", "meaning": null},
+              {"language": "En.", "word": "eʾädä", "meaning": null},
+              {"language": "Ed.", "word": "eʾedä", "meaning": null},
+              {"language": "M.", "word": "ēdä-m", "meaning": null},
+              {"language": "Ms.", "word": "ewwädä", "meaning": null},
+              {"language": "S.", "word": "ēwädä", "meaning": null},
+              {"language": "W.", "word": "ewädä", "meaning": null},
+              {"language": "Z.", "word": "īdä", "meaning": null},
+              {"language": "Amh.", "word": "awaǧ", "meaning": "proclamation (in the phrase in awaǧ; described as an active participle of *ʿwd)"},
+              {"language": "Ga.", "word": "odu", "meaning": "tidings"}
+            ]
+          }
+        ],
+        "notes": "For an attempt at a Semitic origin of this root (Ar. G. *ʿwd 'turn'), see M. Cohen, Études 183-184; F. Rundgren, Intensiv und Aspektkorrelation, p. 250-252. For a Cushitic etymology, see M. Cohen, ib. and Cerulli 406."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 26,
+        "column": "right",
+        "raw_text": "da 'tell, inform'; Gaf. äwädä 'speak', Arg. aweda 'tell', Č. E. Go. A. odä-m, Gt. ōdä, En. eʾädä, Ed. eʾedä, M. ēdä-m, Ms. ewwädä, S. ēwädä, W. ewädä, Z. īdä; Amh. in awaǧ 'proclamation', an active participle of *ʿwd. For an attempt at a Semitic origin of this root (Ar. G. *ʿwd 'turn'), see M. Cohen, Études 183-184; F. Rundgren, Intensiv und Aspektkorrelation, p. 250-252. For a Cushitic etymology, see M. Cohen, ib. and Cerulli 406; also in Ga. odu 'tidings'.",
+        "confidence": 0.6,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "d",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "holiday of ʿīd al-fiṭr after Ramadan",
+          "part_of_speech": null,
+          "usage_notes": "[unclear] Entry is truncated at the left edge of this crop; only the final 'd' of the headword is visible.",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "ʿīd",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 26,
+        "column": "right",
+        "raw_text": "d 'holiday of ʿīd al-fiṭr after Ramadan'; from Ar. ʿīd.",
+        "confidence": 0.6,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "da",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "instruments",
+          "part_of_speech": null,
+          "usage_notes": "[unclear] Entry is truncated at the left edge of this crop; only the final 'da' of the headword is visible.",
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "ʿidda",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 26,
+        "column": "right",
+        "raw_text": "da 'instruments'; from Ar. ʿidda.",
+        "confidence": 0.6,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "dē",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "here",
+          "part_of_speech": null,
+          "usage_notes": "[unclear] Entry is truncated at the left edge of this crop; only the final 'dē' of the headword is visible.",
+          "examples": [
+            {
+              "type": "compound",
+              "text": "iddā-be",
+              "translation": "there",
+              "literal_translation": null,
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "Perhaps from yiddē; composed of the demonstrative element yī 'this' (see below) and -dē 'to, toward'."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {"type": "see", "target": "yī"},
+        {"type": "see_also", "target": "dē"},
+        {"type": "see_also", "target": "yäddē"}
+      ],
+      "source": {
+        "page": 26,
+        "column": "right",
+        "raw_text": "dē 'here'; iddā-be 'there'; perhaps from yiddē; composed of the demonstrative element yī 'this' (see below) and -dē 'to, toward'; see also dē, yäddē.",
+        "confidence": 0.6,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

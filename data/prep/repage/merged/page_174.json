@@ -1,0 +1,1116 @@
+{
+ "page": 174,
+ "entries": [
+  {
+   "headword": "zälbänät",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "duty",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "from zälba 'he upon whom it is incumbent' (see zäl) and the element of abstraction -nät."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "zäl"
+    }
+   ],
+   "source": {
+    "page": 174,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_174_left_top"
+   }
+  },
+  {
+   "headword": "zälhabi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "unusual",
+     "part_of_speech": null,
+     "usage_notes": "lit. 'who (z) is without (al) work (ḥabi)'.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 174,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_174_left_top"
+   }
+  },
+  {
+   "headword": "zilḥič bäya",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "v.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "slip",
+     "part_of_speech": "v.",
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "(tä)zläḥaṭa"
+    }
+   ],
+   "source": {
+    "page": 174,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_174_left_top"
+   }
+  },
+  {
+   "headword": "(tä)zläḥaṭa",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "v.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "slip",
+     "part_of_speech": "v.",
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "zälḥat bälä",
+        "meaning": "stagger"
+       },
+       {
+        "language": "S.",
+        "word": "azlätä-",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "azlatä-",
+        "meaning": "slip, slide"
+       },
+       {
+        "language": "Z.",
+        "word": "anzälälätä",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Ar. of Lebanon",
+        "word": "tzaḥlaṭ",
+        "meaning": null
+       },
+       {
+        "language": "classical Ar.",
+        "word": "zalaṭa",
+        "meaning": "walk fast"
+       }
+      ]
+     }
+    ],
+    "notes": "(Fleisch 380)."
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "azläḥata-",
+     "definition": "slip (v.)"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "zilḥič bäya"
+    }
+   ],
+   "source": {
+    "page": 174,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_174_left_top"
+   }
+  },
+  {
+   "headword": "zäläla",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "jump over an obstacle, jump in high jumps",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Tna.",
+        "word": "zälälä",
+        "meaning": null
+       },
+       {
+        "language": "Amh., Go., Ms., A.",
+        "word": "zällälä(m)",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "zällejä-m",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see_also",
+     "target": "zäläla"
+    }
+   ],
+   "source": {
+    "page": 174,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_174_left_top"
+   }
+  },
+  {
+   "headword": "zäläla",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "v.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "float",
+     "part_of_speech": "v.",
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "A.",
+        "word": "azalälä-m",
+        "meaning": "float"
+       },
+       {
+        "language": "W.",
+        "word": "tänzalälä",
+        "meaning": null
+       },
+       {
+        "language": "Go.",
+        "word": "anžallälä-m",
+        "meaning": null
+       },
+       {
+        "language": "M.",
+        "word": "anžallejä-m",
+        "meaning": null
+       },
+       {
+        "language": "Č., Gt.",
+        "word": "anžanärä(m)",
+        "meaning": null
+       },
+       {
+        "language": "E.",
+        "word": "anžannärä-m",
+        "meaning": null
+       },
+       {
+        "language": "En.",
+        "word": "anžänärä",
+        "meaning": null
+       },
+       {
+        "language": "Ed.",
+        "word": "ažannärä",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "is perhaps related to the Ethiopic root zll 'jump', see above."
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "(az)zäläla",
+     "definition": "rotate (tr.)"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see_above",
+     "target": "zäläla"
+    }
+   ],
+   "source": {
+    "page": 174,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_174_left_top"
+   }
+  },
+  {
+   "headword": "zälämä",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "v.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "rain",
+     "part_of_speech": "v.",
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 174,
+    "column": "left",
+    "raw_text": null,
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_174_left_top",
+    "merged_crops": [
+     "page_174_left_top",
+     "page_174_left_bottom"
+    ]
+   },
+   "continuations": [
+    {
+     "crop": "page_174_left_bottom",
+     "raw_text": "Sem. Heb. zərəm 'rain' (n.); Ethiopic: G. [unclear script] zänmä 'rain' (v.), Tna. zänäbä, zänämä, Te. zälma, Amh. zännäbä, zännämä, S. W. zälämä; other Gurage dialects have zän(n)äbä(m); see also zänäb, below."
+    }
+   ]
+  },
+  {
+   "headword": "zəläma",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "do an injustice",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "ṭalama",
+     "meaning": "do an injustice",
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [
+    {
+     "type": null,
+     "form": "zālim",
+     "definition": "unjust"
+    }
+   ],
+   "cross_references": [],
+   "source": {
+    "page": 174,
+    "column": "left",
+    "raw_text": "zəläma 'do an injustice'; zālim 'unjust'; from Ar. ṭalama 'do an injustice'.",
+    "confidence": 0.93,
+    "method": "ocr+vision",
+    "crop": "page_174_left_bottom"
+   }
+  },
+  {
+   "headword": "zalta, zältā-m",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "outside of, except, beside",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "yī zälta",
+       "translation": "outside of this",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "yī"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "from z 'that' + al (negative) + ta 'it is'"
+   },
+   "derived_forms": [
+    {
+     "type": "noun",
+     "form": "zältänät",
+     "definition": "the quality of not being"
+    }
+   ],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "alta(m)"
+    }
+   ],
+   "source": {
+    "page": 174,
+    "column": "left",
+    "raw_text": "zalta, zältā-m 'outside of, except, beside'; yī zälta 'outside of this' (see yī); zältänät 'the quality of not being'; from z 'that' + al (negative) + ta 'it is'; see alta(m), above.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_174_left_bottom"
+   }
+  },
+  {
+   "headword": "-zom, -zozom",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "even",
+     "part_of_speech": null,
+     "usage_notes": "lit. 'the (or this) indeed', from -zo (see above) and the particle of insistence -m; zozo-m is a repetition of -zo.",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": "from -zo and the particle of insistence -m; zozo-m is a repetition of -zo"
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "-zo"
+    }
+   ],
+   "source": {
+    "page": 174,
+    "column": "left",
+    "raw_text": "-zom, -zozom 'even'; lit. 'the (or this) indeed', from -zo (see above) and the particle of insistence -m; zozo-m is a repetition of -zo.",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_174_left_bottom"
+   }
+  },
+  {
+   "headword": "zəmbi",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "n.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "fly",
+     "part_of_speech": "n.",
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "zəmbi säddāda",
+       "translation": "fly swatter",
+       "literal_translation": "that which chases away the flies",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "säddāda"
+        }
+       ]
+      },
+      {
+       "type": "compound",
+       "text": "zəmbi säğğāğa",
+       "translation": "fly swatter",
+       "literal_translation": "that which chases away the flies",
+       "cross_references": []
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 174,
+    "column": "left",
+    "raw_text": "zəmbi 'fly' (n.); zəmbi säddāda, zəmbi säğğāğa 'fly swatter', lit. 'that which chases away the flies' (see säddāda);",
+    "confidence": 0.95,
+    "method": "ocr+vision",
+    "crop": "page_174_left_bottom",
+    "merged_crops": [
+     "page_174_left_bottom",
+     "page_174_right_top"
+    ]
+   },
+   "continuations": [
+    {
+     "crop": "page_174_right_top",
+     "raw_text": "'a clean flea' (see a-tēhara); Sem. Ar. ḍubāb 'fly', Heb. zəḇūḇ; Ethiopic: Tna. zəmbi, Gaf. zəmbä, Amh. Arg. Gur. zəmb."
+    }
+   ]
+  },
+  {
+   "headword": "ämbil",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": "[unclear] left edge of crop may have cut an initial letter",
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "basket",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "zambīl",
+     "meaning": null,
+     "notes": "for which see Landberg, 1867, Siddiqi 68"
+    },
+    "cognates": [],
+    "notes": "for Acc. zabbilu, see Zimmern 43; de Genouillac, OLZ 1908, p. 407. The root seems to be an Aramaic loanword in Neo-Babylonian (information from A. L. Oppenheim)."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 174,
+    "column": "right",
+    "raw_text": "ämbil 'basket'; from Ar. zambīl, for which see Landberg, 1867, Siddiqi 68; for Acc. zabbilu, see Zimmern 43; de Genouillac, OLZ 1908, p. 407. The root seems to be an Aramaic loanword in Neo-Babylonian (information from A. L. Oppenheim).",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_174_right_top"
+   }
+  },
+  {
+   "headword": "ämädda",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": "[unclear] left edge of crop may have cut an initial letter",
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "pull",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "Gur.",
+        "word": "zäm(m)ädä",
+        "meaning": "pull, drag"
+       }
+      ]
+     }
+    ],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 174,
+    "column": "right",
+    "raw_text": "ämädda 'pull'; Gur. zäm(m)ädä 'pull, drag'.",
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_174_right_top"
+   }
+  },
+  {
+   "headword": "ämän",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": "[unclear] left edge of crop may have cut an initial letter",
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "period, time",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "compound",
+       "text": "zämän därma",
+       "translation": "modern youth",
+       "literal_translation": "youth of the (present) time",
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "därma"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "zəmān",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "zämän",
+        "meaning": null
+       },
+       {
+        "language": "A.",
+        "word": "zämän",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "zäbän",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "zämän",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "zäbän",
+        "meaning": null
+       },
+       {
+        "language": "Č.",
+        "word": "zäbär",
+        "meaning": null
+       },
+       {
+        "language": "E.",
+        "word": "zäbär",
+        "meaning": null
+       },
+       {
+        "language": "En.",
+        "word": "zämäṛ",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "G. form is also given in Geez script ([unclear]). The source sequence 'Tna. Amh. zäbän, zämän' may pair Tna. with zäbän and Amh. with zämän. For the Aramaic origin of this root, see Noeldeke, NBsS 44."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "därma"
+    }
+   ],
+   "source": {
+    "page": 174,
+    "column": "right",
+    "raw_text": "ämän 'period, time'; zämän därma 'modern youth', lit. 'youth of the (present) time' (see därma); Semitic, Heb. zəmān; Ethiopic: G. zämän, A. zämän, Tna. Amh. zäbän, zämän, Te. zäbän, Č. E. zäbär, En. zämäṛ. For the Aramaic origin of this root, see Noeldeke, NBsS 44.",
+    "confidence": 0.8,
+    "method": "ocr+vision",
+    "crop": "page_174_right_top"
+   }
+  },
+  {
+   "headword": "änna",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": "[unclear] left edge of crop may have cut an initial letter",
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "the stone placed at one end of the handle of the pick",
+     "part_of_speech": null,
+     "usage_notes": "(this is done to give weight to the pick)",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ga.",
+     "word": "zäñña",
+     "meaning": null,
+     "notes": null
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 174,
+    "column": "right",
+    "raw_text": "änna 'the stone placed at one end of the handle of the pick'; (this is done to give weight to the pick); from Ga. zäñña.",
+    "confidence": 0.85,
+    "method": "ocr+vision",
+    "crop": "page_174_right_top"
+   }
+  },
+  {
+   "headword": "ina",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": "[unclear] left edge of crop may have cut an initial letter; entry is cut off below",
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "beauty",
+     "part_of_speech": null,
+     "usage_notes": "[unclear] remainder of the entry is below the crop",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 174,
+    "column": "right",
+    "raw_text": "ina 'beauty';",
+    "confidence": 0.75,
+    "method": "ocr+vision",
+    "crop": "page_174_right_top"
+   }
+  },
+  {
+   "headword": "ənāb",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": "n.",
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "rain",
+     "part_of_speech": "n.",
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "zənāb bāra",
+       "translation": "the rain has stopped",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "bāra"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": null,
+    "cognates": [
+     {
+      "language_family": "Semitic",
+      "forms": [
+       {
+        "language": "Heb.",
+        "word": "zereṃ",
+        "meaning": null
+       }
+      ]
+     },
+     {
+      "language_family": "Ethiopic",
+      "forms": [
+       {
+        "language": "G.",
+        "word": "zənam",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "zənab",
+        "meaning": null
+       },
+       {
+        "language": "Tna.",
+        "word": "zənam",
+        "meaning": null
+       },
+       {
+        "language": "Te.",
+        "word": "zəlam",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "zənam",
+        "meaning": null
+       },
+       {
+        "language": "Amh.",
+        "word": "zənab",
+        "meaning": null
+       },
+       {
+        "language": "Gaf.",
+        "word": "zənabʷä",
+        "meaning": null
+       },
+       {
+        "language": "Arg. M. Ms. Go. A. Z.",
+        "word": "zənab",
+        "meaning": null
+       },
+       {
+        "language": "Č. E.",
+        "word": "zərab",
+        "meaning": null
+       },
+       {
+        "language": "Gt.",
+        "word": "zəram",
+        "meaning": null
+       },
+       {
+        "language": "W.",
+        "word": "zəlam",
+        "meaning": null
+       },
+       {
+        "language": "S.",
+        "word": "zənāb",
+        "meaning": null
+       }
+      ]
+     }
+    ],
+    "notes": "For G. an Ethiopic script form is printed before the transliteration zənam; [unclear] exact script characters. Preceded on the page by the tail of the preceding entry: 'from Ar. zina.' See zälämä, above."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "bāra"
+    },
+    {
+     "type": "see",
+     "target": "zälämä"
+    }
+   ],
+   "source": {
+    "page": 174,
+    "column": "right",
+    "raw_text": "ənāb 'rain' (n.); zənāb bāra 'the rain has stopped' (see bāra); Sem. Heb. zereṃ: Ethiopic: G. [script] zənam, Tna. zənab, zənam, Te. zəlam, Amh. zənam, zənab, Gaf. zənabʷä, Arg. M. Ms. Go. A. Z. zənab, Č. E. zərab, Gt. zəram, W. zəlam, S. zənāb; see zälämä, above.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_174_right_bottom"
+   }
+  },
+  {
+   "headword": "zänga",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "kind of sorghum of inferior quality; is used for beer",
+     "part_of_speech": null,
+     "usage_notes": "is used for beer",
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Cushitic (Makan)",
+     "word": "zanga",
+     "meaning": null,
+     "notes": "from Cushitic: Makan zanga"
+    },
+    "cognates": [],
+    "notes": null
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 174,
+    "column": "right",
+    "raw_text": "zänga 'kind of sorghum of inferior quality'; is used for beer; from Cushitic: Makan zanga.",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_174_right_bottom"
+   }
+  },
+  {
+   "headword": "zingo",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "zinc",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": [
+      {
+       "type": "phrase",
+       "text": "zingō gār",
+       "translation": "a house built with a roof of corrugated iron",
+       "literal_translation": null,
+       "cross_references": [
+        {
+         "type": "see",
+         "target": "gār"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "French",
+     "word": "zinc",
+     "meaning": null,
+     "notes": "or from Italian zinco"
+    },
+    "cognates": [],
+    "notes": "from French zinc, or Italian zinco."
+   },
+   "derived_forms": [],
+   "cross_references": [
+    {
+     "type": "see",
+     "target": "gār"
+    }
+   ],
+   "source": {
+    "page": 174,
+    "column": "right",
+    "raw_text": "zingo 'zinc'; zingō gār 'a house built with a roof of corrugated iron' (see gār); from French zinc, or Italian zinco.",
+    "confidence": 0.92,
+    "method": "ocr+vision",
+    "crop": "page_174_right_bottom"
+   }
+  },
+  {
+   "headword": "zängäbil",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "ginger",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "zangäbīl",
+     "meaning": null,
+     "notes": "through Persian from Sanskrit (Jeffery 154)"
+    },
+    "cognates": [],
+    "notes": "from Ar. zangäbīl, through Persian from Sanskrit (Jeffery 154)."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 174,
+    "column": "right",
+    "raw_text": "zängäbil 'ginger'; from Ar. zangäbīl, through Persian from Sanskrit (Jeffery 154).",
+    "confidence": 0.9,
+    "method": "ocr+vision",
+    "crop": "page_174_right_bottom"
+   }
+  },
+  {
+   "headword": "zännār",
+   "headword_geez": null,
+   "headword_arabic": null,
+   "part_of_speech": null,
+   "phonetic_notes": null,
+   "senses": [
+    {
+     "sense_number": null,
+     "definition": "cartridge pouch",
+     "part_of_speech": null,
+     "usage_notes": null,
+     "examples": []
+    }
+   ],
+   "etymology": {
+    "loanword_source": {
+     "language": "Ar.",
+     "word": "zunnār",
+     "meaning": null,
+     "notes": "for which see Dozy, [text truncated at end of crop]"
+    },
+    "cognates": [],
+    "notes": "from Ar. zunnār, for which see Dozy, [unclear] entry continues beyond this crop."
+   },
+   "derived_forms": [],
+   "cross_references": [],
+   "source": {
+    "page": 174,
+    "column": "right",
+    "raw_text": "zännār 'cartridge pouch'; from Ar. zunnār, for which see Dozy,",
+    "confidence": 0.88,
+    "method": "ocr+vision",
+    "crop": "page_174_right_bottom"
+   }
+  }
+ ],
+ "merge_notes": [
+  "page_174_left_bottom: continuation pseudo-entry attached",
+  "page_174_right_top: continuation pseudo-entry attached"
+ ]
+}

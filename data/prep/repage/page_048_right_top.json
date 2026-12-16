@@ -1,0 +1,363 @@
+{
+  "entries": [
+    {
+      "headword": "bäġiḥ",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": 1,
+          "definition": "[unclear] partial entry at top of column; only compounds and etymology are visible",
+          "part_of_speech": null,
+          "usage_notes": "from bäzäḥa 'be abundant', see below",
+          "examples": [
+            {
+              "type": "phrase",
+              "text": "bäġiḥ ayna",
+              "translation": "various",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "ayna"
+                }
+              ]
+            },
+            {
+              "type": "phrase",
+              "text": "sinān bäġiḥ",
+              "translation": "talkative",
+              "literal_translation": null,
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "sinān"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "notes": "from bäzäḥa 'be abundant', see below."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "below",
+          "target": "bäzäḥa"
+        }
+      ],
+      "source": {
+        "page": 48,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.75,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "-baḥ",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": 1,
+          "definition": "with, together with",
+          "part_of_speech": null,
+          "usage_notes": "composed of -be 'with' and the element ḥ, probably identified with the object-suffixed pronoun of the 3rd person",
+          "examples": [
+            {
+              "type": "sentence",
+              "text": "yigädla-ḥ-al",
+              "translation": "he kills him",
+              "literal_translation": null,
+              "cross_references": []
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "notes": "composed of -be 'with' (see above) and of the element ḥ which is probably to be identified with the object suffixed pronoun of the 3rd person."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "-be"
+        }
+      ],
+      "source": {
+        "page": 48,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "buḥ bāya",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": "[unclear] first letter is clipped in the crop; headword inferred as buḥ bāya",
+      "senses": [
+        {
+          "sense_number": 1,
+          "definition": "flow",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "ʾanbaḥbaḥa",
+                "meaning": "make noise"
+              },
+              {
+                "language": "Tna.",
+                "word": "baḥbaḥe",
+                "meaning": "spill"
+              }
+            ]
+          },
+          {
+            "language_family": "Cushitic",
+            "forms": [
+              {
+                "language": "Qem.",
+                "word": "baḥ y",
+                "meaning": null
+              },
+              {
+                "language": "Qua.",
+                "word": "bogū",
+                "meaning": null
+              }
+            ]
+          }
+        ]
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 48,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.8,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "buḥfān",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": "[unclear] headword is clipped in the crop; read as buḥfān",
+      "senses": [
+        {
+          "sense_number": 1,
+          "definition": "bladder",
+          "part_of_speech": null,
+          "usage_notes": "see bufḥān, above",
+          "examples": []
+        }
+      ],
+      "etymology": null,
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "above",
+          "target": "bufḥān"
+        }
+      ],
+      "source": {
+        "page": 48,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.8,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "bāhar",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": 1,
+          "definition": "sea, abroad, overseas",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": [
+            {
+              "type": "compound",
+              "text": "bāhar zāf",
+              "translation": "eucalyptus",
+              "literal_translation": "tree that comes from the other side of the ocean",
+              "cross_references": [
+                {
+                  "type": "see",
+                  "target": "zāf"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "etymology": {
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Ar.",
+                "word": "baḥr",
+                "meaning": "sea"
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "baḥər",
+                "meaning": "sea"
+              },
+              {
+                "language": "Tna.",
+                "word": "baḥri",
+                "meaning": "sea"
+              },
+              {
+                "language": "Te.",
+                "word": "bāḥar",
+                "meaning": "sea"
+              },
+              {
+                "language": "Amh.",
+                "word": "bahər",
+                "meaning": "sea"
+              },
+              {
+                "language": "Amh.",
+                "word": "bar",
+                "meaning": "sea"
+              },
+              {
+                "language": "Č.",
+                "word": "bar",
+                "meaning": "sea"
+              },
+              {
+                "language": "E.",
+                "word": "bar",
+                "meaning": "sea"
+              },
+              {
+                "language": "M.",
+                "word": "bar",
+                "meaning": "sea"
+              },
+              {
+                "language": "Gt.",
+                "word": "bar",
+                "meaning": "sea"
+              },
+              {
+                "language": "Go.",
+                "word": "bar",
+                "meaning": "sea"
+              },
+              {
+                "language": "A.",
+                "word": "bar",
+                "meaning": "sea"
+              },
+              {
+                "language": "S.",
+                "word": "bar",
+                "meaning": "sea"
+              },
+              {
+                "language": "En.",
+                "word": "bār",
+                "meaning": "sea"
+              },
+              {
+                "language": "Ed.",
+                "word": "bahar",
+                "meaning": "sea"
+              },
+              {
+                "language": "Ms.",
+                "word": "bahər",
+                "meaning": "sea"
+              }
+            ]
+          }
+        ],
+        "notes": "For bāhar zāf 'eucalyptus', literally 'tree that comes from the other side of the ocean'; cf. Amh. yäbahər zaf."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "zāf"
+        }
+      ],
+      "source": {
+        "page": 48,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "bāhār",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": 1,
+          "definition": "after, since",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": null,
+      "derived_forms": [
+        {
+          "type": null,
+          "form": "bāhār-lē",
+          "definition": "after, since"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 48,
+        "column": "right",
+        "raw_text": null,
+        "confidence": 0.95,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

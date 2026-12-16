@@ -1,0 +1,337 @@
+{
+  "entries": [
+    {
+      "headword": "ahəma",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "boat",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Somali",
+          "word": "sahīmad",
+          "meaning": null,
+          "notes": "probably originating from South Arabic za‘īma"
+        },
+        "cognates": [],
+        "notes": "probably originating from South Arabic za‘īma"
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "ahəma ‘boat’; from Somali sahīmad, probably originating from South Arabic za‘īma.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "āḥna",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "dish, plate",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "ṣaḥna",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "āḥna ‘dish, plate’; from Ar. ṣaḥna.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "ēḥaqa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "laugh",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Semitic",
+            "forms": [
+              {
+                "language": "Heb.",
+                "word": "ṣāḥaq",
+                "meaning": "laugh"
+              }
+            ]
+          },
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "ሳሕቀ sāḥaqā",
+                "meaning": null
+              },
+              {
+                "language": "Tna.",
+                "word": "sāḥaqā",
+                "meaning": null
+              },
+              {
+                "language": "Te.",
+                "word": "sāḥaqa",
+                "meaning": null
+              },
+              {
+                "language": "Arg.",
+                "word": "sāḥaqa",
+                "meaning": null
+              },
+              {
+                "language": "Gaf.",
+                "word": "ṣaqā",
+                "meaning": null
+              },
+              {
+                "language": "Amh.",
+                "word": "saqā",
+                "meaning": null
+              },
+              {
+                "language": "W.",
+                "word": "saqā",
+                "meaning": null
+              },
+              {
+                "language": "S.",
+                "word": "sāqā",
+                "meaning": null
+              },
+              {
+                "language": "Z.",
+                "word": "sāqā",
+                "meaning": null
+              }
+            ]
+          },
+          {
+            "language_family": "Gurage",
+            "forms": [
+              {
+                "language": "Č.",
+                "word": "daqā(m)",
+                "meaning": null
+              },
+              {
+                "language": "E.",
+                "word": "daqā(m)",
+                "meaning": null
+              },
+              {
+                "language": "Gt.",
+                "word": "daqā(m)",
+                "meaning": null
+              },
+              {
+                "language": "M.",
+                "word": "daqā(m)",
+                "meaning": null
+              },
+              {
+                "language": "Ms.",
+                "word": "daqā(m)",
+                "meaning": null
+              },
+              {
+                "language": "A.",
+                "word": "daqā(m)",
+                "meaning": null
+              },
+              {
+                "language": "En.",
+                "word": "dā’ā",
+                "meaning": null
+              },
+              {
+                "language": "Ed.",
+                "word": "dā’ā",
+                "meaning": null
+              },
+              {
+                "language": "Go.",
+                "word": "da’a-m",
+                "meaning": null
+              }
+            ]
+          }
+        ],
+        "notes": "Sem. Heb. ṣāḥaq 'laugh'. In most of the Ethiopic languages ṣ is dissimilated into s because of the following q. The other Gurage dialects have d as first radical."
+      },
+      "derived_forms": [
+        {
+          "type": "noun",
+          "form": "saḥaq",
+          "definition": "laughter, smile"
+        },
+        {
+          "type": "noun",
+          "form": "māṣqa",
+          "definition": "mockery"
+        }
+      ],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "ēḥaqa ‘laugh’; saḥaq ‘laughter, smile’; māṣqa ‘mockery’; Sem. Heb. ṣāḥaq ‘laugh’. In most of the Ethiopic languages ṣ is dissimilated into s because of the following q: G. ሳሕቀ sāḥaqā, Tna. sāḥaqā, Te. sāḥaqa, Arg. sāḥaqa, Gaf. ṣaqā, Amh. W. saqā, S. Z. sāqā. The other Gurage dialects have d as first radical: Č. E. Gt. M. Ms. A. daqā(m), En. Ed. dā’ā, Go. da’a-m.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "ahhār, sāhir",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "magician, sorcerer",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "saḥḥār",
+          "meaning": null,
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "ahhār, sāhir ‘magician, sorcerer’; from Ar. saḥḥār.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "ahhāra",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "wooden plank",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "sahhāra",
+          "meaning": "chest",
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "ahhāra ‘wooden plank’; from Ar. sahhāra ‘chest’.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "ēḥaṭa",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "insert by forcing, fit",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [
+          {
+            "language_family": "Ethiopic",
+            "forms": [
+              {
+                "language": "G.",
+                "word": "ሳሕጠ sāḥaṭā",
+                "meaning": "treat with violence"
+              }
+            ]
+          }
+        ],
+        "notes": "Entry is truncated in the crop; the G. gloss is partial: 'treat with violence,'."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 146,
+        "column": "right",
+        "raw_text": "ēḥaṭa ‘insert by forcing, fit’; G. ሳሕጠ sāḥaṭā ‘treat with violence,",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "entries": [
+    {
+      "headword": "[unclear]",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "[unclear] Tail end of an entry whose headword is cut off above the crop: '... against the other for rhythm'; called thus because these pieces of wood have the shape of the palm of the hand.",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": null,
+        "cognates": [],
+        "notes": "[unclear] Headword and the beginning of the entry are not visible in this crop."
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 98,
+        "column": "right",
+        "raw_text": "against the other for rhythm'; called thus because these pieces of wood have the shape of the palm of the hand.",
+        "confidence": 0.3,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "abälla",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "pestle",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ga.",
+          "word": "kabala",
+          "meaning": "piece of wood used for threshing",
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [],
+      "cross_references": [],
+      "source": {
+        "page": 98,
+        "column": "right",
+        "raw_text": "abälla 'pestle'; from Ga. kabala 'piece of wood used for threshing'.",
+        "confidence": 0.9,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "äbändärän",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "more than anything",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Som.",
+          "word": "häbäddaran",
+          "meaning": "worse",
+          "notes": "composed of häbän and därän (see därän, above); see also kämämdärän, below"
+        },
+        "cognates": [],
+        "notes": "Composed of häbän and därän."
+      },
+      "derived_forms": [],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "därän"
+        },
+        {
+          "type": "see_also",
+          "target": "kämämdärän"
+        }
+      ],
+      "source": {
+        "page": 98,
+        "column": "right",
+        "raw_text": "äbändärän 'more than anything'; from Som. häbäddaran 'worse'; composed of häbän and därän (see därän, above); see also kämämdärän, below.",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "abir",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "religious teacher, native doctor who heals through amulets",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "ḫabir",
+          "meaning": "experienced",
+          "notes": null
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": "noun",
+          "form": "käbirnät",
+          "definition": "profession of teacher, piety"
+        },
+        {
+          "type": "phrase",
+          "form": "käbir gär ḫära",
+          "definition": "visit the native doctor; lit. 'go to the home of the native doctor'"
+        },
+        {
+          "type": "compound",
+          "form": "gidir käbir",
+          "definition": "principal teacher; lit. 'big teacher'"
+        },
+        {
+          "type": "compound",
+          "form": "ṭit käbir",
+          "definition": "assistant teacher; lit. 'small teacher'"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "gär"
+        },
+        {
+          "type": "see",
+          "target": "ḫära"
+        },
+        {
+          "type": "see",
+          "target": "gidir"
+        },
+        {
+          "type": "see",
+          "target": "ṭit"
+        }
+      ],
+      "source": {
+        "page": 98,
+        "column": "right",
+        "raw_text": "abir 'religious teacher, native doctor who heals through amulets'; käbirnät 'profession of teacher, piety'; käbir gär ḫära 'visit the native doctor', lit. 'go to the home of the native doctor' (see gär, ḫära); gidir käbir 'principal teacher', lit. 'big teacher' (see gidir); ṭit käbir 'assistant teacher', lit. 'small teacher' (see ṭit); from Ar. ḫabir 'experienced'.",
+        "confidence": 0.85,
+        "method": "ocr+vision"
+      }
+    },
+    {
+      "headword": "ibri",
+      "headword_geez": null,
+      "headword_arabic": null,
+      "part_of_speech": null,
+      "phonetic_notes": null,
+      "senses": [
+        {
+          "sense_number": null,
+          "definition": "pride",
+          "part_of_speech": null,
+          "usage_notes": null,
+          "examples": []
+        }
+      ],
+      "etymology": {
+        "loanword_source": {
+          "language": "Ar.",
+          "word": "kibr",
+          "meaning": "pride",
+          "notes": "[unclear] the Arabic form is partly cut off at the bottom of the crop and reads as 'kibr' or 'kibx'"
+        },
+        "cognates": [],
+        "notes": null
+      },
+      "derived_forms": [
+        {
+          "type": "phrase",
+          "form": "kibri yäbis",
+          "definition": "proud without having reasons for it"
+        },
+        {
+          "type": "adjective",
+          "form": "kibränña",
+          "definition": "haughty"
+        },
+        {
+          "type": "phrase",
+          "form": "kibränña xäna",
+          "definition": "be haughty"
+        }
+      ],
+      "cross_references": [
+        {
+          "type": "see",
+          "target": "yäbis"
+        }
+      ],
+      "source": {
+        "page": 98,
+        "column": "right",
+        "raw_text": "ibri 'pride'; kibri yäbis 'proud without having reasons for it' (see yäbis); kibränña 'haughty'; kibränña xäna 'be haughty'; from Ar. kibr 'pride'.",
+        "confidence": 0.8,
+        "method": "ocr+vision"
+      }
+    }
+  ]
+}
