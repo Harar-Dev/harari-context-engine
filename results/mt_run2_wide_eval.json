@@ -1,0 +1,26 @@
+{
+  "beta": 2.0,
+  "char_order": 6,
+  "empty_predictions": 0,
+  "overall": {
+    "chrf": 7.5698,
+    "mean_sentence_chrf": 13.4646,
+    "sentences": 642
+  },
+  "per_direction": {
+    "har-am": {
+      "chrf": 7.586,
+      "mean_sentence_chrf": 13.756,
+      "sentences": 583
+    },
+    "har-en": {
+      "chrf": 7.5479,
+      "mean_sentence_chrf": 10.585,
+      "sentences": 59
+    }
+  },
+  "predictions": "results/mt_predictions_wide.txt",
+  "references": "data/mt/eval.tgt",
+  "sentences": 642,
+  "word_order": 0
+}
