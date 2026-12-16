@@ -1,0 +1,133 @@
+{
+  "inputs": {
+    "directions": "/home/hash/.local/share/opencode/worktree/c6f6ae/evalrefs/data/mt/eval.direction",
+    "glosses": "/home/hash/.local/share/opencode/worktree/c6f6ae/evalrefs/results/clean_glosses.json",
+    "references": "/home/hash/.local/share/opencode/worktree/c6f6ae/evalrefs/data/mt/eval.tgt"
+  },
+  "method": {
+    "caveat": "optimistic re-score of the SAME predictions: the higher number is fairer, not evidence of a better model. No retraining.",
+    "original_reference_kept": true,
+    "reference_mapping": "eval.tgt rows are matched against clean_glosses definitions under harari_ctx.normalize",
+    "sentence_scoring": "max chrF over the reference set; corpus chrF aggregates the statistics of those per-sentence winners",
+    "shared_definition_rule": "a definition shared by several entries takes the union of their atomic references"
+  },
+  "parameters": {
+    "beta": 2.0,
+    "char_order": 6,
+    "word_order": 0
+  },
+  "reference_sets": {
+    "max_size": 4,
+    "mean_size": 1.215,
+    "rows": 642,
+    "rows_with_extra_references": 78,
+    "rows_without_match": 27,
+    "size_distribution_of_matched_rows": {
+      "1": 537,
+      "2": 22,
+      "3+": 56
+    }
+  },
+  "runs": {
+    "mt_run1": {
+      "delta": {
+        "overall_chrf": 0.3133,
+        "overall_mean_sentence_chrf": 0.6605,
+        "per_direction_chrf": {
+          "har-am": 0.2675,
+          "har-en": 0.7969
+        }
+      },
+      "multi_reference": {
+        "overall": {
+          "chrf": 5.5556,
+          "mean_sentence_chrf": 9.6319,
+          "sentences": 642
+        },
+        "per_direction": {
+          "har-am": {
+            "chrf": 5.2857,
+            "mean_sentence_chrf": 9.4057,
+            "sentences": 583
+          },
+          "har-en": {
+            "chrf": 7.9277,
+            "mean_sentence_chrf": 11.867,
+            "sentences": 59
+          }
+        }
+      },
+      "predictions": "/home/hash/projects/contextmaxxing/inbox/mt_run1/results/mt_predictions.txt",
+      "single_reference": {
+        "overall": {
+          "chrf": 5.2423,
+          "mean_sentence_chrf": 8.9714,
+          "sentences": 642
+        },
+        "per_direction": {
+          "har-am": {
+            "chrf": 5.0182,
+            "mean_sentence_chrf": 8.7475,
+            "sentences": 583
+          },
+          "har-en": {
+            "chrf": 7.1308,
+            "mean_sentence_chrf": 11.1844,
+            "sentences": 59
+          }
+        }
+      },
+      "single_reference_eval": "/home/hash/.local/share/opencode/worktree/c6f6ae/evalrefs/results/mt_run1_eval.json"
+    },
+    "mt_run2_wide": {
+      "delta": {
+        "overall_chrf": 0.4868,
+        "overall_mean_sentence_chrf": 0.8021,
+        "per_direction_chrf": {
+          "har-am": 0.4165,
+          "har-en": 1.0399
+        }
+      },
+      "multi_reference": {
+        "overall": {
+          "chrf": 8.0566,
+          "mean_sentence_chrf": 14.2667,
+          "sentences": 642
+        },
+        "per_direction": {
+          "har-am": {
+            "chrf": 8.0025,
+            "mean_sentence_chrf": 14.5616,
+            "sentences": 583
+          },
+          "har-en": {
+            "chrf": 8.5878,
+            "mean_sentence_chrf": 11.3517,
+            "sentences": 59
+          }
+        }
+      },
+      "predictions": "/home/hash/projects/contextmaxxing/inbox/mt_run2/results/mt_predictions_wide.txt",
+      "single_reference": {
+        "overall": {
+          "chrf": 7.5698,
+          "mean_sentence_chrf": 13.4646,
+          "sentences": 642
+        },
+        "per_direction": {
+          "har-am": {
+            "chrf": 7.586,
+            "mean_sentence_chrf": 13.756,
+            "sentences": 583
+          },
+          "har-en": {
+            "chrf": 7.5479,
+            "mean_sentence_chrf": 10.585,
+            "sentences": 59
+          }
+        }
+      },
+      "single_reference_eval": "/home/hash/.local/share/opencode/worktree/c6f6ae/evalrefs/results/mt_run2_wide_eval.json"
+    }
+  }
+}
