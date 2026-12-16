@@ -1,0 +1,3327 @@
+{
+ "schema_version": "gloss_typo.v1",
+ "generated_by": "harari_ctx.gloss_clean",
+ "dictionary_source": "corpus frequency",
+ "method": "A token is flagged when it is rarer than the known-word threshold, is not explainable as a form of a known word, and has a close dictionary neighbour. Suggestions are proposals for review only.",
+ "summary": {
+  "flagged_tokens": 255,
+  "flagged_occurrences": 255
+ },
+ "typos": [
+  {
+   "token": "clotrh",
+   "suggestion": "cloth",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 123,
+   "entry_ids": [
+    "har:baranusa"
+   ],
+   "references": [
+    "a clotrh made of sheep hair"
+   ]
+  },
+  {
+   "token": "mada",
+   "suggestion": "made",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 116,
+   "entry_ids": [
+    "har:mah-az-malaq"
+   ],
+   "references": [
+    "bil. mada. for mālāq"
+   ]
+  },
+  {
+   "token": "mado",
+   "suggestion": "made",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 116,
+   "entry_ids": [
+    "har:madu"
+   ],
+   "references": [
+    "amh. mado"
+   ]
+  },
+  {
+   "token": "mude",
+   "suggestion": "made",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 116,
+   "entry_ids": [
+    "har:muday"
+   ],
+   "references": [
+    "m. mude. for a semitic etymology"
+   ]
+  },
+  {
+   "token": "wafer",
+   "suggestion": "water",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 106,
+   "entry_ids": [
+    "har:bula"
+   ],
+   "references": [
+    "wafer"
+   ]
+  },
+  {
+   "token": "palace",
+   "suggestion": "place",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 64,
+   "entry_ids": [
+    "har:amir-gar"
+   ],
+   "references": [
+    "palace"
+   ]
+  },
+  {
+   "token": "park",
+   "suggestion": "part",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 55,
+   "entry_ids": [
+    "har:paraka"
+   ],
+   "references": [
+    "park"
+   ]
+  },
+  {
+   "token": "past",
+   "suggestion": "part",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 55,
+   "entry_ids": [
+    "har:ratatina"
+   ],
+   "references": [
+    "3rd day past of the week"
+   ]
+  },
+  {
+   "token": "held",
+   "suggestion": "head",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 50,
+   "entry_ids": [
+    "har:qaratasa"
+   ],
+   "references": [
+    "a hand held material"
+   ]
+  },
+  {
+   "token": "gahe",
+   "suggestion": "game",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 45,
+   "entry_ids": [
+    "har:tahasa-69923c"
+   ],
+   "references": [
+    "midha rakkinaan irra gahe"
+   ]
+  },
+  {
+   "token": "fira",
+   "suggestion": "fire",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 44,
+   "entry_ids": [
+    "har:ahali-samata-bd3eb1"
+   ],
+   "references": [
+    "(oromo) fira yaame (himata dhageesisuudhaaf)"
+   ]
+  },
+  {
+   "token": "firm",
+   "suggestion": "fire",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 44,
+   "entry_ids": [
+    "har:ziq"
+   ],
+   "references": [
+    "firm"
+   ]
+  },
+  {
+   "token": "woven",
+   "suggestion": "women",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 43,
+   "entry_ids": [
+    "har:irazamudaya"
+   ],
+   "references": [
+    "woven basket for containing clothes"
+   ]
+  },
+  {
+   "token": "site",
+   "suggestion": "side",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 41,
+   "entry_ids": [
+    "har:suruba"
+   ],
+   "references": [
+    "web site"
+   ]
+  },
+  {
+   "token": "lake",
+   "suggestion": "like",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 40,
+   "entry_ids": [
+    "har:buheyara"
+   ],
+   "references": [
+    "lake"
+   ]
+  },
+  {
+   "token": "lice",
+   "suggestion": "like",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 40,
+   "entry_ids": [
+    "har:qarora"
+   ],
+   "references": [
+    "ear lice"
+   ]
+  },
+  {
+   "token": "lise",
+   "suggestion": "like",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 40,
+   "entry_ids": [
+    "har:agara-4457f1"
+   ],
+   "references": [
+    "scand lise"
+   ]
+  },
+  {
+   "token": "tyre",
+   "suggestion": "type",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 40,
+   "entry_ids": [
+    "har:gomama"
+   ],
+   "references": [
+    "tyre"
+   ]
+  },
+  {
+   "token": "weel",
+   "suggestion": "well",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 40,
+   "entry_ids": [
+    "har:aman"
+   ],
+   "references": [
+    "weel-being"
+   ]
+  },
+  {
+   "token": "welt",
+   "suggestion": "well",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 40,
+   "entry_ids": [
+    "har:biraqa"
+   ],
+   "references": [
+    "welt"
+   ]
+  },
+  {
+   "token": "gourde",
+   "suggestion": "gourd",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 39,
+   "entry_ids": [
+    "har:maqosatima"
+   ],
+   "references": [
+    "baking gourde"
+   ]
+  },
+  {
+   "token": "yeah",
+   "suggestion": "year",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 37,
+   "entry_ids": [
+    "har:isasaya"
+   ],
+   "references": [
+    "yeah"
+   ]
+  },
+  {
+   "token": "mall",
+   "suggestion": "male",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 36,
+   "entry_ids": [
+    "har:bissa-muday-b1ec6b"
+   ],
+   "references": [
+    "mall — for chewing gum"
+   ]
+  },
+  {
+   "token": "abort",
+   "suggestion": "about",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 33,
+   "entry_ids": [
+    "har:materada"
+   ],
+   "references": [
+    "abort"
+   ]
+  },
+  {
+   "token": "gire",
+   "suggestion": "give",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 33,
+   "entry_ids": [
+    "har:qanatu"
+   ],
+   "references": [
+    "a gire habile"
+   ]
+  },
+  {
+   "token": "clan",
+   "suggestion": "clay",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 30,
+   "entry_ids": [
+    "har:zala"
+   ],
+   "references": [
+    "clan (lineage)"
+   ]
+  },
+  {
+   "token": "mail",
+   "suggestion": "main",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 30,
+   "entry_ids": [
+    "har:imela"
+   ],
+   "references": [
+    "e-mail"
+   ]
+  },
+  {
+   "token": "nouv",
+   "suggestion": "noun",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 28,
+   "entry_ids": [
+    "har:a-61fd85"
+   ],
+   "references": [
+    "nouv. ét. 97"
+   ]
+  },
+  {
+   "token": "shore",
+   "suggestion": "short",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 28,
+   "entry_ids": [
+    "har:madu"
+   ],
+   "references": [
+    "te. mā'ädde 'shore'"
+   ]
+  },
+  {
+   "token": "fake",
+   "suggestion": "face",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 27,
+   "entry_ids": [
+    "har:sera"
+   ],
+   "references": [
+    "restriction imposed at the fake lawsuit during any gathering of young men and especially during the wedding week"
+   ]
+  },
+  {
+   "token": "fame",
+   "suggestion": "face",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 27,
+   "entry_ids": [
+    "har:falaka"
+   ],
+   "references": [
+    "fame"
+   ]
+  },
+  {
+   "token": "farce",
+   "suggestion": "face",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 27,
+   "entry_ids": [
+    "har:safata-d4bb8a"
+   ],
+   "references": [
+    "farce"
+   ]
+  },
+  {
+   "token": "faze",
+   "suggestion": "face",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 27,
+   "entry_ids": [
+    "har:adanabata"
+   ],
+   "references": [
+    "jolt faze scare"
+   ]
+  },
+  {
+   "token": "fuel",
+   "suggestion": "feel",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 27,
+   "entry_ids": [
+    "har:yinanadi"
+   ],
+   "references": [
+    "fuel"
+   ]
+  },
+  {
+   "token": "skim",
+   "suggestion": "skin",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 27,
+   "entry_ids": [
+    "har:gali-798bf8"
+   ],
+   "references": [
+    "a potsherd to skim fire"
+   ]
+  },
+  {
+   "token": "icense",
+   "suggestion": "incense",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 25,
+   "entry_ids": [
+    "har:himamata"
+   ],
+   "references": [
+    "type of icense"
+   ]
+  },
+  {
+   "token": "religioce",
+   "suggestion": "religious",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 25,
+   "entry_ids": [
+    "har:quraana"
+   ],
+   "references": [
+    "islamic religioce book"
+   ]
+  },
+  {
+   "token": "lace",
+   "suggestion": "late",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 24,
+   "entry_ids": [
+    "har:lazima"
+   ],
+   "references": [
+    "neck lace made of copper"
+   ]
+  },
+  {
+   "token": "poet",
+   "suggestion": "pot",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 24,
+   "entry_ids": [
+    "har:danaboba"
+   ],
+   "references": [
+    "laud hero poet"
+   ]
+  },
+  {
+   "token": "laud",
+   "suggestion": "land",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 23,
+   "entry_ids": [
+    "har:danaboba"
+   ],
+   "references": [
+    "laud hero poet"
+   ]
+  },
+  {
+   "token": "brow",
+   "suggestion": "blow",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 22,
+   "entry_ids": [
+    "har:inacigara"
+   ],
+   "references": [
+    "eye brow"
+   ]
+  },
+  {
+   "token": "hidhe",
+   "suggestion": "hide",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 22,
+   "entry_ids": [
+    "har:salaba-asa-843491"
+   ],
+   "references": [
+    "(oromo) hidhe (osoo hin jabeessin)"
+   ]
+  },
+  {
+   "token": "icon",
+   "suggestion": "iron",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 22,
+   "entry_ids": [
+    "har:misali"
+   ],
+   "references": [
+    "icon"
+   ]
+  },
+  {
+   "token": "spell",
+   "suggestion": "smell",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 22,
+   "entry_ids": [
+    "har:sihari"
+   ],
+   "references": [
+    "spell"
+   ]
+  },
+  {
+   "token": "taditional",
+   "suggestion": "traditional",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 22,
+   "entry_ids": [
+    "har:luhuda"
+   ],
+   "references": [
+    "taditional learning board"
+   ]
+  },
+  {
+   "token": "tradirional",
+   "suggestion": "traditional",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 22,
+   "entry_ids": [
+    "har:jawawi"
+   ],
+   "references": [
+    "type of harari tradirional dress"
+   ]
+  },
+  {
+   "token": "buster",
+   "suggestion": "butter",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 21,
+   "entry_ids": [
+    "har:kabisa"
+   ],
+   "references": [
+    "buster"
+   ]
+  },
+  {
+   "token": "swept",
+   "suggestion": "sweet",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 21,
+   "entry_ids": [
+    "har:taraga-e30605"
+   ],
+   "references": [
+    "swept"
+   ]
+  },
+  {
+   "token": "core",
+   "suggestion": "come",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 19,
+   "entry_ids": [
+    "har:limi-04214a"
+   ],
+   "references": [
+    "core"
+   ]
+  },
+  {
+   "token": "burring",
+   "suggestion": "burning",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 17,
+   "entry_ids": [
+    "har:mataqabara"
+   ],
+   "references": [
+    "burring"
+   ]
+  },
+  {
+   "token": "calm",
+   "suggestion": "call",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 17,
+   "entry_ids": [
+    "har:dafa"
+   ],
+   "references": [
+    "it has been calm"
+   ]
+  },
+  {
+   "token": "lama",
+   "suggestion": "lamp",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 17,
+   "entry_ids": [
+    "har:koota-iji-605277"
+   ],
+   "references": [
+    "(oromo) harka lama"
+   ]
+  },
+  {
+   "token": "medecine",
+   "suggestion": "medicine",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 17,
+   "entry_ids": [
+    "har:at-an-hul"
+   ],
+   "references": [
+    "plant serving as medecine"
+   ]
+  },
+  {
+   "token": "ture",
+   "suggestion": "turn",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 17,
+   "entry_ids": [
+    "har:taratibata-gabaa-7e7b4e"
+   ],
+   "references": [
+    "(oromo) haala gaaridhaan ture"
+   ]
+  },
+  {
+   "token": "bannana",
+   "suggestion": "banana",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 16,
+   "entry_ids": [
+    "har:muza-543243"
+   ],
+   "references": [
+    "bannana"
+   ]
+  },
+  {
+   "token": "duke",
+   "suggestion": "due",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 16,
+   "entry_ids": [
+    "har:duk-bari"
+   ],
+   "references": [
+    "the gate of the duke"
+   ]
+  },
+  {
+   "token": "wringing",
+   "suggestion": "writing",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 16,
+   "entry_ids": [
+    "har:jiro"
+   ],
+   "references": [
+    "wringing"
+   ]
+  },
+  {
+   "token": "burp",
+   "suggestion": "burn",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 15,
+   "entry_ids": [
+    "har:giziaasa"
+   ],
+   "references": [
+    "burp"
+   ]
+  },
+  {
+   "token": "cake",
+   "suggestion": "cane",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 15,
+   "entry_ids": [
+    "har:keka"
+   ],
+   "references": [
+    "cake"
+   ]
+  },
+  {
+   "token": "suet",
+   "suggestion": "set",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 15,
+   "entry_ids": [
+    "har:biza"
+   ],
+   "references": [
+    "eye suet"
+   ]
+  },
+  {
+   "token": "difference",
+   "suggestion": "different",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 15,
+   "entry_ids": [
+    "har:ge-usu"
+   ],
+   "references": [
+    "the difference of meaning being expressed by the accent"
+   ]
+  },
+  {
+   "token": "carve",
+   "suggestion": "care",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 14,
+   "entry_ids": [
+    "har:naqsi-asa"
+   ],
+   "references": [
+    "carve"
+   ]
+  },
+  {
+   "token": "grown",
+   "suggestion": "grow",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 14,
+   "entry_ids": [
+    "har:sasa"
+   ],
+   "references": [
+    "teeth (by extension, since a grown-up man has thirty teeth)"
+   ]
+  },
+  {
+   "token": "storm",
+   "suggestion": "store",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 14,
+   "entry_ids": [
+    "har:hababa"
+   ],
+   "references": [
+    "storm"
+   ]
+  },
+  {
+   "token": "went",
+   "suggestion": "wet",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 14,
+   "entry_ids": [
+    "har:wataa-559434"
+   ],
+   "references": [
+    "went up"
+   ]
+  },
+  {
+   "token": "anomalus",
+   "suggestion": "animals",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 14,
+   "entry_ids": [
+    "har:basa"
+   ],
+   "references": [
+    "abnormal anomalus"
+   ]
+  },
+  {
+   "token": "sanction",
+   "suggestion": "section",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 14,
+   "entry_ids": [
+    "har:maaqaba"
+   ],
+   "references": [
+    "sanction"
+   ]
+  },
+  {
+   "token": "depth",
+   "suggestion": "death",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 13,
+   "entry_ids": [
+    "har:talga"
+   ],
+   "references": [
+    "depth"
+   ]
+  },
+  {
+   "token": "knew",
+   "suggestion": "know",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 13,
+   "entry_ids": [
+    "har:aqa-b0594e"
+   ],
+   "references": [
+    "knew"
+   ]
+  },
+  {
+   "token": "ship",
+   "suggestion": "shop",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 13,
+   "entry_ids": [
+    "har:tanasaba-df62bc"
+   ],
+   "references": [
+    "kin ship"
+   ]
+  },
+  {
+   "token": "udder",
+   "suggestion": "under",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 13,
+   "entry_ids": [
+    "har:tot"
+   ],
+   "references": [
+    "udder"
+   ]
+  },
+  {
+   "token": "ushe",
+   "suggestion": "use",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 13,
+   "entry_ids": [
+    "har:haka-baya-a7b913"
+   ],
+   "references": [
+    "(oromo) “ushe” jedhe"
+   ]
+  },
+  {
+   "token": "dart",
+   "suggestion": "dark",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 12,
+   "entry_ids": [
+    "har:darata"
+   ],
+   "references": [
+    "dart"
+   ]
+  },
+  {
+   "token": "flap",
+   "suggestion": "flat",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 12,
+   "entry_ids": [
+    "har:makadana-50af4b"
+   ],
+   "references": [
+    "flap"
+   ]
+  },
+  {
+   "token": "lobe",
+   "suggestion": "lose",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 12,
+   "entry_ids": [
+    "har:uzun-bitti"
+   ],
+   "references": [
+    "lobe of ear"
+   ]
+  },
+  {
+   "token": "norm",
+   "suggestion": "nor",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 12,
+   "entry_ids": [
+    "har:halamahala"
+   ],
+   "references": [
+    "norm"
+   ]
+  },
+  {
+   "token": "sich",
+   "suggestion": "such",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 12,
+   "entry_ids": [
+    "har:nea"
+   ],
+   "references": [
+    "for the derivation of this root from g. *tänāḥaya 'sich erholen'"
+   ]
+  },
+  {
+   "token": "bussiness",
+   "suggestion": "business",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 11,
+   "entry_ids": [
+    "har:dolalabana"
+   ],
+   "references": [
+    "bussiness man"
+   ]
+  },
+  {
+   "token": "gazella",
+   "suggestion": "gazelle",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 11,
+   "entry_ids": [
+    "har:gadamu-bab6cc"
+   ],
+   "references": [
+    "gazella"
+   ]
+  },
+  {
+   "token": "quient",
+   "suggestion": "quiet",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 11,
+   "entry_ids": [
+    "har:cira"
+   ],
+   "references": [
+    "quient"
+   ]
+  },
+  {
+   "token": "raise",
+   "suggestion": "raised",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 11,
+   "entry_ids": [
+    "har:haf-asa"
+   ],
+   "references": [
+    "raise"
+   ]
+  },
+  {
+   "token": "fini",
+   "suggestion": "fine",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 10,
+   "entry_ids": [
+    "har:fon-7c9785"
+   ],
+   "references": [
+    "soq. fini 'go toward'"
+   ]
+  },
+  {
+   "token": "goal",
+   "suggestion": "goat",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 10,
+   "entry_ids": [
+    "har:udahiya"
+   ],
+   "references": [
+    "sacrifice for religious goal"
+   ]
+  },
+  {
+   "token": "liven",
+   "suggestion": "live",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 10,
+   "entry_ids": [
+    "har:adagasa"
+   ],
+   "references": [
+    "irradlate liven"
+   ]
+  },
+  {
+   "token": "mire",
+   "suggestion": "more",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 10,
+   "entry_ids": [
+    "har:mat"
+   ],
+   "references": [
+    "mire"
+   ]
+  },
+  {
+   "token": "necklice",
+   "suggestion": "necklace",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 10,
+   "entry_ids": [
+    "har:anagatazata"
+   ],
+   "references": [
+    "necklice"
+   ]
+  },
+  {
+   "token": "rote",
+   "suggestion": "rope",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 10,
+   "entry_ids": [
+    "har:hakama-94771d"
+   ],
+   "references": [
+    "reading by rote"
+   ]
+  },
+  {
+   "token": "scand",
+   "suggestion": "stand",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 10,
+   "entry_ids": [
+    "har:agara-4457f1"
+   ],
+   "references": [
+    "scand lise"
+   ]
+  },
+  {
+   "token": "chapters",
+   "suggestion": "chatter",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 10,
+   "entry_ids": [
+    "har:fatah-asa"
+   ],
+   "references": [
+    "recite chapters of prayers"
+   ]
+  },
+  {
+   "token": "declaration",
+   "suggestion": "decoration",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 10,
+   "entry_ids": [
+    "har:mirawaqa"
+   ],
+   "references": [
+    "declaration"
+   ]
+  },
+  {
+   "token": "inception",
+   "suggestion": "intention",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 10,
+   "entry_ids": [
+    "har:tunasusa"
+   ],
+   "references": [
+    "inception"
+   ]
+  },
+  {
+   "token": "fair",
+   "suggestion": "fail",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 9,
+   "entry_ids": [
+    "har:tonnam"
+   ],
+   "references": [
+    "fair"
+   ]
+  },
+  {
+   "token": "gant",
+   "suggestion": "gat",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 9,
+   "entry_ids": [
+    "har:libanata"
+   ],
+   "references": [
+    "fumu gant glue used in house"
+   ]
+  },
+  {
+   "token": "holyday",
+   "suggestion": "holiday",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 9,
+   "entry_ids": [
+    "har:katimata"
+   ],
+   "references": [
+    "a holyday during the 27th night of ramadan"
+   ]
+  },
+  {
+   "token": "kichen",
+   "suggestion": "kitchen",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 9,
+   "entry_ids": [
+    "har:alawada-887379"
+   ],
+   "references": [
+    "kichen"
+   ]
+  },
+  {
+   "token": "loyality",
+   "suggestion": "locality",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 9,
+   "entry_ids": [
+    "har:imanota"
+   ],
+   "references": [
+    "loyality"
+   ]
+  },
+  {
+   "token": "nced",
+   "suggestion": "need",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 9,
+   "entry_ids": [
+    "har:hutur-b094d5"
+   ],
+   "references": [
+    "nced-in"
+   ]
+  },
+  {
+   "token": "ornament",
+   "suggestion": "ornaments",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 9,
+   "entry_ids": [
+    "har:zargaf"
+   ],
+   "references": [
+    "'ornament of the forehead used by the girls'"
+   ]
+  },
+  {
+   "token": "ride",
+   "suggestion": "rise",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 9,
+   "entry_ids": [
+    "har:faraz-be-lefa"
+   ],
+   "references": [
+    "ride"
+   ]
+  },
+  {
+   "token": "virious",
+   "suggestion": "various",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 9,
+   "entry_ids": [
+    "har:vayarasa"
+   ],
+   "references": [
+    "virious"
+   ]
+  },
+  {
+   "token": "adolescence",
+   "suggestion": "adolescent",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 9,
+   "entry_ids": [
+    "har:nidi-bulug"
+   ],
+   "references": [
+    "who is in the first stage of adolescence"
+   ]
+  },
+  {
+   "token": "bullying",
+   "suggestion": "building",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 9,
+   "entry_ids": [
+    "har:funaga"
+   ],
+   "references": [
+    "bullying"
+   ]
+  },
+  {
+   "token": "prosperity",
+   "suggestion": "property",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 9,
+   "entry_ids": [
+    "har:say"
+   ],
+   "references": [
+    "prosperity"
+   ]
+  },
+  {
+   "token": "annoo",
+   "suggestion": "annoy",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 8,
+   "entry_ids": [
+    "har:dababala-dibayabe-7119c9"
+   ],
+   "references": [
+    "(oromo) ida'annoo dhaan"
+   ]
+  },
+  {
+   "token": "dibe",
+   "suggestion": "die",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 8,
+   "entry_ids": [
+    "har:burusa-burusa-asa"
+   ],
+   "references": [
+    "(oromo) tuttuqe dibe (gubba gubbaa)"
+   ]
+  },
+  {
+   "token": "kinck",
+   "suggestion": "kick",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 8,
+   "entry_ids": [
+    "har:qunaquna"
+   ],
+   "references": [
+    "kinck hair"
+   ]
+  },
+  {
+   "token": "product",
+   "suggestion": "produce",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 8,
+   "entry_ids": [
+    "har:dibet-09fece"
+   ],
+   "references": [
+    "ink of local product"
+   ]
+  },
+  {
+   "token": "sank",
+   "suggestion": "sand",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 8,
+   "entry_ids": [
+    "har:qubula"
+   ],
+   "references": [
+    "sank"
+   ]
+  },
+  {
+   "token": "sano",
+   "suggestion": "sand",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 8,
+   "entry_ids": [
+    "har:hesaba"
+   ],
+   "references": [
+    "z. assab-ən sano (lit. ‘make a thought’)"
+   ]
+  },
+  {
+   "token": "custumers",
+   "suggestion": "customer",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 8,
+   "entry_ids": [
+    "har:mama"
+   ],
+   "references": [
+    "custumers"
+   ]
+  },
+  {
+   "token": "straighten",
+   "suggestion": "straight",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 8,
+   "entry_ids": [
+    "har:fiz-asa"
+   ],
+   "references": [
+    "straighten out"
+   ]
+  },
+  {
+   "token": "throuser",
+   "suggestion": "trousers",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 8,
+   "entry_ids": [
+    "har:bomabaya"
+   ],
+   "references": [
+    "harari female traditional throuser"
+   ]
+  },
+  {
+   "token": "chant",
+   "suggestion": "chat",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 7,
+   "entry_ids": [
+    "har:dadadaqa"
+   ],
+   "references": [
+    "war chant"
+   ]
+  },
+  {
+   "token": "contuse",
+   "suggestion": "confuse",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 7,
+   "entry_ids": [
+    "har:hamabolala"
+   ],
+   "references": [
+    "eye contuse"
+   ]
+  },
+  {
+   "token": "gloss",
+   "suggestion": "glass",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 7,
+   "entry_ids": [
+    "har:basar"
+   ],
+   "references": [
+    "meat (main gloss not visible in this crop)"
+   ]
+  },
+  {
+   "token": "mize",
+   "suggestion": "maize",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 7,
+   "entry_ids": [
+    "har:mah-az-malaq"
+   ],
+   "references": [
+    "amh. gur. mize"
+   ]
+  },
+  {
+   "token": "ness",
+   "suggestion": "news",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 7,
+   "entry_ids": [
+    "har:ta-bradda"
+   ],
+   "references": [
+    "ness"
+   ]
+  },
+  {
+   "token": "pame",
+   "suggestion": "page",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 7,
+   "entry_ids": [
+    "har:rumamana"
+   ],
+   "references": [
+    "pame granate"
+   ]
+  },
+  {
+   "token": "parent",
+   "suggestion": "parents",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 7,
+   "entry_ids": [
+    "har:walida"
+   ],
+   "references": [
+    "parent"
+   ]
+  },
+  {
+   "token": "race",
+   "suggestion": "rare",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 7,
+   "entry_ids": [
+    "har:isaqidadama"
+   ],
+   "references": [
+    "race"
+   ]
+  },
+  {
+   "token": "rave",
+   "suggestion": "rare",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 7,
+   "entry_ids": [
+    "har:zarzar-asenana"
+   ],
+   "references": [
+    "'rave'"
+   ]
+  },
+  {
+   "token": "spool",
+   "suggestion": "spoil",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 7,
+   "entry_ids": [
+    "har:tinatana-453d82"
+   ],
+   "references": [
+    "wind on a spool"
+   ]
+  },
+  {
+   "token": "swear",
+   "suggestion": "spear",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 7,
+   "entry_ids": [
+    "har:taraa"
+   ],
+   "references": [
+    "swear"
+   ]
+  },
+  {
+   "token": "thought",
+   "suggestion": "though",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 7,
+   "entry_ids": [
+    "har:hesaba"
+   ],
+   "references": [
+    "z. assab-ən sano (lit. ‘make a thought’)"
+   ]
+  },
+  {
+   "token": "youngster",
+   "suggestion": "younger",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 7,
+   "entry_ids": [
+    "har:darama"
+   ],
+   "references": [
+    "youngster"
+   ]
+  },
+  {
+   "token": "aaree",
+   "suggestion": "agree",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:juha-masala-ef6b37"
+   ],
+   "references": [
+    "dhiiga fakkaate (aaree)"
+   ]
+  },
+  {
+   "token": "arya",
+   "suggestion": "area",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:hariyya"
+   ],
+   "references": [
+    "amh. arya"
+   ]
+  },
+  {
+   "token": "coil",
+   "suggestion": "cool",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:tafalala"
+   ],
+   "references": [
+    "coil up"
+   ]
+  },
+  {
+   "token": "conser",
+   "suggestion": "censer",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:girgira-d2a1c7-2"
+   ],
+   "references": [
+    "conser of clay"
+   ]
+  },
+  {
+   "token": "dusk",
+   "suggestion": "dust",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:most"
+   ],
+   "references": [
+    "dusk"
+   ]
+  },
+  {
+   "token": "grace",
+   "suggestion": "grave",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:akabasa"
+   ],
+   "references": [
+    "humuiliate dis grace"
+   ]
+  },
+  {
+   "token": "graze",
+   "suggestion": "grave",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:zaqa"
+   ],
+   "references": [
+    "'graze'"
+   ]
+  },
+  {
+   "token": "greek",
+   "suggestion": "green",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:behsamat"
+   ],
+   "references": [
+    "of greek (τραχύλλων) origin"
+   ]
+  },
+  {
+   "token": "kham",
+   "suggestion": "kam",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:mah-az-malaq"
+   ],
+   "references": [
+    "kham. maza"
+   ]
+  },
+  {
+   "token": "nook",
+   "suggestion": "noon",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:taqet-ce1cab"
+   ],
+   "references": [
+    "nook"
+   ]
+  },
+  {
+   "token": "pang",
+   "suggestion": "pan",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:tilaqa"
+   ],
+   "references": [
+    "pang"
+   ]
+  },
+  {
+   "token": "pole",
+   "suggestion": "pile",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:fat"
+   ],
+   "references": [
+    "pole with bifurcation on the top serving as support"
+   ]
+  },
+  {
+   "token": "runnig",
+   "suggestion": "running",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:mataca"
+   ],
+   "references": [
+    "runnig resource"
+   ]
+  },
+  {
+   "token": "rupt",
+   "suggestion": "rust",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:akasara"
+   ],
+   "references": [
+    "bank rupt"
+   ]
+  },
+  {
+   "token": "spike",
+   "suggestion": "spice",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:amataloza"
+   ],
+   "references": [
+    "nut spike"
+   ]
+  },
+  {
+   "token": "spine",
+   "suggestion": "spice",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:haci-75b31c"
+   ],
+   "references": [
+    "spine"
+   ]
+  },
+  {
+   "token": "swilg",
+   "suggestion": "swing",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:cafati"
+   ],
+   "references": [
+    "swilg"
+   ]
+  },
+  {
+   "token": "syphills",
+   "suggestion": "syphilis",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:bajaja"
+   ],
+   "references": [
+    "syphills"
+   ]
+  },
+  {
+   "token": "compassion",
+   "suggestion": "companion",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:rahmat"
+   ],
+   "references": [
+    "compassion"
+   ]
+  },
+  {
+   "token": "virginity",
+   "suggestion": "vicinity",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:wahae1278anata"
+   ],
+   "references": [
+    "virginity"
+   ]
+  },
+  {
+   "token": "wristlet",
+   "suggestion": "whistle",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 6,
+   "entry_ids": [
+    "har:migira"
+   ],
+   "references": [
+    "wristlet"
+   ]
+  },
+  {
+   "token": "baase",
+   "suggestion": "base",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:ataqa-c67134-2"
+   ],
+   "references": [
+    "(oromo) bilisa baase (gabrummaarraa)"
+   ]
+  },
+  {
+   "token": "canon",
+   "suggestion": "cannon",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:aboqa"
+   ],
+   "references": [
+    "canon law rule"
+   ]
+  },
+  {
+   "token": "duri",
+   "suggestion": "dura",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:hadiya-amira-dba0bb"
+   ],
+   "references": [
+    "(oromo) mootii haadiyyaa kan duri"
+   ]
+  },
+  {
+   "token": "fowl",
+   "suggestion": "fool",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:zikra"
+   ],
+   "references": [
+    "guinea-fowl"
+   ]
+  },
+  {
+   "token": "guess",
+   "suggestion": "guest",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:nasib-be-baya"
+   ],
+   "references": [
+    "guess"
+   ]
+  },
+  {
+   "token": "hunged",
+   "suggestion": "hunger",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:suqula"
+   ],
+   "references": [
+    "hunged"
+   ]
+  },
+  {
+   "token": "knuckle",
+   "suggestion": "knuckles",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:qaru-a6a92c"
+   ],
+   "references": [
+    "knuckle-cracking"
+   ]
+  },
+  {
+   "token": "oats",
+   "suggestion": "oath",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:esa"
+   ],
+   "references": [
+    "oats"
+   ]
+  },
+  {
+   "token": "packet",
+   "suggestion": "pocket",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:baka-593ff5"
+   ],
+   "references": [
+    "packet"
+   ]
+  },
+  {
+   "token": "reamaining",
+   "suggestion": "remaining",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:yitisa"
+   ],
+   "references": [
+    "reamaining"
+   ]
+  },
+  {
+   "token": "simple",
+   "suggestion": "sample",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:lihima"
+   ],
+   "references": [
+    "simple"
+   ]
+  },
+  {
+   "token": "text",
+   "suggestion": "test",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:mataqetabati"
+   ],
+   "references": [
+    "written text to remmember sth"
+   ]
+  },
+  {
+   "token": "division",
+   "suggestion": "decision",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:gariban-garib"
+   ],
+   "references": [
+    "system of division of farmland between owner and tenant"
+   ]
+  },
+  {
+   "token": "necessarily",
+   "suggestion": "necessary",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:dirgi-be"
+   ],
+   "references": [
+    "necessarily"
+   ]
+  },
+  {
+   "token": "obligating",
+   "suggestion": "obligation",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:yadiraqi"
+   ],
+   "references": [
+    "obligating"
+   ]
+  },
+  {
+   "token": "sharpner",
+   "suggestion": "sharpen",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 5,
+   "entry_ids": [
+    "har:yabalahi"
+   ],
+   "references": [
+    "knife sharpner"
+   ]
+  },
+  {
+   "token": "akaa",
+   "suggestion": "akka",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:matagalaba-01a11a"
+   ],
+   "references": [
+    "(oromo) akaa'amuu"
+   ]
+  },
+  {
+   "token": "akkaa",
+   "suggestion": "akka",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:ahadana-ahada-694e62"
+   ],
+   "references": [
+    "(oromo) akkuma akkaa (jibbatamaa)"
+   ]
+  },
+  {
+   "token": "alte",
+   "suggestion": "alt",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:manqut"
+   ],
+   "references": [
+    "perhaps an alte… form from ar. malqūṭ 'picked up'."
+   ]
+  },
+  {
+   "token": "ankle",
+   "suggestion": "anklet",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:hindirti-at"
+   ],
+   "references": [
+    "ankle (lit. bone of the spindle)"
+   ]
+  },
+  {
+   "token": "awlo",
+   "suggestion": "awl",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:hablul"
+   ],
+   "references": [
+    "ämbaläyyt (see dillman 994, under 'awlo) te. babälät"
+   ]
+  },
+  {
+   "token": "burrow",
+   "suggestion": "borrow",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:maforaha"
+   ],
+   "references": [
+    "burrow in"
+   ]
+  },
+  {
+   "token": "certainty",
+   "suggestion": "certainly",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:yaqin-be"
+   ],
+   "references": [
+    "certainty"
+   ]
+  },
+  {
+   "token": "compete",
+   "suggestion": "complete",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:taqafata"
+   ],
+   "references": [
+    "compete"
+   ]
+  },
+  {
+   "token": "crop",
+   "suggestion": "chop",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:basar"
+   ],
+   "references": [
+    "meat (main gloss not visible in this crop)"
+   ]
+  },
+  {
+   "token": "cufe",
+   "suggestion": "cure",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:aqofala-c3facb-2"
+   ],
+   "references": [
+    "(oromo) cufe"
+   ]
+  },
+  {
+   "token": "curl",
+   "suggestion": "cure",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:tafalala"
+   ],
+   "references": [
+    "curl up"
+   ]
+  },
+  {
+   "token": "depend",
+   "suggestion": "depends",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:be-titmeleka"
+   ],
+   "references": [
+    "depend on"
+   ]
+  },
+  {
+   "token": "displease",
+   "suggestion": "displeased",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:agara-4457f1"
+   ],
+   "references": [
+    "displease"
+   ]
+  },
+  {
+   "token": "edable",
+   "suggestion": "edible",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:azerata"
+   ],
+   "references": [
+    "edable fruit"
+   ]
+  },
+  {
+   "token": "falter",
+   "suggestion": "filter",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:waswas-asa"
+   ],
+   "references": [
+    "falter"
+   ]
+  },
+  {
+   "token": "flash",
+   "suggestion": "flesh",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:biririq-baya-148879"
+   ],
+   "references": [
+    "flash (lightning)"
+   ]
+  },
+  {
+   "token": "gola",
+   "suggestion": "gosa",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:nadaba-dera-441adf-2"
+   ],
+   "references": [
+    "(oromo) haqah(gola)"
+   ]
+  },
+  {
+   "token": "gorsa",
+   "suggestion": "gosa",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:waazi-32a03e"
+   ],
+   "references": [
+    "(oromo) gorsa(kan amantii)"
+   ]
+  },
+  {
+   "token": "guardian",
+   "suggestion": "guardians",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:wali"
+   ],
+   "references": [
+    "guardian of a child"
+   ]
+  },
+  {
+   "token": "hack",
+   "suggestion": "hawk",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:azaqa"
+   ],
+   "references": [
+    "hack thin out feed"
+   ]
+  },
+  {
+   "token": "hiru",
+   "suggestion": "hire",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:yariqi-d5616b"
+   ],
+   "references": [
+    "qabii nama hiru"
+   ]
+  },
+  {
+   "token": "ihabitant",
+   "suggestion": "inhabitant",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:yinabari"
+   ],
+   "references": [
+    "ihabitant"
+   ]
+  },
+  {
+   "token": "inching",
+   "suggestion": "itching",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:tulalu"
+   ],
+   "references": [
+    "back inching"
+   ]
+  },
+  {
+   "token": "injure",
+   "suggestion": "injury",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:darar-asa"
+   ],
+   "references": [
+    "injure"
+   ]
+  },
+  {
+   "token": "intestine",
+   "suggestion": "intestines",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:walamat"
+   ],
+   "references": [
+    "big intestine"
+   ]
+  },
+  {
+   "token": "ittii",
+   "suggestion": "itti",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:dufa-afecabewa-5fa361"
+   ],
+   "references": [
+    "(oromo) qiilleensi ittii afuufe (miidhame)"
+   ]
+  },
+  {
+   "token": "kilo",
+   "suggestion": "kill",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:kilo"
+   ],
+   "references": [
+    "kilo"
+   ]
+  },
+  {
+   "token": "knoking",
+   "suggestion": "knocking",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:yatatahi"
+   ],
+   "references": [
+    "knoking down"
+   ]
+  },
+  {
+   "token": "maqaa",
+   "suggestion": "mataa",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:qamara-sasa-5e980a"
+   ],
+   "references": [
+    "(oromo) maqaa wallee"
+   ]
+  },
+  {
+   "token": "material",
+   "suggestion": "maternal",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:qaratasa"
+   ],
+   "references": [
+    "a hand held material"
+   ]
+  },
+  {
+   "token": "maza",
+   "suggestion": "mana",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:mah-az-malaq"
+   ],
+   "references": [
+    "kham. maza"
+   ]
+  },
+  {
+   "token": "nurve",
+   "suggestion": "nurse",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:mukarama"
+   ],
+   "references": [
+    "nurve"
+   ]
+  },
+  {
+   "token": "previous",
+   "suggestion": "precious",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:mahas"
+   ],
+   "references": [
+    "break to pieces (continuation from previous page)"
+   ]
+  },
+  {
+   "token": "realm",
+   "suggestion": "real",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:katara-ca36c5"
+   ],
+   "references": [
+    "realm"
+   ]
+  },
+  {
+   "token": "remmember",
+   "suggestion": "remember",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:mataqetabati"
+   ],
+   "references": [
+    "written text to remmember sth"
+   ]
+  },
+  {
+   "token": "rouse",
+   "suggestion": "rose",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:anagaha"
+   ],
+   "references": [
+    "rouse from sleep"
+   ]
+  },
+  {
+   "token": "slim",
+   "suggestion": "slip",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:taqemasa"
+   ],
+   "references": [
+    "become slim"
+   ]
+  },
+  {
+   "token": "stair",
+   "suggestion": "stir",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:markab-b0f3d5"
+   ],
+   "references": [
+    "stair"
+   ]
+  },
+  {
+   "token": "stricture",
+   "suggestion": "structure",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:matababa"
+   ],
+   "references": [
+    "stricture"
+   ]
+  },
+  {
+   "token": "stute",
+   "suggestion": "state",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:bilica"
+   ],
+   "references": [
+    "a stute"
+   ]
+  },
+  {
+   "token": "switching",
+   "suggestion": "stitching",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:matafaati"
+   ],
+   "references": [
+    "switching off"
+   ]
+  },
+  {
+   "token": "vein",
+   "suggestion": "vain",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:watar"
+   ],
+   "references": [
+    "vein"
+   ]
+  },
+  {
+   "token": "vise",
+   "suggestion": "vice",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:mikataya"
+   ],
+   "references": [
+    "vise"
+   ]
+  },
+  {
+   "token": "wave",
+   "suggestion": "wake",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:mawaji"
+   ],
+   "references": [
+    "wave"
+   ]
+  },
+  {
+   "token": "adduction",
+   "suggestion": "addition",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:matasamata"
+   ],
+   "references": [
+    "adduction"
+   ]
+  },
+  {
+   "token": "ambition",
+   "suggestion": "addition",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:rikaba"
+   ],
+   "references": [
+    "get ambition"
+   ]
+  },
+  {
+   "token": "dwelling",
+   "suggestion": "dealing",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:manabaratigara"
+   ],
+   "references": [
+    "dwelling"
+   ]
+  },
+  {
+   "token": "guaranty",
+   "suggestion": "guarantee",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:damana"
+   ],
+   "references": [
+    "guaranty"
+   ]
+  },
+  {
+   "token": "preformed",
+   "suggestion": "performed",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:guma"
+   ],
+   "references": [
+    "the biggest mosque of harar where friday prayers are preformed"
+   ]
+  },
+  {
+   "token": "satiation",
+   "suggestion": "situation",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 4,
+   "entry_ids": [
+    "har:tufa"
+   ],
+   "references": [
+    "satiation"
+   ]
+  },
+  {
+   "token": "accent",
+   "suggestion": "ascent",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:ge-usu"
+   ],
+   "references": [
+    "the difference of meaning being expressed by the accent"
+   ]
+  },
+  {
+   "token": "adda",
+   "suggestion": "add",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:nura-9ca054"
+   ],
+   "references": [
+    "(oromo) dhadhaa adda irratti diibatmu"
+   ]
+  },
+  {
+   "token": "afota",
+   "suggestion": "afoca",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:afara"
+   ],
+   "references": [
+    "invite or invite the members of the afota to attend the funeral"
+   ]
+  },
+  {
+   "token": "aqad",
+   "suggestion": "ahad",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:tilli-taqat"
+   ],
+   "references": [
+    "the niche above the aqad taqat"
+   ]
+  },
+  {
+   "token": "ascend",
+   "suggestion": "ascent",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:asala"
+   ],
+   "references": [
+    "ascend"
+   ]
+  },
+  {
+   "token": "attentio",
+   "suggestion": "attention",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:manqut"
+   ],
+   "references": [
+    "'land which is not owned … anybody (it is brought to the attentio… of the government by someone w… wants to own it)'"
+   ]
+  },
+  {
+   "token": "coffeeshouse",
+   "suggestion": "coffeehouse",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:maqatahi"
+   ],
+   "references": [
+    "coffeeshouse"
+   ]
+  },
+  {
+   "token": "cutivate",
+   "suggestion": "cultivate",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:mahekafa"
+   ],
+   "references": [
+    "cutivate"
+   ]
+  },
+  {
+   "token": "daba",
+   "suggestion": "daa",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:sararo-259e14"
+   ],
+   "references": [
+    "daba hojjetaa"
+   ]
+  },
+  {
+   "token": "envoy",
+   "suggestion": "envy",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:lax"
+   ],
+   "references": [
+    "envoy"
+   ]
+  },
+  {
+   "token": "gasp",
+   "suggestion": "gap",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:mokana"
+   ],
+   "references": [
+    "gasp in shock"
+   ]
+  },
+  {
+   "token": "gubba",
+   "suggestion": "gubbaa",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:burusa-burusa-asa"
+   ],
+   "references": [
+    "(oromo) tuttuqe dibe (gubba gubbaa)"
+   ]
+  },
+  {
+   "token": "gunna",
+   "suggestion": "ganna",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:gabba"
+   ],
+   "references": [
+    "the first period of the gunna-season"
+   ]
+  },
+  {
+   "token": "ladle",
+   "suggestion": "laddle",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:cilafa"
+   ],
+   "references": [
+    "ladle dipper"
+   ]
+  },
+  {
+   "token": "okey",
+   "suggestion": "obey",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:kanabaya"
+   ],
+   "references": [
+    "okey"
+   ]
+  },
+  {
+   "token": "panish",
+   "suggestion": "punish",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:marata-636fad"
+   ],
+   "references": [
+    "panish"
+   ]
+  },
+  {
+   "token": "qaruu",
+   "suggestion": "qabuu",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:mabalaha-316a9f"
+   ],
+   "references": [
+    "(oromo) qaruu (ableef)"
+   ]
+  },
+  {
+   "token": "rabbif",
+   "suggestion": "rabbii",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:rahamana-145915"
+   ],
+   "references": [
+    "(oromo) rahmata guddaa qabu (rabbif)"
+   ]
+  },
+  {
+   "token": "raming",
+   "suggestion": "roaming",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:makajaja"
+   ],
+   "references": [
+    "raming"
+   ]
+  },
+  {
+   "token": "rash",
+   "suggestion": "rasp",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:sififa"
+   ],
+   "references": [
+    "rash"
+   ]
+  },
+  {
+   "token": "rasher",
+   "suggestion": "rather",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:wasala-07eacd"
+   ],
+   "references": [
+    "rasher"
+   ]
+  },
+  {
+   "token": "rely",
+   "suggestion": "reply",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:taragaza"
+   ],
+   "references": [
+    "rely upon"
+   ]
+  },
+  {
+   "token": "socks",
+   "suggestion": "sacks",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:igir-surrab"
+   ],
+   "references": [
+    "socks"
+   ]
+  },
+  {
+   "token": "squints",
+   "suggestion": "squirts",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:qala"
+   ],
+   "references": [
+    "who squints"
+   ]
+  },
+  {
+   "token": "stocky",
+   "suggestion": "sticky",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:toxus"
+   ],
+   "references": [
+    "stocky and short (man)"
+   ]
+  },
+  {
+   "token": "trickle",
+   "suggestion": "tickle",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:qabqab-baya"
+   ],
+   "references": [
+    "trickle"
+   ]
+  },
+  {
+   "token": "violet",
+   "suggestion": "violent",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:kamarawi"
+   ],
+   "references": [
+    "violet"
+   ]
+  },
+  {
+   "token": "warre",
+   "suggestion": "warra",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:marit"
+   ],
+   "references": [
+    "perhaps related to bed. warre."
+   ]
+  },
+  {
+   "token": "yaroo",
+   "suggestion": "yeroo",
+   "distance": 1,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:zamana-zalelayae1278a-338c7f"
+   ],
+   "references": [
+    "(oromo) warra yaroo hinqabne"
+   ]
+  },
+  {
+   "token": "abortion",
+   "suggestion": "ablution",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:materada"
+   ],
+   "references": [
+    "abortion"
+   ]
+  },
+  {
+   "token": "agitated",
+   "suggestion": "animated",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:birig-birig-baya"
+   ],
+   "references": [
+    "be agitated"
+   ]
+  },
+  {
+   "token": "arrogance",
+   "suggestion": "arrogant",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:tufa"
+   ],
+   "references": [
+    "arrogance"
+   ]
+  },
+  {
+   "token": "conceipt",
+   "suggestion": "contempt",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:said-asg"
+   ],
+   "references": [
+    "conceipt a chief"
+   ]
+  },
+  {
+   "token": "culminate",
+   "suggestion": "cultivate",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:hema-4ed3f5"
+   ],
+   "references": [
+    "culminate"
+   ]
+  },
+  {
+   "token": "defecate",
+   "suggestion": "defeat",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:gaf-asa"
+   ],
+   "references": [
+    "defecate"
+   ]
+  },
+  {
+   "token": "gargoyle",
+   "suggestion": "gargle",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:manacarora"
+   ],
+   "references": [
+    "gargoyle"
+   ]
+  },
+  {
+   "token": "goggogaa",
+   "suggestion": "goggoge",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:cafalala-1e5065"
+   ],
+   "references": [
+    "(oromo) baala muuza goggogaa"
+   ]
+  },
+  {
+   "token": "parasite",
+   "suggestion": "paradise",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:metara"
+   ],
+   "references": [
+    "parasite"
+   ]
+  },
+  {
+   "token": "perfumery",
+   "suggestion": "perfume",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:misaki"
+   ],
+   "references": [
+    "a class of aromatic substances commonly used as base notes in perfumery."
+   ]
+  },
+  {
+   "token": "rabbitti",
+   "suggestion": "rabbii",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:alalahale-magafara-da91c5"
+   ],
+   "references": [
+    "(oromo) duubi rabbitti dhiisuu"
+   ]
+  },
+  {
+   "token": "religionce",
+   "suggestion": "religion",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:quranageya"
+   ],
+   "references": [
+    "i slamic religionce school"
+   ]
+  },
+  {
+   "token": "sprouted",
+   "suggestion": "spotted",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:bukara-0e10a1"
+   ],
+   "references": [
+    "a plant sprouted with rain"
+   ]
+  },
+  {
+   "token": "workshop",
+   "suggestion": "worship",
+   "distance": 2,
+   "count": 1,
+   "suggestion_corpus_frequency": 3,
+   "entry_ids": [
+    "har:bisalota"
+   ],
+   "references": [
+    "workshop"
+   ]
+  }
+ ]
+}
