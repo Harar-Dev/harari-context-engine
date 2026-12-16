@@ -1,0 +1,863 @@
+{
+  "generated_by": "harari_ctx.translate",
+  "mode": "offline_stub",
+  "direction": "en-har",
+  "seed": 13,
+  "sampling": "sort eligible pairs by (source, locator, harari, parallel); random.Random(seed).sample",
+  "n_requested": 20,
+  "n_run": 20,
+  "roundtrip": {
+    "mean": 0.7084,
+    "median": 0.8791
+  },
+  "reference_lexicon_coverage": {
+    "mean": 1.0,
+    "median": 1.0
+  },
+  "headword_hit_rate": 0.8,
+  "n_with_translation": 17,
+  "n_errors": 0,
+  "confidence_counts": {
+    "low": 3,
+    "high": 14,
+    "medium": 3
+  },
+  "rows": [
+    {
+      "pair_index": 25792,
+      "input": "Knew",
+      "reference": "ኣቃ",
+      "output": "",
+      "back_translation": "",
+      "roundtrip": 0.0,
+      "confidence": "low",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "ሩሕዞው ኣቃ",
+        "ኣቃ"
+      ],
+      "matched_terms": [
+        {
+          "term": "knew",
+          "lexeme_id": "ኣቃ",
+          "gloss": "አወቀ"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 24510,
+      "input": "wedding",
+      "reference": "በለቹ",
+      "output": "mīlnāsa",
+      "back_translation": "wedding",
+      "roundtrip": 1.0,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "በለቹ",
+        "በለቹ አሻ",
+        "አፍ በለቹ"
+      ],
+      "matched_terms": [
+        {
+          "term": "wedding",
+          "lexeme_id": "abba",
+          "gloss": "elder brother, form of address to the father or to an older brother or to a male person that is older than the speaker, any young man acting as 'brother' to the bride during the wedding ceremonies"
+        },
+        {
+          "term": "wedding",
+          "lexeme_id": "milnasa",
+          "gloss": "wedding"
+        },
+        {
+          "term": "wedding",
+          "lexeme_id": "zagan",
+          "gloss": "bride price consisting in cloth, jewelry or money"
+        },
+        {
+          "term": "wedding",
+          "lexeme_id": "በለቹ",
+          "gloss": "wedding"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 12363,
+      "input": "value, cost, price",
+      "reference": "bāyi",
+      "output": "bayi",
+      "back_translation": "value; cost; price",
+      "roundtrip": 0.7595,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "bayi",
+        "bayi asa"
+      ],
+      "matched_terms": [
+        {
+          "term": "value cost price",
+          "lexeme_id": "bayi",
+          "gloss": "value, cost, price"
+        },
+        {
+          "term": "cost price",
+          "lexeme_id": "qima",
+          "gloss": "cost, price"
+        },
+        {
+          "term": "value",
+          "lexeme_id": "agaddra",
+          "gloss": "honor; celebrate; respect; value"
+        },
+        {
+          "term": "price",
+          "lexeme_id": "diya",
+          "gloss": "blood money"
+        },
+        {
+          "term": "value",
+          "lexeme_id": "qadra",
+          "gloss": "value, importance"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 12898,
+      "input": "small drum, tambourine",
+      "reference": "däf",
+      "output": "daf",
+      "back_translation": "small drum or tambourine",
+      "roundtrip": 0.8862,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "daf",
+        "gin daf",
+        "qutan daf"
+      ],
+      "matched_terms": [
+        {
+          "term": "drum tambourine",
+          "lexeme_id": "daf",
+          "gloss": "small drum"
+        },
+        {
+          "term": "small",
+          "lexeme_id": "abo",
+          "gloss": "exclamation of embarrassment or of boredom"
+        },
+        {
+          "term": "small",
+          "lexeme_id": "afaqa",
+          "gloss": "broken gourd, small gourd"
+        },
+        {
+          "term": "small",
+          "lexeme_id": "aflala",
+          "gloss": "black jar serving to store small objects of women"
+        },
+        {
+          "term": "drum",
+          "lexeme_id": "dinay",
+          "gloss": "kind of drum"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 12919,
+      "input": "friend",
+      "reference": "dagi-wi wddagi",
+      "output": "dägi-wā wäḍägi",
+      "back_translation": "friend",
+      "roundtrip": 1.0,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "dagi-wi wddagi"
+      ],
+      "matched_terms": [
+        {
+          "term": "friend",
+          "lexeme_id": "dagi-wa wadagi",
+          "gloss": "friend"
+        },
+        {
+          "term": "friend",
+          "lexeme_id": "dagi-wi wddagi",
+          "gloss": "friend"
+        },
+        {
+          "term": "friend",
+          "lexeme_id": "sahib",
+          "gloss": "friend"
+        },
+        {
+          "term": "friend",
+          "lexeme_id": "ወዳ",
+          "gloss": "friend"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 13293,
+      "input": "embezzle money",
+      "reference": "dīnät abäläla",
+      "output": "dinät abäläla",
+      "back_translation": "embezzle the money",
+      "roundtrip": 0.9418,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "dinat",
+        "dinat abalala",
+        "dinat abilala",
+        "dinat-",
+        "wa'di abalala",
+        "wardi abalala"
+      ],
+      "matched_terms": [
+        {
+          "term": "money",
+          "lexeme_id": "a gabara",
+          "gloss": "give an amount of money or cloth to the bride at the conclusion of the engagement"
+        },
+        {
+          "term": "embezzle",
+          "lexeme_id": "dinat abalala",
+          "gloss": "embezzle money"
+        },
+        {
+          "term": "embezzle",
+          "lexeme_id": "dinat abilala",
+          "gloss": "embezzle the money"
+        },
+        {
+          "term": "money",
+          "lexeme_id": "kissai",
+          "gloss": "___ money"
+        },
+        {
+          "term": "money",
+          "lexeme_id": "mahallig asa",
+          "gloss": "money"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 26745,
+      "input": "efficiency",
+      "reference": "ዱቆት",
+      "output": "",
+      "back_translation": "",
+      "roundtrip": 0.0,
+      "confidence": "low",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "ዱቆት"
+      ],
+      "matched_terms": [
+        {
+          "term": "efficiency",
+          "lexeme_id": "ዱቆት",
+          "gloss": "efficiency"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 13514,
+      "input": "nasal mucus",
+      "reference": "enfit",
+      "output": "ənf",
+      "back_translation": "nasal mucus",
+      "roundtrip": 1.0,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "enfit"
+      ],
+      "matched_terms": [
+        {
+          "term": "nasal mucus",
+          "lexeme_id": "enfit",
+          "gloss": "nasal mucus"
+        },
+        {
+          "term": "nasal mucus",
+          "lexeme_id": "ənf",
+          "gloss": "nasal mucus"
+        },
+        {
+          "term": "nasal mucus",
+          "lexeme_id": "ənfit",
+          "gloss": "nasal mucus"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 13958,
+      "input": "man who lost his front teeth",
+      "reference": "forroqqe",
+      "output": "forroqe",
+      "back_translation": "man who lost his front teeth",
+      "roundtrip": 1.0,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "forroqqe"
+      ],
+      "matched_terms": [
+        {
+          "term": "man who",
+          "lexeme_id": "man",
+          "gloss": "who?"
+        },
+        {
+          "term": "lost",
+          "lexeme_id": "a tamasa-; see also 'lost'",
+          "gloss": "lose"
+        },
+        {
+          "term": "man",
+          "lexeme_id": "man asaban",
+          "gloss": "i don't"
+        },
+        {
+          "term": "teeth",
+          "lexeme_id": "a tarasa",
+          "gloss": "know things in detail"
+        },
+        {
+          "term": "who",
+          "lexeme_id": "afdiga waldi",
+          "gloss": "boy who stays in the kitchen"
+        }
+      ],
+      "headword_hit": false,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 14456,
+      "input": "govern, own, possess",
+      "reference": "gāzaʾa",
+      "output": "gāzaʾa",
+      "back_translation": "govern, own, possess';",
+      "roundtrip": 0.9896,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "gaza'a",
+        "gazaa",
+        "haraq gaza'a"
+      ],
+      "matched_terms": [
+        {
+          "term": "govern own possess",
+          "lexeme_id": "gaza'a",
+          "gloss": "govern; own; possess"
+        },
+        {
+          "term": "govern possess",
+          "lexeme_id": "gazaa",
+          "gloss": "govern, own, possess"
+        },
+        {
+          "term": "own",
+          "lexeme_id": "dinat-",
+          "gloss": "one's own"
+        },
+        {
+          "term": "own",
+          "lexeme_id": "tamalaka",
+          "gloss": "own"
+        },
+        {
+          "term": "own",
+          "lexeme_id": "ሊሓዶት",
+          "gloss": "Own"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 22945,
+      "input": "lost",
+      "reference": "መትቀበጥ",
+      "output": "ቀበጣ",
+      "back_translation": "lost",
+      "roundtrip": 1.0,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "መትቀበጥ"
+      ],
+      "matched_terms": [
+        {
+          "term": "lost",
+          "lexeme_id": "a tamasa-; see also 'lost'",
+          "gloss": "lose"
+        },
+        {
+          "term": "lost",
+          "lexeme_id": "መትቀበጥ",
+          "gloss": "lost"
+        },
+        {
+          "term": "lost",
+          "lexeme_id": "ቀበጣ",
+          "gloss": "ኣጣ"
+        },
+        {
+          "term": "lost",
+          "lexeme_id": "ቀብኣሻ",
+          "gloss": "lost"
+        },
+        {
+          "term": "lost",
+          "lexeme_id": "ኸሳራ",
+          "gloss": "loss"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 19019,
+      "input": "man who has the power of casting the evil eye",
+      "reference": "qumāñña",
+      "output": "buda",
+      "back_translation": "man who has the power of casting the evil eye",
+      "roundtrip": 1.0,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "qumanna"
+      ],
+      "matched_terms": [
+        {
+          "term": "power casting evil",
+          "lexeme_id": "buda",
+          "gloss": "man who has the power of casting the evil eye"
+        },
+        {
+          "term": "man who",
+          "lexeme_id": "man",
+          "gloss": "who?"
+        },
+        {
+          "term": "man",
+          "lexeme_id": "man asaban",
+          "gloss": "i don't"
+        },
+        {
+          "term": "power casting",
+          "lexeme_id": "qumanna",
+          "gloss": "man who has the power of casting the evil eye"
+        },
+        {
+          "term": "who",
+          "lexeme_id": "afdiga waldi",
+          "gloss": "boy who stays in the kitchen"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 19174,
+      "input": "be hungry; starve",
+      "reference": "rahaba",
+      "output": "räḥaba-",
+      "back_translation": "be hungry, starve",
+      "roundtrip": 0.8721,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "rahaba",
+        "rahaba-"
+      ],
+      "matched_terms": [
+        {
+          "term": "hungry starve",
+          "lexeme_id": "rahaba",
+          "gloss": "be hungry; starve"
+        },
+        {
+          "term": "hungry",
+          "lexeme_id": "hamadam",
+          "gloss": "who looks hungry, underfed"
+        },
+        {
+          "term": "hungry",
+          "lexeme_id": "qaq baya",
+          "gloss": "feel very hungry"
+        },
+        {
+          "term": "hungry",
+          "lexeme_id": "quq baya",
+          "gloss": "feel very hungry"
+        },
+        {
+          "term": "starve",
+          "lexeme_id": "rahaba-",
+          "gloss": "be hungry, starve"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 19368,
+      "input": "the sixth period of the gay-season",
+      "reference": "sa'adu axbiya",
+      "output": "sa'adu",
+      "back_translation": "the third period of the ġāy-season",
+      "roundtrip": 0.857,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "sa'adu",
+        "sa'adu axbiya",
+        "sa'adu bula'",
+        "sa'adu sadda",
+        "sa'adu tabih",
+        "saadu axbiya",
+        "saadu bula",
+        "saadu saada",
+        "saadu tabih",
+        "ta saadu"
+      ],
+      "matched_terms": [
+        {
+          "term": "sixth period",
+          "lexeme_id": "addara",
+          "gloss": "the sixth period of the bäyäg-season"
+        },
+        {
+          "term": "sixth period",
+          "lexeme_id": "aldabra",
+          "gloss": "the sixth period of the bayag-season"
+        },
+        {
+          "term": "period",
+          "lexeme_id": "abultayni",
+          "gloss": "the fourth period of the bäyag-season"
+        },
+        {
+          "term": "period",
+          "lexeme_id": "aftir",
+          "gloss": "first meal taken at sunset in Ramadan period"
+        },
+        {
+          "term": "gay-season",
+          "lexeme_id": "balda",
+          "gloss": "the second period of the gay-season"
+        }
+      ],
+      "headword_hit": false,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 19606,
+      "input": "heaven, sky",
+      "reference": "sämi",
+      "output": "sami",
+      "back_translation": "heaven; sky",
+      "roundtrip": 0.7919,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "sami"
+      ],
+      "matched_terms": [
+        {
+          "term": "heaven sky",
+          "lexeme_id": "sami",
+          "gloss": "heaven, sky"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 19624,
+      "input": "meat",
+      "reference": "san dāwwa",
+      "output": "bāsār",
+      "back_translation": "meat",
+      "roundtrip": 1.0,
+      "confidence": "high",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "dawwa",
+        "dawwa dukkan",
+        "dw amin gar dawwa",
+        "san",
+        "san dawwa",
+        "san firgic asa",
+        "son dawwa"
+      ],
+      "matched_terms": [
+        {
+          "term": "meat",
+          "lexeme_id": "basar",
+          "gloss": "meat"
+        },
+        {
+          "term": "meat",
+          "lexeme_id": "basara",
+          "gloss": "meat"
+        },
+        {
+          "term": "meat",
+          "lexeme_id": "bisir",
+          "gloss": "meat"
+        },
+        {
+          "term": "meat",
+          "lexeme_id": "gaw",
+          "gloss": "meat"
+        }
+      ],
+      "headword_hit": false,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 21163,
+      "input": "preferred, be",
+      "reference": "(tä)wädada",
+      "output": "bēsa",
+      "back_translation": "ancient coin, penny",
+      "roundtrip": 0.1426,
+      "confidence": "medium",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "ta wadada"
+      ],
+      "matched_terms": [
+        {
+          "term": "preferred",
+          "lexeme_id": "besa",
+          "gloss": "ancient coin, penny"
+        },
+        {
+          "term": "preferred",
+          "lexeme_id": "ta wadada",
+          "gloss": "preferred, be"
+        },
+        {
+          "term": "preferred",
+          "lexeme_id": "tawadada",
+          "gloss": "be preferred"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 24735,
+      "input": "virus",
+      "reference": "ቫይረስ",
+      "output": "",
+      "back_translation": "",
+      "roundtrip": 0.0,
+      "confidence": "low",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "ቫይረስ"
+      ],
+      "matched_terms": [
+        {
+          "term": "virus",
+          "lexeme_id": "ቫይረስ",
+          "gloss": "virious"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 21728,
+      "input": "big tree",
+      "reference": "zāf",
+      "output": "lāfu",
+      "back_translation": "tree",
+      "roundtrip": 0.4747,
+      "confidence": "medium",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "bahar zaf",
+        "min zaf inta",
+        "zaf",
+        "zaf baya"
+      ],
+      "matched_terms": [
+        {
+          "term": "big",
+          "lexeme_id": "big qalam",
+          "gloss": "bamboo serving for writing"
+        },
+        {
+          "term": "tree",
+          "lexeme_id": "a tbataba",
+          "gloss": "seed just came out of the ground, first leaf came out after the tree has been pruned"
+        },
+        {
+          "term": "big",
+          "lexeme_id": "atabinna",
+          "gloss": "finger"
+        },
+        {
+          "term": "tree",
+          "lexeme_id": "atbitba",
+          "gloss": "seed just came out of the ground; first leaf came out after the tree has been pruned"
+        },
+        {
+          "term": "tree",
+          "lexeme_id": "aynab lafu",
+          "gloss": "vine"
+        }
+      ],
+      "headword_hit": false,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    },
+    {
+      "pair_index": 26250,
+      "input": "(Oromo) tan hin bilchaanne (umriidhaan)",
+      "reference": "ዘል ሬሸድቲ",
+      "output": "ዘተሞድዲ",
+      "back_translation": "(Oromo) tan hin gugguufne",
+      "roundtrip": 0.4522,
+      "confidence": "medium",
+      "model_confidence": "low",
+      "reference_coverage": 1.0,
+      "reference_lexemes": [
+        "duffun-co zal",
+        "zal",
+        "zal qassi",
+        "zal qessi",
+        "zal qəssi",
+        "ዘል",
+        "ዘል ለፈአቤ ዮልዛል",
+        "ዘል መረሳ",
+        "ዘል ሬሸድቲ",
+        "ዘል ሳያ ባድ",
+        "ዘል ሴነቃ",
+        "ዘል በሰላ",
+        "ዘል ቢርኺ",
+        "ዘል ቲራቀባ",
+        "ዘል ቲራቀባች",
+        "ዘል ቲራቀብቲ",
+        "ዘል ቲሰማኣ",
+        "ዘል ቲሴጀላ",
+        "ዘል ቲባሐድቲ",
+        "ዘል ቲኤቀዳ",
+        "ዘል ቲከተፋ",
+        "ዘል ቲኬፋችሌ",
+        "ዘል ቲኸሻ",
+        "ዘል ቲጌደባ",
+        "ዘል ቶያ",
+        "ዘል ነቲጃ",
+        "ዘል ነፈላች",
+        "ዘል ነፈልቲ",
+        "ዘል አቂ",
+        "ዘል አድሊ ተዳለጎት",
+        "ዘል ኡጋ",
+        "ዘል ኩት",
+        "ዘል ኩት ኻና",
+        "ዘል ኮረኡ",
+        "ዘል ኮረኣ",
+        "ዘል ኮረእቲ",
+        "ዘል ወቅቲ",
+        "ዘል ዘል አሼው",
+        "ዘል ዜጋ",
+        "ዘል ገረብተኛ"
+      ],
+      "matched_terms": [
+        {
+          "term": "tan",
+          "lexeme_id": "tan",
+          "gloss": "smoke"
+        },
+        {
+          "term": "bilchaanne umriidhaan",
+          "lexeme_id": "ዘል ሬሸድቲ",
+          "gloss": "(Oromo) tan hin bilchaanne (umriidhaan)"
+        },
+        {
+          "term": "tan",
+          "lexeme_id": "dawwulla",
+          "gloss": "weight of one-and-a-half ṭān"
+        },
+        {
+          "term": "tan",
+          "lexeme_id": "fehaqa",
+          "gloss": "tan, scrub"
+        },
+        {
+          "term": "oromo",
+          "lexeme_id": "ለወርቲ",
+          "gloss": "(Oromo) marsaa (sa'aaf)"
+        }
+      ],
+      "headword_hit": true,
+      "notes": "offline nearest-example stub; no model was called",
+      "error": null
+    }
+  ]
+}
