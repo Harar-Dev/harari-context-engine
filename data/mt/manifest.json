@@ -1,0 +1,113 @@
+{
+  "directions": [
+    "har-en",
+    "har-am"
+  ],
+  "dropped": {
+    "direction:har-om": 9521
+  },
+  "generated_by": "scripts/mt/prepare_data.py",
+  "normalization": "NFC; remove zero-width/control characters; collapse whitespace",
+  "source": {
+    "input_counts": {
+      "dev": 1126,
+      "eval": 1080,
+      "input": 28612,
+      "rejected": 291,
+      "train": 26115
+    },
+    "kind": "splits"
+  },
+  "splits": {
+    "dev": {
+      "by_direction": {
+        "har-am": 597,
+        "har-en": 53
+      },
+      "by_source_script": {
+        "ethiopic": 650
+      },
+      "files": {
+        "direction": {
+          "lines": 650,
+          "name": "dev.direction",
+          "sha256": "b1266cc2a58094aa27106f1c2b87f0fe3343aed823845b33b489e2a57bd303e3"
+        },
+        "src": {
+          "lines": 650,
+          "name": "dev.src",
+          "sha256": "eee6f726f8f530c791d484b48c1d66e53738eb291520727c8a9900fefa79c178"
+        },
+        "tgt": {
+          "lines": 650,
+          "name": "dev.tgt",
+          "sha256": "2956e8affffc539630cba671acda938799554dfa0472279bbc1bb3595e3dca7e"
+        }
+      },
+      "rows": 650
+    },
+    "eval": {
+      "by_direction": {
+        "har-am": 583,
+        "har-en": 59
+      },
+      "by_source_script": {
+        "ethiopic": 642
+      },
+      "files": {
+        "direction": {
+          "lines": 642,
+          "name": "eval.direction",
+          "sha256": "931413ac6dfa56af9c0ef55531b0803e07c7110a29fafd58e4d70148c473aef6"
+        },
+        "src": {
+          "lines": 642,
+          "name": "eval.src",
+          "sha256": "496bd4a28089542638ad2949394ca75fc2ac0e82565ddb6a531cbba3f5d6f070"
+        },
+        "tgt": {
+          "lines": 642,
+          "name": "eval.tgt",
+          "sha256": "87af815b45e39dc4ca6cf7da1093b7e409731e0e1edfd0ab818ab41a3dab0b83"
+        }
+      },
+      "rows": 642
+    },
+    "train": {
+      "by_direction": {
+        "har-am": 10981,
+        "har-en": 6527
+      },
+      "by_source_script": {
+        "ethiopic": 12886,
+        "latin": 4622
+      },
+      "files": {
+        "direction": {
+          "lines": 17508,
+          "name": "train.direction",
+          "sha256": "553f397ad57f2b9e01a578f5ef3d87c3fb7cc64f3cd6a1209d8a35643d4787a3"
+        },
+        "src": {
+          "lines": 17508,
+          "name": "train.src",
+          "sha256": "eea8d8c7d547f6de8e3763ff53235d2b404dbdd507a834f5157572a67d242330"
+        },
+        "tgt": {
+          "lines": 17508,
+          "name": "train.tgt",
+          "sha256": "72d5513d1d8c2b49e8e3604ab592b1d13a2f8d4e29250b64fca5eb9ad43ca0d5"
+        }
+      },
+      "rows": 17508
+    }
+  },
+  "totals": {
+    "by_direction": {
+      "har-am": 12161,
+      "har-en": 6639
+    },
+    "rows": 18800
+  },
+  "version": 1
+}
