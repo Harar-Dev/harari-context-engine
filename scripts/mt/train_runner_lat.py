@@ -27,7 +27,9 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+# Runs both from scripts/mt/ in the repo and flat on a Colab VM.
+_HERE = Path(__file__).resolve()
+ROOT = _HERE.parents[2] if len(_HERE.parents) > 2 else Path.cwd()
 DEFAULT_MODEL = "facebook/nllb-200-distilled-600M"
 ARMS = {
     "latin": ROOT / "data" / "mt_sent_v2_lat",
