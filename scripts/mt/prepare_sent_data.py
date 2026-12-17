@@ -168,8 +168,13 @@ def filter_confidence(rows: list[dict], keep: tuple[str, ...] = CONFIDENCE_KEEP)
     return kept, dropped
 
 
-def filter_length(rows: list[dict], min_tokens: int, max_tokens: int):
-    """Drop rows outside the token range, on either side."""
+def filter_length(rows: list[dict], min_tokens: int, max_tokens: int,
+                  directions: dict[str, str] = DIRECTIONS):
+    """Drop rows outside the token range, on either side.
+
+    ``directions`` is injectable so v2 can add a target language without
+    changing v1's accepted set.
+    """
     kept: list[dict] = []
     dropped: Counter = Counter()
     for row in rows:
@@ -178,7 +183,7 @@ def filter_length(rows: list[dict], min_tokens: int, max_tokens: int):
         if not harari or not parallel:
             dropped["empty_side"] += 1
             continue
-        if row.get("lang") not in DIRECTIONS:
+        if row.get("lang") not in directions:
             dropped[f"unsupported_language:{row.get('lang', '')}"] += 1
             continue
         n_harari = token_count(harari)

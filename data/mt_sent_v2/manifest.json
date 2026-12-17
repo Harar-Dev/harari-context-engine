@@ -1,0 +1,421 @@
+{
+  "generated_by": "scripts/mt/prepare_sent_data_v2.py",
+  "group_targets": {
+    "dev": 427,
+    "eval": 427,
+    "train": 7684
+  },
+  "language_filter": {
+    "keep": [
+      "en",
+      "am",
+      "om",
+      "de"
+    ],
+    "why": "only a translation target makes an MT pair; other = Harari or Harari transliteration, unknown = no label, ar = outside the target set"
+  },
+  "leak_check": {
+    "cross_split_normalized_harari": 0,
+    "cross_split_normalized_pairs": 0,
+    "groups_in_multiple_splits": 0,
+    "passed": true
+  },
+  "normalization": "output: NFC, remove zero-width/control characters, collapse whitespace; matching: harari_ctx.normalize.normalize(to_canonical(text)) for Harari, normalize(text) for the translation",
+  "pipeline": [
+    {
+      "by_language": {
+        "am": 15912,
+        "ar": 6,
+        "en": 11062,
+        "om": 8594,
+        "other": 1030
+      },
+      "rows": 36604,
+      "step": "input"
+    },
+    {
+      "by_language": {
+        "am": 15912,
+        "ar": 6,
+        "en": 11062,
+        "om": 8594,
+        "other": 1030
+      },
+      "rows": 36604,
+      "step": "origin"
+    },
+    {
+      "by_language": {
+        "am": 15912,
+        "en": 11062,
+        "om": 8594
+      },
+      "dropped": {
+        "language:ar": 6,
+        "language:other": 1030
+      },
+      "rows": 35568,
+      "step": "language"
+    },
+    {
+      "by_language": {
+        "am": 15907,
+        "en": 11060,
+        "om": 8594
+      },
+      "dropped": {
+        "confidence:low": 7
+      },
+      "rows": 35561,
+      "step": "confidence"
+    },
+    {
+      "by_language": {
+        "am": 7324,
+        "en": 3266,
+        "om": 2156
+      },
+      "dropped": {
+        "too_long": 17,
+        "too_short": 22798
+      },
+      "rows": 12746,
+      "step": "length"
+    },
+    {
+      "by_language": {
+        "am": 7324,
+        "en": 3266,
+        "om": 2156
+      },
+      "dropped": {
+        "duplicate_pair": 0
+      },
+      "rows": 12746,
+      "step": "dedupe"
+    },
+    {
+      "by_language": {
+        "am": 7314,
+        "en": 3264,
+        "om": 2139
+      },
+      "dropped": {
+        "contained_harari": 29
+      },
+      "rows": 12717,
+      "step": "containment"
+    }
+  ],
+  "rules": {
+    "confidence": [
+      "high",
+      "medium"
+    ],
+    "containment": "drop a pair whose normalized Harari token sequence is a contiguous subsequence of a longer kept pair",
+    "dedupe": "normalized (harari, parallel); keep the highest confidence copy",
+    "group_key": "normalized first 5 Harari tokens",
+    "language": [
+      "en",
+      "am",
+      "om",
+      "de"
+    ],
+    "length_tokens": {
+      "counted_on": "whitespace tokens, each side, after cleaning",
+      "max": 40,
+      "min": 2,
+      "why": "the floor removes one-token dictionary headwords so this is a sentence split; raise --min-tokens 1 to keep them"
+    },
+    "split": {
+      "method": "groups ordered by sha256('<seed>\\0<group>'); dev then eval then train; dev/eval get at least one group when there are >= 3",
+      "ratios": {
+        "dev": 5,
+        "eval": 5,
+        "train": 90
+      },
+      "seed": 1729
+    }
+  },
+  "source": {
+    "master_fields": [
+      "harari",
+      "parallel",
+      "lang",
+      "origin",
+      "locator",
+      "confidence",
+      "script_style",
+      "harari_norm",
+      "origins"
+    ],
+    "path": "results/master_parallel.jsonl",
+    "rows": 36604
+  },
+  "splits": {
+    "dev": {
+      "by_confidence": {
+        "high": 333,
+        "medium": 308
+      },
+      "by_direction": {
+        "har-am": 365,
+        "har-en": 175,
+        "har-om": 101
+      },
+      "by_language": {
+        "am": 365,
+        "en": 175,
+        "om": 101
+      },
+      "by_origin": {
+        "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": 10,
+        "results/example_bank.jsonl": 71,
+        "results/hararibooks_harari.jsonl": 17,
+        "results/parallel_corpus.jsonl": 180,
+        "results/sentence_pairs.jsonl": 363
+      },
+      "by_origin_family": {
+        "catalog": 10,
+        "example_bank": 71,
+        "hararibooks": 17,
+        "parallel_corpus": 180,
+        "sentence_pairs": 363
+      },
+      "by_origin_provenance": {
+        "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": 12,
+        "results/example_bank.jsonl": 304,
+        "results/hararibooks_harari.jsonl": 17,
+        "results/parallel_corpus.jsonl": 261,
+        "results/sentence_pairs.jsonl": 441
+      },
+      "by_script_style": {
+        "fidel": 488,
+        "latin_academic": 94,
+        "latin_plain": 55,
+        "mixed": 4
+      },
+      "by_source_script": {
+        "ethiopic": 488,
+        "latin": 149,
+        "mixed": 4
+      },
+      "files": {
+        "direction": {
+          "lines": 641,
+          "name": "dev.direction",
+          "sha256": "73aee72cd735aadcb453c0755a165821b207b2fc3149c5689a7f559824716271"
+        },
+        "src": {
+          "lines": 641,
+          "name": "dev.src",
+          "sha256": "7a87a61dbdc737bb3e63d1241db96306b661515ac0f4b4f089b823afb698f154"
+        },
+        "tgt": {
+          "lines": 641,
+          "name": "dev.tgt",
+          "sha256": "a43d368e1d07f7ada503d8e6c7aba12b2481795b8072d3b8e1b3cdea91885d31"
+        }
+      },
+      "groups": 427,
+      "rows": 641
+    },
+    "eval": {
+      "by_confidence": {
+        "high": 365,
+        "medium": 276
+      },
+      "by_direction": {
+        "har-am": 360,
+        "har-en": 170,
+        "har-om": 111
+      },
+      "by_language": {
+        "am": 360,
+        "en": 170,
+        "om": 111
+      },
+      "by_origin": {
+        "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": 10,
+        "results/example_bank.jsonl": 72,
+        "results/hararibooks_harari.jsonl": 22,
+        "results/parallel_corpus.jsonl": 183,
+        "results/sentence_pairs.jsonl": 354
+      },
+      "by_origin_family": {
+        "catalog": 10,
+        "example_bank": 72,
+        "hararibooks": 22,
+        "parallel_corpus": 183,
+        "sentence_pairs": 354
+      },
+      "by_origin_provenance": {
+        "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": 10,
+        "results/example_bank.jsonl": 324,
+        "results/hararibooks_harari.jsonl": 22,
+        "results/parallel_corpus.jsonl": 275,
+        "results/sentence_pairs.jsonl": 450
+      },
+      "by_script_style": {
+        "fidel": 507,
+        "latin_academic": 70,
+        "latin_plain": 62,
+        "mixed": 2
+      },
+      "by_source_script": {
+        "ethiopic": 507,
+        "latin": 132,
+        "mixed": 2
+      },
+      "files": {
+        "direction": {
+          "lines": 641,
+          "name": "eval.direction",
+          "sha256": "9f6c2e52d90eddd0cfeb0cb068fd183bcb21cbc393d88f907c9882ba0279fa58"
+        },
+        "src": {
+          "lines": 641,
+          "name": "eval.src",
+          "sha256": "b9686b3f9827e3ee9c315f0ae0dde539d9a92e2cd39dfd1b8f25867754f074e3"
+        },
+        "tgt": {
+          "lines": 641,
+          "name": "eval.tgt",
+          "sha256": "ed1b03d822a394b8096c3f5f852913d57c037743b5fea28ee34e838411ca9aa0"
+        }
+      },
+      "groups": 427,
+      "rows": 641
+    },
+    "train": {
+      "by_confidence": {
+        "high": 6445,
+        "medium": 4990
+      },
+      "by_direction": {
+        "har-am": 6589,
+        "har-en": 2919,
+        "har-om": 1927
+      },
+      "by_language": {
+        "am": 6589,
+        "en": 2919,
+        "om": 1927
+      },
+      "by_origin": {
+        "catalog_2026/aligned/2010_literature_of_harar.jsonl": 10,
+        "catalog_2026/aligned/hamzazafer_old_harari.jsonl": 2,
+        "catalog_2026/aligned/history_of_harar_and_harari.jsonl": 5,
+        "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": 102,
+        "results/example_bank.jsonl": 1257,
+        "results/hararibooks_harari.jsonl": 390,
+        "results/parallel_corpus.jsonl": 3202,
+        "results/sentence_pairs.jsonl": 6467
+      },
+      "by_origin_family": {
+        "catalog": 119,
+        "example_bank": 1257,
+        "hararibooks": 390,
+        "parallel_corpus": 3202,
+        "sentence_pairs": 6467
+      },
+      "by_origin_provenance": {
+        "catalog_2026/aligned/2010_literature_of_harar.jsonl": 10,
+        "catalog_2026/aligned/hamzazafer_old_harari.jsonl": 2,
+        "catalog_2026/aligned/history_of_harar_and_harari.jsonl": 5,
+        "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": 105,
+        "results/example_bank.jsonl": 5623,
+        "results/hararibooks_harari.jsonl": 391,
+        "results/parallel_corpus.jsonl": 4759,
+        "results/sentence_pairs.jsonl": 8059
+      },
+      "by_script_style": {
+        "fidel": 9083,
+        "latin_academic": 1326,
+        "latin_plain": 978,
+        "mixed": 48
+      },
+      "by_source_script": {
+        "ethiopic": 9083,
+        "latin": 2304,
+        "mixed": 48
+      },
+      "files": {
+        "direction": {
+          "lines": 11435,
+          "name": "train.direction",
+          "sha256": "5c8e551fb0cbb2d644bc07a1ad1ffab5b6a2143f37009e5068b4e45d7657d99d"
+        },
+        "src": {
+          "lines": 11435,
+          "name": "train.src",
+          "sha256": "40c3cf1668c6465b496838f19cbcff29ed790d14c2e32e7216393f5e096fed4e"
+        },
+        "tgt": {
+          "lines": 11435,
+          "name": "train.tgt",
+          "sha256": "8cd2c866f5822768c6d2607278964f6b5b1ee0171cbeaefb7ac2b7cbf59d2b44"
+        }
+      },
+      "groups": 7684,
+      "rows": 11435
+    }
+  },
+  "totals": {
+    "by_confidence": {
+      "high": 7143,
+      "medium": 5574
+    },
+    "by_direction": {
+      "har-am": 7314,
+      "har-en": 3264,
+      "har-om": 2139
+    },
+    "by_language": {
+      "am": 7314,
+      "en": 3264,
+      "om": 2139
+    },
+    "by_origin": {
+      "catalog_2026/aligned/2010_literature_of_harar.jsonl": 10,
+      "catalog_2026/aligned/hamzazafer_old_harari.jsonl": 2,
+      "catalog_2026/aligned/history_of_harar_and_harari.jsonl": 5,
+      "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": 122,
+      "results/example_bank.jsonl": 1400,
+      "results/hararibooks_harari.jsonl": 429,
+      "results/parallel_corpus.jsonl": 3565,
+      "results/sentence_pairs.jsonl": 7184
+    },
+    "by_origin_family": {
+      "catalog": 139,
+      "example_bank": 1400,
+      "hararibooks": 429,
+      "parallel_corpus": 3565,
+      "sentence_pairs": 7184
+    },
+    "by_origin_provenance": {
+      "catalog_2026/aligned/2010_literature_of_harar.jsonl": 10,
+      "catalog_2026/aligned/hamzazafer_old_harari.jsonl": 2,
+      "catalog_2026/aligned/history_of_harar_and_harari.jsonl": 5,
+      "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": 127,
+      "results/example_bank.jsonl": 6251,
+      "results/hararibooks_harari.jsonl": 430,
+      "results/parallel_corpus.jsonl": 5295,
+      "results/sentence_pairs.jsonl": 8950
+    },
+    "by_script_style": {
+      "fidel": 10078,
+      "latin_academic": 1490,
+      "latin_plain": 1095,
+      "mixed": 54
+    },
+    "by_source_script": {
+      "ethiopic": 10078,
+      "latin": 2585,
+      "mixed": 54
+    },
+    "groups": 8538,
+    "rows": 12717
+  },
+  "version": 2
+}

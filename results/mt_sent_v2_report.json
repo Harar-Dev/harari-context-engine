@@ -1,0 +1,128 @@
+{
+  "direction_distribution": {
+    "after": {
+      "har-am": 7314,
+      "har-en": 3264,
+      "har-om": 2139
+    },
+    "before": {
+      "har-am": 6614,
+      "har-en": 346,
+      "har-om": 2164
+    }
+  },
+  "generated_by": "scripts/mt/prepare_sent_data_v2.py",
+  "language_distribution": {
+    "after": {
+      "am": 7314,
+      "en": 3264,
+      "om": 2139
+    },
+    "before": {
+      "am": 6614,
+      "en": 346,
+      "om": 2164
+    }
+  },
+  "leak_check": {
+    "after": {
+      "cross_split_normalized_harari": 0,
+      "cross_split_normalized_pairs": 0,
+      "groups_in_multiple_splits": 0,
+      "passed": true
+    },
+    "before": {
+      "cross_split_normalized_harari": 0,
+      "cross_split_normalized_pairs": 0,
+      "groups_in_multiple_splits": 0,
+      "passed": true
+    }
+  },
+  "new_rows_by_language": {
+    "am": 833,
+    "en": 2925,
+    "om": 9
+  },
+  "new_rows_by_origin": {
+    "catalog_2026/aligned/2010_literature_of_harar.jsonl": 10,
+    "catalog_2026/aligned/hamzazafer_old_harari.jsonl": 2,
+    "catalog_2026/aligned/history_of_harar_and_harari.jsonl": 5,
+    "catalog_2026_more/aligned/harari_vocab_analysis_leslau.jsonl": 122,
+    "results/example_bank.jsonl": 887,
+    "results/hararibooks_harari.jsonl": 429,
+    "results/parallel_corpus.jsonl": 2312
+  },
+  "new_rows_by_origin_family": {
+    "catalog": 139,
+    "example_bank": 887,
+    "hararibooks": 429,
+    "parallel_corpus": 2312
+  },
+  "new_source": {
+    "master_fields": [
+      "harari",
+      "parallel",
+      "lang",
+      "origin",
+      "locator",
+      "confidence",
+      "script_style",
+      "harari_norm",
+      "origins"
+    ],
+    "path": "results/master_parallel.jsonl",
+    "rows": 36604
+  },
+  "old_source": {
+    "path": "data/mt_sent",
+    "recorded_input": {
+      "path": "results/sentence_pairs_tagged_v2.jsonl",
+      "rows": 26642
+    },
+    "rows": 9124
+  },
+  "rows_per_split": {
+    "dev": {
+      "after": 641,
+      "before": 462,
+      "new_rows": 200,
+      "removed_rows": 21,
+      "shared_rows": 441
+    },
+    "eval": {
+      "after": 641,
+      "before": 460,
+      "new_rows": 191,
+      "removed_rows": 17,
+      "shared_rows": 450
+    },
+    "total": {
+      "after": 12717,
+      "before": 9124,
+      "new_rows": 3767,
+      "removed_rows": 174,
+      "shared_rows": 8950
+    },
+    "train": {
+      "after": 11435,
+      "before": 8202,
+      "new_rows": 3376,
+      "removed_rows": 148,
+      "shared_rows": 8059
+    }
+  },
+  "script_style_distribution": {
+    "after": {
+      "fidel": 10078,
+      "latin_academic": 1490,
+      "latin_plain": 1095,
+      "mixed": 54
+    },
+    "before": {
+      "ethiopic": 9007,
+      "latin": 84,
+      "mixed": 33
+    },
+    "note": "v1 counted script from text; v2 records the master script_style tag"
+  }
+}
