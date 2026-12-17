@@ -1,44 +1,38 @@
 {
   "generated_by": "harari_ctx.build_demo_page",
-  "provenance": "saved",
-  "source_artifact": "results/translate_eval.json",
-  "note": "Saved outputs: SUBQ_API_KEY was not set, so no model was called. The committed run used the offline nearest-example stub - these cards show retrieval, not model quality.",
+  "provenance": "engine",
+  "source_artifact": "harari_ctx.translate",
+  "note": "Live output of the in-context engine; confidence is derived from evidence.",
   "examples": [
     {
       "direction": "en-har",
       "input": "wedding",
-      "output": "mīlnāsa",
+      "output": "ሚልነሰ",
       "reference": "በለቹ",
-      "confidence": "high",
-      "provenance": "saved",
-      "source": "results/translate_eval.json"
+      "confidence": "medium",
+      "model_confidence": "high",
+      "provenance": "engine",
+      "source": "harari_ctx.translate"
     },
     {
       "direction": "en-har",
       "input": "value, cost, price",
-      "output": "bayi",
+      "output": "በዪ",
       "reference": "bāyi",
-      "confidence": "high",
-      "provenance": "saved",
-      "source": "results/translate_eval.json"
+      "confidence": "medium",
+      "model_confidence": "high",
+      "provenance": "engine",
+      "source": "harari_ctx.translate"
     },
     {
       "direction": "en-har",
       "input": "small drum, tambourine",
-      "output": "daf",
+      "output": "ድፍ",
       "reference": "däf",
-      "confidence": "high",
-      "provenance": "saved",
-      "source": "results/translate_eval.json"
-    },
-    {
-      "direction": "en-har",
-      "input": "friend",
-      "output": "dägi-wā wäḍägi",
-      "reference": "dagi-wi wddagi",
-      "confidence": "high",
-      "provenance": "saved",
-      "source": "results/translate_eval.json"
+      "confidence": "medium",
+      "model_confidence": "high",
+      "provenance": "engine",
+      "source": "harari_ctx.translate"
     }
   ]
 }
