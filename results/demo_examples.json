@@ -1,0 +1,44 @@
+{
+  "generated_by": "harari_ctx.build_demo_page",
+  "provenance": "saved",
+  "source_artifact": "results/translate_eval.json",
+  "note": "Saved outputs: SUBQ_API_KEY was not set, so no model was called. The committed run used the offline nearest-example stub - these cards show retrieval, not model quality.",
+  "examples": [
+    {
+      "direction": "en-har",
+      "input": "wedding",
+      "output": "mīlnāsa",
+      "reference": "በለቹ",
+      "confidence": "high",
+      "provenance": "saved",
+      "source": "results/translate_eval.json"
+    },
+    {
+      "direction": "en-har",
+      "input": "value, cost, price",
+      "output": "bayi",
+      "reference": "bāyi",
+      "confidence": "high",
+      "provenance": "saved",
+      "source": "results/translate_eval.json"
+    },
+    {
+      "direction": "en-har",
+      "input": "small drum, tambourine",
+      "output": "daf",
+      "reference": "däf",
+      "confidence": "high",
+      "provenance": "saved",
+      "source": "results/translate_eval.json"
+    },
+    {
+      "direction": "en-har",
+      "input": "friend",
+      "output": "dägi-wā wäḍägi",
+      "reference": "dagi-wi wddagi",
+      "confidence": "high",
+      "provenance": "saved",
+      "source": "results/translate_eval.json"
+    }
+  ]
+}

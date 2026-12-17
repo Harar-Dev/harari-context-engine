@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harari Context Engine - demo</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #050505;
+    --surface: #1A1A1A;
+    --surface-2: #222020;
+    --copper: #B87333;
+    --copper-soft: #D9A066;
+    --text: #EDE4D8;
+    --muted: #A79A8B;
+    --line: #332C25;
+    --good: #8FAE7E;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .harari { font-family: "Abyssinica SIL", "Noto Sans Ethiopic", "DM Sans", serif; }
+  h1, h2, h3 {
+    font-family: "Syne", "DM Sans", "Segoe UI", system-ui, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  a { color: var(--copper-soft); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  header.hero { padding: 72px 0 48px; border-bottom: 1px solid var(--line); }
+  .eyebrow {
+    margin: 0 0 18px; color: var(--copper); text-transform: uppercase;
+    letter-spacing: .22em; font-size: 12px; font-weight: 600;
+  }
+  h1 { font-size: clamp(32px, 5vw, 56px); line-height: 1.05; margin: 0 0 20px; max-width: 18ch; }
+  .lede { margin: 0; max-width: 62ch; color: var(--muted); font-size: 17px; }
+
+  section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; }
+  h2 { font-size: 24px; margin: 0 0 8px; }
+  .section-note { margin: 0 0 28px; color: var(--muted); font-size: 14px; max-width: 70ch; }
+
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+  .stat {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 22px 22px 18px; display: flex; flex-direction: column; gap: 6px;
+  }
+  .stat-value {
+    font-family: "Syne", "DM Sans", sans-serif; font-size: 40px; font-weight: 700;
+    color: var(--copper-soft); line-height: 1; letter-spacing: -0.02em;
+  }
+  .stat-value .unit { font-size: 18px; color: var(--muted); margin-left: 3px; }
+  .stat-label { font-weight: 600; font-size: 15px; }
+  .stat-sub { color: var(--muted); font-size: 13px; }
+  .stat-src {
+    margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line);
+    color: #8A7D6E; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11px;
+  }
+  .lab {
+    display: inline-block; margin-left: 6px; padding: 1px 6px; border: 1px solid var(--copper);
+    border-radius: 999px; color: var(--copper); font-size: 10px; text-transform: uppercase;
+    letter-spacing: .08em; vertical-align: middle;
+  }
+
+  .examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+  .example {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 20px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .ex-meta { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px;
+    color: var(--muted); font-size: 11px; letter-spacing: .04em; text-transform: uppercase;
+  }
+  .tag-conf { color: var(--copper-soft); border-color: #4A3A2A; }
+  .ex-in { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+  .ex-out { margin: 0; font-size: 24px; line-height: 1.3; color: var(--text); }
+  .ex-ref { margin: 0; color: var(--muted); font-size: 12px; }
+  .ex-src {
+    margin: auto 0 0; padding-top: 10px; border-top: 1px solid var(--line);
+    color: #8A7D6E; font-size: 11px;
+  }
+
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; counter-reset: step; }
+  .steps li {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 22px; position: relative;
+  }
+  .steps li::before {
+    counter-increment: step; content: counter(step, decimal-leading-zero);
+    color: var(--copper); font-family: "Syne", sans-serif; font-size: 12px; letter-spacing: .12em;
+  }
+  .steps h3 { margin: 8px 0 6px; font-size: 18px; }
+  .steps p { margin: 0; color: var(--muted); font-size: 14px; }
+
+  .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .links a {
+    display: block; background: var(--surface); border: 1px solid var(--line);
+    border-radius: 14px; padding: 20px 22px; color: var(--text);
+  }
+  .links a:hover { border-color: var(--copper); text-decoration: none; }
+  .links strong { display: block; font-family: "Syne", sans-serif; font-size: 18px; color: var(--copper-soft); }
+  .links span { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; }
+
+  footer { padding: 32px 0 64px; color: #8A7D6E; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <p class="eyebrow">Harar Context Engine</p>
+    <h1>Harari translation, built on the whole corpus</h1>
+    <p class="lede">The whole-context translation engine, the unified lexicon and the measured MT results. Every figure below is read from a committed artifact when this page is built.</p>
+  </header>
+
+  <section id="numbers">
+    <h2>Headline numbers</h2>
+    <p class="section-note">Generated by <code>harari_ctx/build_demo_page.py</code> from <code>results/</code>; no number on this page is typed by hand.</p>
+    <div class="stats">
+
+      <div class="stat">
+        <div class="stat-value">19,131</div>
+        <div class="stat-label">lexemes</div>
+        <div class="stat-sub">one record per unified headword</div>
+        <div class="stat-src">results/lexicon_v1.json</div>
+      </div>
+
+      <div class="stat">
+        <div class="stat-value">36,604</div>
+        <div class="stat-label">parallel pairs</div>
+        <div class="stat-sub">deduplicated across every aligned source</div>
+        <div class="stat-src">results/master_parallel_report.json</div>
+      </div>
+
+      <div class="stat">
+        <div class="stat-value">98.1<span class="unit">%</span></div>
+        <div class="stat-label">retrieval top-1</div>
+        <div class="stat-sub">top-5 100% on covered words; an unseen form returns no candidate</div>
+        <div class="stat-src">results/retrieval_eval.json</div>
+      </div>
+
+      <div class="stat">
+        <div class="stat-value">7.5698</div>
+        <div class="stat-label">MT chrF, wide LoRA <span class="lab">lab number</span></div>
+        <div class="stat-sub">narrow LoRA 5.2423 &middot; single-reference chrF on 642 eval rows; not product quality</div>
+        <div class="stat-src">results/mt_run2_wide_eval.json &middot; results/mt_run1_eval.json</div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="examples">
+    <h2>Example translations</h2>
+    <p class="section-note">Saved outputs: SUBQ_API_KEY was not set, so no model was called. The committed run used the offline nearest-example stub - these cards show retrieval, not model quality.</p>
+    <div class="examples">
+      <article class="example" data-provenance="saved">
+        <div class="ex-meta"><span class="tag">English &rarr; Harari</span><span class="tag tag-conf">confidence: high</span></div>
+        <p class="ex-in">wedding</p>
+        <p class="ex-out harari">mīlnāsa</p>
+        <p class="ex-ref">corpus reference <span class="harari">በለቹ</span></p>
+        <p class="ex-src">saved output &middot; results/translate_eval.json &middot; offline stub, no model called</p>
+      </article>
+      <article class="example" data-provenance="saved">
+        <div class="ex-meta"><span class="tag">English &rarr; Harari</span><span class="tag tag-conf">confidence: high</span></div>
+        <p class="ex-in">value, cost, price</p>
+        <p class="ex-out harari">bayi</p>
+        <p class="ex-ref">corpus reference <span class="harari">bāyi</span></p>
+        <p class="ex-src">saved output &middot; results/translate_eval.json &middot; offline stub, no model called</p>
+      </article>
+      <article class="example" data-provenance="saved">
+        <div class="ex-meta"><span class="tag">English &rarr; Harari</span><span class="tag tag-conf">confidence: high</span></div>
+        <p class="ex-in">small drum, tambourine</p>
+        <p class="ex-out harari">daf</p>
+        <p class="ex-ref">corpus reference <span class="harari">däf</span></p>
+        <p class="ex-src">saved output &middot; results/translate_eval.json &middot; offline stub, no model called</p>
+      </article>
+      <article class="example" data-provenance="saved">
+        <div class="ex-meta"><span class="tag">English &rarr; Harari</span><span class="tag tag-conf">confidence: high</span></div>
+        <p class="ex-in">friend</p>
+        <p class="ex-out harari">dägi-wā wäḍägi</p>
+        <p class="ex-ref">corpus reference <span class="harari">dagi-wi wddagi</span></p>
+        <p class="ex-src">saved output &middot; results/translate_eval.json &middot; offline stub, no model called</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>
+        <h3>Retrieval</h3>
+        <p>The input is matched against every lexeme spelling and gloss and against the parallel corpus, so the evidence that actually touches it is selected first.</p>
+      </li>
+      <li>
+        <h3>Whole-context engine</h3>
+        <p>One request carries the matched terms, the nearest parallel examples and an attested grammar slice. The reply must fit a strict schema, or the engine returns an explicit empty answer.</p>
+      </li>
+      <li>
+        <h3>Confidence</h3>
+        <p>Published confidence is computed from term coverage, round trip and example overlap - evidence a reader can inspect, not the model's own label.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="links">
+    <h2>Explore the corpus</h2>
+    <div class="links">
+      <a href="https://corpus.harar.dev">
+        <strong>corpus.harar.dev</strong>
+        <span>Parallel texts and running-text evidence behind the alignment.</span>
+      </a>
+      <a href="https://dictionary.harar.dev">
+        <strong>dictionary.harar.dev</strong>
+        <span>The unified lexicon, with senses, scripts and provenance.</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    Static page, generated offline from committed artifacts. No network requests, no emoji, no hand-typed statistics.
+  </footer>
+
+</div>
+</body>
+</html>
