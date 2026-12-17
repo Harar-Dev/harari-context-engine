@@ -1,0 +1,26 @@
+# Keep the repo-root build context small. Docker looks for
+# <Dockerfile>.dockerignore next to the Dockerfile, so this stays under apps/translate.
+.git
+.github
+.venv
+.env
+**/__pycache__
+**/*.pyc
+
+# Not needed to run the service.
+data
+docs
+notebooks
+proposals
+prompts
+scripts
+tests
+apps/translate/tests
+apps/translate/upstream
+
+# Only the artifacts the engine reads at runtime are copied into the image.
+exports/*
+!exports/lexicon.jsonl
+results/*
+!results/parallel_corpus.jsonl
+!results/grammar_reference.json
