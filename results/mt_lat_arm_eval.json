@@ -1,0 +1,31 @@
+{
+  "beta": 2.0,
+  "char_order": 6,
+  "empty_predictions": 1,
+  "overall": {
+    "chrf": 7.3049,
+    "mean_sentence_chrf": 7.8909,
+    "sentences": 641
+  },
+  "per_direction": {
+    "har-am": {
+      "chrf": 4.4611,
+      "mean_sentence_chrf": 5.5451,
+      "sentences": 360
+    },
+    "har-en": {
+      "chrf": 8.8433,
+      "mean_sentence_chrf": 9.0465,
+      "sentences": 170
+    },
+    "har-om": {
+      "chrf": 11.7201,
+      "mean_sentence_chrf": 13.7291,
+      "sentences": 111
+    }
+  },
+  "predictions": "/content/results/mt_ab/nllb-wide-lat-latin-predictions.txt",
+  "references": "/content/data/mt_sent_v2_lat/eval.tgt",
+  "sentences": 641,
+  "word_order": 0
+}
