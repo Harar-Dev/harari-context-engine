@@ -278,7 +278,13 @@ def train(args) -> None:
             tokenizer,
         )
     )
-    trainer.train()
+    # Resume from the last checkpoint if a previous run on the same output dir
+    # died (a Colab VM can be reclaimed mid-run). Without this every restart
+    # throws the trained steps away.
+    resume = any(Path(args.output_dir).glob("checkpoint-*"))
+    if resume:
+        print(f"[train] resuming from the last checkpoint in {args.output_dir}")
+    trainer.train(resume_from_checkpoint=resume or None)
     trainer.save_model(args.output_dir)
     tokenizer.save_pretrained(args.output_dir)
 
