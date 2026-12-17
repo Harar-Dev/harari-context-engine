@@ -1,0 +1,97 @@
+{
+  "generated_by": "harari_ctx.latinize",
+  "generated_at": "2026-12-17T13:39:41+00:00",
+  "source": "data/mt_sent_v2",
+  "conversion": {
+    "harari_side": "src",
+    "unchanged": [
+      "tgt",
+      "direction"
+    ],
+    "fidel_to_latin": "harari_ctx.latinize.latinize (TECkit map read as an abugida, then harari_ctx.translit.to_canonical)",
+    "latin_to_fidel_display": "harari_ctx.latinize.fidelize",
+    "map": "data/script_maps/har-latn2ethi.map",
+    "long_vowels": "macron in canonical Latin; the map writes ā as the 4th order and ē/ī/ō/ū as the 5th/3rd/7th/2nd order plus U+0301; U+135E in the source is honoured",
+    "gemination": "doubled syllable in Fidel -> doubled consonant in Latin (the 6th order is vowel-less)"
+  },
+  "round_trip": {
+    "dataset_entries": 31745,
+    "entries_with_fidel_and_latin": 30678,
+    "entries_without_fidel": 1067,
+    "exact_raw": 26044,
+    "exact_raw_rate": 0.8489,
+    "exact_after_latin_run_cleanup": 28142,
+    "exact_after_latin_run_cleanup_rate": 0.9173,
+    "normalized": 30427,
+    "normalized_rate": 0.9918,
+    "method": "Fidel -> latinize() -> fidelize(), compared with the raw field (exact_raw), the field with embedded Latin runs converted by the same map (exact_cleaned), and normalize_ethiopic() on both (normalized, the project's own comparison)"
+  },
+  "splits": {
+    "train": {
+      "rows": 11435,
+      "harari_before": {
+        "lines": 11435,
+        "words": 27644,
+        "chars": 111825,
+        "chars_without_spaces": 95616,
+        "chars_per_word": 4.0452,
+        "chars_without_spaces_per_word": 3.4588
+      },
+      "harari_after": {
+        "lines": 11435,
+        "words": 27640,
+        "chars": 156355,
+        "chars_without_spaces": 140150,
+        "chars_per_word": 5.6568,
+        "chars_without_spaces_per_word": 5.0705
+      },
+      "char_ratio": 1.3982
+    },
+    "dev": {
+      "rows": 641,
+      "harari_before": {
+        "lines": 641,
+        "words": 1531,
+        "chars": 6230,
+        "chars_without_spaces": 5340,
+        "chars_per_word": 4.0692,
+        "chars_without_spaces_per_word": 3.4879
+      },
+      "harari_after": {
+        "lines": 641,
+        "words": 1531,
+        "chars": 8562,
+        "chars_without_spaces": 7672,
+        "chars_per_word": 5.5924,
+        "chars_without_spaces_per_word": 5.0111
+      },
+      "char_ratio": 1.3743
+    },
+    "eval": {
+      "rows": 641,
+      "harari_before": {
+        "lines": 641,
+        "words": 1541,
+        "chars": 6302,
+        "chars_without_spaces": 5402,
+        "chars_per_word": 4.0896,
+        "chars_without_spaces_per_word": 3.5055
+      },
+      "harari_after": {
+        "lines": 641,
+        "words": 1540,
+        "chars": 8798,
+        "chars_without_spaces": 7899,
+        "chars_per_word": 5.713,
+        "chars_without_spaces_per_word": 5.1292
+      },
+      "char_ratio": 1.3961
+    }
+  },
+  "totals": {
+    "rows": 12717,
+    "harari_chars_before": 124357,
+    "harari_chars_after": 173715,
+    "harari_words": 30716
+  }
+}

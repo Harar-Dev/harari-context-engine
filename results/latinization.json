@@ -1,0 +1,12 @@
+{
+  "dataset_entries": 31745,
+  "entries_with_fidel_and_latin": 30678,
+  "entries_without_fidel": 1067,
+  "exact_raw": 26044,
+  "exact_raw_rate": 0.8489,
+  "exact_after_latin_run_cleanup": 28142,
+  "exact_after_latin_run_cleanup_rate": 0.9173,
+  "normalized": 30427,
+  "normalized_rate": 0.9918,
+  "method": "Fidel -> latinize() -> fidelize(), compared with the raw field (exact_raw), the field with embedded Latin runs converted by the same map (exact_cleaned), and normalize_ethiopic() on both (normalized, the project's own comparison)"
+}
