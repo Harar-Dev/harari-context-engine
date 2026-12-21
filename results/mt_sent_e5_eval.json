@@ -1,0 +1,31 @@
+{
+  "beta": 2.0,
+  "char_order": 6,
+  "empty_predictions": 1,
+  "overall": {
+    "chrf": 9.8861,
+    "mean_sentence_chrf": 11.3692,
+    "sentences": 641
+  },
+  "per_direction": {
+    "har-am": {
+      "chrf": 5.229,
+      "mean_sentence_chrf": 8.1157,
+      "sentences": 360
+    },
+    "har-en": {
+      "chrf": 12.1168,
+      "mean_sentence_chrf": 13.039,
+      "sentences": 170
+    },
+    "har-om": {
+      "chrf": 16.3349,
+      "mean_sentence_chrf": 19.3633,
+      "sentences": 111
+    }
+  },
+  "predictions": "results/mt_sent_e5_predictions.txt",
+  "references": "data/mt_sent_v2/eval.tgt",
+  "sentences": 641,
+  "word_order": 0
+}
