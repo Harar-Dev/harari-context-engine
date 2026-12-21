@@ -25,7 +25,7 @@ done = os.path.exists("{done_file}")
 print("ALIVE", ",".join(cks), "DONE" if done else "")'''
 
 
-def colab_exec(code: str, timeout: int = 120) -> str:
+def colab_exec(code: str, timeout: int = 300) -> str:
     """Run code on the VM and return the last output line ('' on failure)."""
     p = subprocess.run(
         ["colab", "exec", "--timeout", str(timeout)],
@@ -50,7 +50,15 @@ def main(argv: list[str] | None = None) -> int:
     deadline = time.time() + args.max_hours * 3600
 
     while time.time() < deadline:
-        out = colab_exec(PROBE.format(ckpt_dir=args.ckpt_dir, done_file=args.done_file))
+        out = ""
+        # One empty probe is not a lost session: the kernel can be busy (an
+        # epoch-boundary eval blocks exec for minutes) or the CLI can hiccup.
+        for attempt in range(3):
+            out = colab_exec(PROBE.format(ckpt_dir=args.ckpt_dir, done_file=args.done_file))
+            if out.startswith("ALIVE"):
+                break
+            print(f"[supervise] empty probe ({attempt + 1}/3), retrying", flush=True)
+            time.sleep(60)
         if not out.startswith("ALIVE"):
             print("[supervise] session lost", flush=True)
             return 2
