@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>harar assets</title>
+<style>
+  :root { color-scheme: dark; --bg:#050505; --surface:#1A1A1A; --accent:#B87333; --text:#ECEFF4; --muted:#B0B8C4; --border:#2A2A2A; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 64px 24px; }
+  h1 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 4px; }
+  h1 .dot { color: var(--accent); }
+  p.lede { color: var(--muted); margin: 0 0 40px; }
+  a.card { display:block; background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:18px 20px; margin:12px 0; color:var(--text); text-decoration:none; transition: border-color .3s; }
+  a.card:hover { border-color: rgba(184,115,51,.5); }
+  .name { font-weight:600; }
+  .name code { color: var(--accent); font-size: 15px; }
+  .desc { color: var(--muted); font-size:14px; margin-top:4px; }
+  footer { margin-top:48px; color:var(--muted); font-size:13px; }
+  footer a { color: var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>harar assets<span class="dot">.</span></h1>
+  <p class="lede">Raw Harari language material, behind Cloudflare Access. Pick a collection:</p>
+  <a class="card" href="/scans/"><span class="name"><code>/scans/</code> - rendered book pages</span><span class="desc">Page images per book, the vision-extraction source.</span></a>
+  <a class="card" href="/hararibooks/"><span class="name"><code>/hararibooks/</code> - hararibooks.com PDFs</span><span class="desc">66 Harari books: dictionaries, Quran translation, proverbs.</span></a>
+  <a class="card" href="/eh/"><span class="name"><code>/eh/</code> - everythingharar PDFs</span><span class="desc">Grammars, readers and journals from everythingharar.com.</span></a>
+  <a class="card" href="/docs/"><span class="name"><code>/docs/</code> - project documents</span><span class="desc">Reports and notes mirrored from the context engine.</span></a>
+  <footer>Managed by AX for <a href="https://harar.dev">harar.dev</a>. Access by email allow-list; agents use a service token.</footer>
+</main>
+</body>
+</html>
